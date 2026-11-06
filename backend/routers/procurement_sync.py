@@ -204,6 +204,15 @@ async def create_procurement_bill(body: ProcurementBillBody,
             if stamped:
                 out = await _existing_response(user, stamped)
                 return await sess.complete(out, resource_id=stamped["id"])
+        if not body.lines or all(to_cents(ln.amount) <= 0 for ln in body.lines):
+            # Polish fix (2026-11-05, Claude #7's Books half): a zero-line
+            # or zero-total bill never lands as an AP bill with a
+            # zero-value journal entry. (Per-line non-positive amounts
+            # are still rejected individually below; this catches the
+            # all-zero / empty shapes.)
+            raise HTTPException(
+                status_code=422,
+                detail="Bill has no positive lines; zero-total bills are not recorded")
         # Natural dedupe anchor: one Books bill per (source, source_bill_id).
         existing = await _bills(user).find_one(
             {"source": body.source, "source_bill_id": body.source_bill_id})
