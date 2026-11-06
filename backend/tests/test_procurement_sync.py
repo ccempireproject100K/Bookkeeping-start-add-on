@@ -492,6 +492,68 @@ class TestDedupe:
         assert len(entries(fdb)) == 1
 
 
+# ---------------- polish fixes (Claude round 1, 2026-11-05) ----------------
+class TestPolishFixes:
+    def test_key_reuse_with_different_payload_conflicts_409(self, fdb):
+        # #2: same Idempotency-Key + DIFFERENT payload must conflict —
+        # never replay the first response, never create a second bill.
+        a = actor(fdb)
+        first = push(a, key="proc-key-mismatch")
+        assert first["total_cents"] == 30000
+        with pytest.raises(HTTPException) as ei:
+            push(a, key="proc-key-mismatch",
+                 lines=[{"description": "Different", "amount": 1.00}])
+        assert ei.value.status_code == 409
+        assert "different" in str(ei.value.detail)
+        assert len(coll_docs(fdb, "bills", T1)) == 1
+        assert len(entries(fdb)) == 1
+
+    def test_natural_replay_shape_matches_original(self, fdb):
+        # #2 second half: a DIFFERENT key with the same natural anchor
+        # returns the original bill in the same response shape, flagged.
+        a = actor(fdb)
+        first = push(a, key="proc-key-a")
+        second = push(a, key="proc-key-b")
+        assert second["deduplicated"] is True
+        assert second["bill_id"] == first["bill_id"]
+        assert second["entry_number"] == first["entry_number"]
+        assert second["total_cents"] == first["total_cents"]
+        assert second["vendor_id"] == first["vendor_id"]
+        assert second["job_costs"] == first["job_costs"]
+        assert len(coll_docs(fdb, "bills", T1)) == 1
+
+    def test_half_up_conversion_at_edge(self, fdb):
+        # #1 Books half: to_cents is Decimal ROUND_HALF_UP per line.
+        assert proc_r.to_cents(2.675) == 268   # round() would give 267
+        assert proc_r.to_cents(10.005) == 1001
+        out = push(actor(fdb), lines=[
+            {"description": "Half-up line", "amount": 2.675}])
+        assert out["total_cents"] == 268
+        jl = lines_for(fdb, out["entry_number"])
+        debits = sum(ln["debit"] for ln in jl)
+        credits = sum(ln["credit"] for ln in jl)
+        assert debits == credits == 268
+
+    def test_per_line_conversion_balance_invariant(self, fdb):
+        # Three $0.005 lines: per-line half-up -> 1c each -> Dr 3 = Cr 3.
+        out = push(actor(fdb), lines=[
+            {"description": f"L{i}", "amount": 0.005} for i in range(3)])
+        assert out["total_cents"] == 3
+        jl = lines_for(fdb, out["entry_number"])
+        assert sum(ln["debit"] for ln in jl) == sum(ln["credit"] for ln in jl) == 3
+
+    def test_zero_total_bill_rejected_422(self, fdb):
+        # #7 Books half: an all-zero bill never lands (no zero entry).
+        a = actor(fdb)
+        with pytest.raises(HTTPException) as ei:
+            push(a, lines=[{"description": "Free sample", "amount": 0}])
+        assert ei.value.status_code == 422
+        assert fdb._colls.get("bills") is None \
+            or len(coll_docs(fdb, "bills", T1)) == 0
+        assert fdb._colls.get("journal_entries") is None \
+            or len(entries(fdb)) == 0
+
+
 # ---------------- vendor resolution ----------------
 class TestVendorResolution:
     def test_vendor_created_once_reused_and_1099_lands(self, fdb):
