@@ -35,11 +35,19 @@ export default function Time() {
   const [team, setTeam] = useState([]);
   const [tick, setTick] = useState(0);
   const [clockNote, setClockNote] = useState("");
-  const [m, setM] = useState({ date: today(), hours: "", client_name: "", notes: "", billable: true });
+  const [clockJob, setClockJob] = useState("");
+  const [jobs, setJobs] = useState([]);
+  const [m, setM] = useState({ date: today(), hours: "", client_name: "", notes: "", billable: true, job_id: "", rate: "" });
+
+  const jobLabel = (id) => {
+    const j = jobs.find((x) => x.id === id);
+    return j ? `${j.job_number} — ${j.customer_name}` : "";
+  };
 
   const load = () => {
     api.get("/time/entries").then(setEntries).catch(() => setEntries([]));
     api.get(`/time/timesheet?period=${period}`).then(setSheet).catch(() => setSheet(null));
+    api.get("/jobs").then(setJobs).catch(() => setJobs([]));
   };
   const loadTeam = (p) => {
     if (!isOwner) return;
@@ -62,8 +70,15 @@ export default function Time() {
   }, [open?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const clockIn = async () => {
-    try { await api.post("/time/clock-in", { notes: clockNote }); setClockNote(""); toast.success("Clocked in"); load(); }
+    try { await api.post("/time/clock-in", { notes: clockNote, job_id: clockJob || null }); setClockNote(""); setClockJob(""); toast.success("Clocked in"); load(); }
     catch (e) { toast.error(errMsg(e)); }
+  };
+  const linkJob = async (entry, jobId) => {
+    try {
+      await api.patch(`/time/entries/${entry.id}`, jobId ? { job_id: jobId } : { clear_job: true });
+      toast.success(jobId ? "Linked to job — labor posts to the job when approved" : "Job link removed");
+      load(); loadTeam(period);
+    } catch (e) { toast.error(errMsg(e)); }
   };
   const clockOut = async () => {
     try { const r = await api.post("/time/clock-out", {}); toast.success(`Clocked out — ${r.hours}h logged`); load(); loadTeam(period); }
@@ -71,9 +86,13 @@ export default function Time() {
   };
   const logManual = async () => {
     try {
-      await api.post("/time/entries", { ...m, hours: parseFloat(m.hours) });
+      await api.post("/time/entries", {
+        ...m, hours: parseFloat(m.hours),
+        job_id: m.job_id || null,
+        rate: m.rate === "" ? null : parseFloat(m.rate),
+      });
       toast.success("Time logged");
-      setM({ date: today(), hours: "", client_name: "", notes: "", billable: true });
+      setM({ date: today(), hours: "", client_name: "", notes: "", billable: true, job_id: "", rate: "" });
       load(); loadTeam(period);
     } catch (e) { toast.error(errMsg(e)); }
   };
@@ -103,6 +122,7 @@ export default function Time() {
           <th className="px-5 py-3 text-left font-medium">Date</th>
           {showWho && <th className="px-5 py-3 text-left font-medium">Who</th>}
           <th className="px-5 py-3 text-left font-medium">Client</th>
+          <th className="px-5 py-3 text-left font-medium">Job</th>
           <th className="px-5 py-3 text-left font-medium">In → Out</th>
           <th className="px-5 py-3 text-right font-medium">Hours</th>
           <th className="px-5 py-3 text-left font-medium">Notes</th>
@@ -115,6 +135,19 @@ export default function Time() {
               <td className="px-5 py-3 text-gray-300 whitespace-nowrap">{fmtDate(e.date)}</td>
               {showWho && <td className="px-5 py-3 text-gray-100">{e.user_name}</td>}
               <td className="px-5 py-3 text-gray-400">{e.client_name || "—"}</td>
+              <td className="px-5 py-3">
+                {e.status === "closed" ? (
+                  <span className="text-xs text-gray-400">{e.job_id ? jobLabel(e.job_id) : "—"}</span>
+                ) : (
+                  <select value={e.job_id || ""} onChange={(ev) => linkJob(e, ev.target.value)}
+                    className="bg-[#0F1218] border border-[#222838] rounded text-xs text-gray-300 px-1.5 py-1 max-w-[170px]"
+                    title="Link this entry to a job — its labor cost posts to the job on approval">
+                    <option value="">No job</option>
+                    {jobs.map((j) => <option key={j.id} value={j.id}>{j.job_number} — {j.customer_name}</option>)}
+                  </select>
+                )}
+                {e.job_cost_id && <div className="text-[10px] text-emerald-400 mt-0.5">labor on job ✓</div>}
+              </td>
               <td className="px-5 py-3 text-gray-400 text-xs">
                 {e.clock_in ? `${new Date(e.clock_in).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} → ${e.clock_out ? new Date(e.clock_out).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) : "…"}` : "manual"}
               </td>
@@ -161,6 +194,11 @@ export default function Time() {
               <p className="text-sm text-gray-500">You're clocked out.</p>
               <div><Label className="text-xs">Note (optional)</Label>
                 <Input value={clockNote} onChange={(e) => setClockNote(e.target.value)} className={IN} placeholder="Shift notes…" /></div>
+              <div><Label className="text-xs">Job (optional)</Label>
+                <select value={clockJob} onChange={(e) => setClockJob(e.target.value)} className={`${IN} w-full rounded-md px-2 py-2 text-sm text-gray-200`}>
+                  <option value="">No job</option>
+                  {jobs.map((j) => <option key={j.id} value={j.id}>{j.job_number} — {j.customer_name}</option>)}
+                </select></div>
               <Button onClick={clockIn} className="bg-emerald-600 hover:bg-emerald-500 text-black font-semibold" data-testid="time-clock-in">
                 <Play size={16} className="mr-1" /> Clock in
               </Button>
@@ -184,6 +222,14 @@ export default function Time() {
               <div className="w-24"><Label className="text-xs">Hours</Label><Input type="number" step="0.25" min="0.25" max="24" value={m.hours} onChange={(e) => setM({ ...m, hours: e.target.value })} className={`${IN} font-mono`} /></div>
             </div>
             <div><Label className="text-xs">Client (optional)</Label><Input value={m.client_name} onChange={(e) => setM({ ...m, client_name: e.target.value })} className={IN} /></div>
+            <div className="flex gap-2">
+              <div className="flex-1"><Label className="text-xs">Job (optional)</Label>
+                <select value={m.job_id} onChange={(e) => setM({ ...m, job_id: e.target.value })} className={`${IN} w-full rounded-md px-2 py-2 text-sm text-gray-200`}>
+                  <option value="">No job</option>
+                  {jobs.map((j) => <option key={j.id} value={j.id}>{j.job_number} — {j.customer_name}</option>)}
+                </select></div>
+              <div className="w-24"><Label className="text-xs">Rate $/hr</Label><Input type="number" step="0.01" min="0" value={m.rate} onChange={(e) => setM({ ...m, rate: e.target.value })} className={`${IN} font-mono`} placeholder="pay rate" /></div>
+            </div>
             <div><Label className="text-xs">Notes</Label><Input value={m.notes} onChange={(e) => setM({ ...m, notes: e.target.value })} className={IN} placeholder="What did you work on?" /></div>
             <Button size="sm" onClick={logManual} disabled={!m.hours || !m.date} className="bg-amber-600 hover:bg-amber-500 text-black font-semibold">
               <Plus size={14} className="mr-1" /> Log time

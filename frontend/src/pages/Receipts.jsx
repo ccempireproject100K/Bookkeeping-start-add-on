@@ -40,12 +40,20 @@ export default function Receipts() {
   const [scanning, setScanning] = useState(null);
   const [review, setReview] = useState(null); // receipt being reviewed
   const [matches, setMatches] = useState([]);
-  const [form, setForm] = useState({ vendor: "", category_code: "5700", amount: "", expense_date: "", description: "", payment_method: "bank", bank_transaction_id: "" });
+  const [jobs, setJobs] = useState([]);
+  const [uploadJob, setUploadJob] = useState("");
+  const [form, setForm] = useState({ vendor: "", category_code: "5700", amount: "", expense_date: "", description: "", payment_method: "bank", bank_transaction_id: "", job_id: "" });
   const fileRef = useRef(null);
+
+  const jobLabel = (id) => {
+    const j = jobs.find((x) => x.id === id);
+    return j ? `${j.job_number} — ${j.customer_name}` : "";
+  };
 
   const reload = () => {
     api.get("/receipts").then(setReceipts).catch(() => {});
     api.get("/ledger/accounts").then(setCoa).catch(() => {});
+    api.get("/jobs").then(setJobs).catch(() => {});
   };
   useEffect(() => { reload(); setLoaded(true); }, []);
 
@@ -56,6 +64,7 @@ export default function Receipts() {
       for (const f of files) {
         const fd = new FormData();
         fd.append("file", f);
+        if (uploadJob) fd.append("job_id", uploadJob);
         await api.post("/receipts/upload", fd);
       }
       toast.success(files.length === 1 ? "Receipt uploaded" : `${files.length} receipts uploaded`);
@@ -81,6 +90,7 @@ export default function Receipts() {
       vendor: ex.vendor || "", category_code: ex.category_code || "5700",
       amount: ex.amount ? String(ex.amount) : "", expense_date: ex.date || "",
       description: ex.description || "", payment_method: "bank", bank_transaction_id: "",
+      job_id: r.job_id || "",
     });
     setReview(r);
     try { setMatches(await api.get(`/receipts/${r.id}/matches`)); }
@@ -90,7 +100,7 @@ export default function Receipts() {
   const post = async () => {
     if (!form.amount || parseFloat(form.amount) <= 0) { toast.error("Enter the receipt total"); return; }
     try {
-      await api.post(`/receipts/${review.id}/post`, { ...form, amount: parseFloat(form.amount) });
+      await api.post(`/receipts/${review.id}/post`, { ...form, amount: parseFloat(form.amount), job_id: form.job_id || null });
       toast.success("Posted as expense");
       setReview(null); reload();
     } catch (e) { toast.error(errMsg(e)); }
@@ -116,6 +126,15 @@ export default function Receipts() {
             <Button onClick={() => fileRef.current?.click()} disabled={uploading} data-testid="receipt-upload">
               <Upload size={14} className="mr-1" />{uploading ? "Uploading…" : "Upload receipts"}
             </Button>
+            <div className="mt-4 max-w-sm mx-auto text-left">
+              <Label className="text-xs">Tag uploads to a job (optional)</Label>
+              <select value={uploadJob} onChange={(e) => setUploadJob(e.target.value)} data-testid="receipt-upload-job"
+                className="w-full bg-[#0F1218] border border-[#222838] rounded-md px-2 py-2 text-sm text-gray-200">
+                <option value="">No job — regular expense</option>
+                {jobs.map((j) => <option key={j.id} value={j.id}>{j.job_number} — {j.customer_name}</option>)}
+              </select>
+              <p className="text-[11px] text-gray-600 mt-1">Job-tagged receipts land on the job's costs when posted.</p>
+            </div>
           </div>
         </Card>
       )}
@@ -124,7 +143,7 @@ export default function Receipts() {
           <thead><tr className="text-left text-gray-500 border-b border-[#222838]">
             <th className="px-4 py-3 font-medium">Receipt</th><th className="px-4 py-3 font-medium">Vendor</th>
             <th className="px-4 py-3 font-medium">Date</th><th className="px-4 py-3 font-medium text-right">Amount</th>
-            <th className="px-4 py-3 font-medium">Status</th><th className="px-4 py-3"></th>
+            <th className="px-4 py-3 font-medium">Status</th><th className="px-4 py-3 font-medium">Job</th><th className="px-4 py-3"></th>
           </tr></thead>
           <tbody>
             {receipts.map((r) => (
@@ -138,6 +157,11 @@ export default function Receipts() {
                 <td className="px-4 py-3 text-right font-mono">{r.extracted?.amount ? money(r.extracted.amount * 100) : "—"}</td>
                 <td className="px-4 py-3">
                   <span className={`text-xs px-2 py-0.5 rounded-full ${STATUS_STYLE[r.status] || ""}`}>{r.status}</span>
+                </td>
+                <td className="px-4 py-3">
+                  {r.job_id
+                    ? <span className="text-xs px-2 py-0.5 rounded-full bg-violet-500/15 text-violet-300" title={jobLabel(r.job_id)}>{jobLabel(r.job_id).split(" — ")[0]}</span>
+                    : <span className="text-xs text-gray-600">—</span>}
                 </td>
                 <td className="px-4 py-3 text-right whitespace-nowrap">
                   {canManage && r.status === "uploaded" && (
@@ -157,7 +181,7 @@ export default function Receipts() {
                 </td>
               </tr>
             ))}
-            {!receipts.length && <tr><td colSpan={6} className="px-4 py-8 text-center text-gray-500 text-sm">No receipts yet — upload your first one above.</td></tr>}
+            {!receipts.length && <tr><td colSpan={7} className="px-4 py-8 text-center text-gray-500 text-sm">No receipts yet — upload your first one above.</td></tr>}
           </tbody>
         </table>
       </Card>
@@ -190,6 +214,15 @@ export default function Receipts() {
                   {matches.map((m) => (<SelectItem key={m.id} value={m.id}>{fmtDate(m.txn_date)} — {money(m.amount_cents)} — {m.description.slice(0, 30)}</SelectItem>))}
                 </SelectContent>
               </Select>}
+            </div>
+            <div><Label className="text-xs">Job (optional)</Label>
+              <Select value={form.job_id || "none"} onValueChange={(v) => setForm({ ...form, job_id: v === "none" ? "" : v })}>
+                <SelectTrigger className="bg-[#0F1218] border-[#222838]" data-testid="receipt-job"><SelectValue placeholder="No job" /></SelectTrigger>
+                <SelectContent><SelectItem value="none">No job — regular expense</SelectItem>
+                  {jobs.map((j) => (<SelectItem key={j.id} value={j.id}>{j.job_number} — {j.customer_name}</SelectItem>))}
+                </SelectContent>
+              </Select>
+              {form.job_id && <p className="text-[11px] text-gray-500 mt-1">This amount will also land on the job's costs when posted.</p>}
             </div>
           </div>
           {!!matches.length && <p className="text-xs text-gray-500 flex items-center gap-1"><Link2 size={12} /> {matches.length} bank transaction{matches.length > 1 ? "s" : ""} look like this receipt — pick one above to link them.</p>}
