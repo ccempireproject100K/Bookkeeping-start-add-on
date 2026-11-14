@@ -29,6 +29,7 @@ export default function Estimates() {
   const [recOpen, setRecOpen] = useState(false);
   const [client, setClient] = useState("");
   const [tax, setTax] = useState("");
+  const [terms, setTerms] = useState("Net 30");
   const [lines, setLines] = useState([{ name: "", revenue_code: "4300", amount: "" }]);
   const [recForm, setRecForm] = useState({ client_name: "", frequency: "monthly", lines: [{ name: "", revenue_code: "4300", amount: "" }] });
 
@@ -39,7 +40,7 @@ export default function Estimates() {
   useEffect(() => { load(); }, []);
 
   const create = async () => {
-    try { await api.post("/estimates", { client_name: client, tax: parseFloat(tax) || 0, lines: lines.filter((l) => l.name && l.amount).map((l) => ({ kind: "service", name: l.name, revenue_code: l.revenue_code, amount: parseFloat(l.amount) || 0 })) }); toast.success("Estimate created"); setOpen(false); setClient(""); setTax(""); setLines([{ name: "", revenue_code: "4300", amount: "" }]); load(); }
+    try { await api.post("/estimates", { client_name: client, tax: parseFloat(tax) || 0, terms, lines: lines.filter((l) => l.name && l.amount).map((l) => ({ kind: "service", name: l.name, revenue_code: l.revenue_code, amount: parseFloat(l.amount) || 0 })) }); toast.success("Estimate created"); setOpen(false); setClient(""); setTax(""); setTerms("Net 30"); setLines([{ name: "", revenue_code: "4300", amount: "" }]); load(); }
     catch (e) { toast.error(errMsg(e)); }
   };
   const setStatus = async (id, status) => { try { await api.patch(`/estimates/${id}`, { status }); load(); } catch (e) { toast.error(errMsg(e)); } };
@@ -128,6 +129,7 @@ export default function Estimates() {
             <Button variant="ghost" size="sm" onClick={() => setLines([...lines, { name: "", revenue_code: "4300", amount: "" }])} className="text-amber-400 hover:bg-amber-500/10"><FilePlus size={14} className="mr-1" />Add line</Button>
           </div>
           <div><Label className="text-xs">Tax ($)</Label><Input data-testid="est-tax" value={tax} onChange={(e) => setTax(e.target.value)} className="bg-[#0F1218] border-[#222838] w-32 font-mono" /></div>
+          <div><Label className="text-xs">Terms (carry to the invoice when converted)</Label><Input data-testid="est-terms" value={terms} onChange={(e) => setTerms(e.target.value)} className="bg-[#0F1218] border-[#222838]" placeholder="Net 30" /></div>
           <DialogFooter><Button data-testid="est-save" onClick={create} className="bg-amber-600 hover:bg-amber-500 text-black">Create Estimate</Button></DialogFooter>
         </DialogContent>
       </Dialog>

@@ -1,4 +1,5 @@
 import { Fragment, useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import client, { api, errMsg } from "@/lib/api";
 import { money, fmtDate } from "@/lib/format";
 import { PageHeader, Card, Loading } from "@/components/Page";
@@ -15,9 +16,14 @@ import { toast } from "sonner";
 import {
   Plus, Trash2, FilePlus, Link2, Send, MessageSquare, MessageCircle, MessagesSquare, CreditCard, Scissors,
   FileDown, Zap, ChevronDown, ChevronRight, Copy, ExternalLink, AlertTriangle,
+  Bell, Sparkles, CheckCheck, Eye, PhoneCall, GraduationCap,
+  TrendingUp, Camera, PenLine, LifeBuoy,
 } from "lucide-react";
 import { Switch } from "@/components/ui/switch";
 import PortalLinksTab, { quickPaymentLink } from "@/components/PortalLinksTab";
+import InvoiceAssistantMascot from "@/components/InvoiceAssistantMascot";
+import { useMonsterTour } from "@/components/MonsterTour";
+import FreeHelpPanel from "@/components/FreeHelpPanel";
 
 const STATUS_CLS = {
   issued: "bg-amber-500/10 text-amber-400 border-amber-500/20",
@@ -49,6 +55,13 @@ function fmtWhen(s) {
 }
 
 export default function Invoices() {
+  const tour = useMonsterTour({
+    onFullWalkthroughComplete: () => {
+      // Records completion server-side; the assistant then stops
+      // proactively offering the full walkthrough for a few weeks.
+      api.post("/invoice-assistant/walkthrough-completed").catch(() => {});
+    },
+  });
   const { user } = useAuth();
   const isOwner = user?.role === "owner";
   const [invoices, setInvoices] = useState(null);
@@ -56,6 +69,8 @@ export default function Invoices() {
   const [open, setOpen] = useState(false);
   const [client, setClient] = useState("");
   const [tax, setTax] = useState("");
+  const [epPercent, setEpPercent] = useState("");
+  const [epDays, setEpDays] = useState("");
   const [lines, setLines] = useState([{ name: "", revenue_code: "4020", amount: "" }]);
   const [payInv, setPayInv] = useState(null);
   const [pay, setPay] = useState({ amount: "", payment_method: "bank", credit_id: "" });
@@ -220,10 +235,15 @@ export default function Invoices() {
       await api.post("/invoices", {
         client_name: client, tax: parseFloat(tax) || 0,
         tax_jurisdiction_id: jurisId || null,
+        // Early-pay override for this invoice only; blank = tenant default
+        ...(epPercent !== "" || epDays !== "" ? {
+          early_pay_percent: parseFloat(epPercent) || 0,
+          early_pay_days: parseInt(epDays) || 0,
+        } : {}),
         lines: lines.filter((l) => l.name && l.amount).map((l) => ({ kind: "service", name: l.name, revenue_code: l.revenue_code, amount: parseFloat(l.amount) || 0 })),
       });
       toast.success("Invoice issued");
-      setOpen(false); setClient(""); setTax(""); setJurisId(""); setLines([{ name: "", revenue_code: "4020", amount: "" }]); load();
+      setOpen(false); setClient(""); setTax(""); setJurisId(""); setEpPercent(""); setEpDays(""); setLines([{ name: "", revenue_code: "4020", amount: "" }]); load();
     } catch (e) { toast.error(errMsg(e)); }
   };
   const openNewInvoice = () => {
@@ -262,9 +282,12 @@ export default function Invoices() {
 
   return (
     <div className="animate-rise">
-      <PageHeader title="Invoices" subtitle="Receivables — partial payments, credits & statements" testid="invoices-page">
+      <PageHeader title="Invoices" subtitle="Bookkeeping InvoiceEase — receivables, partial payments, credits & statements" testid="invoices-page">
         {isOwner && <Button data-testid="btn-new-invoice" onClick={openNewInvoice} className="bg-amber-600 hover:bg-amber-500 text-black font-semibold"><Plus size={16} className="mr-1" /> New Invoice</Button>}
       </PageHeader>
+
+      <InvoiceAssistantPanel onAskTour={tour.ask} />
+      {tour.element}
 
       <Tabs defaultValue="invoices">
         <TabsList className="bg-[#14171E] border border-[#222838]">
@@ -373,6 +396,7 @@ export default function Invoices() {
                     <tr className="border-b border-[#171c26] bg-[#10131b]">
                       <td colSpan={isOwner ? 6 : 5} className="px-5 py-4">
                         <InvoiceTimeline tl={tl} fallbackSends={sends} />
+                        {isOwner && <InvoiceExtras inv={inv} onChanged={load} />}
                       </td>
                     </tr>
                   )}
@@ -431,6 +455,8 @@ export default function Invoices() {
           <TabsContent value="settings" className="mt-4">
             <div className="space-y-4">
               <InvoicePaySettings />
+              <DesignShop onAskTour={tour.ask} />
+              <RundownSettings onAskTour={tour.ask} />
               <ChannelStudy />
             </div>
           </TabsContent>
@@ -461,6 +487,10 @@ export default function Invoices() {
                 </SelectContent>
               </Select></div>
             <div><Label className="text-xs">Tax ($)</Label><Input data-testid="invoice-tax" value={tax} onChange={(e) => setTax(e.target.value)} className="bg-[#0F1218] border-[#222838] font-mono" /></div>
+            <div className="grid grid-cols-2 gap-3">
+              <div><Label className="text-xs">Early-pay discount % (optional)</Label><Input type="number" step="0.1" min="0" max="100" data-testid="invoice-early-pay-percent" value={epPercent} onChange={(e) => setEpPercent(e.target.value)} className="bg-[#0F1218] border-[#222838] font-mono" placeholder="Tenant default" /></div>
+              <div><Label className="text-xs">…if paid within (days)</Label><Input type="number" step="1" min="0" max="365" data-testid="invoice-early-pay-days" value={epDays} onChange={(e) => setEpDays(e.target.value)} className="bg-[#0F1218] border-[#222838] font-mono" placeholder="Tenant default" /></div>
+            </div>
           </div>
           <DialogFooter><Button data-testid="invoice-save" onClick={create} className="bg-amber-600 hover:bg-amber-500 text-black">Issue Invoice</Button></DialogFooter>
         </DialogContent>
@@ -756,6 +786,8 @@ function InvoicePaySettings() {
         whatsapp_enabled: !!cfg.whatsapp_enabled,
         nudges_paused: !!cfg.nudges_paused,
         from_name: cfg.from_name || "",
+        early_pay_percent: parseFloat(cfg.early_pay_percent) || 0,
+        early_pay_days: parseInt(cfg.early_pay_days) || 0,
       });
       setCfg(saved);
       toast.success("Invoice payment settings saved");
@@ -839,6 +871,17 @@ function InvoicePaySettings() {
       </Card>
 
       <div className="flex justify-end">
+      <Card>
+        <h3 className="font-semibold text-gray-100 mb-1">Early-pay discount (default)</h3>
+        <p className="text-sm text-gray-500 mb-4">Offer customers a discount for paying in full within a few days. The discount comes out of YOUR invoice total — it's your money and your offer, shown on the customer's page as your offer. It does not come out of, and does not change, anything the platform charges. Defaults to off; each invoice can override it. The discount is recorded in the books as a discount, never hidden.</p>
+        <div className="grid grid-cols-2 gap-3">
+          <div><Label className="text-xs">Discount % (0 = off)</Label>
+            <Input type="number" step="0.1" min="0" max="100" value={cfg.early_pay_percent ?? ""} onChange={(e) => set("early_pay_percent", e.target.value)} className={`${IN} font-mono`} data-testid="cfg-early-pay-percent" /></div>
+          <div><Label className="text-xs">Pay in full within (days)</Label>
+            <Input type="number" step="1" min="0" max="365" value={cfg.early_pay_days ?? ""} onChange={(e) => set("early_pay_days", e.target.value)} className={`${IN} font-mono`} data-testid="cfg-early-pay-days" /></div>
+        </div>
+      </Card>
+
         <Button onClick={save} disabled={saving} className="bg-amber-600 hover:bg-amber-500 text-black font-semibold" data-testid="cfg-save">{saving ? "Saving…" : "Save settings"}</Button>
       </div>
     </div>
@@ -921,6 +964,599 @@ function ChannelStudy() {
           </>
         )}
       </Card>
+    </div>
+  );
+}
+
+/**
+ * Invoice Assistant — login greeting rundown + in-app rundown notifications.
+ * Rundown is computed live by GET /invoice-assistant/rundown; notifications
+ * come from the in-app store (GET /invoice-assistant/notifications).
+ */
+function InvoiceAssistantPanel({ onAskTour }) {
+  const [rundown, setRundown] = useState(null);
+  const [notifs, setNotifs] = useState([]);
+  const [unread, setUnread] = useState(0);
+  // Proactive full-walkthrough offer: shown until the user completes the
+  // walkthrough, then suppressed server-side for a few weeks. The
+  // on-demand "Show me how" button below is ALWAYS available.
+  const [offerFull, setOfferFull] = useState(false);
+  const [benchmark, setBenchmark] = useState(null);
+  const [showFreeHelp, setShowFreeHelp] = useState(false);
+
+  const loadNotifs = () => {
+    api.get("/invoice-assistant/notifications")
+      .then((r) => { setNotifs(r.notifications || []); setUnread(r.unread || 0); })
+      .catch(() => {});
+  };
+  useEffect(() => {
+    api.get("/invoice-assistant/rundown").then(setRundown).catch(() => setRundown(null));
+    api.get("/invoice-assistant/settings")
+      .then((s) => setOfferFull(!!s.offer_full_walkthrough))
+      .catch(() => {});
+    api.get("/benchmarks/trade-line")
+      .then((b) => { if (b && b.available) setBenchmark(b); })
+      .catch(() => {});
+    loadNotifs();
+  }, []);
+
+  const markRead = async (n) => {
+    if (n.read) return;
+    try { await api.post(`/invoice-assistant/notifications/${n.id}/read`); loadNotifs(); }
+    catch { /* non-fatal */ }
+  };
+
+  const downloadPacket = async (invoiceId) => {
+    try {
+      const res = await client.get(`/invoices/${invoiceId}/dispute-packet`, { responseType: "blob" });
+      const url = window.URL.createObjectURL(new Blob([res.data]));
+      const a = document.createElement("a");
+      a.href = url; a.download = `dispute-packet-${invoiceId}.zip`;
+      document.body.appendChild(a); a.click(); a.remove();
+      window.URL.revokeObjectURL(url);
+    } catch (e) { toast.error(errMsg(e)); }
+  };
+
+  if (!rundown) return null;
+  const hour = new Date().getHours();
+  const greeting = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening";
+  const mascotMood = rundown.paid_today_cents > 0 ? "happy"
+    : rundown.issued_today > 0 ? "eating" : "idle";
+  const stats = [
+    ["Open", rundown.open],
+    ["Sent & waiting", rundown.sent_waiting],
+    ["Pending (not sent)", rundown.pending],
+    ["Viewed", rundown.viewed],
+    ["Overdue", rundown.overdue],
+    ["Issued today", rundown.issued_today],
+  ];
+  return (
+    <Card className="mb-4 p-5" data-testid="invoice-assistant-panel">
+      <div className="flex flex-wrap items-start gap-3">
+        <InvoiceAssistantMascot mood={mascotMood} theme="dark" size={92} className="shrink-0 -my-1" />
+        <div className="flex items-center gap-2 text-amber-400">
+          <Sparkles size={18} />
+          <span className="font-display font-semibold text-gray-100">Invoice Assistant</span>
+        </div>
+        <div className="ml-auto text-right">
+          <div className="text-xs text-gray-500">Outstanding</div>
+          <div className="font-mono text-xl text-amber-400" data-testid="assistant-outstanding">{money(rundown.outstanding_cents)}</div>
+          <div className="text-xs text-emerald-400">{money(rundown.paid_today_cents)} paid today</div>
+        </div>
+      </div>
+      <p className="mt-1 text-sm text-gray-300" data-testid="assistant-rundown-text">
+        {greeting} — {rundown.text}
+      </p>
+      {benchmark && (
+        <p className="mt-1 flex items-center gap-2 text-sm text-sky-300" data-testid="assistant-benchmark">
+          <TrendingUp size={14} className="shrink-0" />
+          Trade check: {benchmark.line}
+        </p>
+      )}
+      <div className="mt-3 flex flex-wrap gap-2">
+        {stats.map(([label, v]) => (
+          <span key={label} className="rounded-full border border-[#222838] bg-[#14171E] px-3 py-1 text-xs text-gray-300">
+            {label}: <span className="font-mono font-semibold text-gray-100">{v}</span>
+          </span>
+        ))}
+      </div>
+
+      {(rundown.follow_up?.length > 0 || rundown.autopay_alerts?.length > 0 ||
+        rundown.installments?.length > 0 || rundown.money_flags?.length > 0 ||
+        rundown.disputes?.length > 0 || rundown.bank_paid_cents_30d > 0 ||
+        rundown.duplicates_flagged > 0) && (
+        <div className="mt-4 space-y-1.5 border-t border-[#222838] pt-3 text-sm" data-testid="assistant-helps">
+          {rundown.bank_paid_cents_30d > 0 && (
+            <p className="text-emerald-300" data-testid="assistant-fee-savings" title={rundown.fee_savings_basis}>
+              Bank payments saved you an estimated {money(rundown.est_fee_savings_cents_30d)} in fees over the last 30 days
+              ({money(rundown.bank_paid_cents_30d)} collected by bank).
+            </p>
+          )}
+          {rundown.duplicates_flagged > 0 && (
+            <p className="flex items-center gap-2 text-gray-300" data-testid="assistant-duplicates">
+              <Copy size={14} className="shrink-0 text-violet-300" />
+              {rundown.duplicates_flagged} possible duplicate transaction{rundown.duplicates_flagged === 1 ? "" : "s"} flagged —
+              <Link to={rundown.duplicates_link || "/cleanup"} className="underline text-sky-300 hover:text-sky-200">review in Cleanup (DataClean)</Link>
+            </p>
+          )}
+          {(rundown.follow_up || []).map((f) => (
+            <p key={f.invoice_id} className="flex items-center gap-2 text-gray-300" data-testid="assistant-follow-up">
+              <PhoneCall size={14} className="shrink-0 text-sky-300" />
+              {f.client_name} opened their invoice {f.views} times and it's still unpaid ({money(f.balance_cents)} due) — good time to call.
+            </p>
+          ))}
+          {(rundown.autopay_alerts || []).map((a) => (
+            <p key={a.invoice_id} className="flex items-center gap-2 text-rose-300" data-testid="assistant-autopay-alert">
+              <AlertTriangle size={14} className="shrink-0" />
+              Autopay failed for {a.client_name}: {a.error}
+            </p>
+          ))}
+          {(rundown.installments || []).map((p) => (
+            <p key={p.invoice_id} className={`flex items-center gap-2 ${p.overdue ? "text-rose-300" : "text-gray-300"}`} data-testid="assistant-installment">
+              <Eye size={14} className="shrink-0 text-gray-500" />
+              Installment {p.overdue ? "overdue" : "due"}: {p.label} — {p.client_name}, {money(p.balance_cents)}
+              {p.due_date ? `, due ${fmtDate(p.due_date)}` : ""}.
+            </p>
+          ))}
+          {(rundown.money_flags || []).map((f, i) => (
+            <p key={`${f.invoice_id}-${i}`} className="flex items-center gap-2 text-amber-300" data-testid="assistant-money-flag">
+              <AlertTriangle size={14} className="shrink-0" />
+              Payment failed for {f.client_name}{f.detail ? `: ${f.detail}` : ""}. You can see the state here — the help door on their invoice page routes them to support.
+            </p>
+          ))}
+          {(rundown.disputes || []).map((d) => (
+            <p key={d.invoice_id} className="flex flex-wrap items-center gap-2 text-rose-300" data-testid="assistant-dispute">
+              <AlertTriangle size={14} className="shrink-0" />
+              Dispute open for {d.client_name}{d.reason ? ` (${d.reason})` : ""} — your evidence packet is ready.
+              <Button size="sm" variant="outline" className="border-[#222838]" onClick={() => downloadPacket(d.invoice_id)} data-testid="assistant-dispute-packet">
+                <FileDown size={13} className="mr-1" /> Download packet
+              </Button>
+            </p>
+          ))}
+        </div>
+      )}
+
+      <div className="mt-4 border-t border-[#222838] pt-3" data-testid="assistant-notifications">
+        <div className="flex items-center gap-2 text-sm font-medium text-gray-200">
+          <Bell size={15} className="text-gray-400" /> Rundown notifications
+          {unread > 0 && (
+            <span className="rounded-full bg-amber-500 px-2 py-0.5 text-[11px] font-semibold text-black" data-testid="assistant-unread-badge">
+              {unread} new
+            </span>
+          )}
+        </div>
+        {notifs.length === 0 && (
+          <p className="mt-1 text-xs text-gray-500">
+            No rundown notifications yet. Scheduled rundowns are off by default — turn them on under Invoice Settings.
+          </p>
+        )}
+        <div className="mt-3 flex flex-wrap items-center gap-2" data-testid="assistant-tours">
+          <button type="button" onClick={() => onAskTour && onAskTour()}
+            data-testid="tour-ask"
+            className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/40 px-3 py-1.5 text-xs font-medium text-amber-200 hover:bg-amber-500/10">
+            <GraduationCap size={13} /> Show me how
+          </button>
+          {offerFull && (
+            <span className="text-xs text-gray-500" data-testid="assistant-walkthrough-offer">
+              New here? Ask me and I'll walk you through the whole thing, step by step.
+            </span>
+          )}
+          <button type="button" onClick={() => setShowFreeHelp((s) => !s)}
+            data-testid="free-help-toggle" aria-expanded={showFreeHelp}
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#2A3040] px-3 py-1.5 text-xs font-medium text-gray-300 hover:border-sky-500/50 hover:text-sky-200">
+            <LifeBuoy size={13} /> Free help &amp; learning
+          </button>
+        </div>
+        {showFreeHelp && (
+          <div className="mt-3 rounded-lg border border-[#222838] bg-[#10131b] p-4">
+            <FreeHelpPanel tone="dark" />
+          </div>
+        )}
+        <div className="mt-2 space-y-1">
+          {notifs.slice(0, 5).map((n) => (
+            <button key={n.id} type="button" onClick={() => markRead(n)}
+              className="flex w-full items-start gap-2 rounded-lg border border-[#222838] bg-[#14171E] p-3 text-left hover:border-[#333c52]"
+              data-testid={`assistant-notification-${n.id}`}>
+              <span className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${n.read ? "bg-gray-600" : "bg-amber-400"}`} />
+              <span>
+                <span className="block text-sm font-medium text-gray-100">{n.title}</span>
+                <span className="block text-xs text-gray-400">{n.body}</span>
+                <span className="block text-[11px] text-gray-600">{fmtWhen(n.created_at)}</span>
+              </span>
+            </button>
+          ))}
+        </div>
+      </div>
+    </Card>
+  );
+}
+
+/**
+ * Rundown frequency settings — off / once daily / twice daily, with times.
+ * Persisted per user via PUT /invoice-assistant/settings. In-app only.
+ */
+function RundownSettings({ onAskTour }) {
+  const [freq, setFreq] = useState("off");
+  const [times, setTimes] = useState(["09:00", "16:00"]);
+  const [busy, setBusy] = useState(false);
+  const [loaded, setLoaded] = useState(false);
+
+  useEffect(() => {
+    api.get("/invoice-assistant/settings")
+      .then((s) => {
+        setFreq(s.frequency || "off");
+        if (s.times && s.times.length) {
+          setTimes([s.times[0] || "09:00", s.times[1] || "16:00"]);
+        }
+        setLoaded(true);
+      })
+      .catch(() => setLoaded(true));
+  }, []);
+
+  const save = async () => {
+    const n = freq === "daily" ? 1 : freq === "twice_daily" ? 2 : 0;
+    setBusy(true);
+    try {
+      const s = await api.put("/invoice-assistant/settings", {
+        frequency: freq, times: times.slice(0, n),
+      });
+      setFreq(s.frequency);
+      toast.success("Rundown settings saved");
+    } catch (e) { toast.error(errMsg(e)); }
+    setBusy(false);
+  };
+
+  const runDue = async () => {
+    setBusy(true);
+    try {
+      const r = await api.post("/invoice-assistant/run-due", {});
+      toast.success(r.created && r.created.length
+        ? `Rundown notification created (${r.created.length})`
+        : "No rundown due right now");
+    } catch (e) { toast.error(errMsg(e)); }
+    setBusy(false);
+  };
+
+  if (!loaded) return <Loading />;
+  const slots = freq === "daily" ? 1 : freq === "twice_daily" ? 2 : 0;
+  return (
+    <Card className="p-5" data-testid="rundown-settings">
+      <div className="flex items-center gap-2">
+        <Bell size={16} className="text-amber-400" />
+        <h3 className="font-display font-semibold text-gray-100">Invoice rundown notifications</h3>
+        <button type="button" onClick={() => onAskTour && onAskTour("rundown-frequency")}
+          data-testid="tour-ask-rundown"
+          className="ml-auto inline-flex items-center gap-1 rounded-full border border-[#2A3040] px-2.5 py-1 text-xs text-gray-300 hover:border-amber-500/50 hover:text-amber-200">
+          <GraduationCap size={12} /> Show me how
+        </button>
+      </div>
+      <p className="mt-1 text-sm text-gray-400">
+        Get this rundown as a notification inside the app — free, no email or texts.
+        Off by default so nothing spams you; the assistant still greets you here on the Invoices page.
+      </p>
+      <div className="mt-3 flex flex-wrap items-end gap-3">
+        <div>
+          <Label className="text-xs">How often</Label>
+          <Select value={freq} onValueChange={setFreq}>
+            <SelectTrigger className="w-[200px] bg-[#0F1218] border-[#222838]" data-testid="rundown-frequency">
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent>
+              <SelectItem value="off">Off</SelectItem>
+              <SelectItem value="daily">Once a day</SelectItem>
+              <SelectItem value="twice_daily">Twice a day</SelectItem>
+            </SelectContent>
+          </Select>
+        </div>
+        {Array.from({ length: slots }).map((_, i) => (
+          <div key={i}>
+            <Label className="text-xs">{slots > 1 ? `Rundown ${i + 1} at` : "At"}</Label>
+            <Input type="time" value={times[i] || ""} data-testid={`rundown-time-${i}`}
+              onChange={(e) => setTimes((t) => { const c = [...t]; c[i] = e.target.value; return c; })}
+              className="w-[140px] bg-[#0F1218] border-[#222838]" />
+          </div>
+        ))}
+        <Button onClick={save} disabled={busy} className="bg-amber-600 hover:bg-amber-500 text-black font-semibold" data-testid="rundown-save">
+          Save
+        </Button>
+        <Button variant="outline" onClick={runDue} disabled={busy} className="border-[#222838]" data-testid="rundown-run-due">
+          <CheckCheck size={14} className="mr-1" /> Check for due rundowns now
+        </Button>
+      </div>
+    </Card>
+  );
+}
+
+/**
+ * Invoice Design Shop — the business designs its invoice face on top of the
+ * existing whitelabel branding (GET/PATCH /whitelabel/branding). Logo +
+ * banner are URL-based (the existing mechanism); file upload is a seam —
+ * there is no asset storage in the app yet. Live preview updates as you type.
+ */
+const DESIGN_LAYOUTS = [
+  ["classic", "Classic — logo and name up top, left-aligned"],
+  ["modern", "Modern — centered logo and title"],
+  ["bold", "Bold — full-width accent header band"],
+];
+
+function DesignShop({ onAskTour }) {
+  const [f, setF] = useState({
+    firm_name: "", logo_url: "", accent_color: "", support_email: "",
+    tagline: "", layout: "classic", banner_url: "",
+    default_message: "", footer_note: "",
+  });
+  const [loaded, setLoaded] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const set = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.value }));
+
+  useEffect(() => {
+    api.get("/whitelabel/branding")
+      .then((r) => {
+        setF((s) => ({
+          ...s,
+          firm_name: r.firm_name || "", logo_url: r.logo_url || "",
+          accent_color: r.accent_color || "", support_email: r.support_email || "",
+          tagline: r.tagline || "", layout: r.layout || "classic",
+          banner_url: r.banner_url || "",
+          default_message: r.default_message || "",
+          footer_note: r.footer_note || "",
+        }));
+        setLoaded(true);
+      })
+      .catch(() => setLoaded(true));
+  }, []);
+
+  const save = async () => {
+    setBusy(true);
+    try {
+      await api.patch("/whitelabel/branding", { ...f });
+      toast.success("Invoice design saved — your face is on the client page");
+    } catch (e) { toast.error(errMsg(e)); }
+    setBusy(false);
+  };
+
+  if (!loaded) return <Loading />;
+  const accent = /^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/.test(f.accent_color) ? f.accent_color : "#92400E";
+  const inputCls = "bg-[#0F1218] border-[#222838]";
+  return (
+    <Card className="p-5" data-testid="design-shop">
+      <div className="flex items-center gap-2">
+        <h3 className="font-display font-semibold text-gray-100">Invoice Design Shop</h3>
+        <button type="button" onClick={() => onAskTour && onAskTour("design-shop")}
+          data-testid="tour-ask-design"
+          className="ml-auto inline-flex items-center gap-1 rounded-full border border-[#2A3040] px-2.5 py-1 text-xs text-gray-300 hover:border-amber-500/50 hover:text-amber-200">
+          <GraduationCap size={12} /> Show me how
+        </button>
+      </div>
+      <p className="mt-1 text-sm text-gray-400">
+        Your invoice, your look. Design the page your customers see when they open an invoice —
+        it updates on their client page and in the invoice email. Logo and photo are web links
+        (paste a URL); uploading files comes later.
+      </p>
+      <div className="mt-4 grid gap-5 md:grid-cols-2">
+        <div className="space-y-3">
+          <div><Label className="text-xs">Business name</Label>
+            <Input value={f.firm_name} onChange={set("firm_name")} className={inputCls} data-testid="design-firm-name" placeholder="Proof Plumbing LLC" /></div>
+          <div><Label className="text-xs">Tagline</Label>
+            <Input value={f.tagline} onChange={set("tagline")} className={inputCls} data-testid="design-tagline" placeholder="Done right, first time" /></div>
+          <div><Label className="text-xs">Logo URL</Label>
+            <Input value={f.logo_url} onChange={set("logo_url")} className={inputCls} data-testid="design-logo-url" placeholder="https://…/logo.png" /></div>
+          <div><Label className="text-xs">Company photo / banner URL</Label>
+            <Input value={f.banner_url} onChange={set("banner_url")} className={inputCls} data-testid="design-banner-url" placeholder="https://…/your-crew.jpg" /></div>
+          <div className="flex items-end gap-2">
+            <div className="flex-1"><Label className="text-xs">Accent color</Label>
+              <Input value={f.accent_color} onChange={set("accent_color")} className={`${inputCls} font-mono`} data-testid="design-accent" placeholder="#0f766e" /></div>
+            <input type="color" aria-label="Pick accent color"
+              value={/^#[0-9a-fA-F]{6}$/.test(f.accent_color) ? f.accent_color : "#0f766e"}
+              onChange={(e) => setF((s) => ({ ...s, accent_color: e.target.value }))}
+              className="h-9 w-12 cursor-pointer rounded border border-[#222838] bg-[#0F1218]"
+              data-testid="design-accent-picker" />
+          </div>
+          <div><Label className="text-xs">Layout</Label>
+            <Select value={f.layout} onValueChange={(v) => setF((s) => ({ ...s, layout: v }))}>
+              <SelectTrigger className="bg-[#0F1218] border-[#222838]" data-testid="design-layout"><SelectValue /></SelectTrigger>
+              <SelectContent>
+                {DESIGN_LAYOUTS.map(([v, label]) => (
+                  <SelectItem key={v} value={v}>{label}</SelectItem>
+                ))}
+              </SelectContent>
+            </Select></div>
+          <div><Label className="text-xs">Default invoice message</Label>
+            <textarea value={f.default_message} onChange={set("default_message")} rows={2}
+              className="w-full rounded-md bg-[#0F1218] border border-[#222838] p-2 text-sm text-gray-100"
+              data-testid="design-default-message" placeholder="Thanks for your business! Payment is due on receipt." /></div>
+          <div><Label className="text-xs">Footer note (PO / disclaimer / job notes)</Label>
+            <Input value={f.footer_note} onChange={set("footer_note")} className={inputCls} data-testid="design-footer-note" placeholder="PO required on all jobs over $500." /></div>
+          <Button onClick={save} disabled={busy} className="bg-amber-600 hover:bg-amber-500 text-black font-semibold" data-testid="design-save">
+            Save design
+          </Button>
+        </div>
+
+        <div>
+          <Label className="text-xs">Live preview — your client page</Label>
+          <div className="mt-1 overflow-hidden rounded-xl border border-[#222838] bg-[#0B0D10]" data-testid="design-preview" data-layout={f.layout}>
+            {f.banner_url && <img src={f.banner_url} alt="" className="h-16 w-full object-cover" />}
+            <div className="p-4">
+              {f.layout === "bold" ? (
+                <div className="rounded-lg p-3 text-white" style={{ background: accent }}>
+                  <div className="flex items-center gap-2">
+                    {f.logo_url && <img src={f.logo_url} alt="" className="max-h-8 max-w-[120px] rounded bg-white object-contain p-0.5" />}
+                    <span className="font-display font-bold">{f.firm_name || "Your Business"}</span>
+                  </div>
+                  {f.tagline && <div className="text-xs text-white/85">{f.tagline}</div>}
+                  <div className="mt-1 text-sm font-semibold">Your invoices</div>
+                </div>
+              ) : (
+                <div className={f.layout === "modern" ? "flex flex-col items-center text-center" : ""}>
+                  {f.logo_url && <img src={f.logo_url} alt="" className="max-h-10 max-w-[150px] rounded bg-white object-contain p-0.5" />}
+                  <div className="font-display text-lg font-bold text-gray-100">{f.firm_name || "Your Business"}</div>
+                  {f.tagline && <div className="text-xs text-gray-500">{f.tagline}</div>}
+                  <div className="mt-1 text-sm font-semibold" style={{ color: accent }}>Your invoices</div>
+                </div>
+              )}
+              <div className="mt-3 rounded-lg bg-[#14171E] border border-[#222838] p-3">
+                <div className="flex justify-between text-sm">
+                  <span className="text-gray-200">Invoice #1042</span>
+                  <span className="font-mono" style={{ color: accent }}>$1,500.00 due</span>
+                </div>
+                {f.default_message && <p className="mt-1 text-xs italic text-gray-400">{f.default_message}</p>}
+                <button type="button" className="mt-2 rounded-md px-3 py-1.5 text-sm font-semibold text-white" style={{ background: accent }}>
+                  Pay invoice
+                </button>
+              </div>
+              {f.footer_note && <p className="mt-2 text-center text-[11px] text-gray-500">{f.footer_note}</p>}
+            </div>
+          </div>
+          <p className="mt-1 text-[11px] text-gray-600">Preview uses your unsaved changes. Save to put it on the live client page.</p>
+        </div>
+      </div>
+    </Card>
+  );
+}
+
+/** Authed photo thumbnail — same blob-fetch pattern as Receipts. */
+function PhotoThumb({ invoiceId, photoId, alt }) {
+  const [url, setUrl] = useState(null);
+  useEffect(() => {
+    let live = true;
+    api.get(`/invoices/${invoiceId}/photos/${photoId}`, { responseType: "blob" })
+      .then((b) => { if (live) setUrl(URL.createObjectURL(b)); })
+      .catch(() => {});
+    return () => { live = false; };
+  }, [invoiceId, photoId]);
+  if (!url) return <span className="flex h-16 w-20 items-center justify-center rounded bg-[#14171E] text-xs text-gray-600">…</span>;
+  return <img src={url} alt={alt || ""} className="h-16 w-20 rounded object-cover" />;
+}
+
+/**
+ * Per-invoice extras (owner-approved 2026-11-14): the agreement text the
+ * client signs before paying, job photos that ride to the client page,
+ * and the early-pay offer on this invoice.
+ */
+function InvoiceExtras({ inv, onChanged }) {
+  const [agreement, setAgreement] = useState(inv.agreement_text || "");
+  const [savingAgr, setSavingAgr] = useState(false);
+  const [caption, setCaption] = useState("");
+  const [kind, setKind] = useState("job");
+  const [uploading, setUploading] = useState(false);
+  const photos = inv.photos || [];
+  const sig = inv.signature || null;
+
+  const saveAgreement = async () => {
+    setSavingAgr(true);
+    try {
+      await api.put(`/invoices/${inv.id}/agreement`, { agreement_text: agreement });
+      toast.success("Agreement saved — the client signs it before paying");
+      onChanged && onChanged();
+    } catch (e) { toast.error(errMsg(e)); }
+    setSavingAgr(false);
+  };
+
+  const upload = async (e) => {
+    const files = Array.from(e.target.files || []);
+    if (!files.length) return;
+    setUploading(true);
+    try {
+      for (const f of files) {
+        const fd = new FormData();
+        fd.append("file", f);
+        fd.append("caption", caption);
+        fd.append("kind", kind);
+        await api.post(`/invoices/${inv.id}/photos`, fd);
+      }
+      toast.success("Photo(s) added — they show on the client's page");
+      setCaption("");
+      onChanged && onChanged();
+    } catch (err) { toast.error(errMsg(err)); }
+    setUploading(false);
+    e.target.value = "";
+  };
+
+  const removePhoto = async (pid) => {
+    try {
+      await api.del(`/invoices/${inv.id}/photos/${pid}`);
+      onChanged && onChanged();
+    } catch (e) { toast.error(errMsg(e)); }
+  };
+
+  return (
+    <div className="mt-4 grid gap-4 md:grid-cols-2" data-testid={`invoice-extras-${inv.id}`}>
+      <div className="rounded-lg border border-[#222838] bg-[#0F1218] p-3">
+        <div className="flex items-center gap-2 text-sm font-medium text-gray-200">
+          <PenLine size={14} className="text-amber-400" /> Agreement & signature
+        </div>
+        {sig ? (
+          <p className="mt-2 text-sm text-emerald-300" data-testid={`agreement-signed-${inv.id}`}>
+            Signed by {sig.signer_name} on {String(sig.signed_at || "").slice(0, 10)} — audit trail recorded (name, time, IP, device).
+          </p>
+        ) : (
+          <>
+            <textarea value={agreement} onChange={(e) => setAgreement(e.target.value)} rows={3}
+              placeholder="Your agreement terms — the client reviews and signs this on their page before paying. Leave empty for no agreement."
+              className="mt-2 w-full rounded-md border border-[#222838] bg-[#0B0D10] p-2 text-sm text-gray-100"
+              data-testid={`agreement-text-${inv.id}`} />
+            <Button size="sm" onClick={saveAgreement} disabled={savingAgr}
+              className="mt-2 bg-amber-600 hover:bg-amber-500 text-black font-semibold"
+              data-testid={`agreement-save-${inv.id}`}>
+              {savingAgr ? "Saving…" : "Save agreement"}
+            </Button>
+            <p className="mt-1 text-[11px] text-gray-600">Simple e-sign with an audit trail, built in — no outside e-sign service.</p>
+          </>
+        )}
+        {inv.early_pay && inv.early_pay.percent > 0 && (
+          <p className="mt-2 text-xs text-emerald-300" data-testid={`early-pay-note-${inv.id}`}>
+            Early-pay: {inv.early_pay.percent}% off if paid in full within {inv.early_pay.days} days.
+            {inv.discount_applied_cents > 0 && <> Discount given: {money(inv.discount_applied_cents)}.</>}
+          </p>
+        )}
+      </div>
+
+      <div className="rounded-lg border border-[#222838] bg-[#0F1218] p-3">
+        <div className="flex items-center gap-2 text-sm font-medium text-gray-200">
+          <Camera size={14} className="text-amber-400" /> Job photos
+          <span className="text-xs text-gray-500">({photos.length}/12 — shown on the client's page)</span>
+        </div>
+        {photos.length > 0 && (
+          <div className="mt-2 flex flex-wrap gap-2">
+            {photos.map((p) => (
+              <div key={p.id} className="relative" data-testid={`photo-${p.id}`}>
+                <PhotoThumb invoiceId={inv.id} photoId={p.id} alt={p.caption} />
+                <span className="absolute left-1 top-1 rounded-full bg-black/70 px-1.5 py-0.5 text-[10px] capitalize text-white">{p.kind}</span>
+                <button type="button" onClick={() => removePhoto(p.id)} title="Remove photo"
+                  className="absolute right-1 top-1 rounded-full bg-black/70 p-1 text-white hover:bg-rose-900">
+                  <Trash2 size={11} />
+                </button>
+                {p.caption && <div className="mt-0.5 max-w-[80px] truncate text-[10px] text-gray-500">{p.caption}</div>}
+              </div>
+            ))}
+          </div>
+        )}
+        <div className="mt-2 flex flex-wrap items-end gap-2">
+          <div>
+            <Label className="text-xs">Kind</Label>
+            <Select value={kind} onValueChange={setKind}>
+              <SelectTrigger className="w-28 bg-[#0B0D10] border-[#222838]" data-testid={`photo-kind-${inv.id}`}><SelectValue /></SelectTrigger>
+              <SelectContent>
+                <SelectItem value="job">Job</SelectItem>
+                <SelectItem value="before">Before</SelectItem>
+                <SelectItem value="after">After</SelectItem>
+              </SelectContent>
+            </Select>
+          </div>
+          <div className="min-w-[140px] flex-1">
+            <Label className="text-xs">Caption</Label>
+            <Input value={caption} onChange={(e) => setCaption(e.target.value)}
+              className="bg-[#0B0D10] border-[#222838]" placeholder="e.g. New panel installed"
+              data-testid={`photo-caption-${inv.id}`} />
+          </div>
+          <label className={`inline-flex cursor-pointer items-center gap-1.5 rounded-md bg-amber-600 px-3 py-2 text-sm font-semibold text-black hover:bg-amber-500 ${uploading ? "opacity-50" : ""}`}>
+            <Camera size={14} /> {uploading ? "Adding…" : "Add photos"}
+            <input type="file" accept="image/jpeg,image/png,image/webp" multiple
+              className="hidden" onChange={upload} data-testid={`photo-upload-${inv.id}`} />
+          </label>
+        </div>
+        <p className="mt-1 text-[11px] text-gray-600">JPG, PNG or WEBP, up to 8 MB each.</p>
+      </div>
     </div>
   );
 }

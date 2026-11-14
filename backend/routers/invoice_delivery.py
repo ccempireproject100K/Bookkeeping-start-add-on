@@ -83,6 +83,8 @@ class PayConfigBody(BaseModel):
     whatsapp_enabled: Optional[bool] = None
     nudges_paused: Optional[bool] = None
     from_name: Optional[str] = None
+    early_pay_percent: Optional[float] = None
+    early_pay_days: Optional[int] = None
 
 
 @router.get("/invoice-payments/config")
@@ -95,6 +97,10 @@ async def write_pay_config(body: PayConfigBody, user: dict = Depends(require("op
     patch = {k: v for k, v in body.model_dump().items() if v is not None}
     if "fee_percent" in patch and not (0 <= patch["fee_percent"] <= 100):
         raise HTTPException(422, "fee_percent out of range")
+    if "early_pay_percent" in patch and not (0 <= patch["early_pay_percent"] <= 100):
+        raise HTTPException(422, "early_pay_percent out of range")
+    if "early_pay_days" in patch and not (0 <= patch["early_pay_days"] <= 365):
+        raise HTTPException(422, "early_pay_days out of range")
     cfg = await IP.set_pay_config(user["tenant_id"], patch)
     await audit(user, "invoice_pay.config", "config", "invoice_pay", patch)
     return cfg
@@ -232,26 +238,40 @@ async def record_online_payment(tenant_id: str, invoice_id: str, amount_cents: i
     if balance <= 0:
         raise ValueError("Invoice already fully paid")
     cents = min(amount_cents, balance)
+    # Early-pay discount: if this payment is the discounted full balance
+    # inside the window, the difference is the sender's discount — posted
+    # honestly to 4900 (Discounts & Promos), never a silent total change.
+    discount = 0
+    ep = IP.early_pay_info(inv, today_str())
+    if (ep["active"] and ep["discount_cents"] > 0
+            and ep["discounted_balance_cents"] <= cents < balance):
+        discount = balance - cents
     actor = {**SYSTEM_ACTOR, "tenant_id": tenant_id}
     cash_code = "1050" if method == "card" else "1020"
+    jl = [P.dr(cash_code, cents, "Online payment")]
+    if discount > 0:
+        jl.append(P.dr("4900", discount, "Early-pay discount"))
+    jl.append(P.cr("1200", cents + discount, "AR cleared"))
     entry = await L.post_journal_entry(db, tenant_id, actor, {
         "entry_date": today_str(), "source": source, "source_ref": invoice_id,
         "memo": f"Online payment ({method}) — {inv.get('client_name', '')}",
-        "lines": [P.dr(cash_code, cents, "Online payment"),
-                  P.cr("1200", cents, "AR cleared")],
+        "lines": jl,
     }, status="posted")
-    new_paid = inv.get("paid_cents", 0) + cents
+    new_paid = inv.get("paid_cents", 0) + cents + discount
     status = "paid" if new_paid >= inv["total_cents"] else "partial"
     via_channel = IP.last_send_channel(inv)
-    pmt = {"date": today_str(), "amount_cents": cents, "cash_cents": cents,
-           "credit_cents": 0, "method": method, "processor": "stripe",
+    pmt = {"date": today_str(), "amount_cents": cents + discount,
+           "cash_cents": cents,
+           "credit_cents": 0, "discount_cents": discount,
+           "method": method, "processor": "stripe",
            "reference": reference, "platform_fee_cents": fee_cents,
            "via_channel": via_channel,
            "entry": entry["number"], "source": source}
-    await _inv_coll(tenant_id).update_one(
-        {"id": invoice_id},
-        {"$set": {"status": status, "paid_cents": new_paid},
-         "$push": {"payments": pmt}})
+    upd = {"$set": {"status": status, "paid_cents": new_paid},
+           "$push": {"payments": pmt}}
+    if discount > 0:
+        upd["$inc"] = {"discount_applied_cents": discount}
+    await _inv_coll(tenant_id).update_one({"id": invoice_id}, upd)
     await IP.add_timeline(tenant_id, invoice_id, "paid",
                           {"amount_cents": cents, "method": method, "source": source,
                            "via_channel": via_channel})
@@ -401,6 +421,20 @@ def _public_invoice(inv: dict) -> dict:
         "total_cents": inv.get("total_cents", 0), "paid_cents": paid,
         "balance_cents": inv.get("total_cents", 0) - paid,
         "split_label": inv.get("split_label"), "is_split_part": bool(inv.get("split_parent_id")),
+        # Contract + sign (self-built e-sign, audit trail on the record)
+        "agreement": ({
+            "required": IP.signature_required(inv),
+            "text": inv.get("agreement_text") or "",
+            "signed": bool(inv.get("signature")),
+            "signer_name": (inv.get("signature") or {}).get("signer_name"),
+            "signed_at": (inv.get("signature") or {}).get("signed_at"),
+        } if (inv.get("agreement_text") or "").strip() else None),
+        # Job photos (metadata only; bytes served via the photo endpoint)
+        "photos": [{"id": p["id"], "caption": p.get("caption", ""),
+                    "kind": p.get("kind", "job")}
+                   for p in inv.get("photos", [])],
+        # Early-pay discount offer (sender-set; default off)
+        "early_pay": IP.early_pay_info(inv),
     }
 
 
@@ -423,7 +457,8 @@ async def client_page(token: str):
     if not link:
         raise HTTPException(404, "Link not found")
     tenant = await db.tenants.find_one({"id": link["tenant_id"]},
-                                       {"_id": 0, "name": 1, "settings": 1})
+                                       {"_id": 0, "name": 1, "settings": 1,
+                                        "branding": 1})
     invs = await _client_invoices(link)
     # Split parents are containers — their parts carry the balances. Listing
     # the parent would double-count the total and offer a bogus pay button.
@@ -455,7 +490,19 @@ async def client_page(token: str):
                if i["total_cents"] - i.get("paid_cents", 0) <= 0]
     autopay = await Scoped(db.autopay_enrollments, link["tenant_id"]).find_one(
         {"customer_id": link.get("customer_id") or "", "active": True})
+    _br = (tenant or {}).get("branding") or {}
     return {"business": (tenant or {}).get("name", ""),
+            # Invoice Design Shop: the business's face on the client page.
+            "branding": {
+                "firm_name": _br.get("firm_name", ""),
+                "logo_url": _br.get("logo_url", ""),
+                "accent_color": _br.get("accent_color", ""),
+                "tagline": _br.get("tagline", ""),
+                "layout": _br.get("layout") or "classic",
+                "banner_url": _br.get("banner_url", ""),
+                "default_message": _br.get("default_message", ""),
+                "footer_note": _br.get("footer_note", ""),
+            },
             "client_name": link.get("client_name"),
             "open": open_invs, "history": history,
             "total_open_cents": sum(i["balance_cents"] for i in open_invs),
@@ -527,6 +574,11 @@ async def client_pay(token: str, invoice_id: str, body: ClientPayBody):
     inv = await _inv_coll(link["tenant_id"]).find_one({"id": invoice_id})
     if not inv or (link.get("customer_id") and inv.get("customer_id") != link["customer_id"]):
         raise HTTPException(404, "Invoice not found")
+    # Contract+sign gate: an unsigned agreement blocks payment (the
+    # deposit step cannot complete before signing — owner flow rule).
+    if IP.signature_required(inv):
+        raise HTTPException(
+            409, "Please review and sign the agreement before paying.")
     return await create_checkout_for_invoice(link["tenant_id"], inv, body.method,
                                              body.origin_url, token, body.amount_cents)
 
@@ -570,16 +622,21 @@ async def split_invoice(invoice_id: str, body: SplitBody,
     if abs(total - parent["total_cents"]) > 1:
         raise HTTPException(422, "Split parts must add up to the invoice total")
     children = []
-    for p in body.parts:
+    for idx, p in enumerate(body.parts):
         child = await issue_invoice(InvoiceBody(
             client_name=parent["client_name"], customer_id=parent.get("customer_id"),
             lines=[InvLine(kind="service",
                            name=f"{p.label} — invoice {parent.get('issue_entry') or parent['id'][:8]}",
                            amount=p.amount)],
             due_date=p.due_date, terms=parent.get("terms")), user)
+        child_set = {"split_parent_id": invoice_id, "split_label": p.label}
+        # Contract+sign: the agreement rides on the FIRST part only (the
+        # deposit) — the client signs once, before paying the deposit.
+        if idx == 0 and (parent.get("agreement_text") or "").strip():
+            child_set["agreement_text"] = parent["agreement_text"]
         await _inv_coll(user["tenant_id"]).update_one(
             {"id": child["id"]},
-            {"$set": {"split_parent_id": invoice_id, "split_label": p.label}})
+            {"$set": child_set})
         children.append({"invoice_id": child["id"], "label": p.label,
                          "total_cents": child["total_cents"]})
     await _inv_coll(user["tenant_id"]).update_one(

@@ -34,6 +34,7 @@ class EstimateBody(BaseModel):
     lines: List[EstLine]
     tax: float = 0
     notes: str = ""
+    terms: str = "Net 30"
 
 
 @router.get("")
@@ -51,6 +52,7 @@ async def create_estimate(body: EstimateBody, user: dict = Depends(require("ops:
         "customer_id": body.customer_id, "lines": [l.model_dump() for l in body.lines],
         "subtotal_cents": subtotal, "tax_cents": tax, "total_cents": subtotal + tax,
         "total": cents_to_dollars(subtotal + tax), "status": "draft", "notes": body.notes,
+        "terms": body.terms,
         "invoice_id": None, "created_at": now_iso(),
     }
     await coll(user).insert_one(doc)
@@ -85,8 +87,17 @@ async def convert_to_invoice(estimate_id: str, user: dict = Depends(require("ops
         lines=[InvLine(**{k: li.get(k) for k in ("kind", "name", "revenue_code", "amount") if li.get(k) is not None})
                for li in e["lines"]],
         tax=cents_to_dollars(e.get("tax_cents", 0)),
+        terms=e.get("terms") or "Net 30",
     )
     inv = await issue_invoice(body, user)
+    # Link BOTH ways: estimate -> invoice (below) and invoice -> estimate,
+    # and carry the estimate's notes onto the invoice record. No retyping:
+    # lines, client, tax and terms all came over above.
+    await Scoped(db.invoices, user["tenant_id"]).update_one(
+        {"id": inv["id"]},
+        {"$set": {"estimate_id": estimate_id,
+                  "notes": e.get("notes", "")}})
+    inv["estimate_id"] = estimate_id
     await coll(user).update_one({"id": estimate_id}, {"$set": {"status": "converted", "invoice_id": inv["id"]}})
     return inv
 

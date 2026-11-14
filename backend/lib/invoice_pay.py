@@ -47,6 +47,11 @@ FEE_DEFAULTS = {
     "whatsapp_enabled": False,
     "nudges_paused": False,
     "from_name": "",
+    # Early-pay discount DEFAULTS (owner-approved feature 2026-11-14).
+    # Default OFF (0). The sender's discount, their choice — costs the
+    # platform nothing. Per-invoice values override these at issue time.
+    "early_pay_percent": 0.0,
+    "early_pay_days": 0,
 }
 
 
@@ -202,8 +207,11 @@ def _money(cents: int) -> str:
 
 
 def invoice_email_html(business: str, inv: dict, pay_url: str,
-                       kind: str = "invoice") -> tuple[str, str, str]:
-    """Returns (subject, html, text). kind: 'invoice' | 'reminder'."""
+                       kind: str = "invoice",
+                       branding: dict | None = None) -> tuple[str, str, str]:
+    """Returns (subject, html, text). kind: 'invoice' | 'reminder'.
+    branding (Design Shop) optionally carries logo_url / accent_color /
+    default_message — the business's face on the email too."""
     bal = inv["total_cents"] - inv.get("paid_cents", 0)
     ref = inv.get("issue_entry") or f"#{inv['id'][:8]}"
     lines = "".join(
@@ -221,13 +229,25 @@ def invoice_email_html(business: str, inv: dict, pay_url: str,
         lead = f"Here is your invoice {ref} for {_money(inv['total_cents'])}."
         if bal < inv["total_cents"]:
             lead += f" Balance due: {_money(bal)}."
+    br = branding or {}
+    logo_url = (br.get("logo_url") or "").strip()
+    accent = (br.get("accent_color") or "").strip()
+    if not (accent.startswith("#") and len(accent) in (4, 7)):
+        accent = "#0f766e"
+    logo_html = (f'<img src="{html_mod.escape(logo_url, quote=True)}" alt="" '
+                 f'style="max-height:48px;max-width:220px;margin-bottom:8px"/><br/>'
+                 if logo_url else "")
+    default_msg = (br.get("default_message") or "").strip()
+    msg_html = (f"<p>{html_mod.escape(default_msg)}</p>"
+                if default_msg and kind == "invoice" else "")
     h = f"""<div style="font-family:Arial,sans-serif;max-width:560px">
-  <h2 style="margin-bottom:4px">{html_mod.escape(business or 'Your invoice')}</h2>
+  {logo_html}<h2 style="margin-bottom:4px">{html_mod.escape(business or 'Your invoice')}</h2>
   <p>{html_mod.escape(lead)}</p>
+  {msg_html}
   <table style="border-collapse:collapse;width:100%">{lines}
   <tr><td style="padding:4px 8px"><b>Total</b></td>
   <td style="padding:4px 8px;text-align:right"><b>{_money(inv['total_cents'])}</b></td></tr></table>
-  <p style="margin:20px 0"><a href="{pay_url}" style="background:#0f766e;color:#fff;
+  <p style="margin:20px 0"><a href="{pay_url}" style="background:{accent};color:#fff;
      padding:12px 20px;border-radius:8px;text-decoration:none">View &amp; pay invoice</a></p>
   <p style="color:#666;font-size:12px">This link opens your secure invoice page — no login needed.</p>
   <img src="{pay_url}/open.gif" width="1" height="1" alt=""/>
@@ -243,7 +263,8 @@ async def send_invoice_email(tenant_id: str, inv: dict, kind: str = "invoice",
     invoice (sends[] + timeline), returns a result dict. Never raises for
     delivery problems — honest states: sent | skipped | failed."""
     to = await client_email(tenant_id, inv)
-    tenant = await db.tenants.find_one({"id": tenant_id}, {"_id": 0, "name": 1})
+    tenant = await db.tenants.find_one({"id": tenant_id},
+                                       {"_id": 0, "name": 1, "branding": 1})
     business = (tenant or {}).get("name", "")
     cfg = await get_pay_config(tenant_id)
     if cfg.get("from_name"):
@@ -251,7 +272,9 @@ async def send_invoice_email(tenant_id: str, inv: dict, kind: str = "invoice",
     token = await ensure_client_token(tenant_id, inv.get("customer_id") or "",
                                       inv.get("client_name", ""))
     pay_url = client_page_url(token)
-    subject, h, t = invoice_email_html(business, inv, pay_url, kind)
+    subject, h, t = invoice_email_html(
+        business, inv, pay_url, kind,
+        branding=(tenant or {}).get("branding") or {})
     if message_override:
         t = message_override + f"\n\nView & pay: {pay_url}\n"
         h = ("<div style='font-family:Arial,sans-serif;max-width:560px'><p>"
@@ -348,3 +371,48 @@ async def send_invoice_sms(tenant_id: str, inv: dict, kind: str = "invoice") -> 
     await Scoped(db.invoice_sends, tenant_id).insert_one(
         {"invoice_id": inv["id"], **rec})
     return rec
+
+
+# ---------------- Early-pay discount ----------------
+def early_pay_info(inv: dict, on_date: str | None = None) -> dict:
+    """Early-pay discount state for an invoice.
+
+    The discount applies ONLY to a payment that clears the FULL remaining
+    balance on or before the deadline (issue date + within_days). Returns
+    percent/days/deadline/discount_cents (against the current balance) and
+    whether the window is still open. All math in cents, rounded half-up
+    via round() on the percent of the balance.
+    """
+    ep = inv.get("early_pay") or {}
+    percent = float(ep.get("percent") or 0)
+    days = int(ep.get("days") or 0)
+    balance = inv.get("total_cents", 0) - inv.get("paid_cents", 0)
+    out = {"percent": percent, "days": days, "deadline": None,
+           "discount_cents": 0, "discounted_balance_cents": balance,
+           "active": False}
+    if percent <= 0 or days <= 0 or balance <= 0:
+        return out
+    issued = (inv.get("created_at") or "")[:10]
+    if not issued:
+        return out
+    from datetime import date, timedelta
+    try:
+        deadline = date.fromisoformat(issued) + timedelta(days=days)
+    except ValueError:
+        return out
+    today = date.fromisoformat(on_date) if on_date else date.today()
+    discount = int(round(balance * percent / 100.0))
+    out.update({"deadline": deadline.isoformat(),
+                "discount_cents": discount,
+                "discounted_balance_cents": balance - discount,
+                "active": today <= deadline})
+    return out
+
+
+def signature_required(inv: dict) -> bool:
+    """Contract+sign gate: an invoice carrying agreement text that has not
+    been signed yet must be signed before it can be paid. After a split,
+    only the first part (the deposit) carries the agreement text, so only
+    the deposit is gated."""
+    return bool((inv.get("agreement_text") or "").strip()) \
+        and not inv.get("signature")

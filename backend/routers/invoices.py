@@ -36,6 +36,10 @@ class InvoiceBody(BaseModel):
     tax_jurisdiction_id: Optional[str] = None
     due_date: Optional[str] = None
     terms: Optional[str] = "Net 30"
+    # Early-pay discount override (percent + pay-within days). None means
+    # "use the tenant's pay-config default"; 0 turns it off for this one.
+    early_pay_percent: Optional[float] = None
+    early_pay_days: Optional[int] = None
 
 
 def _enrich(inv):
@@ -69,6 +73,17 @@ async def issue_invoice(body: InvoiceBody, user: dict = Depends(require("ops:man
             {"id": jid, "tenant_id": user["tenant_id"], "active": True})
         if not jur:
             raise HTTPException(status_code=422, detail="Unknown or inactive tax jurisdiction")
+    # Early-pay discount: per-invoice override wins, else the tenant's
+    # pay-config default (itself default OFF). Stored on the invoice so
+    # later config changes never rewrite an issued invoice's offer.
+    from lib import invoice_pay as IP
+    if body.early_pay_percent is not None or body.early_pay_days is not None:
+        ep_percent = float(body.early_pay_percent or 0)
+        ep_days = int(body.early_pay_days or 0)
+    else:
+        cfg = await IP.get_pay_config(user["tenant_id"])
+        ep_percent = float(cfg.get("early_pay_percent") or 0)
+        ep_days = int(cfg.get("early_pay_days") or 0)
     inv_id = new_id()
     entry = await L.post_journal_entry(db, user["tenant_id"], user, P.build_invoice_issue(
         revenue_lines=rev_lines, tax_cents=tax_cents, cogs_cents=0,
@@ -82,6 +97,7 @@ async def issue_invoice(body: InvoiceBody, user: dict = Depends(require("ops:man
         "tax_jurisdiction_id": jid,
         "status": "issued", "paid_cents": 0, "payments": [], "due_date": body.due_date,
         "terms": body.terms, "issue_entry": entry["number"], "created_at": now_iso(),
+        "early_pay": {"percent": ep_percent, "days": ep_days},
     }
     await coll(user).insert_one(doc)
     doc.pop("_id", None)
@@ -118,14 +134,28 @@ async def pay_invoice(invoice_id: str, body: PayBody, user: dict = Depends(requi
 
     cash = P._cash_account(body.payment_method)
     cash_received = received
-    applied_to_ar = min(cash_received + credit_applied, balance)
-    overpay = (cash_received + credit_applied) - applied_to_ar
+
+    # Early-pay discount: paying the full (discounted) balance inside the
+    # window earns the discount, recorded HONESTLY as a contra-revenue
+    # line (4900 Discounts & Promos) — never a silent total change.
+    from lib import invoice_pay as IP
+    discount_applied = 0
+    ep = IP.early_pay_info(inv, body.pay_date or today_str())
+    settled = cash_received + credit_applied
+    if (ep["active"] and ep["discount_cents"] > 0
+            and ep["discounted_balance_cents"] <= settled < balance):
+        discount_applied = balance - settled
+
+    applied_to_ar = min(settled + discount_applied, balance)
+    overpay = (settled + discount_applied) - applied_to_ar
 
     jl = []
     if cash_received > 0:
         jl.append(P.dr(cash, cash_received, "Invoice payment"))
     if credit_applied > 0:
         jl.append(P.dr("2210", credit_applied, "Customer credit applied"))
+    if discount_applied > 0:
+        jl.append(P.dr("4900", discount_applied, "Early-pay discount"))
     jl.append(P.cr("1200", applied_to_ar, "AR cleared"))
     if overpay > 0:
         jl.append(P.cr("2210", overpay, "Overpayment → customer credit"))
@@ -149,11 +179,16 @@ async def pay_invoice(invoice_id: str, body: PayBody, user: dict = Depends(requi
     status = "paid" if new_paid >= inv["total_cents"] else "partial"
     pmt = {"date": body.pay_date or today_str(), "amount_cents": applied_to_ar,
            "cash_cents": cash_received - overpay, "credit_cents": credit_applied,
+           "discount_cents": discount_applied,
            "method": body.payment_method, "entry": entry["number"]}
-    await coll(user).update_one({"id": invoice_id}, {"$set": {"status": status, "paid_cents": new_paid},
-                                                     "$push": {"payments": pmt}})
+    upd = {"$set": {"status": status, "paid_cents": new_paid},
+           "$push": {"payments": pmt}}
+    if discount_applied > 0:
+        upd["$inc"] = {"discount_applied_cents": discount_applied}
+    await coll(user).update_one({"id": invoice_id}, upd)
     return {"status": status, "paid_cents": new_paid, "balance_cents": inv["total_cents"] - new_paid,
             "entry_number": entry["number"], "credit_applied_cents": credit_applied,
+            "discount_applied_cents": discount_applied,
             "overpayment_cents": overpay}
 
 
