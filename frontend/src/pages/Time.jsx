@@ -9,6 +9,7 @@ import { Label } from "@/components/ui/label";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 import { toast } from "sonner";
 import { Play, Square, Plus, Clock } from "lucide-react";
+import BillTimePanel from "./BillTimePanel";
 
 const STATUS_CLS = {
   open: "bg-sky-500/10 text-sky-400 border-sky-500/20",
@@ -155,7 +156,8 @@ export default function Time() {
                 {e.status === "open" ? elapsed(e.clock_in) : `${e.hours}h`}
               </td>
               <td className="px-5 py-3 text-gray-500 text-xs max-w-[200px] truncate">{e.notes || "—"}</td>
-              <td className="px-5 py-3"><span className={`px-2 py-0.5 rounded-full text-xs border capitalize ${STATUS_CLS[e.status] || ""}`}>{e.status}</span></td>
+              <td className="px-5 py-3"><span className={`px-2 py-0.5 rounded-full text-xs border capitalize ${STATUS_CLS[e.status] || ""}`}>{e.status}</span>
+                {e.billed_invoice_id && <div className="text-[10px] text-sky-400 mt-0.5">billed ✓</div>}</td>
               {actions && (
                 <td className="px-5 py-3 text-right">
                   <div className="flex gap-1 justify-end">
@@ -261,6 +263,7 @@ export default function Time() {
           {entryTable(entries, false, false)}
         </TabsContent>
       </Tabs>
+      {isOwner && <BillTimePanel />}
       <p className="flex items-center gap-1 text-xs text-gray-600 mt-4"><Clock size={12} /> Approved entries can be closed to lock them; clocking is audited.</p>
     </div>
   );
