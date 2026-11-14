@@ -10,6 +10,7 @@ from lib.base import Scoped, new_id, now_iso, today_str, to_cents, cents_to_doll
 from lib.auth import require, get_current_user
 from lib import ledger as L
 from lib import posting as P
+from lib import jobforecast as JF
 
 router = APIRouter(prefix="/jobs", tags=["jobs"])
 
@@ -222,6 +223,12 @@ async def update_status(job_id: str, body: StatusBody, user: dict = Depends(requ
         raise HTTPException(status_code=404, detail="Job not found")
     await jobs(user).update_one({"id": job_id}, {"$set": {"status": body.status}})
     await L.audit(db, user["tenant_id"], user, "job.status", {"job": j["job_number"], "status": body.status})
+    # Job-costing #10 feature F: closing a job freezes the trail's end —
+    # a final forecast snapshot (history then reports final actuals).
+    if body.status in JF.COMPLETED_STATUSES and j.get("status") not in JF.COMPLETED_STATUSES:
+        closed = dict(j, status=body.status)
+        fc = await JF.load_forecast(user["tenant_id"], closed)
+        await JF.take_snapshot(user["tenant_id"], user, closed, fc, "final")
     return {"status": body.status}
 
 
@@ -290,6 +297,10 @@ async def add_cost(job_id: str, body: CostBody, user: dict = Depends(require("op
         "entry_number": entry["number"], "created_at": now_iso(),
     }
     await jobcosts(user).insert_one(doc)
+    # Job-costing #10 features C/F: the forecast is live — check for a
+    # material move right here as the cost lands and snapshot it.
+    fc = await JF.load_forecast(user["tenant_id"], j)
+    await JF.maybe_snapshot(user["tenant_id"], user, j, fc)
     doc.pop("_id", None)
     return doc
 

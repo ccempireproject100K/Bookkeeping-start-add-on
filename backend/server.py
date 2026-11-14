@@ -14,6 +14,7 @@ from routers import (auth, ledger, products, pos, invoices, cashclose, dashboard
                      bills, aging, giftcards, commissions, customers, jobs,
                      banking, vendors, reports, estimates,
                      recurring_invoices, reminders, backup, bankfeed, copilot,
+                     job_forecast,
                      time, portal, payroll, budget, tax, sales_tax, edition, totp, audit,
                      webauthn, alerts, invites, receipts, mileage, collections,
                      simulator, subcompliance, cpa, pulse, pricing, taxforecast,
@@ -52,7 +53,7 @@ for r in (auth.router, ledger.router, products.router, pos.router,
           pricing.router, taxforecast.router, playground.router, combo.router,
           kpis.router, benchmarks.router, voice.router, taxposture.router,
           whitelabel.router, entities.router, cleanup.router,
-          purchase_orders.router):
+          purchase_orders.router, job_forecast.router):
     api_router.include_router(r)
 
 app.include_router(api_router)
