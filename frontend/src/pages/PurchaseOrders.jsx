@@ -22,11 +22,13 @@ export default function PurchaseOrders() {
   const [detail, setDetail] = useState(null);
   const [createOpen, setCreateOpen] = useState(false);
   const [products, setProducts] = useState([]);
-  const [po, setPo] = useState({ vendor: "", expected_date: "", notes: "", lines: [{ product_id: "", quantity: 1, unit_cost: "" }] });
+  const [jobs, setJobs] = useState([]);
+  const [po, setPo] = useState({ vendor: "", expected_date: "", notes: "", job_id: "", lines: [{ product_id: "", quantity: 1, unit_cost: "" }] });
 
   const reload = () => {
     api.get("/purchase-orders").then(setPos).catch((e) => toast.error(errMsg(e)));
     api.get("/products").then(setProducts).catch(() => {});
+    api.get("/jobs").then(setJobs).catch(() => {});
   };
   useEffect(() => { reload(); setLoaded(true); }, []);
 
@@ -38,10 +40,10 @@ export default function PurchaseOrders() {
     const lines = po.lines.filter((l) => l.product_id && l.quantity > 0 && parseFloat(l.unit_cost) >= 0);
     if (!po.vendor.trim() || !lines.length) { toast.error("Vendor and at least one valid line required"); return; }
     try {
-      const r = await api.post("/purchase-orders", { ...po, lines: lines.map((l) => ({ ...l, unit_cost: parseFloat(l.unit_cost) })) });
+      const r = await api.post("/purchase-orders", { ...po, job_id: po.job_id || null, lines: lines.map((l) => ({ ...l, unit_cost: parseFloat(l.unit_cost) })) });
       toast.success(`PO ${r.number} created`);
       setCreateOpen(false);
-      setPo({ vendor: "", expected_date: "", notes: "", lines: [{ product_id: "", quantity: 1, unit_cost: "" }] });
+      setPo({ vendor: "", expected_date: "", notes: "", job_id: "", lines: [{ product_id: "", quantity: 1, unit_cost: "" }] });
       reload();
     } catch (e) { toast.error(errMsg(e)); }
   };
@@ -127,6 +129,24 @@ export default function PurchaseOrders() {
                 </div>
               )}
               {detail.bill_id && <p className="text-xs text-emerald-400">Billed — see Bills.</p>}
+              <div className="flex items-center gap-2 text-xs">
+                <span className="text-gray-500">Job:</span>
+                {canManage ? (
+                  <select value={detail.job_id || ""} data-testid="po-job-link"
+                    onChange={async (e) => {
+                      try {
+                        const r = await api.patch(`/purchase-orders/${detail.id}/job`, { job_id: e.target.value || null });
+                        setDetail(r); reload(); toast.success(e.target.value ? "Linked to job" : "Job link removed");
+                      } catch (err) { toast.error(errMsg(err)); }
+                    }}
+                    className="bg-[#0F1218] border border-[#222838] rounded-md h-7 text-xs px-2">
+                    <option value="">No job</option>
+                    {jobs.map((j) => <option key={j.id} value={j.id}>{j.job_number} — {j.customer_name}</option>)}
+                  </select>
+                ) : (
+                  <span className="text-gray-300">{detail.job_id ? (jobs.find((j) => j.id === detail.job_id)?.job_number || "linked") : "none"}</span>
+                )}
+              </div>
               {detail.notes && <p className="text-xs text-gray-600">{detail.notes}</p>}
             </Card>
           )}
@@ -139,6 +159,12 @@ export default function PurchaseOrders() {
           <div className="grid grid-cols-2 gap-3">
             <div><Label className="text-xs">Vendor *</Label><Input value={po.vendor} onChange={(e) => setPo({ ...po, vendor: e.target.value })} className="bg-[#0F1218] border-[#222838]" /></div>
             <div><Label className="text-xs">Expected date</Label><Input type="date" value={po.expected_date} onChange={(e) => setPo({ ...po, expected_date: e.target.value })} className="bg-[#0F1218] border-[#222838]" /></div>
+            <div className="col-span-2"><Label className="text-xs">Job (optional — counts as a committed cost on that job when committed costs are on)</Label>
+              <select value={po.job_id} onChange={(e) => setPo({ ...po, job_id: e.target.value })} data-testid="po-job"
+                className="w-full bg-[#0F1218] border border-[#222838] rounded-md h-9 text-xs px-2">
+                <option value="">No job</option>
+                {jobs.map((j) => <option key={j.id} value={j.id}>{j.job_number} — {j.customer_name}</option>)}
+              </select></div>
             <div className="col-span-2"><Label className="text-xs">Notes</Label><Input value={po.notes} onChange={(e) => setPo({ ...po, notes: e.target.value })} className="bg-[#0F1218] border-[#222838]" /></div>
           </div>
           <div className="space-y-2 mt-2">
