@@ -22,6 +22,7 @@ const NAV = [
   { to: "/", label: "Dashboard", icon: LayoutDashboard, testid: "nav-dashboard", roles: ["owner", "accountant", "bookkeeper", "barber"], group: "Overview" },
   { to: "/jobs", label: "Jobs", icon: Briefcase, testid: "nav-jobs", roles: ALL, group: "Job Costing" },
   { to: "/job-profitability", label: "Job Profitability", icon: PieChart, testid: "nav-job-profitability", roles: ALL, group: "Job Costing" },
+  { to: "/wip-schedule", label: "WIP Schedule", icon: ClipboardList, testid: "nav-wip-schedule", roles: ALL, group: "Job Costing" },
   { to: "/customers", label: "Customers", icon: Users, testid: "nav-customers", roles: ALL, group: "Job Costing" },
   { to: "/estimates", label: "Estimates", icon: FileSignature, testid: "nav-estimates", roles: ALL, group: "Job Costing" },
   { to: "/accounts", label: "Chart of Accounts", icon: BookOpen, testid: "nav-chart-of-accounts", roles: ALL, group: "Ledger" },

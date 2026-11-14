@@ -11,7 +11,7 @@ from db import db, get_client
 from lib.ratelimit import RateLimitMiddleware
 from lib.security_headers import SecurityHeadersMiddleware
 from routers import (auth, ledger, products, pos, invoices, cashclose, dashboard,
-                     bills, aging, giftcards, commissions, customers, jobs,
+                     bills, aging, giftcards, commissions, customers, wip, jobs,
                      banking, vendors, reports, estimates,
                      recurring_invoices, reminders, backup, bankfeed, copilot,
                      time, portal, payroll, budget, tax, sales_tax, edition, totp, audit,
@@ -40,7 +40,7 @@ async def health():
 for r in (auth.router, ledger.router, products.router, pos.router,
           invoices.router, cashclose.router, dashboard.router,
           bills.router, aging.router, giftcards.router, commissions.router,
-          customers.router, jobs.router, banking.router, vendors.router,
+          customers.router, wip.router, jobs.router, banking.router, vendors.router,
           reports.router, estimates.router,
           recurring_invoices.router, reminders.router, backup.router,
           bankfeed.router, copilot.router, time.router, portal.router,
