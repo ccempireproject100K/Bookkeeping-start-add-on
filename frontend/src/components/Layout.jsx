@@ -38,6 +38,7 @@ const NAV = [
   { to: "/periods", label: "Fiscal Periods", icon: Lock, testid: "nav-fiscal-periods", roles: ALL, group: "Reports" },
   { to: "/invoices", label: "Invoices", icon: Receipt, testid: "nav-invoices", roles: ALL, group: "Operations" },
   { to: "/bills", label: "Bills", icon: ReceiptText, testid: "nav-bills", roles: ALL, group: "Operations" },
+  { to: "/bill-pay", label: "Pay Queue", icon: Landmark, testid: "nav-billpay", roles: ALL, group: "Operations" },
   { to: "/expenses", label: "Expenses & Vendors", icon: Coins, testid: "nav-expenses", roles: ALL, group: "Operations" },
   { to: "/receipts", label: "Receipt Inbox", icon: Camera, testid: "nav-receipts", roles: ALL, group: "Operations" },
   { to: "/mileage", label: "Mileage Log", icon: Car, testid: "nav-mileage", roles: ALL, group: "Operations" },

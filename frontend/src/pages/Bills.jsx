@@ -25,7 +25,7 @@ export default function Bills() {
   const [coa, setCoa] = useState([]);
   const [credits, setCredits] = useState([]);
   const [open, setOpen] = useState(false);
-  const [form, setForm] = useState({ vendor: "", expense_code: "5700", amount: "", due_date: "", recurring: false, frequency: "monthly" });
+  const [form, setForm] = useState({ vendor: "", expense_code: "5700", amount: "", due_date: "", recurring: false, frequency: "monthly", bill_ref: "", discount_percent: "", discount_date: "" });
   const [payBill, setPayBill] = useState(null);
   const [pay, setPay] = useState({ amount: "", payment_method: "bank", credit_id: "" });
 
@@ -34,7 +34,7 @@ export default function Bills() {
   const expenseAccts = coa.filter((c) => c.type === "expense" && !c.archived);
 
   const create = async () => {
-    try { await api.post("/bills", { vendor: form.vendor, expense_code: form.expense_code, amount: parseFloat(form.amount) || 0, due_date: form.due_date || null, recurring: form.recurring, frequency: form.recurring ? form.frequency : null }); toast.success("Bill created"); setOpen(false); setForm({ vendor: "", expense_code: "5700", amount: "", due_date: "", recurring: false, frequency: "monthly" }); load(); }
+    try { await api.post("/bills", { vendor: form.vendor, expense_code: form.expense_code, amount: parseFloat(form.amount) || 0, due_date: form.due_date || null, recurring: form.recurring, frequency: form.recurring ? form.frequency : null, bill_ref: form.bill_ref || null, discount_percent: form.discount_percent ? parseFloat(form.discount_percent) : null, discount_date: form.discount_date || null }); toast.success("Bill created"); setOpen(false); setForm({ vendor: "", expense_code: "5700", amount: "", due_date: "", recurring: false, frequency: "monthly", bill_ref: "", discount_percent: "", discount_date: "" }); load(); }
     catch (e) { toast.error(errMsg(e)); }
   };
   const doPay = async () => {
@@ -62,7 +62,9 @@ export default function Bills() {
           <tbody>
             {bills.map((b) => (
               <tr key={b.id} className="border-b border-[#171c26] hover:bg-[#161b25]">
-                <td className="px-4 py-3 text-gray-100">{b.vendor}{b.recurring && <span className="ml-2 text-xs text-amber-500/70">↻ {b.frequency}</span>}</td>
+                <td className="px-4 py-3 text-gray-100">{b.vendor}{b.recurring && <span className="ml-2 text-xs text-amber-500/70">↻ {b.frequency}</span>}
+                  {(() => { const ap = (b.prep_history || []).filter((h) => h.state === "approved").pop(); return ap ? <div className="text-xs text-emerald-400/80 mt-0.5" data-testid="bill-approved-trail">Approved by {ap.actor} · {fmtDate(ap.at?.slice(0, 10))}</div> : (b.prep_state ? <div className="text-xs text-gray-500 mt-0.5 capitalize">{b.prep_state}</div> : null); })()}
+                </td>
                 <td className="px-4 py-3 text-gray-400">{fmtDate(b.due_date)}</td>
                 <td className="px-4 py-3 text-right font-mono text-gray-300">{money(b.amount_cents)}</td>
                 <td className="px-4 py-3 text-right font-mono text-amber-400">{money(b.balance_cents)}</td>
@@ -91,6 +93,11 @@ export default function Bills() {
               <SelectTrigger data-testid="bill-code" className="bg-[#0F1218] border-[#222838]"><SelectValue /></SelectTrigger>
               <SelectContent className="bg-[#14171E] border-[#222838] text-gray-100 max-h-72">{expenseAccts.map((c) => <SelectItem key={c.code} value={c.code}>{c.code} · {c.name}</SelectItem>)}</SelectContent>
             </Select></div>
+          <div className="grid grid-cols-2 gap-3">
+            <div><Label className="text-xs">Bill reference (vendor's no.)</Label><Input data-testid="bill-ref" value={form.bill_ref} onChange={(e) => setForm({ ...form, bill_ref: e.target.value })} className="bg-[#0F1218] border-[#222838]" /></div>
+            <div><Label className="text-xs">Early-pay discount % (optional)</Label><Input data-testid="bill-discount" type="number" step="0.1" value={form.discount_percent} onChange={(e) => setForm({ ...form, discount_percent: e.target.value })} className="bg-[#0F1218] border-[#222838] font-mono" /></div>
+          </div>
+          {form.discount_percent && <div><Label className="text-xs">Pay by (for the discount)</Label><Input data-testid="bill-discount-date" type="date" value={form.discount_date} onChange={(e) => setForm({ ...form, discount_date: e.target.value })} className="bg-[#0F1218] border-[#222838]" /></div>}
           <div className="flex items-center gap-2"><Checkbox data-testid="bill-recurring" checked={form.recurring} onCheckedChange={(c) => setForm({ ...form, recurring: !!c })} /><Label className="text-xs">Recurring bill</Label>
             {form.recurring && <Select value={form.frequency} onValueChange={(v) => setForm({ ...form, frequency: v })}><SelectTrigger className="bg-[#0F1218] border-[#222838] w-32 h-8 ml-2"><SelectValue /></SelectTrigger><SelectContent className="bg-[#14171E] border-[#222838] text-gray-100"><SelectItem value="weekly">Weekly</SelectItem><SelectItem value="monthly">Monthly</SelectItem><SelectItem value="quarterly">Quarterly</SelectItem></SelectContent></Select>}
           </div>

@@ -2,6 +2,7 @@
 import os
 from datetime import datetime, timezone, timedelta
 from fastapi import APIRouter, Response, HTTPException, Depends, Request
+from typing import Optional
 from pydantic import BaseModel, EmailStr, Field
 
 from db import db

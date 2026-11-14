@@ -26,6 +26,7 @@ import JobProfitability from "@/pages/JobProfitability";
 import Customers from "@/pages/Customers";
 import Banking from "@/pages/Banking";
 import Bills from "@/pages/Bills";
+import BillPay from "@/pages/BillPay";
 import Expenses from "@/pages/Expenses";
 import Receipts from "@/pages/Receipts";
 import Mileage from "@/pages/Mileage";
@@ -100,6 +101,7 @@ function App() {
               <Route path="quick-sell" element={<QuickSell />} />
               <Route path="invoices" element={<Invoices />} />
               <Route path="bills" element={<Bills />} />
+              <Route path="bill-pay" element={<BillPay />} />
               <Route path="expenses" element={<Expenses />} />
               <Route path="receipts" element={<Receipts />} />
               <Route path="mileage" element={<Mileage />} />

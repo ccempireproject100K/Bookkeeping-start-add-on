@@ -18,7 +18,7 @@ from routers import (auth, ledger, products, pos, invoices, cashclose, dashboard
                      webauthn, alerts, invites, receipts, mileage, collections,
                      simulator, subcompliance, cpa, pulse, pricing, taxforecast,
                      playground, combo, kpis, benchmarks, voice, taxposture,
-                     whitelabel, entities, cleanup, purchase_orders)
+                     whitelabel, entities, cleanup, purchase_orders, billpay)
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("barbers_ledger")
@@ -39,7 +39,7 @@ async def health():
 
 for r in (auth.router, ledger.router, products.router, pos.router,
           invoices.router, cashclose.router, dashboard.router,
-          bills.router, aging.router, giftcards.router, commissions.router,
+          bills.router, billpay.router, aging.router, giftcards.router, commissions.router,
           customers.router, jobs.router, banking.router, vendors.router,
           reports.router, estimates.router,
           recurring_invoices.router, reminders.router, backup.router,
