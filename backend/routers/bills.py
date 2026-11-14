@@ -10,6 +10,7 @@ from lib.base import Scoped, new_id, now_iso, today_str, to_cents, cents_to_doll
 from lib.auth import require, get_current_user
 from lib import ledger as L
 from lib import posting as P
+from lib import retainage as R
 
 router = APIRouter(prefix="/bills", tags=["bills"])
 
@@ -38,6 +39,8 @@ class BillBody(BaseModel):
     due_date: Optional[str] = None
     recurring: bool = False
     frequency: Optional[str] = None     # monthly | weekly | quarterly
+    job_id: Optional[str] = None        # link the bill to a job (retainage source)
+    retainage_pct: Optional[float] = None   # % we hold back from this vendor (None = the job's payable %)
 
 
 def _enrich(b):
@@ -67,21 +70,54 @@ async def create_bill(body: BillBody, user: dict = Depends(require("ops:manage")
     amount = sum(li["amount_cents"] for li in line_items)
     if amount <= 0:
         raise HTTPException(status_code=422, detail="Bill amount must be positive")
+
+    # Retainage (payable side): a holdback we keep from a sub is
+    # RECORDED, never paid out by this lane. The net rides regular AP
+    # (2010) — that is what the normal bill-pay flow settles — and the
+    # held slice rides retainage payable (2020) + the sub-ledger.
+    job = None
+    pct = body.retainage_pct
+    if body.job_id:
+        job = await Scoped(db.jobs, user["tenant_id"]).find_one({"id": body.job_id})
+        if not job:
+            raise HTTPException(status_code=404, detail="Job not found")
+        if pct is None:
+            pct = R.pct_for_job(job, side="payable")
+    held = R.held_cents_for(amount, pct) if pct else 0
+
     bill_id = new_id()
     jl = [P.dr(li["expense_code"], li["amount_cents"], li["description"]) for li in line_items]
-    jl.append(P.cr("2010", amount, "Accounts payable"))
+    if held > 0:
+        await R.ensure_accounts(user["tenant_id"])
+        jl.append(P.cr("2010", amount - held, "Accounts payable — net of retainage"))
+        jl.append(P.cr(R.RET_PAYABLE, held, f"Retainage held ({pct}%)"))
+    else:
+        jl.append(P.cr("2010", amount, "Accounts payable"))
     entry = await L.post_journal_entry(db, user["tenant_id"], user, {
         "entry_date": bdate, "source": "bill", "source_ref": bill_id,
         "memo": f"Bill — {body.vendor}", "lines": jl,
     }, status="posted")
     doc = {
         "id": bill_id, "vendor": body.vendor, "vendor_id": body.vendor_id,
-        "amount_cents": amount, "expense_code": line_items[0]["expense_code"],
+        "amount_cents": amount - held, "gross_cents": amount,
+        "retainage_pct": pct if held > 0 else 0,
+        "retainage_held_cents": held,
+        "job_id": body.job_id,
+        "expense_code": line_items[0]["expense_code"],
         "line_items": line_items, "bill_date": bdate, "due_date": due, "status": "open",
         "paid_cents": 0, "payments": [], "recurring": body.recurring, "frequency": body.frequency,
         "issue_entry": entry["number"], "created_at": now_iso(),
     }
     await coll(user).insert_one(doc)
+    if held > 0 and job is not None:
+        hold = await R.record_hold(
+            user["tenant_id"], side="payable", job=job, phase_id=None,
+            source_type="bill", source_id=bill_id,
+            gross_cents=amount, held_cents=held, pct=pct,
+            counterparty=body.vendor)
+        doc["retainage_entry_id"] = hold["id"]
+        await coll(user).update_one({"id": bill_id},
+                                    {"$set": {"retainage_entry_id": hold["id"]}})
     doc.pop("_id", None)
     return _enrich(doc)
 

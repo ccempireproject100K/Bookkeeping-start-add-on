@@ -18,12 +18,14 @@ BASE_COA = [
     ("1050", "Stripe Clearing", "asset", "debit"),
     ("1060", "Undeposited Funds", "asset", "debit"),
     ("1200", "Accounts Receivable", "asset", "debit"),
+    ("1210", "Retainage Receivable", "asset", "debit"),
     ("1300", "Inventory — Retail", "asset", "debit"),
     ("1310", "Inventory — Supply", "asset", "debit"),
     ("1500", "Prepaid Expenses", "asset", "debit"),
     ("1800", "Furniture & Equipment", "asset", "debit"),
     ("1850", "Accumulated Depreciation", "asset", "credit"),  # contra-asset
     ("2010", "Accounts Payable", "liability", "credit"),
+    ("2020", "Retainage Payable", "liability", "credit"),
     ("2100", "Sales Tax Payable", "liability", "credit"),
     ("2120", "Payroll Liabilities", "liability", "credit"),
     ("2200", "Unearned Revenue — Prepaid Packages", "liability", "credit"),
@@ -41,6 +43,7 @@ BASE_COA = [
     ("3100", "Retained Earnings", "equity", "credit"),
     ("4900", "Discounts & Promos", "revenue", "debit"),    # contra-revenue
     ("4090", "Late Fee Income", "revenue", "credit"),
+    ("4300", "Job Contract Revenue", "revenue", "credit"),
     ("5000", "Job Cost — Materials", "expense", "debit"),
     ("5005", "Job Cost — Labor", "expense", "debit"),
     ("5006", "Job Cost — Equipment", "expense", "debit"),
