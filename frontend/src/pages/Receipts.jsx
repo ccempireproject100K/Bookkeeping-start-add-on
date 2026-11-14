@@ -10,6 +10,7 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from "
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { toast } from "sonner";
 import { Upload, ScanLine, CheckCircle2, Trash2, Link2, Camera } from "lucide-react";
+import ReceiptMatchPanel from "@/components/ReceiptMatchPanel";
 
 function Thumb({ id }) {
   const [url, setUrl] = useState(null);
@@ -162,6 +163,8 @@ export default function Receipts() {
         </table>
       </Card>
 
+      <ReceiptMatchPanel canManage={canManage} onResolved={reload} />
+
       <Dialog open={!!review} onOpenChange={() => setReview(null)}>
         <DialogContent className="max-w-lg">
           <DialogHeader><DialogTitle>Review receipt</DialogTitle></DialogHeader>
@@ -187,12 +190,12 @@ export default function Receipts() {
               <Select value={form.bank_transaction_id || "none"} onValueChange={(v) => setForm({ ...form, bank_transaction_id: v === "none" ? "" : v })}>
                 <SelectTrigger className="bg-[#0F1218] border-[#222838]"><SelectValue placeholder="No match" /></SelectTrigger>
                 <SelectContent><SelectItem value="none">No match</SelectItem>
-                  {matches.map((m) => (<SelectItem key={m.id} value={m.id}>{fmtDate(m.txn_date)} — {money(m.amount_cents)} — {m.description.slice(0, 30)}</SelectItem>))}
+                  {matches.map((m) => (<SelectItem key={m.id} value={m.id}>{fmtDate(m.txn_date)} — {money(m.amount_cents)} — {m.description.slice(0, 30)}{m.score != null ? ` (${Math.round(m.score * 100)}%)` : ""}</SelectItem>))}
                 </SelectContent>
               </Select>}
             </div>
           </div>
-          {!!matches.length && <p className="text-xs text-gray-500 flex items-center gap-1"><Link2 size={12} /> {matches.length} bank transaction{matches.length > 1 ? "s" : ""} look like this receipt — pick one above to link them.</p>}
+          {!!matches.length && <p className="text-xs text-gray-500 flex items-center gap-1"><Link2 size={12} /> {matches.length} bank transaction{matches.length > 1 ? "s" : ""} scored against this receipt — best first. {matches[0].reason}</p>}
           <DialogFooter>
             <Button variant="ghost" onClick={() => setReview(null)}>Cancel</Button>
             <Button onClick={post} data-testid="receipt-post">Post as expense</Button>
