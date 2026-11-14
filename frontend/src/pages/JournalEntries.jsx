@@ -38,6 +38,7 @@ export default function JournalEntries() {
 
   const [date, setDate] = useState(today());
   const [memo, setMemo] = useState("");
+  const [overrideReason, setOverrideReason] = useState("");
   const [lines, setLines] = useState(emptyLines());
 
   const canPost = user?.role === "owner";
@@ -56,14 +57,14 @@ export default function JournalEntries() {
     return { d, c, balanced: Math.abs(d - c) < 0.005 && d > 0 };
   }, [lines]);
 
-  const reset = () => { setDate(today()); setMemo(""); setLines(emptyLines()); };
+  const reset = () => { setDate(today()); setMemo(""); setOverrideReason(""); setLines(emptyLines()); };
 
   const save = async (post) => {
     const payloadLines = lines
       .filter((l) => l.account_code && ((parseFloat(l.debit) || 0) > 0 || (parseFloat(l.credit) || 0) > 0))
       .map((l) => ({ account_code: l.account_code, debit: parseFloat(l.debit) || 0, credit: parseFloat(l.credit) || 0 }));
     try {
-      await api.post("/ledger/journal-entries", { entry_date: date, memo, lines: payloadLines, post });
+      await api.post("/ledger/journal-entries", { entry_date: date, memo, lines: payloadLines, post, period_override_reason: overrideReason || undefined });
       toast.success(post ? "Entry posted" : "Draft saved");
       setOpen(false); reset(); load();
     } catch (e) { toast.error(errMsg(e)); }
@@ -159,6 +160,10 @@ export default function JournalEntries() {
               <Input data-testid="input-entry-date" type="date" value={date} onChange={(e) => setDate(e.target.value)} className="bg-[#0F1218] border-[#222838]" /></div>
             <div><Label className="text-xs">Description</Label>
               <Input data-testid="input-entry-description" value={memo} onChange={(e) => setMemo(e.target.value)} placeholder="Memo" className="bg-[#0F1218] border-[#222838]" /></div>
+          </div>
+          <div>
+            <Label className="text-xs">Soft-closed period override reason</Label>
+            <Input data-testid="input-period-override-reason" value={overrideReason} onChange={(e) => setOverrideReason(e.target.value)} placeholder="Only needed if the date falls in a soft-closed month — the reason is written to the audit log" className="bg-[#0F1218] border-[#222838]" />
           </div>
 
           <div className="mt-2 space-y-2 max-h-[320px] overflow-y-auto pr-1">
