@@ -18,7 +18,7 @@ from routers import (auth, ledger, products, pos, invoices, cashclose, dashboard
                      webauthn, alerts, invites, receipts, mileage, collections,
                      simulator, subcompliance, cpa, pulse, pricing, taxforecast,
                      playground, combo, kpis, benchmarks, voice, taxposture,
-                     whitelabel, entities, cleanup, purchase_orders)
+                     whitelabel, entities, cleanup, purchase_orders, cat_review)
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("barbers_ledger")
@@ -52,7 +52,7 @@ for r in (auth.router, ledger.router, products.router, pos.router,
           pricing.router, taxforecast.router, playground.router, combo.router,
           kpis.router, benchmarks.router, voice.router, taxposture.router,
           whitelabel.router, entities.router, cleanup.router,
-          purchase_orders.router):
+          purchase_orders.router, cat_review.router):
     api_router.include_router(r)
 
 app.include_router(api_router)
@@ -79,6 +79,8 @@ async def startup():
         (db.jobs, [("tenant_id", 1), ("job_number", 1)], {"unique": True}),
         (db.bank_transactions, [("tenant_id", 1), ("dedupe_hash", 1)], {"unique": True}),
         (db.bank_accounts, [("tenant_id", 1), ("gl_code", 1)], {}),
+        (db.cat_learned_patterns, [("tenant_id", 1), ("pattern", 1)], {"unique": True}),
+        (db.cat_review_queue, [("tenant_id", 1), ("status", 1)], {}),
     ]
     for coll, keys, opts in indexes:
         try:

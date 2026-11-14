@@ -14,6 +14,7 @@ from lib.auth import require, get_current_user
 from lib.coa import NAME_OF, ACCOUNT_TYPE_OF
 from lib import ledger as L
 from lib import posting as P
+from lib import catconfidence
 
 router = APIRouter(prefix="/banking", tags=["banking"])
 
@@ -140,22 +141,75 @@ async def _apply_rules(user, description):
     return None
 
 
+# ---------------- Categorization confidence (gap #7) ----------------
+def learned_patterns(user):
+    return Scoped(db.cat_learned_patterns, user["tenant_id"])
+
+
+def review_queue(user):
+    return Scoped(db.cat_review_queue, user["tenant_id"])
+
+
+async def cat_learning_enabled(user):
+    """Tenant setting (default ON): when OFF, nothing is ever learned —
+    no pattern is read or stored, and every doubtful item is flag-and-fix."""
+    tenant = await db.tenants.find_one({"id": user["tenant_id"]}, {"_id": 0})
+    settings = (tenant or {}).get("settings") or {}
+    return bool(settings.get("cat_learning_enabled", True))
+
+
+async def assess_categorization(user, description):
+    """Confidence verdict for one description: bank rules + the patterns
+    this tenant taught us (only when learning is on). Deterministic."""
+    rule_list = await rules(user).find_list()
+    learned = {}
+    if await cat_learning_enabled(user):
+        for p in await learned_patterns(user).find_list(limit=5000):
+            learned[p["pattern"]] = p
+    return catconfidence.evaluate(description, rule_list, learned)
+
+
+async def flag_for_review(user, txn_doc, assessment):
+    """Park a genuinely-unsure transaction in the review queue instead of
+    letting it sit with a silent, possibly-wrong suggestion."""
+    item = {
+        "id": new_id(), "txn_id": txn_doc["id"],
+        "bank_account_id": txn_doc["bank_account_id"],
+        "txn_date": txn_doc["txn_date"], "description": txn_doc["description"],
+        "amount_cents": txn_doc["amount_cents"],
+        "guess_code": assessment["guess_code"],
+        "guess_name": NAME_OF.get(assessment["guess_code"]) if assessment["guess_code"] else None,
+        "reason": assessment["reason"], "score": assessment["score"],
+        "status": "pending", "resolution_code": None, "learned": False,
+        "created_at": now_iso(), "resolved_at": None,
+    }
+    await review_queue(user).insert_one(item)
+    item.pop("_id", None)
+    return item
+
+
 async def _insert_txn(user, bank_account_id, txn_date, description, amount, batch):
     amount_cents = to_cents(amount)
     h = _dedupe(bank_account_id, txn_date, amount_cents, description)
     if await txns(user).find_one({"dedupe_hash": h}):
         return None
-    rule = await _apply_rules(user, description)
+    a = await assess_categorization(user, description)
     doc = {
         "id": new_id(), "bank_account_id": bank_account_id, "txn_date": txn_date,
         "description": description, "amount_cents": amount_cents, "dedupe_hash": h,
-        "status": "unmatched", "category_code": rule["category_code"] if rule else None,
-        "suggested_code": rule["category_code"] if rule else None,
+        "status": "unmatched",
+        "category_code": a["category_code"] if a["confident"] else None,
+        "suggested_code": a["category_code"] or a["guess_code"],
+        "cat_confidence": "confident" if a["confident"] else "unsure",
+        "cat_source": a["source"], "cat_reason": a["reason"],
+        "needs_review": not a["confident"],
         "entry_id": None, "matched_entry_id": None, "reconciled": False,
         "import_batch": batch, "created_at": now_iso(),
     }
     await txns(user).insert_one(doc)
     doc.pop("_id", None)
+    if not a["confident"]:
+        await flag_for_review(user, doc, a)
     return doc
 
 
