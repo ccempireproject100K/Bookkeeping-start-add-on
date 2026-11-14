@@ -181,6 +181,10 @@ async def record_deposit(estimate_id: str, body: DepositBody,
            "payment_method": body.payment_method,
            "entry_number": entry["number"], "created_at": now_iso()}
     await deposits(user).insert_one(doc)
+    doc.pop("_id", None)
+    return doc
+
+
 # ---------------- Estimate -> job budget (job-costing #10) ----------------
 def derive_budget(estimate):
     """(costs_cents, phases) carried from an estimate with NO re-keying:
