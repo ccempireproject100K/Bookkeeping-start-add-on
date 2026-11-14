@@ -44,6 +44,7 @@ import Voice from "@/pages/Voice";
 import FirmDashboard from "@/pages/FirmDashboard";
 import Entities from "@/pages/Entities";
 import Cleanup from "@/pages/Cleanup";
+import MoveIn from "@/pages/MoveIn";
 import PurchaseOrders from "@/pages/PurchaseOrders";
 import Estimates from "@/pages/Estimates";
 import CashFlow from "@/pages/CashFlow";
@@ -118,6 +119,7 @@ function App() {
               <Route path="firm" element={<FirmDashboard />} />
               <Route path="entities" element={<Entities />} />
               <Route path="cleanup" element={<Cleanup />} />
+              <Route path="move-in" element={<MoveIn />} />
               <Route path="purchase-orders" element={<PurchaseOrders />} />
               <Route path="aging" element={<Aging />} />
               <Route path="gift-cards" element={<GiftCards />} />

@@ -56,6 +56,7 @@ const NAV = [
   { to: "/firm", label: "Firm dashboard", icon: Building2, testid: "nav-firm", roles: ["owner", "accountant"], group: "Growth" },
   { to: "/entities", label: "Entities", icon: Layers, testid: "nav-entities", roles: ALL, group: "Overview" },
   { to: "/cleanup", label: "Books cleanup", icon: Sparkles, testid: "nav-cleanup", roles: ALL, group: "Tools" },
+  { to: "/move-in", label: "Move in from QuickBooks", icon: Sparkles, testid: "nav-move-in", roles: ALL, group: "Tools" },
   { to: "/purchase-orders", label: "Purchase orders", icon: ClipboardList, testid: "nav-pos", roles: ALL, group: "Procurement" },
   { to: "/quick-sell", label: "Quick Sell", icon: Scissors, testid: "nav-quick-sell", roles: ["owner", "barber"], group: "Operations" },
   { to: "/inventory", label: "Inventory", icon: Package, testid: "nav-inventory", roles: ALL, group: "Operations" },
