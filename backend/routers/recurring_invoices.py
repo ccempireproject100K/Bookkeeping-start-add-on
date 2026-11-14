@@ -40,6 +40,7 @@ class RecurringInvoiceBody(BaseModel):
     frequency: str = "monthly"          # weekly | monthly
     next_run: Optional[str] = None      # YYYY-MM-DD; defaults to today
     active: bool = True
+    autopay: bool = False               # charge saved payment method on generation
 
 
 def _advance(next_run: str, frequency: str) -> str:
@@ -123,6 +124,28 @@ async def run_due(user: dict = Depends(require("ops:manage"))):
             await _audit(user, "recurring_invoice.error", "recurring_invoice", t["id"],
                          {"error": str(e)})
             continue
+        # InvoiceEase fold-in (2026-11-14): if the template is flagged
+        # autopay and the client has an active enrollment, charge the saved
+        # payment method for the new invoice immediately. Failures land in
+        # the collections pipeline (see _autopay_failure), never silent.
+        if t.get("autopay"):
+            try:
+                from routers.invoice_delivery import autopay_charge
+                try:
+                    res = await autopay_charge(inv["id"], user)
+                    await _audit(user, "recurring_invoice.autopay", "invoice", inv["id"],
+                                 {"template_id": t["id"], "result": res.get("status")})
+                except Exception as ce:
+                    # autopay_charge already records charge failures into the
+                    # collections pipeline itself; here we only audit the miss
+                    # (e.g. 409 = client not enrolled, nothing charged).
+                    detail = getattr(ce, "detail", str(ce))
+                    await _audit(user, "recurring_invoice.autopay_missed", "invoice",
+                                 inv["id"], {"template_id": t["id"],
+                                             "error": str(detail)[:200]})
+            except Exception as e:
+                await _audit(user, "recurring_invoice.autopay_error", "invoice",
+                             inv["id"], {"error": str(e)[:200]})
         nxt = _advance(t["next_run"], t.get("frequency", "monthly"))
         await coll(user).update_one({"id": t["id"]}, {"$set": {"next_run": nxt}})
         await _audit(user, "recurring_invoice.generated", "invoice", inv["id"],
