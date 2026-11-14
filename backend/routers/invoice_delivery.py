@@ -152,6 +152,8 @@ async def create_checkout_for_invoice(tenant_id: str, inv: dict, method: str,
     """Stripe Checkout session for an invoice (or one split part). Records a
     payment_transactions row the webhook fulfills exactly once."""
     stripe = _stripe()
+    if inv.get("status") == "split":
+        raise HTTPException(409, "Invoice was split — pay its parts instead")
     balance = inv["total_cents"] - inv.get("paid_cents", 0)
     amount = amount_cents if amount_cents is not None else balance
     if amount <= 0 or amount > balance:
@@ -423,6 +425,9 @@ async def client_page(token: str):
     tenant = await db.tenants.find_one({"id": link["tenant_id"]},
                                        {"_id": 0, "name": 1, "settings": 1})
     invs = await _client_invoices(link)
+    # Split parents are containers — their parts carry the balances. Listing
+    # the parent would double-count the total and offer a bogus pay button.
+    invs = [i for i in invs if i.get("status") != "split"]
     cfg = await IP.get_pay_config(link["tenant_id"])
     open_invs = []
     for i in invs:
@@ -438,10 +443,12 @@ async def client_page(token: str):
         pub["pay_options"] = [
             {"method": "card", "label": "Card",
              "charge_cents": bal + IP.compute_surcharge_cents(cfg, bal, "card"),
-             "platform_fee_cents": IP.compute_fee_cents(cfg, bal, "card")},
+             "platform_fee_cents": IP.compute_fee_cents(cfg, bal, "card"),
+             "processing_cents": IP.card_processing_estimate_cents(bal)},
             {"method": "ach", "label": "Bank (ACH)",
              "charge_cents": bal + IP.compute_surcharge_cents(cfg, bal, "ach"),
-             "platform_fee_cents": IP.compute_fee_cents(cfg, bal, "ach")},
+             "platform_fee_cents": IP.compute_fee_cents(cfg, bal, "ach"),
+             "processing_cents": 0},
         ]
         open_invs.append(pub)
     history = [_public_invoice(i) for i in invs

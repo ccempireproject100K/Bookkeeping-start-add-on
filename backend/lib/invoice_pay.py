@@ -82,6 +82,19 @@ def compute_fee_cents(cfg: dict, amount_cents: int, method: str) -> int:
     return max(0, min(fee, amount_cents))
 
 
+# Stripe's published standard card cost — the processing floor from the
+# house record (2.9% + 30c). Used ONLY to display the honest comparison on
+# the pay page (bank steering, owner addendum 2026-11-14): what card
+# processing costs vs our 1.5% price on bank payments.
+CARD_PROCESSING_PERCENT = 2.9
+CARD_PROCESSING_FIXED_CENTS = 30
+
+
+def card_processing_estimate_cents(amount_cents: int) -> int:
+    return int(round(amount_cents * CARD_PROCESSING_PERCENT / 100.0)) \
+        + CARD_PROCESSING_FIXED_CENTS
+
+
 def compute_surcharge_cents(cfg: dict, amount_cents: int, method: str) -> int:
     """Processing-fee pass-through added to what the PAYER is charged.
     Card only; default OFF (surcharge_enabled False / zeros)."""

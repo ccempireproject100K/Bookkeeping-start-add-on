@@ -141,3 +141,23 @@ def test_payment_help_rejects_foreign_invoice(env):
     tickets = run(D.list_support_tickets(USER))
     mine = [t for t in tickets if t["id"] == out["ticket_id"]][0]
     assert mine["invoice_context"] is None  # foreign invoice context never attached
+
+
+
+def test_split_parent_not_payable_or_double_counted(env):
+    from fastapi import HTTPException
+    cust = make_customer(env)
+    inv = make_invoice(env, amount=200.0, customer_id=cust["id"])
+    out = run(D.split_invoice(inv["id"], D.SplitBody(parts=[
+        D.SplitPart(label="Deposit", amount=50.0),
+        D.SplitPart(label="Balance", amount=150.0)]), USER))
+    token = run(IP.ensure_client_token(USER["tenant_id"], cust["id"], "Acme Co"))
+    page = run(D.client_page(token))
+    refs = [i["id"] for i in page["open"]]
+    assert inv["id"] not in refs                      # parent not listed
+    assert page["total_open_cents"] == 20000           # parts only, no double count
+    parent = stored_invoice(env, inv["id"])
+    with pytest.raises(HTTPException) as ei:
+        run(D.create_checkout_for_invoice(USER["tenant_id"], parent, "card",
+                                          "http://x", token, None))
+    assert ei.value.status_code == 409

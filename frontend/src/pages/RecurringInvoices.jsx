@@ -23,12 +23,12 @@ export default function RecurringInvoices() {
   const [tpls, setTpls] = useState(null);
   const [open, setOpen] = useState(false);
   const [editing, setEditing] = useState(null);
-  const [form, setForm] = useState({ name: "", client_name: "", tax: "", frequency: "monthly", next_run: today(), active: true });
+  const [form, setForm] = useState({ name: "", client_name: "", tax: "", frequency: "monthly", next_run: today(), active: true, autopay: false });
   const [lines, setLines] = useState([{ name: "", revenue_code: "4020", amount: "" }]);
 
   const resetForm = () => {
     setEditing(null);
-    setForm({ name: "", client_name: "", tax: "", frequency: "monthly", next_run: today(), active: true });
+    setForm({ name: "", client_name: "", tax: "", frequency: "monthly", next_run: today(), active: true, autopay: false });
     setLines([{ name: "", revenue_code: "4020", amount: "" }]);
   };
 
@@ -38,7 +38,7 @@ export default function RecurringInvoices() {
   const save = async () => {
     const payload = {
       name: form.name, client_name: form.client_name, tax: parseFloat(form.tax) || 0,
-      frequency: form.frequency, next_run: form.next_run || null, active: form.active,
+      frequency: form.frequency, next_run: form.next_run || null, active: form.active, autopay: !!form.autopay,
       lines: lines.filter((l) => l.name && l.amount).map((l) => ({ kind: "service", name: l.name, revenue_code: l.revenue_code, amount: parseFloat(l.amount) || 0 })),
     };
     try {
@@ -56,7 +56,7 @@ export default function RecurringInvoices() {
     setEditing(t);
     setForm({ name: t.name || "", client_name: t.client_name || "", tax: t.tax || "",
               frequency: t.frequency || "monthly", next_run: t.next_run || today(),
-              active: t.active !== false });
+              active: t.active !== false, autopay: !!t.autopay });
     setLines((t.lines || []).map((l) => ({ name: l.name || "", revenue_code: l.revenue_code || "4020", amount: l.amount || "" })));
     setOpen(true);
   };
@@ -93,6 +93,7 @@ export default function RecurringInvoices() {
             <th className="px-5 py-3 text-left font-medium">Frequency</th>
             <th className="px-5 py-3 text-left font-medium">Next run</th>
             <th className="px-5 py-3 text-left font-medium">Status</th>
+            <th className="px-5 py-3 text-left font-medium">Autopay</th>
             <th className="px-5 py-3 text-right font-medium">Est. total</th>
             {isOwner && <th className="px-5 py-3 text-right font-medium">Actions</th>}</tr></thead>
           <tbody>
@@ -107,6 +108,9 @@ export default function RecurringInvoices() {
                   <td className="px-5 py-3">{t.active
                     ? <span className="px-2 py-0.5 rounded-full text-xs bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">Active</span>
                     : <span className="px-2 py-0.5 rounded-full text-xs bg-gray-500/10 text-gray-400 border border-gray-500/20">Paused</span>}</td>
+                  <td className="px-5 py-3">{t.autopay
+                    ? <span className="px-2 py-0.5 rounded-full text-xs bg-sky-500/10 text-sky-400 border border-sky-500/20" data-testid={`template-autopay-${t.id}`}>Autopay on</span>
+                    : <span className="text-xs text-gray-600">—</span>}</td>
                   <td className="px-5 py-3 text-right font-mono text-gray-300">${est.toFixed(2)}</td>
                   {isOwner && (
                     <td className="px-5 py-3 text-right">
@@ -121,7 +125,7 @@ export default function RecurringInvoices() {
                 </tr>
               );
             })}
-            {tpls.length === 0 && <tr><td colSpan={isOwner ? 7 : 6} className="px-5 py-12 text-center text-gray-500">No templates yet.</td></tr>}
+            {tpls.length === 0 && <tr><td colSpan={isOwner ? 8 : 7} className="px-5 py-12 text-center text-gray-500">No templates yet.</td></tr>}
           </tbody>
         </table>
       </Card>
@@ -156,6 +160,12 @@ export default function RecurringInvoices() {
           <label className="flex items-center gap-2 text-sm text-gray-300">
             <input type="checkbox" checked={form.active} onChange={(e) => setForm({ ...form, active: e.target.checked })} className="accent-amber-500" data-testid="tpl-active" />
             Active — generate invoices on schedule
+          </label>
+          <label className="flex items-start gap-2 text-sm text-gray-300">
+            <input type="checkbox" checked={!!form.autopay} onChange={(e) => setForm({ ...form, autopay: e.target.checked })} className="accent-amber-500 mt-0.5" data-testid="tpl-autopay" />
+            <span>Autopay — charge the client's saved payment method when each invoice is generated
+              <span className="block text-xs text-gray-500">Only works for clients who have enrolled a saved card/ACH. A failed charge lands in Collections, never silently.</span>
+            </span>
           </label>
           <DialogFooter><Button data-testid="tpl-save" onClick={save} className="bg-amber-600 hover:bg-amber-500 text-black">{editing ? "Save changes" : "Save Template"}</Button></DialogFooter>
         </DialogContent>
