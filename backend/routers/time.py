@@ -38,6 +38,16 @@ def _can_approve(user) -> bool:
 class ClockInBody(BaseModel):
     notes: str = Field(default="", max_length=300)
     client_name: str = Field(default="", max_length=160)
+    # Offline field capture (feat/offline-field-capture): the PWA queue sends
+    # a stable per-item client_key so a retried sync returns the entry it
+    # already created instead of clocking the user in twice. job_id carries
+    # the field-capture job link in the feat/job-field-capture shape.
+    client_key: Optional[str] = Field(default=None, max_length=80)
+    job_id: Optional[str] = None
+
+
+class ClockOutBody(BaseModel):
+    client_key: Optional[str] = Field(default=None, max_length=80)
 
 
 class ManualEntryBody(BaseModel):
@@ -46,16 +56,23 @@ class ManualEntryBody(BaseModel):
     notes: str = Field(default="", max_length=300)
     client_name: str = Field(default="", max_length=160)
     billable: bool = True
+    client_key: Optional[str] = Field(default=None, max_length=80)
+    job_id: Optional[str] = None
 
 
 def _out(d: dict) -> dict:
     return {k: d.get(k) for k in ("id", "user_id", "user_name", "date", "clock_in",
                                  "clock_out", "hours", "notes", "client_name", "billable",
-                                 "status", "approved_by", "approved_at", "closed_at", "created_at")}
+                                 "status", "approved_by", "approved_at", "closed_at", "created_at",
+                                 "job_id", "client_key")}
 
 
 @router.post("/clock-in")
 async def clock_in(body: ClockInBody, user: dict = Depends(require("time:manage"))):
+    if body.client_key:
+        prior = await coll(user).find_one({"user_id": user["id"], "client_key": body.client_key})
+        if prior:
+            return _out(prior)  # retried offline sync — the entry already exists
     if await coll(user).find_one({"user_id": user["id"], "status": "open"}):
         raise HTTPException(status_code=409, detail="Already clocked in")
     doc = {
@@ -64,6 +81,7 @@ async def clock_in(body: ClockInBody, user: dict = Depends(require("time:manage"
         "notes": body.notes, "client_name": body.client_name, "billable": True,
         "status": "open", "approved_by": None, "approved_at": None,
         "closed_at": None, "created_at": now_iso(),
+        "client_key": body.client_key, "job_id": body.job_id,
     }
     await coll(user).insert_one(doc)
     await _audit(user, "time.clock_in", "time_entry", doc["id"], {"client": body.client_name})
@@ -71,17 +89,25 @@ async def clock_in(body: ClockInBody, user: dict = Depends(require("time:manage"
 
 
 @router.post("/clock-out")
-async def clock_out(user: dict = Depends(require("time:manage"))):
+async def clock_out(body: Optional[ClockOutBody] = None,
+                    user: dict = Depends(require("time:manage"))):
+    key = body.client_key if body else None
+    if key:
+        prior = await coll(user).find_one({"user_id": user["id"], "offline_key": key})
+        if prior:
+            return _out(prior)  # retried offline sync — this clock-out already landed
     doc = await coll(user).find_one({"user_id": user["id"], "status": "open"})
     if not doc:
         raise HTTPException(status_code=404, detail="Not clocked in")
     out = datetime.now(timezone.utc)
     inn = datetime.fromisoformat(doc["clock_in"])
     hours = round((out - inn).total_seconds() / 3600, 2)
-    await coll(user).update_one({"id": doc["id"]}, {"$set": {
-        "clock_out": out.isoformat(), "hours": hours, "status": "logged"}})
+    patch = {"clock_out": out.isoformat(), "hours": hours, "status": "logged"}
+    if key:
+        patch["offline_key"] = key
+    await coll(user).update_one({"id": doc["id"]}, {"$set": patch})
     await _audit(user, "time.clock_out", "time_entry", doc["id"], {"hours": hours})
-    doc.update(clock_out=out.isoformat(), hours=hours, status="logged")
+    doc.update(patch)
     return _out(doc)
 
 
@@ -103,12 +129,17 @@ async def list_entries(user_id: Optional[str] = None, date_from: Optional[str] =
 
 @router.post("/entries")
 async def log_entry(body: ManualEntryBody, user: dict = Depends(require("time:manage"))):
+    if body.client_key:
+        prior = await coll(user).find_one({"user_id": user["id"], "client_key": body.client_key})
+        if prior:
+            return _out(prior)  # retried offline sync — the entry already exists
     doc = {
         "id": new_id(), "user_id": user["id"], "user_name": user.get("name"),
         "date": body.date, "clock_in": None, "clock_out": None, "hours": round(body.hours, 2),
         "notes": body.notes, "client_name": body.client_name, "billable": body.billable,
         "status": "logged", "approved_by": None, "approved_at": None,
         "closed_at": None, "created_at": now_iso(),
+        "client_key": body.client_key, "job_id": body.job_id,
     }
     await coll(user).insert_one(doc)
     await _audit(user, "time.create", "time_entry", doc["id"], {"hours": doc["hours"]})

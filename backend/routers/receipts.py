@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Optional
 
 import requests
-from fastapi import APIRouter, Depends, HTTPException, UploadFile, File
+from fastapi import APIRouter, Depends, Form, HTTPException, UploadFile, File
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
@@ -68,7 +68,15 @@ def _trade_categories(pack: dict) -> list:
 # ---------------- Upload & inbox ----------------
 @router.post("/upload")
 async def upload_receipt(file: UploadFile = File(...),
+                         client_key: Optional[str] = Form(default=None),
                          user: dict = Depends(require("ops:manage"))):
+    # Offline field capture: a stable per-item client_key makes a retried
+    # sync return the receipt it already uploaded instead of a duplicate.
+    if client_key:
+        prior = await receipts(user).find_one({"client_key": client_key})
+        if prior:
+            prior.pop("_id", None)
+            return prior
     if file.content_type not in ALLOWED_TYPES:
         raise HTTPException(422, f"Unsupported file type: {file.content_type}. Use JPG, PNG, WEBP or PDF.")
     data = await file.read()
@@ -84,6 +92,7 @@ async def upload_receipt(file: UploadFile = File(...),
     doc = {"id": rid, "filename": file.filename or stored, "stored": stored,
            "content_type": file.content_type, "size_bytes": len(data),
            "status": "uploaded", "extracted": None, "expense_id": None,
+           "client_key": client_key,
            "created_at": now_iso()}
     await receipts(user).insert_one(doc)
     await audit(user, "receipt.upload", "receipt", rid, {"filename": doc["filename"]})

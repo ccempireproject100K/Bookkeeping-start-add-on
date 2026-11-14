@@ -3,6 +3,7 @@ import { api, errMsg } from "@/lib/api";
 import { fmtDate, today } from "@/lib/format";
 import { PageHeader, Card, Loading } from "@/components/Page";
 import { useAuth } from "@/context/AuthContext";
+import { useOfflineQueue } from "@/context/OfflineQueueContext";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -28,14 +29,17 @@ const IN = "bg-[#0F1218] border-[#222838]";
 
 export default function Time() {
   const { user } = useAuth();
+  const oq = useOfflineQueue();
   const isOwner = user?.role === "owner";
+  const [jobs, setJobs] = useState([]);
   const [entries, setEntries] = useState(null);
   const [sheet, setSheet] = useState(null);
   const [period, setPeriod] = useState(today().slice(0, 7));
   const [team, setTeam] = useState([]);
   const [tick, setTick] = useState(0);
   const [clockNote, setClockNote] = useState("");
-  const [m, setM] = useState({ date: today(), hours: "", client_name: "", notes: "", billable: true });
+  const [m, setM] = useState({ date: today(), hours: "", client_name: "", notes: "", billable: true, job_id: "" });
+  const [clockJob, setClockJob] = useState("");
 
   const load = () => {
     api.get("/time/entries").then(setEntries).catch(() => setEntries([]));
@@ -48,13 +52,21 @@ export default function Time() {
     api.get(`/time/entries?date_from=${p}-01&date_to=${p}-${last}`)
       .then(setTeam).catch(() => setTeam([]));
   };
-  useEffect(() => { load(); }, []);
+  useEffect(() => { load(); api.get("/jobs").then((rows) => setJobs(Array.isArray(rows) ? rows : [])).catch(() => {}); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (oq.counts.total === 0) load(); }, [oq.counts.total]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     api.get(`/time/timesheet?period=${period}`).then(setSheet).catch(() => setSheet(null));
     loadTeam(period);
   }, [period]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const open = entries?.find((e) => e.status === "open");
+  const serverOpen = entries?.find((e) => e.status === "open");
+  // A clock-in captured offline lives in the field-capture queue until it
+  // syncs; show it as the open shift so the tech can clock out against it.
+  const pendingIn = !serverOpen && oq.pendingClockIn
+    ? { id: oq.pendingClockIn.id, clock_in: oq.pendingClockIn.payload.client_in_at || oq.pendingClockIn.created_at,
+        client_name: oq.pendingClockIn.payload.client_name || "", pending: true }
+    : null;
+  const open = serverOpen || pendingIn;
   useEffect(() => {
     if (!open) return;
     const t = setInterval(() => setTick((x) => x + 1), 30000);
@@ -62,20 +74,29 @@ export default function Time() {
   }, [open?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const clockIn = async () => {
-    try { await api.post("/time/clock-in", { notes: clockNote }); setClockNote(""); toast.success("Clocked in"); load(); }
-    catch (e) { toast.error(errMsg(e)); }
+    await oq.captureClockIn({ notes: clockNote, client_name: "", job_id: clockJob || null, client_in_at: new Date().toISOString() });
+    setClockNote("");
+    toast.success(oq.online ? "Clocked in" : "Clocked in on this phone — it will send when signal returns");
+    setTimeout(load, 900);
   };
   const clockOut = async () => {
-    try { const r = await api.post("/time/clock-out", {}); toast.success(`Clocked out — ${r.hours}h logged`); load(); loadTeam(period); }
-    catch (e) { toast.error(errMsg(e)); }
+    if (pendingIn) {
+      // The clock-in never reached the server: fold the pair into one
+      // manual entry built from the phone's own timestamps (true hours).
+      await oq.convertPendingClockInToEntry(new Date().toISOString());
+      toast.success(oq.online ? "Clocked out — entry sent" : "Clocked out on this phone — the entry will send when signal returns");
+    } else {
+      await oq.captureClockOut();
+      toast.success(oq.online ? "Clocked out" : "Clock-out saved on this phone — it will send when signal returns");
+    }
+    setTimeout(() => { load(); loadTeam(period); }, 900);
   };
   const logManual = async () => {
-    try {
-      await api.post("/time/entries", { ...m, hours: parseFloat(m.hours) });
-      toast.success("Time logged");
-      setM({ date: today(), hours: "", client_name: "", notes: "", billable: true });
-      load(); loadTeam(period);
-    } catch (e) { toast.error(errMsg(e)); }
+    const { job_id, ...rest } = m;
+    await oq.captureTimeEntry({ ...rest, hours: parseFloat(m.hours), job_id: job_id || null });
+    toast.success(oq.online ? "Time logged" : "Saved on this phone — it will send when signal returns");
+    setM({ date: today(), hours: "", client_name: "", notes: "", billable: true, job_id: "" });
+    setTimeout(() => { load(); loadTeam(period); }, 900);
   };
   const approve = async (id) => {
     try { await api.post(`/time/entries/${id}/approve`, {}); toast.success("Approved"); load(); loadTeam(period); }
@@ -151,7 +172,7 @@ export default function Time() {
               <div className="text-3xl font-mono font-semibold text-sky-400 tabular-nums" data-testid="time-elapsed">
                 {elapsed(open.clock_in)}<span className="hidden">{tick}</span>
               </div>
-              <div className="text-xs text-gray-500">Clocked in{open.client_name ? ` · ${open.client_name}` : ""}</div>
+              <div className="text-xs text-gray-500">Clocked in{open.client_name ? ` · ${open.client_name}` : ""}{open.pending && <span className="text-amber-400"> · saved on this phone, not sent yet</span>}</div>
               <Button onClick={clockOut} className="bg-rose-600 hover:bg-rose-500 text-black font-semibold" data-testid="time-clock-out">
                 <Square size={16} className="mr-1" /> Clock out
               </Button>
@@ -161,6 +182,14 @@ export default function Time() {
               <p className="text-sm text-gray-500">You're clocked out.</p>
               <div><Label className="text-xs">Note (optional)</Label>
                 <Input value={clockNote} onChange={(e) => setClockNote(e.target.value)} className={IN} placeholder="Shift notes…" /></div>
+              {jobs.length > 0 && (
+                <div><Label className="text-xs">Job (optional)</Label>
+                  <select value={clockJob} onChange={(e) => setClockJob(e.target.value)} className={`${IN} w-full rounded-md border px-2 py-2 text-sm`} data-testid="time-clock-job">
+                    <option value="">No job</option>
+                    {jobs.map((j) => <option key={j.id} value={j.id}>{j.job_number || j.name || j.id}</option>)}
+                  </select></div>
+              )}
+              {!oq.online && <p className="text-[11px] text-amber-400/90">No signal — clocking in still works; it stays on this phone until it can send.</p>}
               <Button onClick={clockIn} className="bg-emerald-600 hover:bg-emerald-500 text-black font-semibold" data-testid="time-clock-in">
                 <Play size={16} className="mr-1" /> Clock in
               </Button>
@@ -184,6 +213,13 @@ export default function Time() {
               <div className="w-24"><Label className="text-xs">Hours</Label><Input type="number" step="0.25" min="0.25" max="24" value={m.hours} onChange={(e) => setM({ ...m, hours: e.target.value })} className={`${IN} font-mono`} /></div>
             </div>
             <div><Label className="text-xs">Client (optional)</Label><Input value={m.client_name} onChange={(e) => setM({ ...m, client_name: e.target.value })} className={IN} /></div>
+            {jobs.length > 0 && (
+              <div><Label className="text-xs">Job (optional)</Label>
+                <select value={m.job_id} onChange={(e) => setM({ ...m, job_id: e.target.value })} className={`${IN} w-full rounded-md border px-2 py-2 text-sm`} data-testid="time-manual-job">
+                  <option value="">No job</option>
+                  {jobs.map((j) => <option key={j.id} value={j.id}>{j.job_number || j.name || j.id}</option>)}
+                </select></div>
+            )}
             <div><Label className="text-xs">Notes</Label><Input value={m.notes} onChange={(e) => setM({ ...m, notes: e.target.value })} className={IN} placeholder="What did you work on?" /></div>
             <Button size="sm" onClick={logManual} disabled={!m.hours || !m.date} className="bg-amber-600 hover:bg-amber-500 text-black font-semibold">
               <Plus size={14} className="mr-1" /> Log time
