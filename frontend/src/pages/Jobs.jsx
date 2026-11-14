@@ -490,6 +490,11 @@ function JobDetail({
         </DialogTitle>
       </DialogHeader>
       <div className="text-sm text-gray-500 -mt-2 mb-2 capitalize">{detail.job_type} • {detail.service_location} • {detail.description}</div>
+      {detail.budget_adjustment?.accepted && (
+        <div className="text-[11px] text-amber-300/80 -mt-1 mb-1" data-testid="budget-adjustment-note">
+          Working budget uses your history-adjusted figures (accepted {String(detail.budget_adjustment.accepted_at || "").slice(0, 10)}) — the baseline above stays the original estimate.
+        </div>
+      )}
 
       {/* Profit summary */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
@@ -609,6 +614,9 @@ function JobDetail({
           {detail.field_capture.includes_today ? " (today)" : ""} — job costs update the moment time is approved or a receipt posts, no office re-keying.
         </p>
       )}
+
+      {/* Baseline vs forecast (job-costing #10) */}
+      <ForecastPanel jobId={detail.id} />
 
       {/* Estimate vs actual */}
       <div className="mt-2">
