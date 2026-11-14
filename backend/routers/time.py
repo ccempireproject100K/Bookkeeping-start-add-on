@@ -14,6 +14,7 @@ from typing import Optional
 from db import db
 from lib.base import Scoped, new_id, now_iso, today_str
 from lib.auth import PERMISSIONS, require
+from lib import jobphases as JP
 
 router = APIRouter(prefix="/time", tags=["time"])
 
@@ -35,9 +36,27 @@ def _can_approve(user) -> bool:
     return user.get("role") in PERMISSIONS.get("time:approve", set())
 
 
+async def _validate_job_phase(user, job_id, phase_id):
+    """A phase tag is a refinement of a job link: phase requires a job,
+    and the phase must exist on that job. Returns the job doc or None."""
+    if phase_id and not job_id:
+        raise HTTPException(status_code=422,
+                            detail="phase_id requires a job_id")
+    if not job_id:
+        return None
+    job = await Scoped(db.jobs, user["tenant_id"]).find_one({"id": job_id})
+    if not job:
+        raise HTTPException(status_code=422, detail="Job not found")
+    if phase_id and not JP.phase_of(job, phase_id):
+        raise HTTPException(status_code=422, detail="Phase not found on this job")
+    return job
+
+
 class ClockInBody(BaseModel):
     notes: str = Field(default="", max_length=300)
     client_name: str = Field(default="", max_length=160)
+    job_id: Optional[str] = None
+    phase_id: Optional[str] = None
 
 
 class ManualEntryBody(BaseModel):
@@ -46,22 +65,27 @@ class ManualEntryBody(BaseModel):
     notes: str = Field(default="", max_length=300)
     client_name: str = Field(default="", max_length=160)
     billable: bool = True
+    job_id: Optional[str] = None
+    phase_id: Optional[str] = None
 
 
 def _out(d: dict) -> dict:
     return {k: d.get(k) for k in ("id", "user_id", "user_name", "date", "clock_in",
                                  "clock_out", "hours", "notes", "client_name", "billable",
+                                 "job_id", "phase_id",
                                  "status", "approved_by", "approved_at", "closed_at", "created_at")}
 
 
 @router.post("/clock-in")
 async def clock_in(body: ClockInBody, user: dict = Depends(require("time:manage"))):
+    await _validate_job_phase(user, body.job_id, body.phase_id)
     if await coll(user).find_one({"user_id": user["id"], "status": "open"}):
         raise HTTPException(status_code=409, detail="Already clocked in")
     doc = {
         "id": new_id(), "user_id": user["id"], "user_name": user.get("name"),
         "date": today_str(), "clock_in": now_iso(), "clock_out": None, "hours": 0.0,
         "notes": body.notes, "client_name": body.client_name, "billable": True,
+        "job_id": body.job_id, "phase_id": body.phase_id,
         "status": "open", "approved_by": None, "approved_at": None,
         "closed_at": None, "created_at": now_iso(),
     }
@@ -103,10 +127,12 @@ async def list_entries(user_id: Optional[str] = None, date_from: Optional[str] =
 
 @router.post("/entries")
 async def log_entry(body: ManualEntryBody, user: dict = Depends(require("time:manage"))):
+    await _validate_job_phase(user, body.job_id, body.phase_id)
     doc = {
         "id": new_id(), "user_id": user["id"], "user_name": user.get("name"),
         "date": body.date, "clock_in": None, "clock_out": None, "hours": round(body.hours, 2),
         "notes": body.notes, "client_name": body.client_name, "billable": body.billable,
+        "job_id": body.job_id, "phase_id": body.phase_id,
         "status": "logged", "approved_by": None, "approved_at": None,
         "closed_at": None, "created_at": now_iso(),
     }
@@ -153,6 +179,17 @@ async def approve_entry(entry_id: str, user: dict = Depends(require("time:approv
     await coll(user).update_one({"id": entry_id}, {"$set": {
         "status": "approved", "approved_by": user.get("name"), "approved_at": now_iso()}})
     await _audit(user, "time.approve", "time_entry", entry_id, {})
+    # Job-tagged time lands in the job's actuals on approval, carrying
+    # its phase tag into the phase's actuals (job-costing ask #3/#4 seam).
+    if doc.get("job_id"):
+        job = await Scoped(db.jobs, user["tenant_id"]).find_one(
+            {"id": doc["job_id"]})
+        if job:
+            cost = await JP.record_time_cost(user["tenant_id"], user, doc, job)
+            if cost:
+                await _audit(user, "time.job_cost", "job", job["id"],
+                             {"cost_id": cost["id"], "entry": entry_id,
+                              "phase_id": doc.get("phase_id")})
     return {"ok": True}
 
 

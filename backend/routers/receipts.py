@@ -24,6 +24,7 @@ from lib.auth import require, get_current_user
 from lib.base import Scoped, new_id, now_iso, today_str, to_cents
 from lib import ledger as L
 from lib import posting as P
+from lib import jobphases as JP
 from lib.coa import ACCOUNT_TYPE_OF, NAME_OF
 from lib.niches import get_pack
 
@@ -240,6 +241,44 @@ class PostBody(BaseModel):
     description: str = ""
     payment_method: str = "bank"
     bank_transaction_id: Optional[str] = None
+    # Optional job / phase tag (job-costing asks #3/#4): when set — here
+    # or pre-tagged on the receipt — the posted amount also lands in the
+    # job's actuals under job_category, carrying the phase tag.
+    job_id: Optional[str] = None
+    phase_id: Optional[str] = None
+    job_category: str = "material"
+
+
+class JobTagBody(BaseModel):
+    job_id: Optional[str] = None
+    phase_id: Optional[str] = None
+
+
+async def _validate_job_phase(user, job_id, phase_id):
+    if phase_id and not job_id:
+        raise HTTPException(422, "phase_id requires a job_id")
+    if not job_id:
+        return None
+    job = await Scoped(db.jobs, user["tenant_id"]).find_one({"id": job_id})
+    if not job:
+        raise HTTPException(422, "Job not found")
+    if phase_id and not JP.phase_of(job, phase_id):
+        raise HTTPException(422, "Phase not found on this job")
+    return job
+
+
+@router.patch("/{rid}/job-tag")
+async def tag_receipt_job(rid: str, body: JobTagBody,
+                          user: dict = Depends(require("ops:manage"))):
+    """Tag (or clear) a receipt's job / phase link before posting."""
+    doc = await receipts(user).find_one({"id": rid})
+    if not doc:
+        raise HTTPException(404, "Receipt not found")
+    await _validate_job_phase(user, body.job_id, body.phase_id)
+    await receipts(user).update_one(
+        {"id": rid},
+        {"$set": {"job_id": body.job_id, "phase_id": body.phase_id}})
+    return {"id": rid, "job_id": body.job_id, "phase_id": body.phase_id}
 
 
 @router.post("/{rid}/post")
@@ -255,6 +294,14 @@ async def post_receipt(rid: str, body: PostBody, user: dict = Depends(require("o
     amount = to_cents(body.amount)
     if amount <= 0:
         raise HTTPException(422, "Amount must be positive")
+    job_id = body.job_id or doc.get("job_id")
+    phase_id = body.phase_id or doc.get("phase_id")
+    job = None
+    if job_id:
+        job = await _validate_job_phase(user, job_id, phase_id)
+        if body.job_category not in ("material", "labor", "equipment",
+                                     "subcontractor", "other"):
+            raise HTTPException(422, "Unknown job category")
     cash = P._cash_account(body.payment_method)
     exp_id = new_id()
     edate = body.expense_date or today_str()
@@ -277,5 +324,12 @@ async def post_receipt(rid: str, body: PostBody, user: dict = Depends(require("o
                   "matched_bank_txn": body.bank_transaction_id}})
     await audit(user, "receipt.post", "receipt", rid,
                 {"expense_id": exp_id, "amount": amount, "vendor": body.vendor})
+    # Job / phase flow: a tagged receipt also lands in the job's actuals
+    # (referencing this expense's journal entry — counted once in the GL).
+    if job is not None:
+        cost = await JP.record_receipt_cost(
+            user["tenant_id"], user, exp_doc, job, phase_id,
+            body.job_category)
+        exp_doc["job_cost_id"] = cost["id"]
     exp_doc.pop("_id", None)
     return exp_doc
