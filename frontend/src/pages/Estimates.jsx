@@ -29,8 +29,8 @@ export default function Estimates() {
   const [recOpen, setRecOpen] = useState(false);
   const [client, setClient] = useState("");
   const [tax, setTax] = useState("");
-  const [lines, setLines] = useState([{ name: "", revenue_code: "4300", amount: "" }]);
-  const [recForm, setRecForm] = useState({ client_name: "", frequency: "monthly", lines: [{ name: "", revenue_code: "4300", amount: "" }] });
+  const [lines, setLines] = useState([{ name: "", revenue_code: "4020", amount: "" }]);
+  const [recForm, setRecForm] = useState({ client_name: "", frequency: "monthly", lines: [{ name: "", revenue_code: "4020", amount: "" }] });
 
   const load = () => Promise.all([
     api.get("/estimates").then(setEstimates).catch(() => {}),
@@ -39,13 +39,13 @@ export default function Estimates() {
   useEffect(() => { load(); }, []);
 
   const create = async () => {
-    try { await api.post("/estimates", { client_name: client, tax: parseFloat(tax) || 0, lines: lines.filter((l) => l.name && l.amount).map((l) => ({ kind: "service", name: l.name, revenue_code: l.revenue_code, amount: parseFloat(l.amount) || 0 })) }); toast.success("Estimate created"); setOpen(false); setClient(""); setTax(""); setLines([{ name: "", revenue_code: "4300", amount: "" }]); load(); }
+    try { await api.post("/estimates", { client_name: client, tax: parseFloat(tax) || 0, lines: lines.filter((l) => l.name && l.amount).map((l) => ({ kind: "service", name: l.name, revenue_code: l.revenue_code, amount: parseFloat(l.amount) || 0 })) }); toast.success("Estimate created"); setOpen(false); setClient(""); setTax(""); setLines([{ name: "", revenue_code: "4020", amount: "" }]); load(); }
     catch (e) { toast.error(errMsg(e)); }
   };
   const setStatus = async (id, status) => { try { await api.patch(`/estimates/${id}`, { status }); load(); } catch (e) { toast.error(errMsg(e)); } };
   const convert = async (id) => { try { await api.post(`/estimates/${id}/convert`); toast.success("Converted to invoice"); load(); } catch (e) { toast.error(errMsg(e)); } };
   const createRecurring = async () => {
-    try { await api.post("/estimates/recurring", { client_name: recForm.client_name, frequency: recForm.frequency, tax: 0, lines: recForm.lines.filter((l) => l.name && l.amount).map((l) => ({ kind: "service", name: l.name, revenue_code: l.revenue_code, amount: parseFloat(l.amount) || 0 })) }); toast.success("Recurring template created"); setRecOpen(false); setRecForm({ client_name: "", frequency: "monthly", lines: [{ name: "", revenue_code: "4300", amount: "" }] }); load(); }
+    try { await api.post("/estimates/recurring", { client_name: recForm.client_name, frequency: recForm.frequency, tax: 0, lines: recForm.lines.filter((l) => l.name && l.amount).map((l) => ({ kind: "service", name: l.name, revenue_code: l.revenue_code, amount: parseFloat(l.amount) || 0 })) }); toast.success("Recurring template created"); setRecOpen(false); setRecForm({ client_name: "", frequency: "monthly", lines: [{ name: "", revenue_code: "4020", amount: "" }] }); load(); }
     catch (e) { toast.error(errMsg(e)); }
   };
   const generate = async (id) => { try { await api.post(`/estimates/recurring/${id}/generate`); toast.success("Invoice generated"); load(); } catch (e) { toast.error(errMsg(e)); } };
@@ -125,7 +125,7 @@ export default function Estimates() {
                 {lines.length > 1 && <button onClick={() => setLines(lines.filter((_, x) => x !== i))} className="text-gray-600 hover:text-rose-400"><Trash2 size={14} /></button>}
               </div>
             ))}
-            <Button variant="ghost" size="sm" onClick={() => setLines([...lines, { name: "", revenue_code: "4300", amount: "" }])} className="text-amber-400 hover:bg-amber-500/10"><FilePlus size={14} className="mr-1" />Add line</Button>
+            <Button variant="ghost" size="sm" onClick={() => setLines([...lines, { name: "", revenue_code: "4020", amount: "" }])} className="text-amber-400 hover:bg-amber-500/10"><FilePlus size={14} className="mr-1" />Add line</Button>
           </div>
           <div><Label className="text-xs">Tax ($)</Label><Input data-testid="est-tax" value={tax} onChange={(e) => setTax(e.target.value)} className="bg-[#0F1218] border-[#222838] w-32 font-mono" /></div>
           <DialogFooter><Button data-testid="est-save" onClick={create} className="bg-amber-600 hover:bg-amber-500 text-black">Create Estimate</Button></DialogFooter>
@@ -143,7 +143,7 @@ export default function Estimates() {
                 <Input placeholder="0.00" value={l.amount} onChange={(e) => { const c = [...recForm.lines]; c[i].amount = e.target.value; setRecForm({ ...recForm, lines: c }); }} className="bg-[#0F1218] border-[#222838] w-28 font-mono text-right" data-testid={`recinv-amount-${i}`} />
               </div>
             ))}
-            <Button variant="ghost" size="sm" onClick={() => setRecForm({ ...recForm, lines: [...recForm.lines, { name: "", revenue_code: "4300", amount: "" }] })} className="text-amber-400 hover:bg-amber-500/10"><FilePlus size={14} className="mr-1" />Add line</Button>
+            <Button variant="ghost" size="sm" onClick={() => setRecForm({ ...recForm, lines: [...recForm.lines, { name: "", revenue_code: "4020", amount: "" }] })} className="text-amber-400 hover:bg-amber-500/10"><FilePlus size={14} className="mr-1" />Add line</Button>
           </div>
           <DialogFooter><Button data-testid="rec-save" onClick={createRecurring} className="bg-amber-600 hover:bg-amber-500 text-black">Create Template</Button></DialogFooter>
         </DialogContent>

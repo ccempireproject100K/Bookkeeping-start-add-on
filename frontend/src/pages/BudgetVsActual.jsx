@@ -18,14 +18,14 @@ export default function BudgetVsActual() {
   const [data, setData] = useState(null);
   const [coa, setCoa] = useState([]);
   const [open, setOpen] = useState(false);
-  const [form, setForm] = useState({ account_code: "4300", amount: "" });
+  const [form, setForm] = useState({ account_code: "4000", amount: "" });
 
   const load = () => api.get(`/reports/budget-vs-actual?year=${year}`).then(setData).catch((e) => toast.error(errMsg(e)));
   useEffect(() => { load(); api.get("/ledger/accounts").then(setCoa).catch(() => {}); }, []);
   const plAccts = coa.filter((c) => (c.type === "revenue" || c.type === "expense") && !c.archived);
 
   const saveBudget = async () => {
-    try { await api.post("/reports/budgets", { year, account_code: form.account_code, amount: parseFloat(form.amount) || 0 }); toast.success("Budget set"); setOpen(false); setForm({ account_code: "4300", amount: "" }); load(); }
+    try { await api.post("/reports/budgets", { year, account_code: form.account_code, amount: parseFloat(form.amount) || 0 }); toast.success("Budget set"); setOpen(false); setForm({ account_code: "4000", amount: "" }); load(); }
     catch (e) { toast.error(errMsg(e)); }
   };
 
