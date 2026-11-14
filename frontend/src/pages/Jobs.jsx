@@ -1,5 +1,6 @@
 import { useEffect, useState, useCallback } from "react";
 import { api, errMsg } from "@/lib/api";
+import AiaBilling from "@/components/AiaBilling";
 import { money, dollars, fmtDate } from "@/lib/format";
 import { PageHeader, Card, Loading } from "@/components/Page";
 import { useAuth } from "@/context/AuthContext";
@@ -178,14 +179,14 @@ export default function Jobs() {
       <Dialog open={!!detail} onOpenChange={(o) => !o && setDetail(null)}>
         <DialogContent className="bg-[#14171E] border-[#222838] max-w-3xl max-h-[90vh] overflow-y-auto">
           {detail && <JobDetail detail={detail} isOwner={isOwner} team={team} advance={advance}
-            cost={cost} setCost={setCost} addCost={addCost} co={co} setCo={setCo} addCo={addCo} invAmt={invAmt} setInvAmt={setInvAmt} invoice={invoice} />}
+            cost={cost} setCost={setCost} addCost={addCost} co={co} setCo={setCo} addCo={addCo} invAmt={invAmt} setInvAmt={setInvAmt} invoice={invoice} onRefresh={() => openDetail(detail.id)} />}
         </DialogContent>
       </Dialog>
     </div>
   );
 }
 
-function JobDetail({ detail, isOwner, team, advance, cost, setCost, addCost, co, setCo, addCo, invAmt, setInvAmt, invoice }) {
+function JobDetail({ detail, isOwner, team, advance, cost, setCost, addCost, co, setCo, addCo, invAmt, setInvAmt, invoice, onRefresh }) {
   const p = detail.profit;
   const estCents = detail.estimated_costs_cents || {};
   return (
@@ -270,6 +271,10 @@ function JobDetail({ detail, isOwner, team, advance, cost, setCost, addCost, co,
             <Button size="sm" data-testid="cost-save" onClick={addCost} className="bg-emerald-600 hover:bg-emerald-500 text-black h-8">Log Cost</Button>
           </div>
         </div>
+      )}
+
+      {detail.status !== "estimate" && (
+        <AiaBilling job={detail} isOwner={isOwner} onRefresh={onRefresh} />
       )}
 
       {/* Costs list */}
