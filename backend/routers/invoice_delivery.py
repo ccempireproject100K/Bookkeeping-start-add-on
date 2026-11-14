@@ -311,11 +311,35 @@ async def invoice_stripe_webhook(request: Request):
         if meta.get("kind") == "autopay" and meta.get("tenant_id") and meta.get("invoice_id"):
             await _autopay_failure(meta["tenant_id"], meta["invoice_id"],
                                    obj.get("last_payment_error", {}).get("message", "payment failed"))
+        elif meta.get("tenant_id") and meta.get("invoice_id"):
+            await IP.add_timeline(meta["tenant_id"], meta["invoice_id"],
+                                  "payment_failed",
+                                  {"error": obj.get("last_payment_error", {}).get("message", ""),
+                                   "event": etype})
     elif etype in ("checkout.session.expired", "checkout.session.async_payment_failed"):
         await db.payment_transactions.update_one(
             {"session_id": obj.get("id")},
             {"$set": {"status": "failed", "payment_status": "failed",
                       "updated_at": now_iso()}})
+        if etype == "checkout.session.async_payment_failed":
+            rec = await db.payment_transactions.find_one({"session_id": obj.get("id")})
+            if rec and rec.get("invoice_id") and rec.get("tenant_id"):
+                await IP.add_timeline(rec["tenant_id"], rec["invoice_id"],
+                                      "payment_failed",
+                                      {"error": "Bank payment failed after checkout",
+                                       "event": etype})
+    elif etype == "charge.dispute.created":
+        # Hold/dispute visibility (owner addendum 2026-11-14): we do NOT
+        # promise no holds — processors hold funds for their own risk
+        # checks. What the tenant gets is the state, in the timeline.
+        rec = await db.payment_transactions.find_one(
+            {"payment_intent": obj.get("payment_intent")})
+        if rec and rec.get("invoice_id") and rec.get("tenant_id"):
+            await IP.add_timeline(rec["tenant_id"], rec["invoice_id"],
+                                  "dispute_opened",
+                                  {"dispute_id": obj.get("id"),
+                                   "reason": obj.get("reason", ""),
+                                   "amount_cents": obj.get("amount")})
     return {"status": "ok"}
 
 
@@ -324,6 +348,7 @@ async def _fulfill_invoice_session(obj: dict):
         {"session_id": obj["id"], "kind": "invoice_delivery",
          "fulfilled": False, "fulfilling": {"$ne": True}},
         {"$set": {"fulfilling": True, "payment_status": "paid",
+                  "payment_intent": obj.get("payment_intent"),
                   "status": "completed", "updated_at": now_iso()}})
     if not rec:
         return
@@ -427,9 +452,12 @@ async def client_page(token: str):
             "client_name": link.get("client_name"),
             "open": open_invs, "history": history,
             "total_open_cents": sum(i["balance_cents"] for i in open_invs),
-            "fee_note": ("We're trying to cut down on fees — paying by bank "
-                         "helps us both. Got an idea to lower them further? "
-                         "Suggestions welcome."),
+            # FINAL fee-note wording, owner-assembled word by word 2026-11-14.
+            "fee_note": ("We're always trying to keep fees low for our "
+                         "customers. Please let us know if you have any "
+                         "ideas of how we can."),
+            "help": {"label": "Payment problem or question?",
+                     "desk_configured": bool(os.environ.get("SUPPORT_DESK_URL"))},
             "autopay": {"enrolled": bool(autopay),
                         "brand": (autopay or {}).get("pm_brand"),
                         "last4": (autopay or {}).get("pm_last4")}}
@@ -851,3 +879,67 @@ async def channel_study(user: dict = Depends(require("ledger:read"))):
                         "channels": {c: {**pc[c], "response_rate": rate(pc[c])}
                                      for c in channels}})
     return {"aggregate": aggregate, "clients": clients}
+
+
+# ---------------- PAYMENT HELP / SUPPORT DESK SEAM (owner addendum 2026-11-14) --
+class PaymentHelpBody(BaseModel):
+    invoice_id: Optional[str] = None
+    message: str = Field(default="", max_length=2000)
+
+
+@router.post("/c/{token}/payment-help")
+async def payment_help(token: str, body: PaymentHelpBody):
+    """'Payment problem or question?' — opens help with the invoice context
+    attached so the customer never re-explains. Wiring: a support ticket is
+    ALWAYS recorded in Books (tenant-visible); when SUPPORT_DESK_URL is
+    configured the response also carries the desk deep link with context.
+    Honest posture (owner-approved): we do NOT promise no holds — processors
+    hold funds for their own risk checks; we provide visibility (hold /
+    payout / dispute state lands in the invoice timeline from Stripe
+    events) and this fast help door. Money topics follow the standing
+    support triage: AI-first, money disputes escalate to the human queue.
+    DEPLOY GATE: the desk's public route was dead at the 2026-11-14 audit —
+    set SUPPORT_DESK_URL when it is live; until then the ticket record +
+    tenant contact is the working path."""
+    link = await IP.resolve_client_token(token)
+    if not link:
+        raise HTTPException(404, "Link not found")
+    tid = link["tenant_id"]
+    inv = None
+    if body.invoice_id:
+        cand = await _inv_coll(tid).find_one({"id": body.invoice_id})
+        if cand:
+            owns = (cand.get("customer_id") == link.get("customer_id")
+                    if link.get("customer_id")
+                    else cand.get("client_name") == link.get("client_name"))
+            inv = cand if owns else None
+    state = None
+    if inv:
+        state = {"invoice_id": inv["id"], "client_name": inv.get("client_name"),
+                 "total_cents": inv.get("total_cents"),
+                 "paid_cents": inv.get("paid_cents", 0),
+                 "status": inv.get("status"),
+                 "last_events": [e.get("event") for e in inv.get("timeline", [])][-5:]}
+    ticket = {"id": new_id(), "customer_id": link.get("customer_id") or "",
+              "client_name": link.get("client_name") or "",
+              "invoice_context": state, "message": body.message.strip(),
+              "status": "open", "queue": "ai_first_support",
+              "escalation": "money_dispute_to_human",
+              "created_at": now_iso()}
+    await Scoped(db.support_tickets, tid).insert_one(ticket)
+    if inv:
+        await IP.add_timeline(tid, inv["id"], "help_requested",
+                              {"ticket_id": ticket["id"]})
+    desk_url = os.environ.get("SUPPORT_DESK_URL") or ""
+    return {"ok": True, "ticket_id": ticket["id"],
+            "desk_configured": bool(desk_url),
+            "desk_url": (f"{desk_url}?ticket={ticket['id']}" if desk_url else None),
+            "note": ("Support request recorded — the business can see it now."
+                     if not desk_url else
+                     "Opening support with your invoice details attached.")}
+
+
+@router.get("/invoice-payments/support-tickets")
+async def list_support_tickets(user: dict = Depends(require("ledger:read"))):
+    return await Scoped(db.support_tickets, user["tenant_id"]).find_list(
+        {}, sort=[("created_at", -1)], limit=200)

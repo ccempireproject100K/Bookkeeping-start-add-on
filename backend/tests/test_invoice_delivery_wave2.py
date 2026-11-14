@@ -36,7 +36,7 @@ def test_client_page_pay_options_and_fee_note(env):
     inv = make_invoice(env, amount=200.0, customer_id=cust["id"])
     token = run(IP.ensure_client_token(USER["tenant_id"], cust["id"], "Acme Co"))
     page = run(D.client_page(token))
-    assert page["fee_note"] and "cut down on fees" in page["fee_note"]
+    assert page["fee_note"] and "keep fees low" in page["fee_note"]
     opts = {o["method"]: o for o in page["open"][0]["pay_options"]}
     assert opts["card"]["charge_cents"] == 20000
     assert opts["ach"]["charge_cents"] == 20000
@@ -97,3 +97,47 @@ def test_collections_step_fires_all_channels(env):
     assert nudge, out
     fired = {d["channel"] for d in nudge[0]["deliveries"]}
     assert fired == {"email", "sms", "whatsapp"}
+
+
+
+# ---------------- wave 3 (owner addendum 2026-11-14 ~07:35 CST) ----------------
+def test_fee_note_final_wording(env):
+    cust = make_customer(env)
+    inv = make_invoice(env, customer_id=cust["id"])
+    token = run(IP.ensure_client_token(USER["tenant_id"], cust["id"], "Acme Co"))
+    page = run(D.client_page(token))
+    assert page["fee_note"] == ("We're always trying to keep fees low for our "
+                                "customers. Please let us know if you have any "
+                                "ideas of how we can.")
+    assert page["help"]["label"] == "Payment problem or question?"
+    assert page["help"]["desk_configured"] is False
+
+
+def test_payment_help_records_ticket_with_context(env):
+    cust = make_customer(env)
+    inv = make_invoice(env, amount=50.0, customer_id=cust["id"])
+    token = run(IP.ensure_client_token(USER["tenant_id"], cust["id"], "Acme Co"))
+    out = run(D.payment_help(token, D.PaymentHelpBody(
+        invoice_id=inv["id"], message="My bank says the payment is on hold")))
+    assert out["ok"] is True and out["ticket_id"]
+    assert out["desk_configured"] is False  # honest fallback: desk URL unset
+    tickets = run(D.list_support_tickets(USER))
+    assert tickets and tickets[0]["id"] == out["ticket_id"]
+    ctx = tickets[0]["invoice_context"]
+    assert ctx["invoice_id"] == inv["id"] and ctx["total_cents"] == 5000
+    assert tickets[0]["queue"] == "ai_first_support"
+    stored = stored_invoice(env, inv["id"])
+    assert any(e["event"] == "help_requested" for e in stored["timeline"])
+
+
+def test_payment_help_rejects_foreign_invoice(env):
+    cust = make_customer(env)
+    other = make_customer(env, cid="cust-2", name="Other Co")
+    inv = make_invoice(env, customer_id=cust["id"])
+    inv2 = make_invoice(env, client="Other Co", customer_id=other["id"])
+    token = run(IP.ensure_client_token(USER["tenant_id"], cust["id"], "Acme Co"))
+    out = run(D.payment_help(token, D.PaymentHelpBody(invoice_id=inv2["id"],
+                                                      message="wrong invoice")))
+    tickets = run(D.list_support_tickets(USER))
+    mine = [t for t in tickets if t["id"] == out["ticket_id"]][0]
+    assert mine["invoice_context"] is None  # foreign invoice context never attached
