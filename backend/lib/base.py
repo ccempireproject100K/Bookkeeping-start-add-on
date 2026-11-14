@@ -83,11 +83,20 @@ class Scoped:
             await self.c.insert_many(out)
         return out
 
-    async def update_one(self, q, update):
-        return await self.c.update_one(self._q(q), update)
+    async def update_one(self, q, update, upsert=False):
+        # FIX (foundation, matches sibling lanes): callers already passed
+        # upsert=True, which the old two-arg signature rejected with
+        # TypeError — config writes crashed.
+        return await self.c.update_one(self._q(q), update, upsert=upsert)
 
     async def count(self, q=None):
         return await self.c.count_documents(self._q(q))
+
+    async def count_documents(self, q=None):
+        # FIX (foundation): purchase_orders.create_po (and other call
+        # sites) call Scoped.count_documents, which never existed on
+        # Scoped — creating a PO 500'd for every tenant on main.
+        return await self.count(q)
 
     async def aggregate(self, pipeline):
         pipeline = [{"$match": {"tenant_id": self.tenant_id}}] + pipeline
