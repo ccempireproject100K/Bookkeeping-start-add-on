@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "話しながら次へ · スキップ · 戻る · 停止と言えます。",
+  "dictation.denied": "マイクがブロックされているため入力してください。音声を使うにはブラウザ設定でマイクを許可。",
+  "dictation.error": "音声入力を停止しました。再試行か、入力してください。",
+  "dictation.fillByTalking": "話して入力",
+  "dictation.langError": "お使いのブラウザはこの言語で聞き取れません。音声入力を停止—ページ言語を切替えるか入力を続行。",
+  "dictation.listening": "聞き取り中…話してください",
+  "dictation.privacy": "お使いのブラウザ（AppleまたはGoogle）が音声をテキスト化します。Mind at Ease Solutionsが受け取るのは保持したテキストのみです。",
+  "dictation.stop": "停止",
+  "dictation.tapToTalk": "タップして話す",
+  "dictation.unsupported": "このブラウザでは音声入力不可。入力するか、スマホキーボードのマイクキーを使用。",
+  "dictation.walkDone": "完了—すべて確認し、下のボタンで終了してください。送信済みのものはありません。",
+  "dictation.walkPrompt": "{{label}}—話すか、スキップには「次へ」と言ってください。",
+  "dictation.walkStopped": "音声入力を停止しました。送信なし—フォームを確認し、自分でボタンを押して終了。",
+  "dictation.browserNote": "音声入力はブラウザ提供—ChromeとEdgeで動作、Safariで異なる場合あり、Firefoxでは不可。入力は常時可。",
+  "dictation.browserNoteService": "音声入力はChrome・Edge・Firefoxで動作、Safariで異なる場合あり。入力は常時可。",
+  "dictation.privacyService": "あなたの音声は音声サービス（Cloudflare）に送られテキスト化されます。このサイトが録音・保存することはありません。"
+}
