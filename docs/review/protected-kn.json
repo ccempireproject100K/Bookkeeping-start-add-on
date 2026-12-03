@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "ಲೆಕ್ಕಿಗ / ತೆರಿಗೆ ಪ್ರೊ"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಿ"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "ನಿಮ್ಮ ಖಾತೆ ಇಮೇಲ್ ನೀಡಿ, ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಲಿಂಕ್ ಕಳುಹಿಸುತ್ತೇವೆ."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "ಇಮೇಲ್"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "ನನಗೆ ಲಿಂಕ್ ಕಳುಹಿಸಿ"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "ಕಳುಹಿಸುತ್ತಿದೆ…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "ಇನ್‌ಬಾಕ್ಸ್ ನೋಡಿ"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "ಆ ಇಮೇಲ್ ಖಾತೆ ಇದ್ದರೆ ಲಿಂಕ್ ಬರುತ್ತಿದೆ. ಅವಧಿ 1 ಗಂಟೆ."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "ಸೈನ್ ಇನ್‌ಗೆ ಹಿಂತಿರುಗಿ"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "ಇಮೇಲ್ ವಿಳಾಸ ನೀಡಿ"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಹೊಂದಿಸಿ"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "ಖಾತೆಗೆ ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಆಯ್ಕೆಮಾಡಿ."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಖಚಿತಪಡಿಸಿ"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 ಅಕ್ಷರಗಳು ಅಥವಾ ಹೆಚ್ಚು."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "ಪಾಸ್‌ವರ್ಡ್ ನವೀಕರಿಸಿ"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "ನವೀಕರಿಸುತ್ತಿದೆ…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದುತ್ತಿಲ್ಲ."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "ಕನಿಷ್ಠ 12 ಅಕ್ಷರಗಳು ಬೇಕು."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "ಪಾಸ್‌ವರ್ಡ್ ನವೀಕರಿಸಲಾಗಿದೆ"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾಗಿದೆ, ಇತರ ಸೆಷನ್‌ಗಳು ಲಾಗ್‌ಔಟ್. ಹೊಸ ಪಾಸ್‌ವರ್ಡ್‌ನಿಂದ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "ಸೈನ್ ಇನ್‌ಗೆ ಮುಂದುವರಿಯಿರಿ"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "ಲಿಂಕ್ ಅಮಾನ್ಯವಾಗಿದೆ"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "ಲಿಂಕ್ ಅಮಾನ್ಯ, ಅವಧಿ ಮುಗಿದಿದೆ ಅಥವಾ ಬಳಸಲಾಗಿದೆ. ಹೊಸದನ್ನು ಕೇಳಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "ಹೊಸ ಲಿಂಕ್ ಕೇಳಿ"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "ಲಿಂಕ್ ಪರಿಶೀಲಿಸುತ್ತಿದೆ…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "ವೇತನ ಟ್ರ್ಯಾಕಿಂಗ್:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "ಅಪ್ಲಿಕೇಶನ್ ನಿಜವಾದ 2026 ಕಡಿತವನ್ನು ಲೆಕ್ಕ ಹಾಕುತ್ತದೆ (ಪ್ರತಿ ಉದ್ಯೋಗಿಯ W-4 ನಿಂದ ಫೆಡರಲ್ Pub 15-T, ಮಿತಿ ಅನ್ವಯಿಕ FICA, CA ಮತ್ತು NY ಕೋಷ್ಟಕಗಳು), ಪ್ರತಿ ತೆರಿಗೆ ಹೊಣೆಯನ್ನು ಗಡುವಿನೊಂದಿಗೆ ಟ್ರ್ಯಾಕ್ ಮಾಡುತ್ತದೆ, 941/940/W-2 ಕಾರ್ಯ-ಕಾಗದಗಳನ್ನು ಸಿದ್ಧಪಡಿಸುತ್ತದೆ. ಉದ್ಯೋಗಿಗಳಿಗೆ ಸಂಬಳ ನೀಡುವುದಿಲ್ಲ, ತೆರಿಗೆ ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ, ದಾಖಲಿಸುವುದಿಲ್ಲ — ಹೊಣೆ ಪಟ್ಟಿಯಿಂದ ನೀವೇ ಪಾವತಿಸುತ್ತೀರಿ, ಆದ್ದರಿಂದ ಮೊತ್ತಗಳು, ದಿನಾಂಕಗಳು ಸರಿ."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "ಹೊಣೆಗಳು"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "ಸಂಸ್ಥೆ"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "ಗಡುವು"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "ಪಾವತಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "ಒಟ್ಟು ಸಂಗ್ರಹ (ಸಂಸ್ಥೆಗಳ ಸಾಲ)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "ಪೋಸ್ಟ್ ಮಾಡಿದ ಪ್ರತಿ ರನ್ ಇಲ್ಲಿ ತನ್ನ ತೆರಿಗೆ ಹೊಣೆಗಳನ್ನು ಗಡುವುಗಳೊಂದಿಗೆ ಸೇರಿಸುತ್ತದೆ. ಪ್ರತಿ ಸಂಸ್ಥೆಗೆ ನೀವೇ ಪಾವತಿಸಿ (EFTPS / EDD / ರಾಜ್ಯ ಪೋರ್ಟಲ್), ಸಾಲು ಗುರುತಿಸಿ. ಅಪ್ಲಿಕೇಶನ್ ಎಂದಿಗೂ ಹಣ ಚಲಿಸುವುದಿಲ್ಲ."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "ರನ್ ತಿರುಗಿಸಿ"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "ರನ್ ತಿರುಗಿಸಲಾಗಿದೆ (ಸರಿದೂಗಿಸುವ ನಮೂದು ಪೋಸ್ಟ್)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "ಒಟ್ಟು ಮಾಲೀಕ ವೆಚ್ಚ"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "ಕಾರ್ಯ-ಕಾಗದಗಳು (ತಯಾರಿ ಮಾತ್ರ — ಇಲ್ಲಿ ದಾಖಲು ಇಲ್ಲ)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "ಉದ್ಯೋಗಿ ತೆರಿಗೆ ಪ್ರೊಫೈಲ್"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "ಕೆಲಸ ರಾಜ್ಯ"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "ತೆರಿಗೆ ಸ್ಥಿತಿ"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 ಅವಲಂಬಿತರು $/ವರ್ಷ"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 ಇತರ ಆದಾಯ $/ವರ್ಷ"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 ಕಡಿತಗಳು $/ವರ್ಷ"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 ಹೆಚ್ಚುವರಿ ಕಡಿತ $/ಅವಧಿ"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "ಬಹು ಉದ್ಯೋಗಗಳು (W-4 ಹಂತ 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 ಫೈಲ್‌ನಲ್ಲಿ"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "ರಾಜ್ಯ ಭತ್ಯೆಗಳು"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "ರಾಜ್ಯ ಕಡಿತ ಭತ್ಯೆಗಳು (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "ವಿಭಾಗ"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "ಸಂಬಳ ದಿನಾಂಕ"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA ದರಗಳು: CA 3.4% ಮತ್ತು NY 4.1% (ಹೊಸ ಮಾಲೀಕ ಡಿಫಾಲ್ಟ್) ಅಂತರ್ನಿರ್ಮಿತ; ಇತರ ರಾಜ್ಯಗಳಿಗೆ API ಮೂಲಕ ದರ ಬೇಕು, ಇಲ್ಲದಿದ್ದರೆ NOT_IMPLEMENTED — ಎಂದಿಗೂ ಮೌನ ಸೊನ್ನೆ ಇಲ್ಲ."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "ಉಳಿದ ದಾಖಲೆ ತನ್ನ ಮೌಲ್ಯಗಳನ್ನು ಇರಿಸುತ್ತದೆ; ಖಾಲಿಗಳು ಬೇರೆ ದಾಖಲೆಯಿಂದ ತುಂಬುತ್ತವೆ. ವಿಲೀನ ದಾಖಲೆ ಉಳಿಯುತ್ತದೆ (ಎಂದಿಗೂ ಅಳಿಸಲಾಗುವುದಿಲ್ಲ), ವಿಲೀನ ಇತಿಹಾಸದಿಂದ ಹಿಂತೆಗೆದುಕೊಳ್ಳಬಹುದು."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "ಸ್ವತಂತ್ರ ಡೇಟಾ-ಶುಚಿ API ಯ API ಕೀಗಳು, ಬಳಕೆ, ದಾಖಲೆಗಳು — ಕನ್ಸೋಲ್ ಎಂಜಿನೇ, HTTP ಮೂಲಕ."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API ಕೀಗಳು"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "ಹೊಸ ಕೀ ನೀಡಿ"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "ಕೀ ರಚಿಸಿ"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "ಇನ್ನೂ API ಕೀಗಳಿಲ್ಲ. API ಕರೆಯಲು ಮೇಲೆ ನೀಡಿ."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "ಈ ಕೀ ರದ್ದುಗೊಳಿಸಬೇಕೆ?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "ಕೀಯ ಕರೆಗಳು ತಕ್ಷಣ ನಿಲ್ಲುತ್ತವೆ. ಹಿಂತಿರುಗುವುದಿಲ್ಲ."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "ಕೀ ರದ್ದುಗೊಳಿಸಿ"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "ಕೀ ರದ್ದುಗೊಂಡಿದೆ"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "ನಿಮ್ಮ ಹೊಸ API ಕೀ"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "ಈಗಲೇ ನಕಲಿಸಿ — ಸುರಕ್ಷತೆಗಾಗಿ ಪೂರ್ಣ ಕೀ ಈ ಬಾರಿ ಮಾತ್ರ ಕಾಣುತ್ತದೆ, ಸಾದಾ ಪಠ್ಯದಲ್ಲಿ ಎಂದಿಗೂ ಸಂಗ್ರಹಿಸಲಾಗುವುದಿಲ್ಲ."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "ಕೀಯ ಮೊದಲ ಕರೆಯಲ್ಲಿ ಬಳಕೆ ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "ಕೀ ಪ್ರಕಾರ"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "ಪ್ರತಿ ಕರೆಯಲ್ಲಿ ಕೀ ಕಳುಹಿಸಿ, X-API-Key ಹೆಡರ್ ಅಥವಾ Bearer ಟೋಕನ್ ಆಗಿ. ಕೀ ತನ್ನ ಕಾರ್ಯಕ್ಷೇತ್ರವನ್ನು ಮಾತ್ರ ನೋಡುತ್ತದೆ — ಕಾರ್ಯಕ್ಷೇತ್ರ ಕೀಯಿಂದ ಬರುತ್ತದೆ, ವಿನಂತಿಯಿಂದ ಎಂದಿಗೂ ಅಲ್ಲ."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API ಕೀ"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "ಮಿತಿಗಳು ಕೀಗೆ. ಮಿತಿಗೊಳಿಸಿದ ಕರೆ Retry-After ಹೆಡರ್‌ನೊಂದಿಗೆ 429 ಉತ್ತರಿಸುತ್ತದೆ, ಪ್ರತಿ ಕರೆ — ತಿರಸ್ಕೃತ ಸಹಿತ — ಬಳಕೆ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ದಾಖಲಾಗುತ್ತದೆ."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "ಅಳತೆ ದಾಖಲೆಗಳಿಂದ ಲೆಕ್ಕಿದ ಕೀ ಬಳಕೆ."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "ಅಂಗಡಿ ಯೋಜನೆ, ಬೆಲೆ ಸಂರಚನೆ."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "ಕೀ ಕಾಣೆಯಾಗಿದೆ, ತಿಳಿದಿಲ್ಲ ಅಥವಾ ರದ್ದುಗೊಂಡಿದೆ."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "ಕಾರ್ಯಕ್ಷೇತ್ರದ DataClean ಚಂದಾದಾರಿಕೆ ಸಕ್ರಿಯವಿಲ್ಲ — API ಗಾಗಿ ನವೀಕರಿಸಿ."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "ಕೀಯ ಮಾಸಿಕ ಸಾಲು ಕೋಟಾ ಮುಗಿದಿದೆ."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "ಲೋಡ್ ಕರೆಗೆ ಗಾತ್ರ ಮಿತಿಗಿಂತ ದೊಡ್ಡದಿದೆ."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "ಲೋಡ್ ಕೆಟ್ಟಿದೆ — rows ಅಥವಾ csv_text ಕಳುಹಿಸಿ."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "DataClean ಕೀ ಸಂಪರ್ಕಿಸಿ"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API ತನ್ನದೇ ಕೀ ಬಳಸುತ್ತದೆ (mdck_ ನಿಂದ ಶುರುವಾಗುತ್ತದೆ). ಫೈಲ್‌ಗಳನ್ನು ಎಂಜಿನ್ ಮೂಲಕ ಚಲಾಯಿಸಲು ನಿಮ್ಮದನ್ನು ಇಲ್ಲಿ ಅಂಟಿಸಿ: ಮುನ್ನೋಟ, ಡೌನ್‌ಲೋಡ್ ಪೂರ್ಣ ಶುಚಿ, ನಕಲಿ ಸ್ಕ್ಯಾನ್, ಒಂಟಿ ಸರಿಪಡಿಸುವಿಕೆಗಳು — ಪ್ರತಿ ಕರೆ ಕೀ ಮೇಲೆ ಅಳೆಯಲಾಗುತ್ತದೆ."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "DataClean ಕೀ ಹಾಗೆ ಕಾಣುತ್ತಿಲ್ಲ — mdck_ ನಿಂದ ಶುರುವಾಗುತ್ತದೆ."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "ಕೀ ಈ ಟ್ಯಾಬ್ ನೆನಪಿನಲ್ಲಿ ಮಾತ್ರ — ಎಂದಿಗೂ ಸಂಗ್ರಹಿಸಲಾಗುವುದಿಲ್ಲ. ಕೀ ಬೇಕೇ?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "ಓದಲಾಗದ ಮೌಲ್ಯಗಳು ಉಳಿಯುತ್ತವೆ, ಅಂದಾಜಿಸಲಾಗುವುದಿಲ್ಲ. ಬಳಕೆ ಕೀಗೆ ಅಳೆಯಲಾಗುತ್ತದೆ, ಮಿತಿಗಳು ಸಾದಾ 429 ಉತ್ತರಿಸುತ್ತವೆ."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "ಕೀ ತೆಗೆದುಕೊಳ್ಳಿ"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "ಕನ್ಸೋಲ್‌ನಲ್ಲಿ API ಕೀ ನೀಡಿ. ಒಮ್ಮೆ ಕಾಣುತ್ತದೆ, ಹ್ಯಾಶ್‌ನಲ್ಲಿ ಸಂಗ್ರಹ, ಕಾರ್ಯಕ್ಷೇತ್ರದ್ದು ಮಾತ್ರ."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "ಪ್ರತಿ ಕರೆ ಅಳೆಯಲಾಗುತ್ತದೆ — ಕರೆಗಳು, ಸಾಲುಗಳು, ಕೀ ಮತ್ತು ಎಂಡ್‌ಪಾಯಿಂಟ್‌ಗೆ — ಕನ್ಸೋಲ್ ಬಳಕೆ ಪುಟದಲ್ಲಿ."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "ತಾತ್ಕಾಲಿಕ ಬೆಲೆ — ಅಂತಿಮ ಬೆಲೆ ನಿರ್ಧರಿಸಿಲ್ಲ."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "ನಂತರ ಪ್ರತಿ 1,000 ಹೆಚ್ಚುವರಿ ಸಾಲುಗಳಿಗೆ {{price}}"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "ಎರಡು ಅರ್ಧ ಮುಚ್ಚುವ ಒಂದು ಮಾಸಿಕ ಬೆಲೆ. DataClean ಇಂದೇ ಸಿದ್ಧ."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "ಚೆಕ್‌ಔಟ್ ಪರೀಕ್ಷಾ ಮೋಡ್‌ನಲ್ಲಿ — ಶುಲ್ಕ ಇಲ್ಲ."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean Mind at Ease Solutions ಭಾಗ. ಡೆಮೊ ಏನೂ ಇಡುವುದಿಲ್ಲ; ಚಂದಾದಾರಿಕೆಗಳು Stripe ಮೂಲಕ ಬಿಲ್ ಆಗುತ್ತವೆ."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "ಕಾರ್ಯಕ್ಷೇತ್ರದ ಪೂರ್ಣ DataClean API — ಶುಚಿ, ಡಿಡూಪ್, ಸಾಧಾರಣೀಕರಣ, ಕೀಗೆ ಅಳತೆ, ಪ್ರತಿ ಬದಲಾವಣೆ ವಿವರಿಸಲಾಗಿದೆ."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "ಪಟ್ಟಿಗಳಿಗೆ ಸ್ವಲ್ಪ ಜಾದೂ ನೀಡಿ"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "ಒಂದು ಚಂದಾದಾರಿಕೆ, Stripe ಪಾವತಿ ಖಚಿತಪಡಿಸಿದಾಗ ಆನ್ — ಸೆಟಪ್ ಕರೆಗಳಿಲ್ಲ, ಕಾಯುವ ಕೊಠಡಿ ಇಲ್ಲ."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "ಯೋಜನೆ ಆಯ್ಕೆಮಾಡಿ"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "ಪಾವತಿ"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "ಪೂರ್ಣಗೊಂಡಿದೆ"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "ಚೆಕ್‌ಔಟ್ ಕರೆಯುತ್ತಿದೆ…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "ಆನ್‌ಲೈನ್ ಚೆಕ್‌ಔಟ್ ಇನ್ನೂ ಆನ್ ಆಗಿಲ್ಲ"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean ತಾನು ಸಿದ್ಧ — ಕಾರ್ಯಕ್ಷೇತ್ರದ ಪಾವತಿ ಸ್ವಿಚ್ ಮಾತ್ರ ಇನ್ನೂ ಬಿದ್ದಿಲ್ಲ. ಇಲ್ಲಿ ಏನೂ ನಿಮ್ಮಿಂದ ಶುಲ್ಕ ಪಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ, ನಟನೆಯೂ ಮಾಡುವುದಿಲ್ಲ."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean ಕಾರ್ಯಕ್ಷೇತ್ರದಲ್ಲಿ ಈಗಾಗಲೇ ಆನ್ ಆಗಿದೆ"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "ಚಂದಾದಾರಿಕೆ {{status}}. ಕೀಗಳನ್ನು ನೀಡಲು ಮತ್ತು ಬಳಕೆ ನೋಡಲು ಕನ್ಸೋಲ್ ತೆರೆಯಿರಿ."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean ಕನ್ಸೋಲ್ ತೆರೆಯಿರಿ"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studio ತೆರೆಯಿರಿ"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ ತಿಂಗಳು"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "ಶೀಘ್ರದಲ್ಲೇ"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "ಈಗ ಲಭ್ಯವಿದೆ"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "ನಿಗಾ, ರಕ್ಷಣೆ, ಸ್ವಯಂ ದುರಸ್ತಿ — ಬಿಡುಗಡೆ ದಿನ ಮಾರಾಟಕ್ಕೆ."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "ಕಾರ್ಯಕ್ಷೇತ್ರದ ಪ್ರತಿ ಪಟ್ಟಿಗೆ ಶುಚಿ, ಡಿಡూಪ್, ಸಾಧಾರಣೀಕರಣ."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "ಇಬ್ಬರು ಕಾವಲುಗಾರರು, ಒಂದು ಬೆಲೆ — Empire Security Suite ಬಂದಾಗ ಬಂಡಲ್ ತೆರೆಯುತ್ತದೆ."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / ತಿಂಗಳು ಉಳಿಸಿ"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} ಪ್ರತ್ಯೇಕ"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "ಪಾವತಿಗೆ ಹೋಗಿ"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "ಸುರಕ್ಷಿತ ಚೆಕ್‌ಔಟ್ ಪ್ರಾರಂಭವಾಗುತ್ತಿದೆ…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "ಚೆಕ್‌ಔಟ್ ಪ್ರಾರಂಭವಾಗಲಿಲ್ಲ — ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "ಪಾವತಿಗಳು Stripe ಮೇಲೆ ನಡೆಯುತ್ತವೆ — ಕಾರ್ಡ್ ಸರ್ವರ್‌ಗಳನ್ನು ಸ್ಪರ್ಶಿಸುವುದಿಲ್ಲ"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "ಬೇಕಾದಾಗ ರದ್ದುಮಾಡಿ — ಪಾವತಿಸಿದ ತಿಂಗಳ ಅಂತ್ಯದವರೆಗೆ ಪ್ರವೇಶ"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "ಪಟ್ಟಿಗಳು ನಿಮ್ಮವೇ — ಬೇಕಾದಾಗ ಡೇಟಾ ಅಳಿಸಿ"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "ಪರೀಕ್ಷಾ ಮೋಡ್ — ನಿಜ ಶುಲ್ಕ ಇಲ್ಲ"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "ಒಳಗಿದ್ದೀರಿ — DataClean ಗೆ ಸ್ವಾಗತ"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ಪಾವತಿ ಖಚಿತಪಡಿಸಿದೆ. ಖಚಿತ ಬಂದಾಗ ಕಾರ್ಯಕ್ಷೇತ್ರ ಪ್ರವೇಶ ಆನ್ — ಸಾಮಾನ್ಯವಾಗಿ ಸೆಕೆಂಡುಗಳಲ್ಲಿ."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean ಕಾರ್ಯಕ್ಷೇತ್ರದಲ್ಲಿ ಈಗ ಸಕ್ರಿಯವಾಗಿದೆ. ಕೀ ನೀಡಿ ಬಳಸಿ."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "ಇನ್ನೂ Stripe ನೊಂದಿಗೆ ಖಚಿತಪಡಿಸುತ್ತಿದೆ — ಪುಟ ತಾನೇ ಮತ್ತೆ ಪರಿಶೀಲಿಸುತ್ತದೆ ಅಥವಾ ತಾಜಾ ಒತ್ತಿ."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "ಸ್ಥಿತಿ ತಾಜಾಗೊಳಿಸಿ"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "ಶುಲ್ಕ ಇಲ್ಲ, ಕೋಪ ಇಲ್ಲ"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "ಪಾವತಿಗೆ ಮೊದಲು ಚೆಕ್‌ಔಟ್ ರದ್ದುಗೊಂಡಿದೆ. ಸಿದ್ಧವಾದಾಗ ಯೋಜನೆ ಇಲ್ಲೇ."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "ಯೋಜನೆಗಳಿಗೆ ಹಿಂತಿರುಗಿ"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "ಮತ್ತೊಬ್ಬ ಕಾವಲುಗಾರ ಬರುತ್ತಿದ್ದಾನೆ"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite ಬಿಡುಗಡೆ ದಿನ Empire Digital Data Clean ನೊಂದಿಗೆ ಬಂಡಲ್ ಸೇರುತ್ತದೆ — ಪ್ರತ್ಯೇಕ ಕೊಳ್ಳುವುದಕ್ಕಿಂತ ಸದಸ್ಯರು ತಿಂಗಳಿಗೆ {{amount}} ಉಳಿಸುತ್ತಾರೆ."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "ಸೇರಲು ಎರಡು ಉಚಿತ ಉಡುಗೊರೆಗಳು — ಶಾಶ್ವತವಾಗಿ ನಿಮ್ಮವೇ, ಯೋಜನೆ ಬೇಡ. ಒಂದು ನಿಜ ಫೈಲ್ ಸ್ವಚ್ಛಗೊಳಿಸಿ ಮೊದಲ ತ್ರೈಮಾಸಿಕ ಅಂದಾಜು ಲಿಖಿತವಾಗಿ ಪಡೆಯಿರಿ."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "ವರ್ಷ ಎಲ್ಲಿದೆ ಎಂದು ಸ್ಥೂಲವಾಗಿ ಹೇಳಿ, ತೆರಿಗೆ ಎಂಜಿನ್ ಮೊದಲ ತ್ರೈಮಾಸಿಕ ಅಂದಾಜು ಬರೆಯುತ್ತದೆ — ಮೊತ್ತಗಳು, ವಿಭಜನೆ, ಪಾವತಿ ವೇಳಾಪಟ್ಟಿ, ಸಂಖ್ಯೆಗಳ ಹಿಂದಿನ ಕಾರ್ಯ-ಕಾಗದಗಳು. ಅಂದಾಜುಗಳು ಮಾತ್ರ; ನಾವು ಎಂದಿಗೂ ದಾಖಲಿಸುವುದಿಲ್ಲ."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "ಈ ವರ್ಷ ಇಲ್ಲಿಯವರೆಗೆ ನಿವ್ವಳ ಲಾಭ ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 ವೇತನಗಳು, ಇದ್ದರೆ ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "ಈಗಾಗಲೇ ಮಾಡಿದ ಅಂದಾಜು ಪಾವತಿಗಳು ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} ರಾಜ್ಯ ತೆರಿಗೆ ಮಾಡ್ಯೂಲ್ ಇನ್ನೂ ನಿರ್ಮಿಸಿಲ್ಲ — ಅಂದಾಜು ಫೆಡರಲ್ ಅನ್ನು ಮಾತ್ರ ಒಳಗೊಳ್ಳುತ್ತದೆ, ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳುತ್ತದೆ. ರಾಜ್ಯ ಭಾಗವನ್ನು $0 ಎಂದು ನಟಿಸುವುದಿಲ್ಲ."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "ತ್ರೈಮಾಸಿಕ ಪಾವತಿ ವೇಳಾಪಟ್ಟಿ"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "ಸುರಕ್ಷಿತ-ಆಶ್ರಯ ವಾರ್ಷಿಕ ಪಾವತಿ"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "ಉಡುಗೊರೆ ಕಾರ್ಡ್ ಬಾಗಿಲಿನೊಂದಿಗೆ ಬರುತ್ತದೆ"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "ಫೈಲ್ ಶುಚಿ ಎಲ್ಲರಿಗೂ — ಕಾರ್ಡ್ ಎಂದಿಗೂ ಇಲ್ಲ. ಲಿಖಿತ ತೆರಿಗೆ ಅಂದಾಜು ಕಾರ್ಡ್ opt-in ನೊಂದಿಗೆ ಬರುತ್ತದೆ: ಕಾರ್ಡ್ ಬಾಗಿಲಿಗೆ ಹೋಗಿ, ಉಡುಗೊರೆ ಅನ್‌ಲಾಕ್; ಮೊದಲ ಪಾವತಿ ತಿಂಗಳು ಅರ್ಧ, ಮೊದಲ ದಿನದಿಂದ ರೆಫರಲ್. ಪರೀಕ್ಷೆಯಲ್ಲಿ ಶುಲ್ಕ ಇಲ್ಲ; ಮುಗಿಯುವ ಮೊದಲು ರದ್ದುಗೊಳಿಸಿದರೆ ಎಂದಿಗೂ ಶುಲ್ಕ ಇಲ್ಲ."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "ಒಂದೇ ಬಾರಿ ಒಂದು ಪ್ರಶ್ನೆ, ಸರಳ ಭಾಷೆಯಲ್ಲಿ — ಗೈಡ್ ಮಾತನಾಡುತ್ತಾ ಅದೇ ಚೆಕ್‌ಲಿಸ್ಟ್ ತುಂಬುತ್ತದೆ. ಸೆಟಪ್ ಮೀರಿದ ತೆರಿಗೆ/ಕಾನೂನು ಪ್ರಶ್ನೆಗಳು ಮಾನವರಿಗೆ, ಎಂದಿಗೂ ಆಶುವಾಗಿ ಇಲ್ಲ."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "ನಿಮ್ಮ {{site}} ಲಿಂಕ್ ಹಂಚಿಕೊಳ್ಳಿ. ಅದರ ಮೂಲಕ ಬಂದು ಪಾವತಿಸುವ ಗ್ರಾಹಕರಾಗುವವರು ನಿಮ್ಮ ರೆಫರಲ್ — ನಿಜವಾಗಿ ಪಾವತಿಸಿದ್ದರಲ್ಲಿ ಶೇಕಡಾ ಮೂರು ವರ್ಷಗಳವರೆಗೆ ಪಡೆಯುತ್ತೀರಿ."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "ಮೊದಲ ಮೂರು ಪಾವತಿ ರೆಫರಲ್‌ಗಳು ಇನ್ನೂ ನಗದು ತರುವುದಿಲ್ಲ — ಆದರೆ ಮೂರನೆಯದು ಉಚಿತ ತಿಂಗಳು ನೀಡುತ್ತದೆ. ನಾಲ್ಕನೇ ಪಾವತಿಯೊಂದಿಗೆ ನೀವು ಅರ್ಹರಾಗುತ್ತೀರಿ, ಆ ದಿನದಿಂದ ಎಲ್ಲದರ ಮೇಲೆ ಪಡೆಯುತ್ತೀರಿ. ಕಮಿಷನ್ ಅರ್ಹತಾ ದಿನದಿಂದ; ಮುಂಚಿನ ಪಾವತಿಗಳು ಲೆಕ್ಕಕ್ಕೆ ಬರುವುದಿಲ್ಲ — ಹಿಂದಕ್ಕೆ ಇಲ್ಲ. ಮೊದಲ ನಾಲ್ವರ ಗಡಿಯಾರಗಳು ಅರ್ಹತಾ ದಿನ ಪ್ರಾರಂಭ; ನಂತರದವು ಮೊದಲ ಪಾವತಿಯಲ್ಲಿ. ಅರ್ಹತಾ ತಿಂಗಳು ಪೂರ್ಣ ಲೆಕ್ಕ."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "ಇನ್ನೂ ಇಲ್ಲ — {{goal}} ಪಾವತಿಗಳಲ್ಲಿ {{count}}."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "ಉಚಿತ ತಿಂಗಳು ಗಳಿಸಿದೆ: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "ಪ್ರತಿ ರೆಫರಲ್‌ಗೆ ಏನು ಪಡೆಯುತ್ತೀರಿ"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "ಪಾವತಿಸಿದ್ದರಲ್ಲಿ"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "ಕೇವಲ {{threshold}} ಅಥವಾ ಹೆಚ್ಚು ಸಕ್ರಿಯ ಪಾವತಿಗಳೊಂದಿಗೆ ತಂದ ರೆಫರಲ್‌ಗಳ ಮೇಲೆ. ಸಂಖ್ಯೆ ಇಳಿದರೂ ನಾಲ್ಕನೇ ವರ್ಷ ಶಾಶ್ವತವಾಗಿ ಉಳಿಸಿಕೊಳ್ಳುತ್ತಾರೆ; ಮಿತಿಗಿಂತ ಕೆಳಗೆ ಹೋದರೆ ಹೊಸವು ನಿಲ್ಲುವ ಮೊದಲು {{grace}} ತಿಂಗಳು ಏರಿ."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "ನಿಜವಾಗಿ ವಸೂಲಾಗಿದ್ದರಲ್ಲಿ ಮಾತ್ರ ಪಡೆಯುತ್ತೀರಿ — ಇನ್‌ವಾಯ್ಸ್/ಭರವಸೆಗಳಲ್ಲಿ ಎಂದಿಗೂ ಇಲ್ಲ. ಮರುಪಾವತಿ/ಚಾರ್ಜ್‌ಬ್ಯಾಕ್‌ನಲ್ಲಿ ಕಮಿಷನ್ ಸರಿಹೊಂದಿಸಲಾಗುತ್ತದೆ/ತಿರುಗಿಸಲಾಗುತ್ತದೆ; ನಿಮಗೆ ಪಾವತಿಸಿದ್ದರೆ ಮುಂದಿನ ಪಾವತಿಯಲ್ಲಿ ಋಣಾತ್ಮಕ ಸರಿಹೊಂದಾಣಿಕೆ. ರೆಫರಲ್ ಪಾವತಿಸುವವರೆಗೆ ಕಮಿಷನ್ ಬದುಕುತ್ತದೆ: ರದ್ದುಗೊಳಿಸಿದರೆ ನಿಲ್ಲುತ್ತದೆ; ಗಡಿಯಾರ ಚಲಿಸುತ್ತಿರುವಾಗ ಹಿಂತಿರುಗಿದರೆ ನಿಂತಲ್ಲಿಂದ ಮುಂದುವರಿಯುತ್ತದೆ — ಗಡಿಯಾರ ಎಂದಿಗೂ ಮತ್ತೆ ಪ್ರಾರಂಭವಾಗುವುದಿಲ್ಲ."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "ಈಗ {{rate}} ಪಡೆಯುತ್ತಿದ್ದೀರಿ"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "ಗಳಿಕೆ {{days}} ದಿನಗಳ ನಂತರ ಪಾವತಿಗೆ ಯೋಗ್ಯ, ಪಾವತಿಗಳು ಮಾಸಿಕ."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "ಪಾವತಿ ಹಳಿಗಳು ಇನ್ನೂ ತೆರೆದಿಲ್ಲ — ಹಳಿಗಳು (ಬ್ಯಾಂಕ್/ Stripe) ಸಂಪರ್ಕಿಸಿಲ್ಲ ಆದ್ದರಿಂದ ಇಂದು ಕಳುಹಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಗಳಿಕೆ ಸಂಗ್ರಹಗೊಂಡು ಮೇಲಿನ ವೇಳಾಪಟ್ಟಿಯಂತೆ ಪಾವತಿಗೆ ಯೋಗ್ಯ; ಹಳಿಗಳು ಸಂಪರ್ಕಿಸಿದಾಗ ಭಾಗ ವಿಧಾನಗಳನ್ನು ಹೇಳುತ್ತದೆ."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "ಗಳಿಸಿದ್ದು {{earned}} · ಪಾವತಿಗೆ ಯೋಗ್ಯ {{payable}} · ಪಾವತಿಸಿದ್ದು {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "ಸ್ವಯಂ-ರೆಫರಲ್ ಲೆಕ್ಕಕ್ಕೆ ಬರುವುದಿಲ್ಲ, ಒಂದು ಪಾವತಿ ಎರಡು ಬಾರಿ ತರುವುದಿಲ್ಲ. ಸಾಬೀತಾದ ದುರ್ಬಳಕೆ — ಆಟಕ್ಕಾಗಿ ನಕಲುಗಳೊಂದಿಗೆ — ಕಾರ್ಯಕ್ರಮದಿಂದ ತೆಗೆದುಹಾಕುತ್ತದೆ: ಮೊದಲ ಬಾರಿ ಮೂರು ತಿಂಗಳು, ಎರಡನೇ ಬಾರಿ ಶಾಶ್ವತ. ಕಾರ್ಯಕ್ರಮದಿಂದ ಮಾತ್ರ — {{site}} ಖಾತೆಯಿಂದ ಎಂದಿಗೂ ಇಲ್ಲ."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ರುಜುವಾತುಗಳು"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "ಪ್ರತಿ ಉತ್ಪನ್ನ ಹೋಸ್ಟ್‌ಗೆ ರೆಫರಲ್ ಚಟುವಟಿಕೆ ವರದಿ ಮಾಡುವ ರುಜುವಾತುಗಳು. ಪ್ರತಿಯೊಂದು ಪೂರ್ಣ ಉತ್ಪನ್ನದ ಪರವಾಗಿ ಮಾತನಾಡುತ್ತದೆ, ಒಂದು ಕಾರ್ಯಕ್ಷೇತ್ರದ ಪರವಾಗಿ ಅಲ್ಲ."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ರುಜುವಾತುಗಳು ಕಾರ್ಯಕ್ಷೇತ್ರ ಮಾಲೀಕರವು."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "ರುಜುವಾತುಗಳನ್ನು ನೀಡಿ"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "ಲೇಬಲ್"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "ಉದಾ. AI Office ಉತ್ಪಾದನೆ"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(ದಿನಗಳಲ್ಲಿ) ಅವಧಿ ಮುಗಿಯುತ್ತದೆ"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "ರುಜುವಾತುಗಳನ್ನು ನೀಡಿ"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "ಇರುವ ರುಜುವಾತುಗಳು"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "ಇನ್ನೂ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ರುಜುವಾತುಗಳಿಲ್ಲ."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ಗ್ರಾಹಕ ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "ರಚಿಸಲಾಗಿದೆ"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "ಅವಧಿ ಮುಗಿಯುತ್ತದೆ"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "ಸ್ಥಿತಿ"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "ಕೊನೆಯ ಬಳಕೆ"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "ಕ್ರಿಯೆಗಳು"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "ಸಕ್ರಿಯ"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "ರದ್ದುಗೊಂಡಿದೆ"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "ಅವಧಿ ಮುಗಿದಿದೆ"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "ಎಂದಿಗೂ ಇಲ್ಲ"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} ಮೂಲಕ"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "ತಿರುಗಿಸಿ"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "ರದ್ದುಗೊಳಿಸಿ"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "ರುಜುವಾತುಗಳನ್ನು ತಿರುಗಿಸಬೇಕೆ? ಹಳೆಯ ಮೌಲ್ಯ ತಕ್ಷಣ ನಿಲ್ಲುತ್ತದೆ, ಹೊಸದು ಒಮ್ಮೆ ಕಾಣುತ್ತದೆ."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "ರುಜುವಾತುಗಳನ್ನು ರದ್ದುಗೊಳಿಸಬೇಕೆ? ಬಳಸುವ ಉತ್ಪನ್ನ ತಕ್ಷಣ ಸಿಂಕ್ ನಿಲ್ಲಿಸುತ್ತದೆ. ಹಿಂತಿರುಗುವುದಿಲ್ಲ."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "ನಿಮ್ಮ ಹೊಸ ರುಜುವಾತುಗಳು — ಈಗಲೇ ನಕಲಿಸಿ"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "ನಿಮ್ಮ ತಿರುಗಿಸಿದ ರುಜುವಾತುಗಳು — ಈಗಲೇ ನಕಲಿಸಿ"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "ಪೂರ್ಣ ರುಜುವಾತುಗಳು ಕಾಣುವ ಏಕೈಕ ಬಾರಿ. ಹ್ಯಾಶ್‌ನಲ್ಲಿ ಸಂಗ್ರಹ, ಮತ್ತೆ ಕಾಣುವುದಿಲ್ಲ — ಈಗಲೇ ನಕಲಿಸಿ ಉತ್ಪನ್ನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಇರಿಸಿ."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "ನಕಲಿಸಿ"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "ನಕಲಿಸಲಾಗಿದೆ"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "ಪೂರ್ಣಗೊಂಡಿದೆ"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "ರುಜುವಾತುಗಳನ್ನು ನೀಡಲಾಗಿದೆ"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "ರುಜುವಾತುಗಳನ್ನು ತಿರುಗಿಸಲಾಗಿದೆ"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "ರುಜುವಾತುಗಳನ್ನು ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ"
     }
   }
 }
