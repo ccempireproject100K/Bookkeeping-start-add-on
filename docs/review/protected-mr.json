@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "लेखापाल / कर प्रो"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "पासवर्ड रीसेट करा"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "खाते ईमेल द्या, नव्या पासवर्डची लिंक पाठवू."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "ईमेल"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "मला लिंक पाठवा"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "पाठवत आहे…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "इनबॉक्स पहा"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "ईमेलचे खाते असल्यास लिंक येत आहे. मुदत १ तास."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "साइन इनकडे परत जा"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "ईमेल पत्ता द्या"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "नवा पासवर्ड सेट करा"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "खात्यासाठी नवा पासवर्ड निवडा."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "नवा पासवर्ड"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "नवा पासवर्ड पक्का करा"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "१२ अक्षरे वा अधिक."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "पासवर्ड अद्ययावत करा"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "अद्ययावत होत आहे…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "पासवर्ड जुळत नाहीत."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "किमान १२ अक्षरे हवीत."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "पासवर्ड अद्ययावत झाले"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "पासवर्ड बदलले, इतर सत्रे लॉगआऊट. नव्या पासवर्डने साइन इन करा."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "साइन इनकडे वाटचाल करा"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "लिंक अवैध आहे"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "लिंक अवैध, मुदत संपलेली वा वापरलेली. नवी मागून पुन्हा प्रयत्न करा."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "नवी लिंक मागा"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "लिंक तपासत आहे…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "पगार ट्रॅकिंग:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "अ‍ॅप खरा २०२६ कपात मोजतो (हर कर्मचाऱ्याच्या W-4 मधून फेडरल Pub 15-T, मर्यादा लागू FICA, CA व NY तक्ते), हर कर देणे मुदतीसह ट्रॅक करतो, ९४१/९४०/W-2 कार्य-कागद तयार करतो. कर्मचाऱ्यांना पगार देत नाही, कर भरत नाही, दाखल करत नाही — देणे यादीतून तुम्ही भरता, म्हणून रकमा व तारखा बरोबर."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "देणी"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "संस्था"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "मुदत"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "भरले म्हणून चिन्हांकित करा"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "एकूण जमा (संस्थांचे कर्ज)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "पोस्ट केलेला हर रन इथे आपली कर देणी मुदतींसह जोडतो. हर संस्थेला स्वतः द्या (EFTPS / EDD / राज्य पोर्टल), ओळ चिन्हांकित करा. अ‍ॅप कधीही पैसा हलवत नाही."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "रन उलटा"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "रन उलटला (महसूल नोंद पोस्ट)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "एकूण मालक खर्च"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "कार्य-कागद (फक्त तयारी — इथे दाखल नाही)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "कर्मचारी कर प्रोफाइल"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "काम राज्य"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "कर स्थिती"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 अवलंबित $/वर्ष"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 इतर उत्पन्न $/वर्ष"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 सवलती $/वर्ष"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 अतिरिक्त कपात $/मुदत"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "अनेक नोकऱ्या (W-4 पायरी २)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 फाइलमध्ये"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "राज्य भत्ते"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "राज्य सवलत भत्ते (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "विभाग"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "पगार तारीख"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA दर: CA ३.४% व NY ४.१% (नव्या मालक डीफॉल्ट) अंगभूत; इतर राज्यांना API ने दर हवा, नाहीतर NOT_IMPLEMENTED — कधीही शांत शून्य नाही."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "टिकलेले रेकॉर्ड आपली मूल्ये ठेवते; रिकाम्या दुसऱ्या रेकॉर्डमधून भरतात. मर्ज रेकॉर्ड ठेवले जाते (कधीही मिटवले जात नाही), मर्ज इतिहासातून परत घेता येते."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "स्वतंत्र डेटा-सफाई API च्या API किल्ल्या, वापर व कागदपत्रे — कन्सोलचेच इंजिन, HTTP ने."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API किल्ल्या"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "नवी किल्ली जारी करा"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "किल्ली तयार करा"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "अजून API किल्ल्या नाहीत. API बोलवायला वर जारी करा."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "ही किल्ली रद्द करायची?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "किल्लीचे कॉल आत्ताच थांबतील. परत नाही."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "किल्ली रद्द करा"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "किल्ली रद्द झाली"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "तुमची नवी API किल्ली"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "आत्ताच कॉपी करा — सुरक्षिततेसाठी पूर्ण किल्ली फक्त यावेळी दिसते, साध्या मजकुरात कधीही ठेवली जात नाही."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "किल्लीच्या पहिल्या कॉलवर वापर इथे दिसेल."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "किल्लीनुसार"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "हर कॉलमध्ये किल्ली पाठवा, X-API-Key हेडर वा Bearer टोकन म्हणून. किल्ली फक्त आपले कार्यक्षेत्र पाहते — कार्यक्षेत्र किल्लीतून येते, विनंतीतून कधीही नाही."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API किल्ली"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "मर्यादा किल्लीनुसार. मर्यादित कॉल Retry-After हेडरसह ४२९ उत्तर देते, हर कॉल — नाकारलेल्यांसह — वापर टॅबमध्ये लिहिला जातो."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "मोजमाप नोंदींतून मोजलेला किल्लीचा वापर."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "दुकानाची योजना व किंमत रचना."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "किल्ली गहाळ, अनोळखी वा रद्द आहे."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "कार्यक्षेत्राची DataClean सदस्यता सक्रिय नाही — API साठी नूतनीकरण करा."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "किल्लीचा मासिक ओळी कोटा संपला."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "भार कॉल आकार मर्यादेहून मोठा आहे."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "भार बिघडला — rows वा csv_text पाठवा."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "DataClean किल्ली जोडा"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API आपलीच किल्ली वापरते (mdck_ ने सुरू होते). फाइल्स इंजिनमधून चालवायला इथे चिकटवा: झलक, डाउनलोडयोग्य पूर्ण सफाई, डुप्लिकेट स्कॅन व एकेरी दुरुस्त्या — हर कॉल किल्लीवर मोजला जातो."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "DataClean किल्ली वाटत नाही — mdck_ ने सुरू होते."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "किल्ली फक्त या टॅबच्या स्मृतीत — कधीही जतन नाही. किल्ली हवी?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "न वाचणारी मूल्ये ठेवली जातात, अंदाज नाही. वापर किल्लीनुसार मोजला जातो, मर्यादा साधे ४२९ उत्तर देतात."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "किल्ली घ्या"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "कन्सोलमध्ये API किल्ली जारी करा. एकदा दिसते, हॅशमध्ये जतन, फक्त कार्यक्षेत्राची."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "हर कॉल मोजला जातो — कॉल, ओळी, किल्ली व एंडपॉइंटनुसार — कन्सोल वापर पानावर."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "तात्पुरती किंमत — अंतिम किंमत ठरलेली नाही."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "मग हर १,००० अतिरिक्त ओळींना {{price}}"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "दोन्ही अर्धे झाकणारी एक मासिक किंमत. DataClean आज तयार आहे."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "चेकआऊट चाचणी मोडमध्ये — शुल्क नाही."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean Mind at Ease Solutions चा भाग आहे. डेमो काही ठेवत नाही; सदस्यता Stripe ने बिल होतात."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "कार्यक्षेत्राचे पूर्ण DataClean API — सफाई, डीडूप व मानकीकरण, किल्लीनुसार मोजमाप, हर बदल स्पष्ट."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "याद्यांना थोडं जादू द्या"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "एक सदस्यता, Stripe पेमेंट पक्के करताच सुरू — सेटअप कॉल नाहीत, प्रतीक्षा कक्ष नाही."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "योजना निवडा"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "पेमेंट"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "पूर्ण"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "चेकआऊट बोलावत आहे…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "ऑनलाइन चेकआऊट अजून सुरू नाही"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean स्वतः तयार आहे — फक्त कार्यक्षेत्राचा पेमेंट स्विच अजून लागलेला नाही. इथे काहीही तुमच्याकडून शुल्क घेऊ शकत नाही, देखावाही करणार नाही."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean कार्यक्षेत्रात आधीच सुरू आहे"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "सदस्यता {{status}} आहे. किल्ल्या जारी करून वापर पाहायला कन्सोल उघडा."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean कन्सोल उघडा"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studio उघडा"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ महिना"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "लवकरच"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "आत्ता उपलब्ध"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "देखरेख, संरक्षण व स्वयंचलित दुरुस्ती — लाँच दिवशी विक्रीस."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "कार्यक्षेत्राच्या हर यादीसाठी सफाई, डीडूप व मानकीकरण."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "दोन रक्षक, एक किंमत — Empire Security Suite आल्यावर बंडल उघडेल."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / महिना वाचवा"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} वेगळे"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "निवडले"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "पेमेंटकडे वळा"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "सुरक्षित चेकआऊट सुरू होत आहे…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "चेकआऊट सुरू झाले नाही — पुन्हा प्रयत्न करा."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "पेमेंट Stripe वर चालतात — कार्ड सर्व्हरना स्पर्श करत नाही"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "हवे तेव्हा रद्द करा — भरणा महिन्याच्या शेवटपर्यंत प्रवेश"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "याद्या तुमच्याच — हवे तेव्हा डेटा मिटवा"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "चाचणी मोड — खरे शुल्क नाही"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "आत आहात — DataClean मध्ये स्वागत"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ने पेमेंट पक्के केले. पक्के होताच कार्यक्षेत्र प्रवेश सुरू — सहसा सेकंदांत."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean कार्यक्षेत्रात आत्ता सक्रिय आहे. किल्ली जारी करून वापरा."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "अजून Stripe शी पक्के होत आहे — पान स्वतः पुन्हा तपासते किंवा ताजे दाबा."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "स्थिती ताजी करा"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "शुल्क नाही, राग नाही"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "पेमेंटपूर्वी चेकआऊट रद्द. तयार झाल्यावर योजना इथेच."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "योजनांकडे परत जा"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "आणखी रक्षक येत आहे"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite लाँच दिवशी Empire Digital Data Clean सोबत बंडलमध्ये जॉइन होईल — वेगळे घेतल्यापेक्षा सदस्य महिना {{amount}} वाचवतात."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "जॉइनला दोन मोफत भेटी — कायम तुमच्या, योजना नको. एक खरी फाइल स्वच्छ करा, पहिला तिमाही अंदाज लेखी घ्या."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "वर्ष कुठे आहे ते स्थूल सांगा, कर इंजिन पहिला तिमाही अंदाज लिहील — एकूण, वाटणी, पेमेंट यादी व संख्यांची कार्य-कागदं. अंदाजच; आम्ही कधीही दाखल करत नाही."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "या वर्षी आत्तापर्यंत निव्वळ नफा ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 मजुरी, असल्यास ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "आधी केलेली अंदाजित पेमेंट ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} राज्य कर मॉड्यूल अजून बनलेले नाही — अंदाज फक्त फेडरल झाकतो, स्पष्ट सांगतो. राज्य भागाला $0 भासवणार नाही."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "तिमाही पेमेंट यादी"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "सुरक्षित-आश्रय वार्षिक पेमेंट"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "भेट कार्ड दारासोबत येते"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "फाइल सफाई सर्वांना मिळते — कार्ड कधीही नाही. लेखी कर अंदाज कार्ड opt-in सोबत येतो: कार्ड दारात जा, भेट उघडते; पहिला भरणा महिना अर्धा व पहिल्या दिवसापासून रेफरल. चाचणीत शुल्क नाही; संपण्यापूर्वी रद्द केल्यास कधीही शुल्क नाही."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "एकावेळी एक प्रश्न, सोप्या भाषेत — मार्गदर्शक बोलून तीच चेकलिस्ट भरतो. सेटअपबाहेर कर/कायदेशीर प्रश्न माणसाकडे, कधीही उस्फूर्त नाही."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "तुमची {{site}} लिंक शेअर करा. इथून येऊन पेमेंट करणारा ग्राहक बनणारा तुमचा रेफरल — खरोखर दिलेल्याची टक्केवारी तीन वर्षे मिळवाल."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "पहिले तीन पेमेंट रेफरल अजून रोख आणत नाहीत — पण तिसरे मोफत महिना देते. चौथ्या पेमेंटवर तुम्ही पात्र ठरता, त्या दिवसापासून सर्वांकडून मिळवाल. कमिशन पात्रता दिवसापासून; आधीची पेमेंट मोजली जात नाहीत — मागून नाही. पहिल्या चारांच्या घड्याळ्या पात्रता दिवशी सुरू; नंतरच्यांच्या पहिल्या पेमेंटवर. पात्रता महिना पूर्ण मोजला."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "अजून नाही — {{goal}} पेमेंटपैकी {{count}}."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "मोफत महिना कमावला: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "हर रेफरलवर काय मिळवाल"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "दिलेल्यापैकी"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "फक्त {{threshold}} वा अधिक सक्रिय पेमेंट घेऊन आणलेल्या रेफरलवर. संख्या घटली तरी चौथे वर्ष कायम ठेवतात; उंबरठ्याखाली गेल्यास नवे थांबण्यापूर्वी {{grace}} महिने चढा."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "फक्त खरोखर वसूल झालेल्यावर मिळवाल — चलन/वचनांवर कधीही नाही. परतावा/चार्जबॅकवर कमिशन समायोजित/उलटवले; तुम्हाला दिले असल्यास पुढील पेमेंटमध्ये ऋण समायोजन. रेफरल देत असेपर्यंत कमिशन जगते: रद्द झाल्यास थांबते; घड्याळ चालू असताना परतल्यास थांबल्यापासून चालते — घड्याळ कधीही पुन्हा सुरू नाही."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "आत्ता {{rate}} कमवत आहात"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "कमाई {{days}} दिवसांनंतर देणेयोग्य, पेमेंट मासिक."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "पेमेंट रेल्वे अजून उघडल्या नाहीत — रेल्वे (बँक/ Stripe) जोडलेल्या नाहीत म्हणून आज पाठवता येणार नाही. कमाई साचते वरच्या यादीत देणेयोग्य; रेल्वे जोडल्यावर भाग पद्धती सांगेल."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "कमावले {{earned}} · देणेयोग्य {{payable}} · दिले {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "स्वतःला रेफरल मोजले जात नाही, एक पेमेंट दोनदा आणत नाही. सिद्ध गैरवापर — खेळासाठी डुप्लिकेटसह — कार्यक्रमातून काढतो: पहिल्यांदा तीन महिने, दुसऱ्यांदा कायम. फक्त कार्यक्रमातून — {{site}} खात्यातून कधीही नाही."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "प्लॅटफॉर्म प्रमाणपत्रे"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "प्रमाणपत्रे ज्याने हर उत्पादन होस्टला रेफरल क्रियाकलाप सांगते. हरेक पूर्ण उत्पादनासाठी बोलते, एका कार्यक्षेत्रासाठी नाही."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "प्लॅटफॉर्म प्रमाणपत्रे कार्यक्षेत्र मालकाची."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "प्रमाणपत्रे जारी करा"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "प्लॅटफॉर्म"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "लेबल"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "उदा. AI Office उत्पादन"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(दिवसांत) मुदत संपते"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "प्रमाणपत्रे जारी करा"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "असलेली प्रमाणपत्रे"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "अजून प्लॅटफॉर्म प्रमाणपत्रे नाहीत."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ग्राहक ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "तयार केले"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "मुदत संपते"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "स्थिती"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "शेवटचा वापर"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "क्रिया"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "सक्रिय"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "रद्द"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "मुदत संपली"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "कधीही नाही"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} कडून"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "फिरवा"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "रद्द करा"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "प्रमाणपत्रे फिरवायची? जुने मूल्य आत्ताच थांबते, नवे एकदा दिसते."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "प्रमाणपत्रे रद्द करायची? वापरणारे उत्पादन आत्ताच सिंक थांबवते. परत नाही."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "तुमची नवी प्रमाणपत्रे — आत्ताच कॉपी करा"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "तुमची फिरवलेली प्रमाणपत्रे — आत्ताच कॉपी करा"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "पूर्ण प्रमाणपत्रे दिसण्याची एकमेव वेळ. हॅशमध्ये जतन, पुन्हा दिसणार नाहीत — आत्ताच कॉपी करून उत्पादन सेटिंग्जमध्ये ठेवा."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "कॉपी करा"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "कॉपी झाले"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "पूर्ण"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "प्रमाणपत्रे जारी"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "प्रमाणपत्रे फिरवली"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "प्रमाणपत्रे रद्द"
     }
   }
 }

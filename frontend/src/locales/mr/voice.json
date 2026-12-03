@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "बोलताना सांगू शकता: पुढे · वगळा · मागे · थांबा.",
+  "dictation.denied": "माइक बंद आहे, म्हणून टाइप करा. बोलायला ब्राउझर सेटिंग्जमध्ये माइकला परवानगी द्या.",
+  "dictation.error": "व्हॉइस टायपिंग थांबली. पुन्हा प्रयत्न करा वा टाइप करा.",
+  "dictation.fillByTalking": "बोलून भरा",
+  "dictation.langError": "ब्राउझर ही भाषा ऐकू शकत नाही. व्हॉइस भरणे थांबले — पान भाषा बदला वा टाइप सुरू ठेवा.",
+  "dictation.listening": "ऐकत आहे… आत्ता बोला",
+  "dictation.privacy": "ब्राउझर (Apple वा Google) बोलीचे मजकुरात रूपांतर करते. Mind at Ease Solutions फक्त ठेवलेला मजकूर घेते.",
+  "dictation.stop": "थांबा",
+  "dictation.tapToTalk": "बोलायला टॅप करा",
+  "dictation.unsupported": "या ब्राउझरमध्ये व्हॉइस टायपिंग नाही. टाइप करा वा फोन कीबोर्डची माइक किल्ली वापरा.",
+  "dictation.walkDone": "पूर्ण — सर्व तपासून खाली बटण दाबा. काहीही पाठवले नाही.",
+  "dictation.walkPrompt": "{{label}} — आत्ता बोला वा वगळायला “पुढे” म्हणा.",
+  "dictation.walkStopped": "व्हॉइस भरणे थांबले. काहीही पाठवले नाही — फॉर्म तपासून स्वतः बटणाने पूर्ण करा.",
+  "dictation.browserNote": "व्हॉइस टायपिंग ब्राउझरची — Chrome व Edge मध्ये चालते, Safari मध्ये वेगळी असू शकते, Firefox मध्ये नाही. टाइप नेहमी चालते.",
+  "dictation.browserNoteService": "व्हॉइस टायपिंग Chrome, Edge व Firefox मध्ये चालते, Safari मध्ये वेगळी असू शकते. टाइप नेहमी चालते.",
+  "dictation.privacyService": "बोली आमच्या व्हॉइस सेवेकडे (Cloudflare) जाऊन मजकूर बनते. साइट बोललेले रेकॉर्ड करत नाही."
+}
