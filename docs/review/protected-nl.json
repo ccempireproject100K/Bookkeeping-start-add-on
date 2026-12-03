@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Accountant / belasting professional"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Je wachtwoord opnieuw instellen"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Voer je account-e-mail in en we sturen je een link voor een nieuw wachtwoord."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "E-mail"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Mail me een link"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Verzenden…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Check je inbox"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Als er een account voor die e-mail bestaat, is een link onderweg. Verloopt over 1 uur."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Terug naar inloggen"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Voer je e-mailadres in"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Nieuw wachtwoord instellen"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Kies een nieuw wachtwoord voor je account."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Nieuw wachtwoord"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Bevestig nieuw wachtwoord"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 tekens of meer."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Wachtwoord bijwerken"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Bijwerken…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "De wachtwoorden komen niet overeen."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Wachtwoord moet minstens 12 tekens hebben."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Wachtwoord bijgewerkt"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Je wachtwoord is gewijzigd en andere sessies zijn afgemeld. Log in met je nieuwe wachtwoord."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Verder naar inloggen"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Deze link is niet geldig"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "De link is ongeldig, verlopen of al gebruikt. Vraag een nieuwe aan en probeer opnieuw."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Nieuwe link aanvragen"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Je link controleren…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Loonadministratie in beeld:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Deze app berekent de echte inhouding 2026 (federaal Pub 15-T uit de W-4 van elke werknemer, FICA met toegepast plafond, CA- en NY-tabellen), volgt elke belastingplicht met vervaldatum en maakt 941/940/W-2-werkpapieren. Hij betaalt geen werknemers, draagt geen belasting af en doet geen aangifte — jij draagt af via het schema, zodat bedragen en data kloppen."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Verplichtingen"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Instantie"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Vervaldatum"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Markeer als afgedragen"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Totaal opgebouwd (verschuldigd aan instanties)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Elke geboekte run zet hier zijn belastingplichten met vervaldata neer. Betaal elke instantie zelf (EFTPS / EDD / staatsportaal) en markeer de rij. Deze app verplaatst nooit geld."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Run terugdraaien"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Run teruggedraaid (tegenboeking geboekt)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Totale werkgeverskosten"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Werkpapieren (alleen voorbereiding — hier nooit aangegeven)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Belastingprofiel werknemer"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Werkstaat"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Aangiftestatus"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4-afhankelijken $/jr"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4-overig inkomen $/jr"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4-aftrek $/jr"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4-extra inhouding $/periode"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Meerdere banen (W-4 stap 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 aanwezig"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Staatsaanspraken"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Staatsaftrekclaims (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Afdeling"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Betaaldatum"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA-tarieven: CA 3,4% en NY 4,1% (standaard nieuwe werkgever) ingebouwd; andere staten vereisen een tarief via de API of tonen NOT_IMPLEMENTED — nooit een stille nul."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Het overlevende record behoudt zijn waarden; lege plekken komen uit het andere. Het samengevoegde record blijft (wordt nooit verwijderd) en kan via de geschiedenis ongedaan."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API-sleutels, gebruik en documenten voor de zelfstandige data-opruim-API — dezelfde engine als de console, via HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API-sleutels"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Nieuwe sleutel uitgeven"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Sleutel aanmaken"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Nog geen API-sleutels. Geef er hierboven een uit om de API aan te roepen."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Deze sleutel intrekken?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Aanroepen met deze sleutel stoppen meteen. Kan niet ongedaan."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Sleutel intrekken"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Sleutel ingetrokken"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Je nieuwe API-sleutel"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kopieer hem nu — voor je veiligheid wordt de volledige sleutel maar één keer getoond en nooit als platte tekst bewaard."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Gebruik verschijnt hier zodra een sleutel zijn eerste aanroep doet."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Per sleutel"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Stuur je sleutel bij elke aanroep mee, als X-API-Key-header of als Bearer-token. Een sleutel ziet alleen zijn eigen werkruimte — de werkruimte komt uit de sleutel, nooit uit het verzoek."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API-sleutel"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Limieten gelden per sleutel. Een gelimiteerde aanroep antwoordt 429 met Retry-After-header, en elke aanroep — ook geweigerde — staat op het tabblad Gebruik."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Gebruik van deze sleutel, geteld uit de meetrecords."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Plan- en prijsconfiguratie van de etalage."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Sleutel ontbreekt, onbekend of ingetrokken."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Het DataClean-abonnement van de werkruimte is niet actief — verleng om de API te gebruiken."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Het maandelijkse rijenquotum van de sleutel is op."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "De payload overschrijdt de limiet per aanroep."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Payload misvormd — stuur rows of csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Verbind je DataClean-sleutel"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "De DataClean API gebruikt een eigen sleutel (begint met mdck_). Plak de jouwe hier om je bestanden door de engine te halen: een voorbeeld, een volledige schoonmaak om te downloaden, een duplicatenscan en losse reparaties — elke aanroep op jouw sleutel gemeten."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Dat lijkt geen DataClean-sleutel — hij begint met mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "De sleutel blijft alleen in het geheugen van dit tabblad — wordt nooit bewaard. Sleutel nodig?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Onleesbare waarden blijven bewaard, worden nooit geraden. Gebruik per sleutel gemeten, limieten antwoorden met kale 429's."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Sleutel ophalen"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Geef een API-sleutel uit in de console. Eén keer getoond, gehasht bewaard, alleen voor jouw werkruimte."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Elke aanroep wordt gemeten — aanroepen, rijen, per sleutel en per endpoint — op de Gebruik-pagina van de console."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Tijdelijke prijzen — definitieve prijzen staan nog niet vast."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Daarna {{price}} per 1.000 extra rijen"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Eén maandprijs voor beide helften. DataClean vandaag klaar voor gebruik."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Checkout in testmodus — er wordt niets berekend."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean is onderdeel van Mind at Ease Solutions. De demo bewaart niets; abonnementen lopen via Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "De volledige DataClean API voor deze werkruimte — opruimen, ontdubbelen en normaliseren, per sleutel gemeten, elke wijziging uitgelegd."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Geef je lijsten wat magie"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Eén abonnement, actief zodra Stripe je betaling bevestigt — geen setupcalls, geen wachtkamer."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Kies je plan"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Betaling"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Klaar"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Je checkout oproepen…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Online checkout staat nog niet aan"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean zelf is klaar — alleen de betaalknop van deze werkruimte staat nog niet aan. Niets hier kan je iets rekenen, en we doen niet alsof."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean staat al aan voor deze werkruimte"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Je abonnement is {{status}}. Open de console voor sleutels en je gebruik."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean-console openen"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studio openen"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ maand"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Binnenkort"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Nu beschikbaar"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Monitoring, bescherming en automatisch herstel — te koop vanaf de lancering."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Opruimen, ontdubbelen en normaliseren voor elke lijst in deze werkruimte."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Beide bewakers, één prijs — de bundel opent bij Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Bespaar {{amount}} / maand"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} apart"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Geselecteerd"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Verder naar betaling"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Veilige checkout starten…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Checkout startte niet — probeer opnieuw."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Betalingen lopen via Stripe — je kaart raakt onze servers nooit"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Altijd opzegbaar — toegang tot einde betaalmaand"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Je lijsten blijven van jou — verwijder je data wanneer je wilt"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Testmodus — geen echte kosten"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Je bent binnen — welkom bij DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe bevestigde je betaling. De toegang schakelt in bij de bevestiging — meestal binnen seconden."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean is nu actief in deze werkruimte. Geef een sleutel uit en ga aan de slag."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Nog bevestiging van Stripe — deze pagina checkt zelf opnieuw, of vernieuw."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Status vernieuwen"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Geen kosten, geen wrok"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Checkout geannuleerd vóór betaling. Je plan blijft hier staan voor wanneer je wilt."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Terug naar de plannen"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Nog een bewaker onderweg"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite komt bij de lancering in de bundel met Empire Digital Data Clean — leden besparen {{amount}}/mnd tegenover los kopen."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Twee gratis cadeaus voor je aanmelding — voor altijd van jou, geen plan nodig. Ruim één echt bestand op en krijg je eerste kwartaalschatting op schrift."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Vertel grofweg waar het jaar staat en de belastingengine schrijft je eerste schatting — totalen, uitsplitsing, betaalschema en werkpapieren. Alleen schattingen; we geven nooit iets aan."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Nettowinst dit jaar tot nu toe ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2-lonen, indien van toepassing ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Geschatte reeds gedane betalingen ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "De staatsmodule van {{state}} bestaat nog niet — je schatting dekt alleen federaal en zegt dat duidelijk. Hij doet nooit alsof het staatsdeel $0 is."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Kwartaalbetaalschema"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Safe-harbor-jaarbetaling"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Dit cadeau hoort bij de kaartdeur"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Iedereen krijgt de opruiming — nooit een kaart. De schriftelijke schatting hoort bij de kaart-opt-in: ga naar de kaartdeur en het cadeau ontgrendelt, met half eerste betaalmaand en verwijzingen vanaf dag één. Geen kosten tijdens de proef; zeg op vóór het einde en je betaalt nooit."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Eén vraag tegelijk, in gewone taal — de gids vult pratend dezelfde checklist in. Belasting- of juridische vragen buiten de setup gaan naar een mens, nooit geïmproviseerd."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Deel je {{site}}-link. Wie via hem binnenkomt en betalend wordt, is jouw verwijzing — en je verdient een percentage van alles wat hij echt betaalt, tot drie jaar."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Je eerste drie betalende verwijzingen verdienen nog niets — maar de derde levert een gratis maand. Bij de vierde kwalificeer je je en verdien je vanaf dan aan allemaal. Commissies gelden vanaf de kwalificatiedag; eerdere betalingen tellen niet — niets met terugwerkende kracht. De klokken van de eerste vier starten op de kwalificatie; latere bij hun eerste betaling. De kwalificatiemaand telt volledig."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Nog niet — {{count}} van {{goal}} betalenden."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Gratis maand verdiend: {{start}} t/m {{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Wat je per verwijzing verdient"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "van wat zij betalen"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "alleen voor verwijzingen met {{threshold}} of meer actieve betalenden. Die behouden het vierde jaar voor altijd, ook als je aantal zakt; zakt het, dan heb je {{grace}} maanden om te klimmen voordat nieuwe stoppen met verdienen."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Je verdient alleen over echt geïnd geld — nooit over facturen of beloften. Bij terugbetaling of terugboeking wordt de commissie aangepast of teruggedraaid; was hij al uitbetaald, dan komt hij als negatieve correctie op je volgende uitbetaling. Je commissie leeft zolang de verwijzing betaalt: bij opzeggen stopt hij; komt hij terug met lopende klok, dan pakt hij op waar hij was — de klok start nooit opnieuw."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Verdient nu {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Verdiensten worden {{days}} dagen na verdienen uitkeerbaar, uitbetalingen maandelijks."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Uitbetaalrails nog niet aan — rails (overschrijving of Stripe) niet verbonden, dus vandaag gaat er niets uit. Je verdiensten lopen op en worden volgens schema uitkeerbaar; zodra de rails er zijn, noemt deze sectie de methoden."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Verdiend {{earned}} · Uitkeerbaar {{payable}} · Uitbetaald {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Zelfverwijzing telt niet, en één betaling verdient nooit dubbel. Bewezen misbruik — incl. dubbele accounts om te gamen — haalt je uit het programma: drie maanden de eerste keer, permanent de tweede. Alleen uit het programma — nooit uit je {{site}}-account."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Platformreferenties"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Referenties waarmee elk product zijn verwijzingsactiviteit aan deze host meldt. Elk spreekt voor een heel product, niet één werkruimte."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Platformreferenties zijn van de werkruimte-eigenaar."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Referentie uitgeven"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platform"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Label"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "bijv. AI Office productie"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Verloopt over (dagen)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Referentie uitgeven"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Bestaande referenties"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Nog geen referenties."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "Client-ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Aangemaakt"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Verloopt"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Status"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Laatst gebruikt"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Acties"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Actief"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Ingetrokken"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Verlopen"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Nooit"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "door {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Rouleren"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Intrekken"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Deze referentie rouleren? De oude waarde stopt meteen, de nieuwe wordt maar één keer getoond."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Deze referentie intrekken? Het gebruikende product stopt meteen met syncen. Kan niet ongedaan."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Je nieuwe referentie — kopieer nu"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Je gerouleerde referentie — kopieer nu"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Enige keer dat de volledige referentie wordt getoond. Gehasht bewaard, nooit meer te tonen — kopieer nu en bewaar in de productinstellingen."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopiëren"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Gekopieerd"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Klaar"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Referentie uitgegeven"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Referentie gerouleerd"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Referentie ingetrokken"
     }
   }
 }

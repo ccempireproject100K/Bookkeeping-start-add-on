@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Zeg tijdens het praten: verder · overslaan · terug · stop.",
+  "dictation.denied": "Microfoon geblokkeerd, dus typen. Sta de microfoon toe in de browserinstellingen om je stem te gebruiken.",
+  "dictation.error": "Dicteren gestopt. Probeer opnieuw of typ.",
+  "dictation.fillByTalking": "Invullen door te praten",
+  "dictation.langError": "Je browser kan niet luisteren in deze taal. Dicteren gestopt — wissel de paginataal of typ.",
+  "dictation.listening": "Luisteren… spreek nu",
+  "dictation.privacy": "Je browser (Apple of Google) zet spraak om in tekst. Mind at Ease Solutions ontvangt alleen de tekst die je bewaart.",
+  "dictation.stop": "Stop",
+  "dictation.tapToTalk": "Tik om te praten",
+  "dictation.unsupported": "Dicteren kan niet in deze browser. Typ, of gebruik de microfoontoets op je telefoontoetsenbord.",
+  "dictation.walkDone": "Klaar — controleer alles en tik op de knop om af te ronden. Niets is verzonden.",
+  "dictation.walkPrompt": "{{label}} — spreek nu, of zeg “volgende” om over te slaan.",
+  "dictation.walkStopped": "Dicteren gestopt. Niets verzonden — controleer het formulier en rond af met de knop.",
+  "dictation.browserNote": "Dicteren komt van de browser — werkt in Chrome en Edge, kan afwijken in Safari, niet in Firefox. Typen werkt altijd.",
+  "dictation.browserNoteService": "Dicteren werkt in Chrome, Edge en Firefox, kan afwijken in Safari. Typen werkt altijd.",
+  "dictation.privacyService": "Je stem gaat naar onze spraakservice (Cloudflare) om tekst te worden. Niets wat je zegt wordt door deze site opgenomen."
+}
