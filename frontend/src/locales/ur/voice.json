@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "بولتے ہوئے کہہ سکتے ہیں: اگلا · چھوڑیں · پیچھے · رکیں۔",
+  "dictation.denied": "مائیک بند ہے، اس لیے ٹائپ کریں۔ بولنے کو براؤزر سیٹنگ میں مائیک اجازت دیں۔",
+  "dictation.error": "وائس ٹائپنگ رکی۔ دوبارہ کوشش کریں یا ٹائپ کریں۔",
+  "dictation.fillByTalking": "بول کر بھریں",
+  "dictation.langError": "براؤزر اس زبان میں سن نہیں سکتا۔ وائس بھرائی رکی — صفحہ زبان بدلیں یا ٹائپ جاری رکھیں۔",
+  "dictation.listening": "سن رہا ہے… اب بولیں",
+  "dictation.privacy": "براؤزر (Apple یا Google) بولی کو متن بناتا ہے۔ Mind at Ease Solutions صرف رکھا متن لیتا ہے۔",
+  "dictation.stop": "رکیں",
+  "dictation.tapToTalk": "بولنے کو ٹیپ کریں",
+  "dictation.unsupported": "اس براؤزر میں وائس ٹائپنگ نہیں۔ ٹائپ کریں یا فون کی بورڈ کی مائیک کنجی برتیں۔",
+  "dictation.walkDone": "مکمل — سب جانچ کر نیچے بٹن دبائیں۔ کچھ نہیں بھیجا گیا۔",
+  "dictation.walkPrompt": "{{label}} — اب بولیں یا چھوڑنے کو “اگلا” کہیں۔",
+  "dictation.walkStopped": "وائس بھرائی رکی۔ کچھ نہیں بھیجا — فارم جانچ کر خود بٹن سے مکمل کریں۔",
+  "dictation.browserNote": "وائس ٹائپنگ براؤزر کی ہے — Chrome اور Edge میں چلتی ہے، Safari میں بدل سکتی ہے، Firefox میں نہیں۔ ٹائپ ہمیشہ چلتی ہے۔",
+  "dictation.browserNoteService": "وائس ٹائپنگ Chrome، Edge اور Firefox میں چلتی ہے، Safari میں بدل سکتی ہے۔ ٹائپ ہمیشہ چلتی ہے۔",
+  "dictation.privacyService": "بولی ہماری وائس سروس (Cloudflare) کو جا کر متن بنتی ہے۔ سائٹ کہی بات ریکارڈ نہیں کرتی۔"
+}
