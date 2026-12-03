@@ -1,6 +1,6 @@
 {
-  "dictation.commandsHint": "በماን እየተናገርክ ልትል ትችላለህ፦ ቀጥል · ዝለል · ተመለስ · ቆም።",
-  "dictation.denied": "ማይክሮፎኑ ታግዷል ስለዚህ ጻፍ። ድምጽ ለመጠቀም ማይክሮፎኑን በ브라우저 ቅንብሮች ውስጥ ፍቀድ።",
+  "dictation.commandsHint": "በሚናገርበት ጊዜ ልትል ትችላለህ፦ ቀጥል · ዝለል · ተመለስ · ቆም።",
+  "dictation.denied": "ማይክሮፎኑ ታግዷል ስለዚህ ጻፍ። ድምጽ ለመጠቀም ማይክሮፎኑን በአሳሽ ቅንብሮች ውስጥ ፍቀድ።",
   "dictation.error": "የድምጽ መተየብ ቆሟል። እንደገና ሞክር ወይም ጻፍ።",
   "dictation.fillByTalking": "በመናገር ሙላ",
   "dictation.langError": "አሳሽህ በዚህ ቋንቋ ማዳመጥ አይችልም። የድምጽ መሙላት ቆሟል — የገጽ ቋንቋ ቀይር ወይም መጻፍ ቀጥል።",
@@ -11,7 +11,7 @@
   "dictation.unsupported": "የድምጽ መተየብ በዚህ አሳሽ የለም። ጻፍ ወይም በስልክ ቁልፍ ሰሌዳ ላይ ያለውን የማይክ ቁልፍ ተጠቀም።",
   "dictation.walkDone": "ተጠናቋል — ሁሉንም ምርምር እና ከዚህ በታች ያለውን አዝራር ንካ ለመጨረስ። ምንም አልተላከም።",
   "dictation.walkPrompt": "{{label}} — አሁን ተናገር ወይም ለመዝለል «ቀጥል» በል።",
-  "dictation.walkStopped": "የድምጽ መሙላት ቆሟል። ምንም አልተላከም — ቅጹን ምርምር እና ራስህ באዝራሩ ጨርስ።",
+  "dictation.walkStopped": "የድምጽ መሙላት ቆሟል። ምንም አልተላከም — ቅጹን ምርምር እና ራስህ በአዝራሩ ጨርስ።",
   "dictation.browserNote": "የድምጽ መተየብ የአሳሽ ነው — በChrome እና Edge ይሠራል፣ በSafari ሊለይ ይችላል፣ በFirefox የለም። መጻፍ ሁልጊዜ ይሠራል።",
   "dictation.browserNoteService": "የድምጽ መተየብ በChrome፣ Edge እና Firefox ይሠራል፣ በSafari ሊለይ ይችላል። መጻፍ ሁልጊዜ ይሠራል።",
   "dictation.privacyService": "ድምጽህ ወደ ድምጽ አገልግሎታችን (Cloudflare) ሄዶ ጽሑፍ ይሆናል። ይህ ጣቢያ የተናገርከውን ምንም አይመዘግብም።"
