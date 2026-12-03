@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "说话时可以说：下一个 · 跳过 · 返回 · 停止。",
+  "dictation.denied": "麦克风被阻止，请打字。要使用语音，请在浏览器设置中允许麦克风。",
+  "dictation.error": "语音输入已停止。可以重试，也可以打字。",
+  "dictation.fillByTalking": "说话填写",
+  "dictation.langError": "您的浏览器无法用此语言聆听。语音填充已停止——可切换页面语言或继续打字。",
+  "dictation.listening": "正在聆听…请说话",
+  "dictation.privacy": "您的浏览器（Apple 或 Google）将语音转为文字。Mind at Ease Solutions 只接收您保留的文本。",
+  "dictation.stop": "停止",
+  "dictation.tapToTalk": "点击说话",
+  "dictation.unsupported": "此浏览器不支持语音输入。请打字，或使用手机键盘上的麦克风键。",
+  "dictation.walkDone": "完成——请检查一切，然后点击下方按钮完成。尚未发送任何内容。",
+  "dictation.walkPrompt": "{{label}}——请说话，或说“下一个”跳过。",
+  "dictation.walkStopped": "语音填充已停止。尚未发送——请检查表单，然后点击按钮完成。",
+  "dictation.browserNote": "语音输入由浏览器提供——Chrome 和 Edge 可用，Safari 可能有差异，Firefox 不可用。打字始终可用。",
+  "dictation.browserNoteService": "语音输入支持 Chrome、Edge 和 Firefox，Safari 可能有差异。打字始终可用。",
+  "dictation.privacyService": "您的语音将发送到我们的语音服务 (Cloudflare) 转为文字。本网站不会录制您说的任何内容。"
+}

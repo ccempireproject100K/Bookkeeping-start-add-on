@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "会计 / 税 专业版"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "重置您的密码"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "输入您的账户邮箱，我们将向您发送设置新密码的链接。"
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "邮箱"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "向我发送重置链接"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "发送中…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "查看您的收件箱"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "如果该邮箱存在账户，重置链接正在发送途中。链接 1 小时后过期。"
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "返回登录"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "输入您的邮箱地址"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "设置新密码"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "为您的账户选择一个新密码。"
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "新密码"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "确认新密码"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 个字符或更多。"
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "更新密码"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "更新中…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "两次密码不一致。"
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "密码至少需要 12 个字符。"
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "密码已更新"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "您的密码已更改，其他会话已登出。请用新密码登录。"
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "继续去登录"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "此链接无效"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "重置链接无效、已过期或已被使用。请重新申请一个再试。"
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "申请新链接"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "正在验证链接…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "工资跟踪："
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "本应用计算真实的 2026 预扣（每位员工 W-4 的联邦 Pub 15-T、适用上限的 FICA、CA/NY 州表），跟踪每笔税务负债及到期日，并准备 941/940/W-2 工作底稿。不发放工资、不代缴税款、不申报——您按负债表自行缴纳，金额和日期都准确。"
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "负债"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "机构"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "到期日"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "标记为已缴纳"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "累计欠款（欠机构）"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "每次过账都会在此记入税务义务及到期日。请自行向各机构缴纳（EFTPS / EDD / 州门户），然后标记该行。本应用绝不经手资金。"
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "冲销工资"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "工资已冲销（已过账对冲分录）"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "雇主总成本"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "工作底稿（仅准备——此处从不申报）"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "员工税务档案"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "工作州"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "申报身份"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-2 抚养人数 $/年"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-2 其他收入 $/年"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-2 扣除额 $/年"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-2 额外预扣 $/期"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "多份工作（W-4 第 2 步）"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 已存档"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "州免税额"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "州扣除免税额 (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "部门"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "发薪日"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA 税率：CA 3.4% 和 NY 4.1%（新雇主默认值）已内置；其他州需通过 API 设置税率，否则显示 NOT_IMPLEMENTED——绝不静默归零。"
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "保留记录保留自己的值；空白处由另一条记录填充。合并后的记录予以保留（绝不删除），可从合并历史撤销此次合并。"
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "独立数据清理 API 的密钥、用量与文档——与清理控制台相同的引擎，通过 HTTP 提供。"
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API 密钥"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "签发新密钥"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "创建密钥"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "尚无 API 密钥。请在上方签发一个以开始调用 API。"
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "撤销此密钥？"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "使用此密钥的调用将立即停止。此操作不可撤销。"
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "撤销密钥"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "密钥已撤销"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "您的新 API 密钥"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "请立即复制——为安全起见，完整密钥仅显示这一次，绝不明文保存。"
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "密钥首次调用后，用量即显示在此处。"
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "按密钥"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "每次调用都发送您的密钥，可作为 X-API-Key 请求头或 Bearer 令牌。密钥只能看到自己的工作区——工作区来自密钥，绝不来自请求。"
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API 密钥"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "限额按密钥计算。受限调用返回 429 及 Retry-After 请求头，每次调用——包括被拒绝的——都记入用量页。"
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "该密钥自身用量，根据计量记录统计。"
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "商店的计划与定价配置。"
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "密钥缺失、未知或已撤销。"
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "该工作区的 DataClean 订阅未激活——请续订以使用 API。"
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "该密钥的月行数配额已用完。"
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "负载超出单次调用大小上限。"
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "负载格式错误——请发送 rows 或 csv_text。"
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "连接您的 DataClean 密钥"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API 使用自己的密钥（以 mdck_ 开头）。请粘贴到此处，让文件经过引擎：预览、可下载的完整清理、重复扫描和单值修复——每次调用都计入您的密钥。"
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "这不像是 DataClean 密钥——它以 mdck_ 开头。"
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "密钥仅保留在此标签页内存中——绝不保存。需要密钥？"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "无法解析的值予以保留，绝不猜测。用量按密钥计量，限额以普通 429 应答。"
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "获取密钥"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "在控制台签发 API 密钥。仅显示一次，哈希保存，仅限您的工作区。"
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "每次调用都被计量——调用、行数，按密钥和端点——见控制台用量页。"
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "占位定价——最终价格尚未确定。"
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "之后每 1,000 个额外行 {{price}}"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "覆盖两部分的单月价格。DataClean 今日即可使用。"
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "结账处于测试模式——不收取任何费用。"
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean 是 Mind at Ease Solutions 的一部分。演示不保存任何内容；订阅通过 Stripe 计费。"
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "此工作区的完整 DataClean API——清理、去重与规范化，按密钥计量，每项更改都有解释。"
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "给您的列表施一点魔法"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "一次订阅，Stripe 确认付款即开通——无需配置电话，无需等待。"
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "选择您的计划"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "付款"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "完成"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "正在召唤您的结账…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "在线结账尚未启用"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean 本身已就绪——只是此工作区的付款开关尚未打开。这里不会向您收取任何费用，我们也不会假装。"
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean 已在此工作区启用"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "您的订阅状态为 {{status}}。请前往控制台签发密钥并查看用量。"
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "打开 DataClean 控制台"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "打开 Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ 月"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "即将推出"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "现已可用"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "监控、防护与自动修复——发售当日开卖。"
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "为此工作区每个列表提供清理、去重与规范化。"
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "两位守护者，一个价格——Empire Security Suite 发售即开捆绑。"
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "每月节省 {{amount}}"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} 单独购买"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "已选择"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "继续付款"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "正在启动安全结账…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "结账启动失败——请重试。"
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "付款经 Stripe 处理——您的卡绝不触碰我们的服务器"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "随时取消——访问持续到付费月月底"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "您的列表属于您——随时删除您的数据"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "测试模式——无真实收费"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "欢迎——您已加入 DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe 已确认您的付款。确认到达后工作区访问即开通——通常只需几秒。"
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean 在此工作区现已激活。签发密钥并开始使用。"
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "仍在等待 Stripe 确认——本页面会自动复查，或点击刷新。"
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "刷新状态"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "不收费，不为难"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "付款前已取消结账。您的计划仍在此处，随时可用。"
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "返回计划"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "另一位守护者正在路上"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite 发售当日即加入与 Empire Digital Data Clean 的捆绑——捆绑成员比单独购买每月节省 {{amount}}。"
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "加入即得两份免费礼物——永久归您，无需计划。清理一个真实文件，并获得首份季度税务估算（书面）。"
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "大致告诉我们今年的情况，税务引擎将撰写您的首份季度估算——总额、明细、付款时间表及数字背后的工作底稿。仅为估算；我们从不代申报。"
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "今年目前净利 ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 工资（如有）($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "已做的估计付款 ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} 州税模块尚未建成——您的估算仅覆盖联邦税并会明确说明。绝不会把州部分假装成 $0。"
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "季度付款时间表"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "安全港年度付款"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "此礼物随刷卡通道而来"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "人人都能清理文件——绝不绑卡。书面税务估算随刷卡 opt-in：切换到刷卡通道即解锁此礼物，另享首个付费月半价和首日推荐权限。试用期内不收费；结束前取消则绝不收费。"
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "一次一个问题，用通俗语言——向导边聊边填写同一份设置清单。超出设置的税务或法律问题将标记给人工，绝不即兴发挥。"
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "分享您的 {{site}} 链接。经此加入并成为付费客户者即为您的推荐——您可赚取其实际付款的一定比例，长达三年。"
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "您的前三个付费推荐尚不赚取现金——但第三个带来一个月免费。从第四个付费推荐起您获得资格，此后所有推荐都产生收益。佣金自资格日起算；此前的付款不产生佣金——绝不追溯。前四个推荐的时钟均自资格日起；之后的自其首次付款起。资格月全月计入。"
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "尚未达标——{{goal}} 个付费推荐中已有 {{count}} 个。"
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "已赚取免费月：{{start}} 至 {{end}}（{{plan}}）。"
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "您从每个推荐可赚取"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "其付款的"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "仅限拥有 {{threshold}} 个或更多活跃付费推荐期间带来的推荐。这些推荐永久保留第四年，即使您的数量后来下降；若降至阈值以下，您有 {{grace}} 个月爬回，否则新增推荐停止产生收益。"
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "您仅从实际收到的钱中赚取——绝不基于发票或承诺。若付款被退款或拒付，相应佣金将被调整或冲销；若已支付给您，将作为负向调整计入下次付款。您对某推荐的佣金仅在其付费期间有效：若取消则停止；若时钟仍在运行期间回归，则从停止处继续——时钟永不重启。"
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "当前赚取 {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "收益在赚取 {{days}} 天后可支付，按月付款。"
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "付款通道尚未启用——付款轨道（银行转账或 Stripe）未连接，今天无法付款。您的收益持续累积并按上述时间表可支付；轨道连接后，本节将列出可选方式。"
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "已赚 {{earned}} · 可支付 {{payable}} · 已支付 {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "自我推荐不计，一笔付款绝不赚取两次。经确认的作弊——包括为刷奖励开设重复账户——将使您退出推荐计划：首次三个月，第二次永久。仅退出推荐计划——绝不影响您的 {{site}} 账户。"
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "平台凭证"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "让每个产品向此主机报告其推荐活动的凭证。每个凭证代表整个产品，而非单个工作区。"
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "平台凭证由工作区所有者管理。"
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "签发凭证"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "平台"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "标签"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "例如 AI Office 生产"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "有效期（天）"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "签发凭证"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "现有凭证"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "尚无平台凭证。"
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "客户端 ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "已创建"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "到期"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "状态"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "上次使用"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "操作"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "活跃"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "已撤销"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "已过期"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "从不"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "由 {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "轮换"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "撤销"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "轮换此凭证？旧值立即失效，新值仅显示一次。"
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "撤销此凭证？使用它的产品将立即停止同步。此操作不可撤销。"
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "您的新凭证——请立即复制"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "您轮换后的凭证——请立即复制"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "这是完整凭证唯一显示的一次。它经哈希保存且无法再次显示——请立即复制并存入产品的设置中。"
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "复制"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "已复制"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "完成"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "凭证已签发"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "凭证已轮换"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "凭证已撤销"
     }
   }
 }
