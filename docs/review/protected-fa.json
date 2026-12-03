@@ -421,6 +421,750 @@
     "teaminvites.inviteYourAccountantOrTaxPro": {
       "en": "Invite your accountant or tax pro — they join with the right permissions\n        and can switch between all the workspaces they serve.",
       "draft": "حسابدار یا کارشناس مالیاتی خود را دعوت کنید — با دسترسی‌های درست می‌پیوندند\n        و می‌توانند میان همه فضاهای کاری که خدمت می‌کنند جابه‌جا شوند."
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "رمز عبور خود را بازنشانی کنید"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "ایمیل حساب را وارد کنید تا پیوند رمز تازه بفرستیم."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "ایمیل"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "پیوند برایم بفرستید"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "در حال فرستادن…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "صندوق ورودی را ببینید"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "اگر برای آن ایمیل حسابی هست، پیوند در راه است. ۱ ساعت اعتبار دارد."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "به ورود برگردید"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "نشانی ایمیل خود را وارد کنید"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "رمز تازه بگذارید"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "رمز تازه‌ای برای حساب خود برگزینید."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "رمز تازه"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "رمز تازه را تأیید کنید"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "۱۲ نویسه یا بیشتر."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "به‌روزرسانی رمز"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "در حال به‌روزرسانی…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "رمزها نمی‌خواند."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "رمز دست‌کم ۱۲ نویسه می‌خواهد."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "رمز به‌روز شد"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "رمز شما عوض شد و نشست‌های دیگر بسته شد. با رمز تازه وارد شوید."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "به ورود ادامه دهید"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "این پیوند نامعتبر است"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "پیوند نامعتبر، منقضی یا مصرف‌شده است. تازه‌ای بخواهید و دوباره تلاش کنید."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "پیوند تازه بخواهید"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "در حال بررسی پیوند…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "رهگیری دستمزد:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "این اپ کسر واقعی ۲۰۲۶ را می‌گیرد (فدرال Pub 15-T از W-4 هر کارمند، FICA با سقف، جدول CA و NY)، هر بدهی مالیاتی را با سررسید دنبال می‌کند و کاربرگ‌های ۹۴۱/۹۴۰/W-2 آماده می‌کند. به کارمندان پول نمی‌دهد، مالیات وصول نمی‌کند و اظهار نمی‌کند — شما از روی جدول بدهی می‌پردازید، پس مبلغ و تاریخ درست است."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "بدهی‌ها"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "اداره"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "سررسید"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "پرداخت‌شده علامت بزنید"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "انباشته کل (بدهکار به اداره‌ها)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "هر اجرای ثبت‌شده بدهی‌های مالیاتی‌اش را با سررسید اینجا می‌گذارد. به هر اداره خودتان بپردازید (EFTPS / EDD / درگاه ایالت) و ردیف را علامت بزنید. این اپ هرگز پول جابه‌جا نمی‌کند."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "اجرا را برگردانید"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "اجرا برگشت (سند تهاتری ثبت شد)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "هزینه کل کارفرما"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "کاربرگ‌ها (فقط آماده‌سازی — اینجا اظهار نمی‌شود)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "نمایه مالیاتی کارمند"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "ایالت کار"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "وضعیت مالیاتی"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "وابستگان W-4 $/سال"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "درآمد دیگر W-4 $/سال"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "کسور W-4 $/سال"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "کسر اضافه W-4 $/دوره"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "چند شغل (W-4 گام ۲)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 در پرونده"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "معافیت‌های ایالت"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "معافیت کسر ایالت (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "بخش"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "روز پرداخت"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "نرخ SUTA: ‏CA ۳٫۴٪ و NY ۴٫۱٪ (پیش‌فرض کارفرمای تازه) تعبیه شده؛ ایالت‌های دیگر نرخ از راه API می‌خواهند وگرنه NOT_IMPLEMENTED نشان می‌دهند — هرگز صفر خاموش."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "رکورد مانده مقدارهای خودش را نگه می‌دارد؛ جاهای خالی از رکورد دیگر پر می‌شود. رکورد ادغام‌شده می‌ماند (هرگز حذف نمی‌شود) و از سابقه ادغام قابل برگشت است."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "کلیدهای API، مصرف و اسناد برای API مستقل تمیزکاری داده — همان موتور کنسول، از راه HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "کلیدهای API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "کلید تازه صادر کنید"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "کلید بسازید"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "هنوز کلید API نیست. بالا صادر کنید تا API را صدا بزنید."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "این کلید باطل شود؟"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "فراخوانی‌ها با این کلید فوراً می‌ایستد. برگشت ندارد."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "کلید را باطل کنید"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "کلید باطل شد"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "کلید API تازه شما"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "همین حالا رونوشت بگیرید — برای امنیت شما، کلید کامل فقط همین یک بار دیده می‌شود و هرگز به متن ساده ذخیره نمی‌شود."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "مصرف اینجا دیده می‌شود به‌محض اولین فراخوانی کلید."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "بر اساس کلید"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "کلید خود را در هر فراخوانی بفرستید، یا سربرگ X-API-Key یا توکن Bearer. کلید فقط فضای خودش را می‌بیند — فضا از کلید می‌آید، هرگز از درخواست."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "کلید API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "سقف‌ها بر اساس کلید است. فراخوانی سقف‌خورده با ۴۲۹ و سربرگ Retry-After جواب می‌دهد و هر فراخوانی — حتی ردشده‌ها — در برگ مصرف ثبت می‌شود."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "مصرف این کلید، شمرده‌شده از رکوردهای اندازه‌گیری."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "پیکربندی طرح و قیمت ویترین."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "کلید گم، ناشناس یا باطل است."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "اشتراک DataClean فضا فعال نیست — برای API تمدید کنید."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "سهمیه ماهانه ردیف کلید تمام شد."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "بار از سقف اندازه هر فراخوانی بیشتر است."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "بار خراب است — rows یا csv_text بفرستید."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "کلید DataClean خود را وصل کنید"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API کلید خودش را دارد (با mdck_ شروع می‌شود). مال خود را اینجا بچسبانید تا فایل‌ها را از موتور بگذرانید: پیش‌نمایش، تمیز کامل قابل دانلود، پویش تکراری‌ها و درست‌کردن تکی — هر فراخوانی روی کلید شما حساب می‌شود."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "شبیه کلید DataClean نیست — با mdck_ شروع می‌شود."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "کلید فقط در حافظه همین زبانه است — هرگز ذخیره نمی‌شود. کلید می‌خواهید؟"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "مقدارهای خوانده‌نشدنی می‌ماند، حدس زده نمی‌شود. مصرف بر اساس کلید حساب می‌شود و سقف‌ها با ۴۲۹ ساده جواب می‌دهد."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "کلید بگیرید"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "در کنسول کلید API صادر کنید. یک بار دیده می‌شود، هش‌شده ذخیره می‌شود، فقط مال فضای شما."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "هر فراخوانی حساب می‌شود — فراخوانی‌ها، ردیف‌ها، بر اساس کلید و اندپوینت — در صفحه مصرف کنسول."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "قیمت موقت — قیمت نهایی هنوز معلوم نیست."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "سپس {{price}} به‌ازای هر ۱٬۰۰۰ ردیف اضافه"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "یک قیمت ماهانه که هر دو نیمه را می‌پوشاند. DataClean امروز آماده است."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "تسویه در حالت آزمایشی — هیچ هزینه‌ای نیست."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean بخشی از Mind at Ease Solutions است. نمایش چیزی ذخیره نمی‌کند؛ اشتراک‌ها از راه Stripe صورت‌حساب می‌شود."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API کامل این فضا — تمیزکاری، زدودن تکراری و نرمال‌سازی، حساب بر اساس کلید، هر تغییر توضیح داده می‌شود."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "به فهرست‌هایتان کمی جادو بدهید"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "یک اشتراک، روشن به‌محض تأیید پرداخت Stripe — بدون تماس راه‌اندازی، بدون اتاق انتظار."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "طرح خود را برگزینید"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "پرداخت"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "تمام شد"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "تسویه شما احضار می‌شود…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "تسویه آنلاین هنوز روشن نیست"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "خود DataClean آماده است — فقط کلید پرداخت این فضا هنوز زده نشده. هیچ‌چیز اینجا نمی‌تواند از شما بگیرد و تظاهر هم نمی‌کنیم."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean برای این فضا از قبل روشن است"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "اشتراک شما {{status}} است. کنسول را باز کنید تا کلید صادر کنید و مصرف را ببینید."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "کنسول DataClean را باز کنید"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "استودیو را باز کنید"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ ماه"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "به‌زودی"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "همین حالا در دسترس"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "پایش، حفاظت و خودترمیمی — فروش از روز عرضه."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "تمیزکاری، زدودن تکراری و نرمال‌سازی هر فهرستی که این فضا می‌چرخاند."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "دو نگهبان، یک قیمت — بسته با Empire Security Suite باز می‌شود."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / ماه صرفه‌جویی می‌کنید"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} جدا"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "برگزیده شد"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "به پرداخت ادامه دهید"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "تسویه امن شروع می‌شود…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "تسویه شروع نشد — دوباره تلاش کنید."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "پرداخت‌ها روی Stripe می‌چرخد — کارت شما هرگز به سرورهای ما نمی‌خورد"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "هر وقت خواستید لغو کنید — دسترسی تا پایان ماه پولی"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "فهرست‌هایتان مال شماست — داده را هر وقت خواستید پاک کنید"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "حالت آزمایشی — هزینه واقعی نیست"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "داخل شدید — به DataClean خوش آمدید"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe پرداخت شما را تأیید کرد. دسترسی فضا به‌محض رسیدن تأیید روشن می‌شود — معمولاً در چند ثانیه."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean در این فضا همین حالا فعال است. کلید صادر کنید و به کار بگیرید."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "هنوز با Stripe تأیید می‌کنیم — این صفحه خودش دوباره بررسی می‌کند یا تازه‌سازی را بزنید."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "تازه‌سازی وضعیت"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "نه هزینه، نه دلخوری"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "تسویه پیش از هر پرداخت لغو شد. طرح شما هر وقت آماده بودید اینجاست."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "به طرح‌ها برگردید"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "نگهبان دیگری در راه است"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite روز عرضه به بسته با Empire Digital Data Clean می‌پیوندد — اعضا ماهانه {{amount}} نسبت به خرید جدا صرفه‌جویی می‌کنند."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "دو هدیه رایگان برای پیوستن — برای همیشه مال شما، بدون طرح. یک فایل واقعی را تمیز کنید و اولین برآورد فصلی را مکتوب بگیرید."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "بگویید سال تقریباً کجاست و موتور مالیات اولین برآورد فصلی شما را می‌نویسد — جمع‌ها، تفکیک، زمان پرداخت و کاربرگ‌های پشت عددها. فقط برآورد؛ ما هرگز اظهار نمی‌کنیم."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "سود خالص امسال تا اینجا ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "دستمزد W-2، اگر هست ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "پرداخت‌های برآوردی انجام‌شده ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "ماژول مالیاتی {{state}} هنوز ساخته نشده — برآورد شما فقط مالیات فدرال را می‌پوشاند و رک می‌گوید. هرگز وانمود نمی‌کند بخش ایالت $0 است."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "زمان پرداخت فصلی"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "پرداخت سالانه پناه‌گاه امن"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "این هدیه با در کارت می‌آید"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "تمیز فایل برای همه است — هرگز کارت. برآورد مالیاتی مکتوب با opt-in کارت می‌آید: به در کارت بروید و هدیه باز می‌شود، با نصف ماه پولی اول و دسترسی معرفی از روز اول. در آزمایش هزینه نیست؛ پیش از پایان لغو کنید و هرگز هزینه نمی‌کنید."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "تک‌تک یک سؤال، به زبان ساده — راهنما همان فهرست را هنگام گفت‌وگو پر می‌کند. سؤال‌های مالیاتی یا حقوقی بیرون تنظیم به انسان می‌رسد، هرگز بداهه."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "پیوند {{site}} خود را هم‌رسانی کنید. هر که از آن بیاید و مشتری پولی شود معرفی شماست — و درصدی از هر چه واقعاً می‌پردازد تا سه سال می‌گیرید."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "سه معرفی پولی اول شما هنوز پول نمی‌سازد — اما سومی یک ماه رایگان می‌دهد. با چهارمی که پول بدهد واجد می‌شوید و از آن روز روی همه می‌گیرید. کارمزد از روز واجد شدن؛ پرداخت‌های پیشین حساب نیست — عطف‌به‌ماسبق نیست. ساعت چهار تای اول از روز واجد شدن شروع می‌شود؛ بعدی‌ها از اولین پرداخت. ماه واجد شدن کامل حساب می‌شود."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "هنوز نه — {{count}} از {{goal}} پولی."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "ماه رایگان به دست آمد: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "روی هر معرفی چه می‌گیرید"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "از آنچه می‌پردازند"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "فقط برای معرفی‌هایی که با {{threshold}} یا بیشتر پولی فعال آوردید. سال چهارم را برای همیشه نگه می‌دارند، حتی اگر شمارتان بیفتد؛ اگر زیر آستانه برود، {{grace}} ماه فرصت دارید بالا بیایید پیش از آن‌که تازه‌ها از ساختن بایستند."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "فقط روی پول واقعاً وصول‌شده می‌گیرید — هرگز روی صورت‌حساب یا وعده. اگر پرداختی برگردد یا چارچ‌بک شود کارمزد درست یا برگردانده می‌شود؛ اگر به شما پرداخت شده بود، به‌صورت تعدیل منفی در پرداخت بعدی برمی‌گردد. کارمزد شما تا وقتی معرفی می‌پردازد زنده است: با لغو می‌ایستد؛ با برگشت در ساعت روشن از همان‌جا ادامه می‌دهد — ساعت هرگز از نو شروع نمی‌شود."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "الان {{rate}} می‌گیرید"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "درآمد {{days}} روز پس از به دست آمدن قابل پرداخت می‌شود و پرداخت‌ها ماهانه است."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "ریل‌های پرداخت هنوز روشن نیست — ریل‌ها (انتقال بانکی یا Stripe) وصل نیست پس امروز فرستاده نمی‌شود. درآمد شما می‌انبارد و طبق زمان بالای سر قابل پرداخت می‌شود؛ پس از وصل شدن، این بخش روش‌ها را می‌گوید."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "به دست آمد {{earned}} · قابل پرداخت {{payable}} · پرداخت شد {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "خودمعرفی حساب نیست و یک پرداخت هرگز دو بار نمی‌سازد. سوءاستفاده تأییدشده — از جمله حساب‌های تکراری برای بازی با برنامه — شما را از برنامه بیرون می‌کند: سه ماه بار اول، برای همیشه بار دوم. فقط از برنامه — هرگز از حساب {{site}} شما."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "اعتبارنامه‌های پلتفرم"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "اعتبارنامه‌هایی که هر محصول با آن فعالیت معرفی‌اش را به این میزبان گزارش می‌کند. هر کدام برای کل محصول سخن می‌گوید، نه یک فضا."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "اعتبارنامه‌های پلتفرم مال مالک فضاست."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "اعتبارنامه صادر کنید"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "پلتفرم"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "برچسب"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "مثلاً AI Office تولید"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "انقضا تا (روز)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "اعتبارنامه صادر کنید"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "اعتبارنامه‌های موجود"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "هنوز اعتبارنامه پلتفرمی نیست."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "شناسه مشتری"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "ساخته شد"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "منقضی می‌شود"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "وضعیت"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "آخرین استفاده"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "کنش‌ها"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "فعال"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "باطل‌شده"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "منقضی‌شده"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "هرگز"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "از سوی {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "چرخاندن"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "باطل کردن"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "این اعتبارنامه بچرخد؟ مقدار کهنه فوراً می‌ایستد و تازه فقط یک بار دیده می‌شود."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "این اعتبارنامه باطل شود؟ محصولِ مصرف‌کننده فوراً همگام‌سازی را می‌ایستد. برگشت ندارد."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "اعتبارنامه تازه شما — همین حالا رونوشت بگیرید"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "اعتبارنامه چرخیده شما — همین حالا رونوشت بگیرید"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "تنها باری که اعتبارنامه کامل دیده می‌شود. هش‌شده ذخیره می‌شود و دیگر دیده نمی‌شود — همین حالا رونوشت بگیرید و در تنظیمات محصول بگذارید."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "رونوشت"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "رونوشت شد"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "تمام شد"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "اعتبارنامه صادر شد"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "اعتبارنامه چرخید"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "اعتبارنامه باطل شد"
     }
   }
 }
