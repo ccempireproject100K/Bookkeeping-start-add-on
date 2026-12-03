@@ -776,7 +776,7 @@
     },
     "datacleanLanding.productDatacleanBody": {
       "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
-      "draft": "ಕಾರ್ಯಕ್ಷೇತ್ರದ ಪೂರ್ಣ DataClean API — ಶುಚಿ, ಡಿಡూಪ್, ಸಾಧಾರಣೀಕರಣ, ಕೀಗೆ ಅಳತೆ, ಪ್ರತಿ ಬದಲಾವಣೆ ವಿವರಿಸಲಾಗಿದೆ."
+      "draft": "ಕಾರ್ಯಕ್ಷೇತ್ರದ ಪೂರ್ಣ DataClean API — ಶುಚಿ, ಡಿಡ್ಯೂಪ್, ಸಾಧಾರಣೀಕರಣ, ಕೀಗೆ ಅಳತೆ, ಪ್ರತಿ ಬದಲಾವಣೆ ವಿವರಿಸಲಾಗಿದೆ."
     },
     "datacleanCheckout.title": {
       "en": "Give your lists a little magic",
@@ -844,7 +844,7 @@
     },
     "datacleanCheckout.datacleanBlurb": {
       "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
-      "draft": "ಕಾರ್ಯಕ್ಷೇತ್ರದ ಪ್ರತಿ ಪಟ್ಟಿಗೆ ಶುಚಿ, ಡಿಡూಪ್, ಸಾಧಾರಣೀಕರಣ."
+      "draft": "ಕಾರ್ಯಕ್ಷೇತ್ರದ ಪ್ರತಿ ಪಟ್ಟಿಗೆ ಶುಚಿ, ಡಿಡ್ಯೂಪ್, ಸಾಧಾರಣೀಕರಣ."
     },
     "datacleanCheckout.bundleBlurb": {
       "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
