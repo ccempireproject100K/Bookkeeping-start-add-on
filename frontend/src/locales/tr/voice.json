@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Konuşurken şunları söyleyebilirsiniz: sonraki · atla · geri · dur.",
+  "dictation.denied": "Mikrofon engelli, o yüzden yazın. Sesi kullanmak için tarayıcı ayarlarında mikrofona izin verin.",
+  "dictation.error": "Sesle yazma durdu. Tekrar deneyin ya da yazın.",
+  "dictation.fillByTalking": "Konuşarak doldur",
+  "dictation.langError": "Tarayıcınız bu dilde dinleyemiyor. Sesli doldurma durdu — sayfa dilini değiştirin ya da yazın.",
+  "dictation.listening": "Dinleniyor… şimdi konuşun",
+  "dictation.privacy": "Tarayıcınız (Apple ya da Google) sesi metne çevirir. Mind at Ease Solutions yalnız tuttuğunuz metni alır.",
+  "dictation.stop": "Dur",
+  "dictation.tapToTalk": "Konuşmak için dokun",
+  "dictation.unsupported": "Sesle yazma bu tarayıcıda yok. Yazın ya da telefon klavyenizdeki mikrofon tuşunu kullanın.",
+  "dictation.walkDone": "Tamam — her şeyi denetleyip bitirmek için düğmeye dokunun. Hiçbir şey gönderilmedi.",
+  "dictation.walkPrompt": "{{label}} — şimdi konuşun ya da atlamak için “sonraki” deyin.",
+  "dictation.walkStopped": "Sesli doldurma durdu. Hiçbir şey gönderilmedi — formu denetleyip düğmeyle bitirin.",
+  "dictation.browserNote": "Sesle yazma tarayıcıdan gelir — Chrome ve Edge'de çalışır, Safari'de değişebilir, Firefox'ta yoktur. Yazmak her zaman çalışır.",
+  "dictation.browserNoteService": "Sesle yazma Chrome, Edge ve Firefox'ta çalışır, Safari'de değişebilir. Yazmak her zaman çalışır.",
+  "dictation.privacyService": "Sesiniz konuşma hizmetimize (Cloudflare) gidip metne dönüşür. Bu site söylediklerinizi kaydetmez."
+}
