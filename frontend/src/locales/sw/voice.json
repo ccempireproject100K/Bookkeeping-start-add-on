@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Unapozungumza unaweza kusema: mbele · ruka · rudi · simama.",
+  "dictation.denied": "Kipaza sauti kimezuiwa, kwa hivyo andika. Ili kutumia sauti, ruhusu kipaza sauti kwenye mipangilio ya kivinjari.",
+  "dictation.error": "Uandishi wa sauti umesimama. Jaribu tena, au andika.",
+  "dictation.fillByTalking": "Jaza kwa kuzungumza",
+  "dictation.langError": "Kivinjari chako hakiwezi kusikia lugha hii. Ujazaji wa sauti umesimama — badilisha lugha ya ukurasa au endelea kuandika.",
+  "dictation.listening": "Inasikiliza… zungumza sasa",
+  "dictation.privacy": "Kivinjari chako (Apple au Google) kinageuza sauti kuwa maandishi. Mind at Ease Solutions inapokea tu maandishi unayohifadhi.",
+  "dictation.stop": "Simama",
+  "dictation.tapToTalk": "Gusa kuzungumza",
+  "dictation.unsupported": "Uandishi wa sauti haupo kwenye kivinjari hiki. Andika, au tumia kitufe cha kipaza sauti kwenye kibodi cha simu.",
+  "dictation.walkDone": "Imekamilika — angalia yote kisha gusa kitufe hapa chini kumaliza. Hakuna kilichotumwa.",
+  "dictation.walkPrompt": "{{label}} — zungumza sasa, au sema “mbele” kuruka.",
+  "dictation.walkStopped": "Ujazaji wa sauti umesimama. Hakuna kilichotumwa — angalia fomu, kisha maliza kwa kitufe.",
+  "dictation.browserNote": "Uandishi wa sauti unatoka kivinjari — unafanya kazi kwenye Chrome na Edge, unaweza kutofautiana Safari, haupo Firefox. Kuandika kunafanya kazi kila wakati.",
+  "dictation.browserNoteService": "Uandishi wa sauti unafanya kazi kwenye Chrome, Edge, na Firefox, unaweza kutofautiana Safari. Kuandika kunafanya kazi kila wakati.",
+  "dictation.privacyService": "Sauti yako inatumwa kwenye huduma yetu ya sauti (Cloudflare) kuwa maandishi. Hakuna unachosema kinachorekodiwa na tovuti hii."
+}

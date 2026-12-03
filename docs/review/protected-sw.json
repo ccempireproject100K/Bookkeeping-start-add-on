@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Mhasibu / Mtaalamu wa kodi"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Weka upya nywila yako"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Ingiza barua pepe ya akaunti, tutakutumia kiungo cha nywila mpya."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Barua pepe"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Nitumia kiungo"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Inatuma…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Angalia kikasha chako"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Akaunti ya barua pepe hiyo ikiwepo, kiungo kiko njiani. Kinadumu saa 1."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Rudi kuingia"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Ingiza anwani yako ya barua pepe"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Weka nywila mpya"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Chagua nywila mpya ya akaunti yako."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Nywila mpya"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Thibitisha nywila mpya"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "Herufi 12 au zaidi."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Sasisha nywila"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Inasasisha…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Nywila hazilingani."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Nywila inahitaji herufi 12 angalau."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Nywila imesasishwa"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Nywila yako imebadilika, vikao vingine vimetoka. Ingia kwa nywila mpya."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Endelea kuingia"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Kiungo hiki si halali"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Kiungo si halali, kimekwisha muda wake au kishatumika. Omba kipya ujaribu tena."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Omba kiungo kipya"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Inaangalia kiungo chako…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Ufuatiliaji wa malipo:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Programu hii inahesabu zuio halisi la 2026 (shirikisho Pub 15-T kutoka W-4 ya kila mfanyakazi, FICA yenye ukomo, majedwali ya CA na NY), inafuatilia kila deni la kodi na tarehe yake, na inaandaa karatasi za 941/940/W-2. Hailipi wafanyakazi, haiweki kodi akiba, hairejeshi — unaweka mwenyewe kwa ratiba ya madeni, kwa hivyo kiasi na tarehe ni sahihi."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Madeni"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Mamlaka"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Tarehe ya mwisho"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Weka alama imelipwa"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Jumla iliyokusanywa (inayodaiwa na mamlaka)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Kila kipindi kilichowekwa kinaweka madeni yake ya kodi na tarehe zake hapa. Lipa kila mamlaka mwenyewe (EFTPS / EDD / tovuti ya jimbo), kisha weka alama safu. Programu hii haisogezi pesa kamwe."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Tendua kipindi"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Kipindi kimetenduliwa (ingizo linalokabiliana limewekwa)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Jumla ya gharama ya mwajiri"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Karatasi za kazi (maandalizi tu — hazikurejeshwa hapa)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Wasifu wa kodi wa mfanyakazi"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Jimbo la kazi"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Hali ya kodi"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Wategemezi wa W-4 $/mwaka"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Mapato mengine ya W-4 $/mwaka"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Makato ya W-4 $/mwaka"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Zuio la ziada la W-4 $/kipindi"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Kazi nyingi (W-4 Hatua 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 inapatikana"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Misamaha ya jimbo"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Misamaha ya makato ya jimbo (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Idara"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Tarehe ya malipo"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Viwango vya SUTA: CA 3,4% na NY 4,1% (msingi wa mwajiri mpya) vimejengewa ndani; majimbo mengine yanahitaji kiwango kupitia API au yanaonyesha NOT_IMPLEMENTED — kamwe sifuri kimya."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Rekodi inayobaki inashika maadili yake; nafasi tupu zinajazwa kutoka rekodi nyingine. Rekodi iliyounganishwa inahifadhiwa (haifutwi kamwe) na muunganisho huu unaweza kutenduliwa kutoka Historia ya Muunganisho."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Vitufe vya API, matumizi na nyaraka za API huru ya kusafisha data — injini ile ile na Dashibodi, kupitia HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Vitufe vya API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Toa kitufe kipya"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Unda kitufe"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Hakuna vitufe vya API bado. Toa moja hapo juu ili kuita API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Kutengua kitufe hiki?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Miito kwa kitufe hiki itasimama mara moja. Haiwezi kutenduliwa."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Tengua kitufe"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Kitufe kimetenguliwa"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Kitufe chako kipya cha API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Nakili sasa — kwa usalama wako, kitufe kizima kinaonyeshwa mara hii tu wala hakihifadhiwi kama maandishi wazi."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Matumizi yanaonekana hapa mara tu kitufe kinapopiga mwito wa kwanza."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Kwa kitufe"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Tuma kitufe chako kwa kila mwito, kama kichwa cha X-API-Key au token ya Bearer. Kitufe kinaona nafasi yake tu — nafasi inatoka kwenye kitufe, kamwe kutoka ombi."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Kitufe cha API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Vikomo ni kwa kitufe. Mwito uliowekewa kikomo unajibu 429 na kichwa cha Retry-After, na kila mwito — ikiwemo iliyokataliwa — unaandikwa kwenye kichupo cha Matumizi."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Matumizi ya kitufe hiki, yaliyohesabiwa kutoka rekodi za upimaji."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Usanidi wa mpango na bei wa duka."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Kitufe kimepotea, kisichojulikana au kilichotenguliwa."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Usajili wa DataClean wa nafasi haupo hai — huisha ili kutumia API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Mgao wa safu wa mwezi wa kitufe umeisha."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Mzigo unazidi kikomo cha ukubwa kwa mwito."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Mzigo umeharibika — tuma rows au csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Unganisha kitufe chako cha DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API inatumia kitufe chake (huanza na mdck_). Bandika chako hapa ili kupitisha faili kwenye injini: hakiki, usafi kamili wa kupakua, uchunguzi wa marudio, na marekebisho moja — kila mwito unahesabiwa kwenye kitufe chako."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Hicho sicho kitufe cha DataClean — huanza na mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Kitufe kinakaa kwenye kumbukumbu ya kichupo hiki tu — hakihifadhiwi kamwe. Unahitaji kitufe?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Thamani zisizosomeka zinahifadhiwa, hazibashiriwi kamwe. Matumizi yanahesabiwa kwa kitufe, na vikomo vinajibu na 429 wazi."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Pata kitufe"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Toa kitufe cha API kwenye dashibodi. Kinaonyeshwa mara moja, kinahifadhiwa kwa hash, kwa nafasi yako tu."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Kila mwito unahesabiwa — miito, safu, kwa kitufe na endpoint — kwenye ukurasa wa Matumizi wa dashibodi."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Bei ya muda — bei za mwisho hazijawekwa bado."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Kisha {{price}} kwa kila safu 1,000 za ziada"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Bei moja ya mwezi inayofunika nusu zote mbili. DataClean iko tayari kutumika leo."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Malipo katika hali ya majaribio — hakuna kinachotozwa."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean ni sehemu ya Mind at Ease Solutions. Demo haihifadhi chochote; usajili unatozwa kupitia Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API kamili ya nafasi hii — usafi, kuondoa marudio na usanifishaji, kwa hesabu ya kitufe, kila badiliko linaelezwa."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Orodha zako zipate uchawi kidogo"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Usajili mmoja, unawashwa Stripe inapothibitisha malipo yako — hakuna simu za usanidi, hakuna chumba cha kusubiri."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Chagua mpango wako"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Malipo"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Imekamilika"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Inaita malipo yako…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Malipo ya mtandaoni hayajawashwa bado"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean yenyewe iko tayari — swichi ya malipo ya nafasi hii bado haijageuzwa. Hakuna hapa kinachoweza kukutoza, wala hatutajifanya."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean tayari imewashwa kwa nafasi hii"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Usajili wako ni {{status}}. Fungua dashibodi ili kutoa vitufe na kuona matumizi."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Fungua Dashibodi ya DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Fungua Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ mwezi"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Hivi karibuni"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Inapatikana sasa"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Ufuatiliaji, ulinzi na urekebishaji wa kiotomatiki — unauzwa siku ya uzinduzi."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Usafi, kuondoa marudio na usanifishaji kwa kila orodha nafasi hii inayoendesha."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Walinzi wawili, bei moja — kifurushi kinafunguka na Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Unaokoa {{amount}} / mwezi"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} kando"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Imeteuliwa"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Endelea kulipa"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Kuanzisha malipo salama…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Malipo hayakuanza — jaribu tena."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Malipo yanaendeshwa na Stripe — kadi yako haigusi seva zetu kamwe"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Ghairi wakati wowote — ufikiaji hadi mwisho wa mwezi uliolipiwa"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Orodha zako zinabaki zako — futa data yako wakati wowote"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Hali ya majaribio — hakuna tozo halisi"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Umo ndani — karibu DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe imethibitisha malipo yako. Ufikiaji wa nafasi unawashwa mara uthibitisho unapofika — kwa kawaida sekunde."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean inatumika kwenye nafasi hii sasa hivi. Toa kitufe na tumia."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Bado inathibitisha na Stripe — ukurasa huu unajiangalia wenyewe, au gusa upya."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Upya hali"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Hakuna tozo, hakuna chuki"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Malipo yalighairiwa kabla ya malipo. Mpango wako unabaki hapa wakati wowote uko tayari."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Rudi kwenye mipango"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Mlinzi mwingine njiani"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite inaingia kwenye kifurushi na Empire Digital Data Clean siku ya uzinduzi — wanachama wanaokoa {{amount}}/mwezi dhidi ya kununua kando."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Zawadi mbili za bure kwa kujiunga — zako milele, hakuna mpango unaohitajika. Safisha faili moja halisi, na upokee makadirio yako ya kwanza ya robo kwa maandishi."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Tuambie mwaka uko wapi kwa ujumla na injini ya kodi inaandika makadirio yako ya kwanza ya robo — jumla, mgawanyo, ratiba ya malipo, na karatasi za kazi nyuma ya nambari. Makadirio tu; hatuweki kamwe."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Faida halisi ya mwaka hadi sasa ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Mshahara wa W-2, ukiwepo ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Malipo yaliyokadiriwa yaliyofanywa ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Moduli ya kodi ya {{state}} haijajengwa bado — makadirio yako yanafunika kodi ya shirikisho tu na yatasema waziwazi. Hayatadanganya kamwe sehemu ya jimbo ni $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Ratiba ya malipo ya robo"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Malipo ya mwaka ya salama"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Zawadi hii inakuja na mlango wa kadi"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Kila mtu anapata usafi wa faili — kamwe kadi. Makadirio ya kodi yaliyoandikwa yanakuja na opt-in ya kadi: nenda kwenye mlango wa kadi na zawadi inafunguliwa, pamoja na nusu ya mwezi wa kwanza wa kulipia na ufikiaji wa rufaa tangu siku ya kwanza. Hakuna tozo wakati wa majaribio; ghairi kabla haujaisha na hutozwi kamwe."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Swali moja kwa wakati, kwa lugha rahisi — mwongozo unajaza orodha ile ile tunapozungumza. Maswali ya kodi au kisheria nje ya usanidi yanapewa mtu, hayabuniwi kamwe."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Shiriki kiungo chako cha {{site}}. Anayeingia kupitia hicho na kuwa mteja anayelipa ni rufaa yako — na unapata asilimia ya kila analolipa kweli, hadi miaka mitatu."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Rufaa zako tatu za kwanza zinazolipa bado hazipati pesa — lakini ya tatu inakupa mwezi bure. Rufaa ya nne inayolipa inapolipa, unastahiki, na tangu siku hiyo unapata kwa zote. Kamisheni zinaanza siku ya kustahiki; malipo ya awali hayahesabiwi — hakuna nyuma. Saa za nne za kwanza zinaanza siku ya kustahiki; zinazofuata zinaanza malipo ya kwanza. Mwezi wa kustahiki unahesabiwa kamili."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Bado — {{count}} kati ya {{goal}} wanaolipa."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Mwezi bure umepatikana: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Unachopata kwa rufaa"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "kwa wanacholipa"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "kwa rufaa zilizoletwa ukiwa na {{threshold}} au zaidi wanaolipa hai. Wanashika mwaka wa nne milele, hata hesabu yako ikishuka; ikishuka chini ya kizingiti, una miezi {{grace}} kupanda kabla mpya hazijaacha kupata."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Unapata tu kwa pesa iliyokusanywa kweli — kamwe kwa ankara au ahadi. Malipo yakirejeshwa au yakipingwa, kamisheni inarekebishwa au kutenduliwa; kama tayari ililipwa kwako, inarudi kama marekebisho hasi kwenye malipo yako yajayo. Kamisheni yako inaishi rufaa inapolipa: ikighairi inasimama; ikirudi saa ikiendelea inaendelea ilipoishia — saa haianzi upya kamwe."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Kwa sasa unapata {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Mapato yanakuwa ya kulipwa siku {{days}} baada ya kupatikana, na malipo ni kila mwezi."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Njia za malipo hazijawashwa bado — njia (uhamisho wa benki au Stripe) hazijaunganishwa kwa hivyo hakuna kinachotumwa leo. Mapato yako yanaongezeka na yanakuwa ya kulipwa kwa ratiba hapo juu; njia zikiunganishwa, sehemu hii itataja njia unazoweza kuchagua."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Imepatikana {{earned}} · Ya kulipwa {{payable}} · Imelipwa {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Kujirufaa hakuhesabiwi, na malipo moja haipati mara mbili kamwe. Matumizi mabaya yaliyothibitishwa — ikiwemo akaunti rudufu za kucheza programu — yanakuondoa kwenye programu: miezi mitatu mara ya kwanza, milele mara ya pili. Kutoka programu tu — kamwe kutoka akaunti yako ya {{site}}."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Vitambulisho vya jukwaa"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Vitambulisho ambavyo kila bidhaa inaripoti shughuli yake ya rufaa kwa mwenyeji huyu. Kila kimoja kinazungumzia bidhaa nzima, si nafasi moja."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Vitambulisho vya jukwaa vinasimamiwa na mmiliki wa nafasi."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Toa kitambulisho"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Jukwaa"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Lebo"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "k.m. AI Office uzalishaji"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Inaisha baada ya (siku)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Toa kitambulisho"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Vitambulisho vilivyopo"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Hakuna vitambulisho vya jukwaa bado."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "Kitambulisho cha mteja"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Kimeundwa"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Inaisha"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Hali"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Ilitumika mwisho"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Vitendo"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Inayotumika"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Imetenguliwa"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Imeisha"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Kamwe"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "na {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Zungusha"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Tengua"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Kuzungusha kitambulisho hiki? Thamani ya zamani inasimama mara moja, na mpya inaonyeshwa mara moja tu."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Kutengua kitambulisho hiki? Bidhaa inayokitumia inaacha kusawazisha mara moja. Haiwezi kutenduliwa."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Kitambulisho chako kipya — nakili sasa"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Kitambulisho chako kilichozungushwa — nakili sasa"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Mara pekee kitambulisho kizima kinapoonyeshwa. Kimehifadhiwa kwa hash wala haki onyeshwi tena — nakili sasa na uhifadhi kwenye mipangilio ya bidhaa."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Nakili"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Imenakiliwa"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Imekamilika"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Kitambulisho kimetolewa"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Kitambulisho kimezungushwa"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Kitambulisho kimetenguliwa"
     }
   }
 }
