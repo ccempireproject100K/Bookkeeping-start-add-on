@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "አካውንታንት / ግብር ፕሮ"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "የይለፍ ቃልህን ዳግም አስጀምር"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "የመለያ ኢሜይልህን አስገባ አዲስ የይለፍ ቃል አገናኝ እንልክልሃለን።"
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "ኢሜይል"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "አገናኝ ላክልኝ"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "በመላክ ላይ…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "የገቢ መሣሪያህን እይ"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "ለዚያ ኢሜይል መለያ ካለ አገናኙ በመንገድ ላይ ነው። 1 ሰዓት ይጸናል።"
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "ወደ መግቢያ ተመለስ"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "የኢሜይል አድራሻህን አስገባ"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "አዲስ የይለፍ ቃል አስቀምጥ"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "ለመለያህ አዲስ የይለፍ ቃል ምረጥ።"
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "አዲስ የይለፍ ቃል"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "አዲሱን የይለፍ ቃል አረጋግጥ"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 ፊደሎች ወይም ከዚያ በላይ።"
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "የይለፍ ቃል አዘምን"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "በማዘመን ላይ…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "የይለፍ ቃሎች አልተዛመዱም።"
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "የይለፍ ቃል ቢያንስ 12 ፊደሎች ይፈልጋል።"
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "የይለፍ ቃል ተዘምኗል"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "የይለፍ ቃልህ ተቀይሯል ሌሎች ክፍለ-ጊዜዎች ተዘግበዋል። በአዲሱ የይለፍ ቃል ግባ።"
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "ወደ መግቢያ ቀጥል"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "ይህ አገናኝ ልክ አይደለም"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "አገናኙ ልክ አይደለም፣ ጊዜው አልፎበታል ወይም ጥቅም ላይ ውሏል። አዲስ ጠይቅና እንደገና ሞክር።"
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "አዲስ አገናኝ ጠይቅ"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "አገናኝህን በመመርመር ላይ…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "የደመወዝ ክትትል:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "ይህ መተግበሪያ እውነተኛውን የ2026 ቅነሳ ይሰላል (ፌደራል Pub 15-T ከእያንዳንዱ ሠራተኛ W-4፣ FICA ጣራ ተግብሮ፣ CA እና NY ሠንጠረዦች)፣ እያንዳንዱን የግብር ዕዳ ከማለቂያው ጋር ይከታተላል እና 941/940/W-2 የሥራ ወረቀቶችን ያዘጋጃል። ለሠራተኞች አይከፍልም፣ ግብር አይሰበስብም፣ አያቀርብም — ከዕዳ መርሃ ግብር አንተ ትከፍላለህ፣ ስለዚህ መጠኖችና ቀኖች ትክክል ናቸው።"
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "ዕዳዎች"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "ተቋም"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "ማለቂያ"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "እንደተከፈለ ምልክት አድርግ"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "ድምር ክምችት (ለተቋማት ዕዳ)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "የተለጠፈ እያንዳንዱ ዙር የግብር ዕዳዎቹን ከማለቂያዎቻቸው ጋር እዚህ ያስቀምጣል። ለእያንዳንዱ ተቋም ራስህ ክፈል (EFTPS / EDD / የክልል መግቢያ) እና ረድፉን ምልክት አድርግ። ይህ መተግበሪያ በጭፍን ገንዘብ አያንቀሳቅስም።"
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "ዙሩን መልስ"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "ዙሩ ተመልሷል (የማካካሻ ግቤት ተለጥፏል)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "ጠቅላላ የአሠሪ ወጪ"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "የሥራ ወረቀቶች (ዝግጅት ብቻ — እዚህ አያቀርብም)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "የሠራተኛ ግብር መገለጫ"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "የሥራ ክልል"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "የግብር ሁኔታ"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "የW-4 ጥገኞች $/ዓመት"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "የW-4 ሌላ ገቢ $/ዓመት"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "የW-4 ቅናሾች $/ዓመት"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "የW-4 ተጨማሪ ቅነሳ $/ጊዜ"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "ብዙ ሥራዎች (W-4 እርምጃ 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 በፋይል"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "የክልል አበሎች"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "የክልል ቅናሽ አበሎች (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "ክፍል"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "የክፍያ ቀን"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "የSUTA ተመኖች፦ CA 3.4% እና NY 4.1% (የአዲስ አሠሪ ነባሪ) ተካተዋል፤ ሌሎች ክልሎች በAPI ተመን ይፈልጋሉ ካልሆነ NOT_IMPLEMENTED ያሳያሉ — በጭፍን ዝም ዜሮ የለም።"
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "የቀረው መዝገብ እሴቶቹን ይይዛል፤ ባዶዎች ከሌላው መዝገብ ይሞላሉ። የተዋሃደው መዝገብ ይቀመጣል (በጭፍን አይሰረዝም) እና ከውህደት ታሪክ መመለስ ይቻላል።"
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "የገለልተኛ ውሂብ-ጽዳት API የAPI ቁልፎች፣ አጠቃቀምና ሰነዶች — ከመሥሪያው ጋር ያለው ሞተር፣ በHTTP።"
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "የAPI ቁልፎች"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "አዲስ ቁልፍ አውጣ"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "ቁልፍ ፍጠር"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "እስካሁን የAPI ቁልፎች የሉም። APIን ለመጥራት ከላይ አውጣ።"
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "ይህን ቁልፍ መሰረዝ?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "በዚህ ቁልፍ ጥሪዎች ወዲያውኑ ይቆማሉ። መመለስ አይቻልም።"
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "ቁልፉን ሰርዝ"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "ቁልፉ ተሰርዟል"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "አዲሱ የAPI ቁልፍህ"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "አሁን ቅዳ — ለደህንነትህ ሙሉ ቁልፍ በዚህ አንድ ጊዜ ብቻ ይታያል እና በግልጽ ጽሑፍ በጭፍን አያስቀምጥም።"
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "ቁልፉ የመጀመሪያ ጥሪ እንዳደረገ አጠቃቀም እዚህ ይታያል።"
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "በቁልፍ"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "ቁልፍህን በእያንዳንዱ ጥሪ ላክ፣ እንደ X-API-Key ራስጌ ወይም Bearer ማስረጃ። ቁልፍ የራሱን የሥራ ቦታ ብቻ ያያል — የሥራ ቦታው ከቁልፉ ይመጣል፣ ከጥያቄ በጭፍን አይደለም።"
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "የAPI ቁልፍ"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "ገደቦች በቁልፍ ናቸው። የተገደበ ጥሪ በ429 ከRetry-After ራስጌ ጋር ይመልሳል፣ እያንዳንዱ ጥሪ — ውድቅ የተደረጉትን ጨምሮ — በአጠቃቀም ትር ላይ ይመዘገባል።"
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "የዚህ ቁልፍ አጠቃቀም፣ ከመለካት መዝገቦች የተቆጠረ።"
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "የሱቅ ዕቅድና ዋጋ ማዋቀር።"
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "ቁልፍ ጠፍቷል፣ የማያውቅ ወይም የተሰረዘ ነው።"
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "የDataClean ምዝገባ የሥራ ቦታ ንቁ አይደለም — APIን ለመጠቀም አድስ።"
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "የቁልፉ ወርሃዊ የረድፍ ኮታ አልቋል።"
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "ጭነቱ ከጥሪ መጠን ገደብ ይበልጣል።"
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "ጭነቱ ተበልሿል — rows ወይም csv_text ላክ።"
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "የDataClean ቁልፍህን አገናኝ"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API የራሱን ቁልፍ ይጠቀማል (በmdck_ ይጀምራል)። ፋይሎችህን በሞተሩ ለማስኬድ የራስህን እዚህ ለጥፍ፦ ቅድመ-ይት፣ ለማውረድ የሚችል ሙሉ ጽዳት፣ የደብል ቅኝት እና ነጠላ ማስተካከያዎች — እያንዳንዱ ጥሪ በቁልፍህ ላይ ይቆጠራል።"
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "የDataClean ቁልፍ አይመስልም — በmdck_ ይጀምራል።"
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "ቁልፉ የሚቀመጠው የዚህ ትር ማህደረ-ትውስታ ብቻ ነው — በጭፍን አያስቀምጥም። ቁልፍ ትፈልጋለህ?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "ያልተነበቡ እሴቶች ይቀራሉ፣ በጭፍን አይገመቱም። አጠቃቀም በቁልፍ ይቆጠራል እና ገደቦች በግልጽ 429 ይመልሳሉ።"
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "ቁልፍ ውሰድ"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "በመሥሪያው ውስጥ የAPI ቁልፍ አውጣ። አንድ ጊዜ ይታያል፣ ሃሽ ተደርጎ ይቀመጣል፣ የሥራ ቦታህ ብቻ።"
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "እያንዳንዱ ጥሪ ይቆጠራል — ጥሪዎች፣ ረድፎች፣ በቁልፍና በመጨረሻ ነጥብ — በመሥሪያው የአጠቃቀም ገጽ ላይ።"
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "ጊዜያዊ ዋጋ — የመጨረሻ ዋጋ እስካሁን አልተወሰነም።"
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "ከዚያ ለእያንዳንዱ 1,000 ተጨማሪ ረድፎች {{price}}"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "ሁለቱንም ግማሾች የሚሸፍን አንድ ወርሃዊ ዋጋ። DataClean ዛሬ ዝግጁ ነው።"
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "ክፍያ በሙከራ ሁነታ — ምንም ክፍያ የለም።"
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean የMind at Ease Solutions አካል ነው። ማሳያው ምንም አያስቀምጥም፤ ምዝገባዎች በStripe ይከፈላሉ።"
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "የዚህ የሥራ ቦታ ሙሉ DataClean API — ጽዳት፣ ደብል ማስወገድና ደረጃውን የጠበቀ ማድረግ፣ በቁልፍ መቁጠር፣ እያንዳንዱ ለውጥ ተብራርቷል።"
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "ለዝርዝሮችህ ትንሽ አስማት ስጥ"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "አንድ ምዝገባ፣ Stripe ክፍያህን እንዳረጋገጠ ይበራል — የማዋቀር ጥሪዎች የሉም፣ የመጠባበቂያ ክፍል የለም።"
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "ዕቅድህን ምረጥ"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "ክፍያ"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "ተጠናቋል"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "ክፍያህ ተጠርቷል…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "መስመር ላይ ክፍያ እስካሁን አልተበራም"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "ራሱ DataClean ዝግጁ ነው — የዚህ የሥራ ቦታ የክፍያ ማብሪያ እስካሁን አልተነሣም። እዚህ ምንም ከአንተ መውሰድ አይችልም፣ እና ማስመሰልም አናደርግም።"
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean ለዚህ የሥራ ቦታ አስቀድሞ ብርቷል"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "ምዝገባህ {{status}} ነው። ቁልፎችን ለማውጣት እና አጠቃቀምን ለማየት መሥሪያውን ክፈት።"
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "የDataClean መሥሪያ ክፈት"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "ስቱዲዮ ክፈት"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ ወር"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "በቅርቡ"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "አሁን ይገኛል"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "ክትትል፣ ጥበቃና ራስ-ሰር ጥገና — ሽያጭ ከመውጫ ቀን።"
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "ጽዳት፣ ደብል ማስወገድና ደረጃውን የጠበቀ ማድረግ እያንዳንዱን ዝርዝር ይህ የሥራ ቦታ የሚያዞርበት።"
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "ሁለት ጠባቂዎች፣ አንድ ዋጋ — ጥቅሉ ከEmpire Security Suite ጋር ይከፈታል።"
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / ወር ቆጥብ"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} ለየብቻ"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "የተመረጠ"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "ወደ ክፍያ ቀጥል"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "አስተማማኝ ክፍያ ጀምሯል…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "ክፍያ አልተጀመረም — እንደገና ሞክር።"
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "ክፍያዎች በStripe ላይ ይዞራሉ — ካርድህ ሰርቨሮቻችንን በጭፍን አይነካም"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "መቼ ፈልገህ ሰርዝ — መዳረሻ እስከ የተከፈለ ወር መጨረሻ"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "ዝርዝሮችህ ያንተ ናቸው — ውሂብህን መቼ ፈልገህ ሰርዝ"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "የሙከራ ሁነታ — እውነተኛ ክፍያ አይደለም"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "ገብተሃል — ወደ DataClean እንኳን ደህና መጣህ"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ክፍያህን አረጋግጧል። ማረጋገጫ እንደደረሰ የሥራ ቦታ መዳረሻ ይበራል — አብዛኛውን ጊዜ በሰከንዶች።"
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean በዚህ የሥራ ቦታ አሁን ንቁ ነው። ቁልፍ አውጣና ተጠቀም።"
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "አሁንም ከStripe ጋር በማረጋገጥ ላይ — ይህ ገጽ በራሱ እንደገና ይመረምራል፣ ወይም አድስ ንካ።"
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "ሁኔታ አድስ"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "ክፍያ የለም፣ ቁጣ የለም"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "ክፍያ ከመክፈል በፊት ተሰርዟል። ዕቅድህ ዝግጁ ስትሆን እዚህ ነው።"
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "ወደ ዕቅዶች ተመለስ"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "ሌላ ጠባቂ በመንገድ ላይ ነው"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite በመውጫ ቀን ከEmpire Digital Data Clean ጋር ወደ ጥቅል ይቀላቀላል — አባሎች ከመለየት ግዢ ወርሃዊ {{amount}} ይቆጥባሉ።"
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "ለመቀላቀል ሁለት ነጻ ስጦታዎች — ለዘለዓለም ያንተ፣ ዕቅድ ሳያስፈልግ። አንድ እውነተኛ ፋይል አጽዳ እና የመጀመሪያ ሩብ ዓመት ግምትህን በጽሑፍ ውሰድ።"
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "ዓመቱ በግምት የት እንዳለ ንገረን እና የግብር ሞተሩ የመጀመሪያ ሩብ ዓመት ግምትህን ይጽፋል — ድምሮች፣ ዝርዝር፣ የክፍያ መርሃ ግብር እና ከቁጥሮች በስተጀርባ ያሉ የሥራ ወረቀቶች። ግምቶች ብቻ፤ እኛ በጭፍን አናቀርብም።"
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "የዚህ ዓመት ንጹህ ትርፍ እስካሁን ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "የW-2 ደመወዞች፣ ካለ ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "አስቀድሞ የተደረጉ የተገመቱ ክፍያዎች ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "የ{{state}} የግብር ሞዱል እስካሁን አልተገነባም — ግምትህ የፌደራል ግብርን ብቻ ይሸፍናል እና በግልጽ ይላል። የክልል ክፍሉ $0 እንደሆነ በጭፍን አያስመስልም።"
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "የሩብ ዓመት ክፍያ መርሃ ግብር"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "አስተማማኝ-ጥገና ዓመታዊ ክፍያ"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "ይህ ስጦታ ከካርድ በር ጋር ይመጣል"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "የፋይል ጽዳት ለሁሉም ነው — ካርድ በጭፍን። በጽሑፍ የግብር ግምት በካርድ opt-in ይመጣል፦ ወደ ካርድ በር ሂድ እና ስጦታው ይከፈታል፣ ከመጀመሪያ የተከፈለ ወር ግማሽ እና ከመጀመሪያ ቀን የሪፈራል መዳረሻ ጋር። በሙከራ ወቅት ክፍያ የለም፤ ከማለቁ በፊት ከሰረዝክ በጭፍን አትከፍልም።"
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "አንድ በአንድ ጥያቄ፣ በቀላል ቋንቋ — መምሪያው ተመሳሳይ ዝርዝር በውይይት ይሞላል። ከማዋቀር ውጪ የግብር ወይም የሕግ ጥያቄዎች ለሰው ይላካሉ፣ በጭፍን አይደረግም።"
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "የ{{site}} አገናኝህን አጋራ። በእሱ የመጣ እና የሚከፍል ደንበኛ የሆነ ሪፈራልህ ነው — እና ከትክክል በሚከፍለው ሁሉ መቶኛ እስከ ሦስት ዓመታት ታገኛለህ።"
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "የመጀመሪያ ሦስት የሚከፍሉ ሪፈራሎችህ እስካሁን ገንዘብ አያመጡም — ግን ሦስተኛው ነጻ ወር ይሰጥሃል። አራተኛው የሚከፍል ሲከፍል ብቁ ትሆናለህ እና ከዚያ ቀን ጀምሮ በሁሉም ታገኛለህ። ኮሚሽን ከብቁነት ቀን፤ ቀደምት ክፍያዎች አይቆጠሩም — ወደኋላ አይደረግም። የመጀመሪያ አራቱ ሰዓቶች በብቁነት ቀን ይጀምራሉ፤ የኋለኞቹ በመጀመሪያ ክፍያ። የብቁነት ወር ሙሉ ይቆጠራል።"
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "እስካሁን አይደለም — ከ{{goal}} የሚከፍሉ {{count}}።"
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "ነጻ ወር ተገኝቷል፦ {{start}}–{{end}} ({{plan}})።"
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "በእያንዳንዱ ሪፈራል ምን ታገኛለህ"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "ከሚከፍሉት"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "ከ{{threshold}} ወይም ከዚያ በላይ ንቁ የሚከፍሉ ጋር ላመጣሃቸው ሪፈራሎች ብቻ። ቁጥርህ ቢወርድም አራተኛውን ዓመት ለዘለዓለም ይይዛሉ፤ ከመነሻ በታች ከወረደ አዳዲሶች ከማምጣት በፊት {{grace}} ወራት መውጣት አለብህ።"
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "በእውነት በተሰበሰበ ብቻ ታገኛለህ — በደረሰኞች ወይም ቃል ኪዳኖች በጭፍን አይደለም። ክፍያ ከተመለሰ ወይም ከተገለበጠ ኮሚሽኑ ይስተካከላል ወይም ይመለሳል፤ ለአንተ ከተከፈለ በመቀጠል ክፍያ ላይ እንደ አሉታዊ ማስተካከያ ይመለሳል። ኮሚሽንህ ሪፈራሉ እስከሚከፍል ድረስ ይኖራል፦ ሲሰርዝ ይቆማል፤ ሰዓት እየሮጠ ሲመለስ ከቆመበት ይቀጥላል — ሰዓቱ በጭፍን እንደገና አያጀምርም።"
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "አሁን {{rate}} ታገኛለህ"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "ገቢ ከተገኘ {{days}} ቀናት በኋላ የሚከፈል ይሆናል እና ክፍያዎች ወርሃዊ ናቸው።"
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "የክፍያ ሐዲዶች እስካሁን አልተበሩም — ሐዲዶች (የባንክ ማስተላለፍ ወይም Stripe) አልተገናኙም ስለዚህ ዛሬ መላክ አይቻልም። ገቢህ ይከማቻል እና ከላይ ባለው መርሃ ግብር የሚከፈል ይሆናል፤ ሐዲዶች ከተገናኙ በኋላ ይህ ክፍል ዘዴዎቹን ይላል።"
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "ተገኝቷል {{earned}} · የሚከፈል {{payable}} · የተከፈለ {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "ራስ-ሪፈራል አይቆጠርም፣ አንድ ክፍያ በጭፍን ሁለት ጊዜ አያመጣም። የተረጋገጠ አላግባብ መጠቀም — ለማታለል የተደጋገሙ መለያዎችን ጨምሮ — ከፕሮግራሙ ያስወግድሃል፦ በመጀመሪያ ሦስት ወራት፣ በሁለተኛ ዘለዓለም። ከፕሮግራሙ ብቻ — ከ{{site}}-መለያህ በጭፍን አይደለም።"
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "የመድረክ ምስክርነቶች"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "እያንዳንዱ ምርት የሪፈራል እንቅስቃሴውን ለዚህ አስተናጋጅ የሚዘግብባቸው ምስክርነቶች። እያንዳንዱ ሙሉ ምርትን ይወክላል፣ አንድ የሥራ ቦታ አይደለም።"
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "የመድረክ ምስክርነቶች የሥራ ቦታ ባለቤት ናቸው።"
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "ምስክርነት አውጣ"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "መድረክ"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "መለያ"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "ለምሳሌ AI Office ምርት"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "እስከ (ቀናት) ያበቃል"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "ምስክርነት አውጣ"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "ያሉ ምስክርነቶች"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "እስካሁን የመድረክ ምስክርነቶች የሉም።"
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "የደንበኛ መታወቂያ"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "ተፈጥሯል"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "ያበቃል"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "ሁኔታ"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "መጨረሻ ጥቅም"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "እርምጃዎች"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "ንቁ"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "የተሰረዘ"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "ጊዜው ያለፈበት"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "በጭፍን"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "በ{{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "አሽከርክር"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "ሰርዝ"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "ይህ ምስክርነት ይሽከረከር? የድሮ እሴት ወዲያውኑ ይቆማል፣ አዲሱ አንድ ጊዜ ብቻ ይታያል።"
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "ይህ ምስክርነት ይሰረዝ? የሚጠቀመው ምርት ወዲያውኑ ማመሳሰል ያቆማል። መመለስ አይቻልም።"
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "አዲሱ ምስክርነትህ — አሁን ቅዳ"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "የተሽከረከረ ምስክርነትህ — አሁን ቅዳ"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "ሙሉ ምስክርነት የሚታይበት ብቸኛ ጊዜ። ሃሽ ተደርጎ ይቀመጣል እና እንደገና አይታይም — አሁን ቅዳና በምርት ቅንብሮች ውስጥ አስቀምጥ።"
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "ቅዳ"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "ተቀድቷል"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "ተጠናቋል"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "ምስክርነት ወጥቷል"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "ምስክርነት ተሽከርክሯል"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "ምስክርነት ተሰርዟል"
     }
   }
 }
