@@ -421,6 +421,750 @@
     "teaminvites.inviteYourAccountantOrTaxPro": {
       "en": "Invite your accountant or tax pro — they join with the right permissions\n        and can switch between all the workspaces they serve.",
       "draft": "మీ అకౌంటెంట్ లేదా పన్ను నిపుణుడిని ఆహ్వానించండి — వారు సరైన అనుమతులతో చేరతారు\nమరియు వారు సేవ చేసే అన్ని వర్క్‌స్పేస్‌ల మధ్య మారవచ్చు."
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "మీ పాస్‌వర్డ్ రీసెట్ చేయండి"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "మీ ఖాతా ఇమెయిల్ ఇవ్వండి, కొత్త పాస్‌వర్డ్ లింక్ పంపుతాము."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "ఇమెయిల్"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "నాకు లింక్ పంపండి"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "పంపుతోంది…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "ఇన్‌బాక్స్ చూడండి"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "ఆ ఇమెయిల్ ఖాతా ఉంటే లింక్ వస్తోంది. గడువు 1 గంట."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "సైన్ ఇన్‌కు తిరిగి వెళ్లండి"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "ఇమెయిల్ చిరునామా ఇవ్వండి"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "కొత్త పాస్‌వర్డ్ సెట్ చేయండి"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "ఖాతా కోసం కొత్త పాస్‌వర్డ్ ఎంచుకోండి."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "కొత్త పాస్‌వర్డ్"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "కొత్త పాస్‌వర్డ్ నిర్ధారించండి"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 అక్షరాలు లేదా ఎక్కువ."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "పాస్‌వర్డ్ నవీకరించండి"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "నవీకరిస్తోంది…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "పాస్‌వర్డ్లు సరిపోలలేదు."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "కనీసం 12 అక్షరాలు కావాలి."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "పాస్‌వర్డ్ నవీకరించబడింది"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "పాస్‌వర్డ్ మారింది, ఇతర సెషన్లు లాగ్అవుట్. కొత్త పాస్‌వర్డ్‌తో సైన్ ఇన్ చేయండి."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "సైన్ ఇన్‌కు కొనసాగండి"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "లింక్ చెల్లదు"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "లింక్ చెల్లదు, గడువు ముగిసింది లేదా వాడబడింది. కొత్తది అడిగి మళ్లీ ప్రయత్నించండి."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "కొత్త లింక్ అడగండి"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "లింక్ తనిఖీ అవుతోంది…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "జీతాల ట్రాకింగ్:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "యాప్ నిజమైన 2026 కోతను లెక్కిస్తుంది (ప్రతి ఉద్యోగి W-4 నుండి ఫెడరల్ Pub 15-T, పరిమితి వర్తించే FICA, CA, NY పట్టికలు), ప్రతి పన్ను బాధ్యతను గడువుతో ట్రాక్ చేస్తుంది, 941/940/W-2 వర్క్‌పేపర్లు సిద్ధం చేస్తుంది. ఉద్యోగులకు జీతం ఇవ్వదు, పన్ను జమ చేయదు, దాఖలు చేయదు — బాధ్యత జాబితా నుండి మీరే జమ చేస్తారు, కాబట్టి మొత్తాలు, తేదీలు సరైనవి."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "బాధ్యతలు"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "సంస్థ"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "గడువు"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "చెల్లించినట్లు గుర్తించండి"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "మొత్తం పేరుకున్నది (సంస్థలకు బాకీ)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "పోస్ట్ చేసిన ప్రతి రన్ ఇక్కడ తన పన్ను బాధ్యతలను గడువులతో జోడిస్తుంది. ప్రతి సంస్థకు మీరే చెల్లించండి (EFTPS / EDD / రాష్ట్ర పోర్టల్), అడ్డు వరుస గుర్తించండి. యాప్ ఎప్పుడూ డబ్బు కదపదు."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "రన్ తిప్పండి"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "రన్ తిప్పబడింది (సర్దుబాటు ఎంట్రీ పోస్ట్)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "మొత్తం యజమాని ఖర్చు"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "వర్క్‌పేపర్లు (సన్నాహం మాత్రమే — ఇక్కడ దాఖలు కాదు)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "ఉద్యోగి పన్ను ప్రొఫైల్"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "పని రాష్ట్రం"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "పన్ను స్థితి"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 ఆధారితులు $/ఏడాది"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 ఇతర ఆదాయం $/ఏడాది"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 తగ్గింపులు $/ఏడాది"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 అదనపు కోత $/కాలం"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "బహుళ ఉద్యోగాలు (W-4 దశ 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 ఫైల్‌లో"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "రాష్ట్ర అలవెన్సులు"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "రాష్ట్ర తగ్గింపు అలవెన్సులు (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "విభాగం"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "జీతం తేదీ"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA రేట్లు: CA 3.4% మరియు NY 4.1% (కొత్త యజమాని డిఫాల్ట్) అంతర్నిర్మితం; ఇతర రాష్ట్రాలకు API ద్వారా రేటు కావాలి, లేకపోతే NOT_IMPLEMENTED — ఎప్పుడూ నిశ్శబ్ద సున్నా కాదు."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "మిగిలిన రికార్డు తన విలువలు ఉంచుకుంటుంది; ఖాళీలు మరో రికార్డు నుండి నింపబడతాయి. విలీన రికార్డు ఉంచబడుతుంది (ఎప్పుడూ తొలగించబడదు), విలీన చరిత్ర నుండి వెనక్కి తీసుకోవచ్చు."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "స్వతంత్ర డేటా-శుభ్రత API యొక్క API కీలు, వినియోగం, పత్రాలు — కన్సోల్ ఇంజనే, HTTP ద్వారా."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API కీలు"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "కొత్త కీ జారీ చేయండి"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "కీ సృష్టించండి"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "ఇంకా API కీలు లేవు. API పిలవడానికి పైన జారీ చేయండి."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "ఈ కీ రద్దు చేయాలా?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "కీతో కాల్స్ వెంటనే ఆగుతాయి. వెనక్కి రాదు."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "కీ రద్దు చేయండి"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "కీ రద్దయింది"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "మీ కొత్త API కీ"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "ఇప్పుడే కాపీ చేయండి — భద్రత కోసం పూర్తి కీ ఈసారి మాత్రమే కనిపిస్తుంది, సాదా టెక్స్ట్‌లో ఎప్పుడూ నిల్వ చేయబడదు."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "కీ మొదటి కాల్‌తో వినియోగం ఇక్కడ కనిపిస్తుంది."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "కీ ప్రకారం"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "ప్రతి కాల్‌లో కీ పంపండి, X-API-Key హెడర్ లేదా Bearer టోకెన్‌గా. కీ తన వర్క్‌స్పేస్‌ను మాత్రమే చూస్తుంది — వర్క్‌స్పేస్ కీ నుండి వస్తుంది, అభ్యర్థన నుండి ఎప్పుడూ కాదు."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API కీ"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "పరిమితులు కీకి. పరిమిత కాల్ Retry-After హెడర్‌తో 429 జవాబిస్తుంది, ప్రతి కాల్ — తిరస్కరించినవి సహా — వినియోగ ట్యాబ్‌లో నమోదవుతుంది."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "కొలత రికార్డుల నుండి లెక్కించిన కీ వినియోగం."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "దుకాణం ప్రణాళిక, ధర ఆకృతీకరణ."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "కీ లేదు, తెలియదు లేదా రద్దయింది."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "వర్క్‌స్పేస్ DataClean సభ్యత్వం క్రియాశీలం కాదు — API కోసం పునరుద్ధరించండి."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "కీ నెలవారీ అడ్డు వరుస కోటా అయిపోయింది."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "లోడ్ కాల్‌కు పరిమాణ పరిమితి దాటింది."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "లోడ్ చెడింది — rows లేదా csv_text పంపండి."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "DataClean కీ కనెక్ట్ చేయండి"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API తన కీనే వాడుతుంది (mdck_తో మొదలవుతుంది). ఫైళ్లను ఇంజన్ ద్వారా నడపడానికి మీది ఇక్కడ అతికించండి: ముందస్తు చూపు, డౌన్‌లోడ్ పూర్తి శుభ్రత, నకిలీ స్కాన్, ఒంటరి సరిదిద్దులు — ప్రతి కాల్ కీపై కొలువబడుతుంది."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "DataClean కీలా లేదు — mdck_తో మొదలవుతుంది."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "కీ ఈ ట్యాబ్ జ్ఞాపకంలో మాత్రమే — ఎప్పుడూ నిల్వ చేయబడదు. కీ కావాలా?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "చదవలేని విలువలు ఉంచబడతాయి, అంచనా వేయబడవు. వినియోగం కీకి కొలువబడుతుంది, పరిమితులు సాదా 429 జవాబిస్తాయి."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "కీ తీసుకోండి"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "కన్సోల్‌లో API కీ జారీ చేయండి. ఒకసారి కనిపిస్తుంది, హాష్‌లో నిల్వ, వర్క్‌స్పేస్‌దే."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "ప్రతి కాల్ కొలువబడుతుంది — కాల్స్, అడ్డు వరుసలు, కీ, ఎండ్‌పాయింట్‌కు — కన్సోల్ వినియోగ పేజీలో."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "తాత్కాలిక ధర — తుది ధర నిర్ణయించలేదు."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "ఆపై ప్రతి 1,000 అదనపు అడ్డు వరుసలకు {{price}}"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "రెండు భాగాలు కప్పే ఒక నెలవారీ ధర. DataClean ఈరోజే సిద్ధం."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "చెక్‌అవుట్ పరీక్ష మోడ్‌లో — ఛార్జ్ లేదు."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean Mind at Ease Solutionsలో భాగం. డెమో ఏమీ ఉంచదు; సభ్యత్వాలు Stripe ద్వారా బిల్ అవుతాయి."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "వర్క్‌స్పేస్ పూర్తి DataClean API — శుభ్రత, డీడూప్, సాధారణీకరణ, కీకి కొలత, ప్రతి మార్పు వివరించబడింది."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "జాబితాలకు కొద్ది మాయ ఇవ్వండి"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "ఒక సభ్యత్వం, Stripe చెల్లింపు నిర్ధారించగానే ఆన్ — సెటప్ కాల్స్ లేవు, నిరీక్షణ గది లేదు."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "ప్రణాళిక ఎంచుకోండి"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "చెల్లింపు"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "పూర్తయింది"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "చెక్‌అవుట్ పిలుస్తోంది…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "ఆన్‌లైన్ చెక్‌అవుట్ ఇంకా ఆన్‌లో లేదు"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean తాను సిద్ధం — వర్క్‌స్పేస్ చెల్లింపు స్విచ్ మాత్రమే ఇంకా పడలేదు. ఇక్కడ ఏదీ మీ నుండి వసూలు చేయలేదు, నటించము కూడా."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean వర్క్‌స్పేస్‌లో ఇప్పటికే ఆన్‌లో ఉంది"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "సభ్యత్వం {{status}}. కీలు జారీ చేసి వినియోగం చూడటానికి కన్సోల్ తెరవండి."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean కన్సోల్ తెరవండి"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studio తెరవండి"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ నెల"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "త్వరలో"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "ఇప్పుడు అందుబాటులో"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "నిరీక్షణ, రక్షణ, స్వయంచాలక మరమ్మత్తు — విడుదల రోజు అమ్మకానికి."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "వర్క్‌స్పేస్ ప్రతి జాబితాకు శుభ్రత, డీడూప్, సాధారణీకరణ."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "ఇద్దరు సంరక్షకులు, ఒక ధర — Empire Security Suite రాగానే బండిల్ తెరుచుకుంటుంది."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / నెల ఆదా చేయండి"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} విడిగా"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "ఎంచుకోబడింది"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "చెల్లింపుకు వెళ్లండి"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "సురక్షిత చెక్‌అవుట్ మొదలవుతోంది…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "చెక్‌అవుట్ మొదలు కాలేదు — మళ్లీ ప్రయత్నించండి."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "చెల్లింపులు Stripeపై నడుస్తాయి — కార్డు సర్వర్లను తాకదు"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "ఎప్పుడు కావాలంటే అప్పుడు రద్దు చేయండి — చెల్లించిన నెల చివరి వరకు యాక్సెస్"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "జాబితాలు మీవే — ఎప్పుడు కావాలంటే అప్పుడు డేటా తొలగించండి"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "పరీక్ష మోడ్ — నిజ ఛార్జ్ లేదు"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "లోపల ఉన్నారు — DataCleanకు స్వాగతం"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe చెల్లింపు నిర్ధారించింది. నిర్ధారణ రాగానే వర్క్‌స్పేస్ యాక్సెస్ ఆన్ — సాధారణంగా సెకన్లలో."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean వర్క్‌స్పేస్‌లో ఇప్పుడు క్రియాశీలం. కీ జారీ చేసి వాడండి."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "ఇంకా Stripeతో నిర్ధారిస్తోంది — పేజీ స్వయంగా మళ్లీ తనిఖీ చేస్తుంది లేదా రిఫ్రెష్ నొక్కండి."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "స్థితి రిఫ్రెష్ చేయండి"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "ఛార్జ్ లేదు, కోపం లేదు"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "చెల్లింపుకు ముందే చెక్‌అవుట్ రద్దయింది. సిద్ధమైనప్పుడు ప్రణాళిక ఇక్కడే."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "ప్రణాళికలకు తిరిగి వెళ్లండి"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "మరో సంరక్షకుడు వస్తోంది"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite విడుదల రోజు Empire Digital Data Cleanతో బండిల్‌లో చేరుతుంది — విడిగా కొనడం కంటే సభ్యులు నెలకు {{amount}} ఆదా చేస్తారు."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "చేరడానికి రెండు ఉచిత బహుమతులు — ఎప్పటికీ మీవే, ప్రణాళిక అవసరం లేదు. ఒక నిజ ఫైల్ శుభ్రం చేసి మొదటి త్రైమాసిక అంచనా వ్రాతపూర్వకంగా తీసుకోండి."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "ఏడాది ఎక్కడుందో స్థూలంగా చెప్పండి, పన్ను ఇంజన్ మొదటి త్రైమాసిక అంచనా వ్రాస్తుంది — మొత్తాలు, విభజన, చెల్లింపు షెడ్యూల్, సంఖ్యల వెనుక వర్క్‌పేపర్లు. అంచనాలు మాత్రమే; మేము ఎప్పుడూ దాఖలు చేయము."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "ఈ ఏడాది ఇప్పటివరకు నికర లాభం ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 వేతనాలు, ఉంటే ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "ఇప్పటికే చేసిన అంచనా చెల్లింపులు ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} రాష్ట్ర పన్ను మాడ్యూల్ ఇంకా నిర్మించలేదు — అంచనా ఫెడరల్‌ను మాత్రమే కవర్ చేస్తుంది, స్పష్టంగా చెబుతుంది. రాష్ట్ర భాగాన్ని $0గా నటించదు."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "త్రైమాసిక చెల్లింపు షెడ్యూల్"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "సురక్షిత-ఆశ్రయ వార్షిక చెల్లింపు"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "బహుమతి కార్డు తలుపుతో వస్తుంది"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "ఫైల్ శుభ్రత అందరికీ — కార్డు ఎప్పుడూ కాదు. వ్రాతపూర్వక పన్ను అంచనా కార్డు opt-inతో వస్తుంది: కార్డు తలుపుకు వెళ్లండి, బహుమతి అన్‌లాక్; మొదటి చెల్లింపు నెల సగం, మొదటి రోజు నుండి రెఫరల్. పరీక్షలో ఛార్జ్ లేదు; ముగియకముందే రద్దు చేస్తే ఎప్పుడూ ఛార్జ్ కాదు."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "ఒకేసారి ఒక ప్రశ్న, సామాన్య భాషలో — గైడ్ మాట్లాడుతూ అదే చెక్‌లిస్ట్ నింపుతుంది. సెటప్ దాటిన పన్ను/న్యాయ ప్రశ్నలు మనిషికి, ఎప్పుడూ ఆశువుగా కాదు."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "మీ {{site}} లింక్ పంచుకోండి. దాని ద్వారా వచ్చి చెల్లించే కస్టమర్ అయ్యేవారు మీ రెఫరల్ — నిజంగా చెల్లించిన దానిలో శాతం మూడేళ్ల వరకు పొందుతారు."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "మొదటి మూడు చెల్లింపు రెఫరల్స్ ఇంకా నగదు తేవు — కానీ మూడోది ఉచిత నెల ఇస్తుంది. నాలుగో చెల్లింపుతో మీరు అర్హులు, ఆ రోజు నుండి అందరిపై పొందుతారు. కమిషన్ అర్హత రోజు నుండి; ముందస్తు చెల్లింపులు లెక్కలోకి రావు — వెనక్కి కాదు. మొదటి నలుగురి గడియారాలు అర్హత రోజు మొదలవుతాయి; తర్వాతవి మొదటి చెల్లింపున. అర్హత నెల పూర్తిగా లెక్క."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "ఇంకా కాదు — {{goal}} చెల్లింపుల్లో {{count}}."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "ఉచిత నెల సంపాదించారు: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "ప్రతి రెఫరల్‌పై ఏమి పొందుతారు"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "చెల్లించిన దానిలో"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "కేవలం {{threshold}} లేదా ఎక్కువ క్రియాశీల చెల్లింపులతో తీసుకొచ్చిన రెఫరల్స్‌పై. సంఖ్య తగ్గినా నాలుగో ఏడాది శాశ్వతంగా ఉంచుకుంటారు; పరిమితి కంటే తగ్గితే కొత్తవి ఆగకముందే {{grace}} నెలలు ఎక్కండి."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "నిజంగా వసూలైన దానిపైనే పొందుతారు — ఇన్‌వాయిస్/వాగ్దానాలపై ఎప్పుడూ కాదు. రీఫండ్/ఛార్జ్‌బ్యాక్‌పై కమిషన్ సర్దుబాటు/తిప్పబడుతుంది; మీకు చెల్లించి ఉంటే తదుపరి చెల్లింపులో ప్రతికూల సర్దుబాటు. రెఫరల్ చెల్లిస్తున్నంత కమిషన్ బతుకుతుంది: రద్దు చేస్తే ఆగుతుంది; గడియారం నడుస్తుండగా తిరిగొస్తే ఆగిన చోట నుండి కొనసాగుతుంది — గడియారం ఎప్పుడూ మళ్లీ మొదలు కాదు."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "ఇప్పుడు {{rate}} పొందుతున్నారు"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "సంపాదన {{days}} రోజుల తర్వాత చెల్లించదగ్గది, చెల్లింపులు నెలవారీ."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "చెల్లింపు పట్టాలు ఇంకా తెరవలేదు — పట్టాలు (బ్యాంకు/ Stripe) కలపలేదు కాబట్టి ఈరోజు పంపలేము. సంపాదన పేరుకుని పై షెడ్యూల్ ప్రకారం చెల్లించదగ్గది; పట్టాలు కలపగానే భాగం పద్ధతులు చెబుతుంది."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "సంపాదించింది {{earned}} · చెల్లించదగ్గది {{payable}} · చెల్లించింది {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "స్వీయ-రెఫరల్ లెక్కలోకి రాదు, ఒక చెల్లింపు రెండుసార్లు తేదు. నిరూపిత దుర్వినియోగం — ఆట కోసం నకిళ్లతో సహా — కార్యక్రమం నుండి తొలగిస్తుంది: మొదటిసారి మూడు నెలలు, రెండోసారి శాశ్వతం. కార్యక్రమం నుండి మాత్రమే — {{site}} ఖాతా నుండి ఎప్పుడూ కాదు."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "ప్లాట్‌ఫారమ్ ఆధారాలు"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "ప్రతి ఉత్పత్తి హోస్ట్‌కు రెఫరల్ కార్యకలాపం నివేదించే ఆధారాలు. ప్రతిదీ పూర్తి ఉత్పత్తి తరపున మాట్లాడుతుంది, ఒక వర్క్‌స్పేస్ తరపున కాదు."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "ప్లాట్‌ఫారమ్ ఆధారాలు వర్క్‌స్పేస్ యజమానికి చెందినవి."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "ఆధారాలు జారీ చేయండి"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "ప్లాట్‌ఫారమ్"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "లేబుల్"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "ఉదా. AI Office ఉత్పత్తి"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(రోజుల్లో) గడువు ముగుస్తుంది"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "ఆధారాలు జారీ చేయండి"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "ఉన్న ఆధారాలు"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "ఇంకా ప్లాట్‌ఫారమ్ ఆధారాలు లేవు."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "క్లయింట్ ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "సృష్టించబడింది"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "గడువు ముగుస్తుంది"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "స్థితి"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "చివరి వినియోగం"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "చర్యలు"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "క్రియాశీలం"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "రద్దయింది"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "గడువు ముగిసింది"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "ఎప్పుడూ కాదు"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} ద్వారా"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "తిప్పండి"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "రద్దు చేయండి"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "ఆధారాలు తిప్పాలా? పాత విలువ వెంటనే ఆగుతుంది, కొత్తది ఒకసారి కనిపిస్తుంది."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "ఆధారాలు రద్దు చేయాలా? వాడే ఉత్పత్తి వెంటనే సమకాలీకరణ ఆపుతుంది. వెనక్కి రాదు."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "మీ కొత్త ఆధారాలు — ఇప్పుడే కాపీ చేయండి"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "మీ తిప్పిన ఆధారాలు — ఇప్పుడే కాపీ చేయండి"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "పూర్తి ఆధారాలు కనిపించే ఏకైక సారి. హాష్‌లో నిల్వ, మళ్లీ కనిపించదు — ఇప్పుడే కాపీ చేసి ఉత్పత్తి సెట్టింగుల్లో ఉంచండి."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "కాపీ చేయండి"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "కాపీ అయింది"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "పూర్తయింది"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "ఆధారాలు జారీ అయ్యాయి"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "ఆధారాలు తిప్పబడ్డాయి"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "ఆధారాలు రద్దయ్యాయి"
     }
   }
 }
