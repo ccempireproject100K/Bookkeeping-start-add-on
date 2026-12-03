@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Beim Sprechen können Sie sagen: weiter · überspringen · zurück · stopp.",
+  "dictation.denied": "Mikrofon ist blockiert, tippen Sie also. Um Ihre Stimme zu nutzen, erlauben Sie das Mikrofon in den Browsereinstellungen.",
+  "dictation.error": "Spracheingabe gestoppt. Versuchen Sie es erneut oder tippen Sie.",
+  "dictation.fillByTalking": "Per Sprechen ausfüllen",
+  "dictation.langError": "Ihr Browser kann in dieser Sprache nicht zuhören. Sprachstopp — wechseln Sie die Seitensprache oder tippen Sie.",
+  "dictation.listening": "Höre zu… jetzt sprechen",
+  "dictation.privacy": "Ihr Browser (Apple oder Google) wandelt Sprache in Text um. Mind at Ease Solutions erhält nur den Text, den Sie behalten.",
+  "dictation.stop": "Stopp",
+  "dictation.tapToTalk": "Tippen zum Sprechen",
+  "dictation.unsupported": "Spracheingabe gibt es in diesem Browser nicht. Tippen Sie oder nutzen Sie die Mikrofontaste der Telefontastatur.",
+  "dictation.walkDone": "Fertig — prüfen Sie alles und tippen Sie unten zum Abschließen. Nichts wurde gesendet.",
+  "dictation.walkPrompt": "{{label}} — jetzt sprechen oder „weiter“ sagen zum Überspringen.",
+  "dictation.walkStopped": "Spracheingabe gestoppt. Nichts gesendet — prüfen Sie das Formular und schließen Sie per Schaltfläche ab.",
+  "dictation.browserNote": "Spracheingabe kommt vom Browser — geht in Chrome und Edge, kann in Safari abweichen, in Firefox nicht verfügbar. Tippen geht immer.",
+  "dictation.browserNoteService": "Spracheingabe geht in Chrome, Edge und Firefox, kann in Safari abweichen. Tippen geht immer.",
+  "dictation.privacyService": "Ihre Stimme geht an unseren Sprachdienst (Cloudflare) zur Texterkennung. Nichts Gesagtes wird von dieser Seite aufgenommen."
+}
