@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "বলতে বলতে বলুন: পরের · এড়িয়ে · ফিরে · থামো।",
+  "dictation.denied": "মাইক্রোফোন বন্ধ, তাই টাইপ করুন। বলতে মাইক ব্যবহারে ব্রাউজার সেটিংসে অনুমতি দিন।",
+  "dictation.error": "ভয়েস টাইপিং থেমেছে। আবার চেষ্টা বা টাইপ করুন।",
+  "dictation.fillByTalking": "বলে পূরণ করুন",
+  "dictation.langError": "ব্রাউজার ভাষাটি শুনতে পারে না। ভয়েস পূরণ থেমেছে — পৃষ্ঠা ভাষা বদলান বা টাইপ চালান।",
+  "dictation.listening": "শুনছি… এখন বলুন",
+  "dictation.privacy": "ব্রাউজার (Apple বা Google) কথা টেক্সট করে। Mind at Ease Solutions শুধু রাখা টেক্সট পায়।",
+  "dictation.stop": "থামো",
+  "dictation.tapToTalk": "বলতে ট্যাপ করুন",
+  "dictation.unsupported": "ব্রাউজারে ভয়েস টাইপিং নেই। টাইপ করুন বা ফোন কিবোর্ডের মাইক চাবি ব্যবহার করুন।",
+  "dictation.walkDone": "সম্পূর্ণ — সব পরীক্ষা করে নিচে বোতাম চাপুন। কিছু পাঠানো হয়নি।",
+  "dictation.walkPrompt": "{{label}} — এখন বলুন বা এড়াতে “পরের” বলুন।",
+  "dictation.walkStopped": "ভয়েস পূরণ থেমেছে। কিছু পাঠানো হয়নি — ফর্ম পরীক্ষা করে নিজে বোতামে শেষ করুন।",
+  "dictation.browserNote": "ভয়েস টাইপিং ব্রাউজার দেয় — Chrome ও Edge-তে চলে, Safari-তে ভিন্ন হতে পারে, Firefox-এ নেই। টাইপ সবসময় চলে।",
+  "dictation.browserNoteService": "ভয়েস টাইপিং Chrome, Edge ও Firefox-তে চলে, Safari-তে ভিন্ন হতে পারে। টাইপ সবসময় চলে।",
+  "dictation.privacyService": "কথা আমাদের ভয়েস সেবায় (Cloudflare) গিয়ে টেক্সট হয়। সাইট বলা কিছু রেকর্ড করে না।"
+}
