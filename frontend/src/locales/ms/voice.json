@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Semasa bercakap anda boleh kata: terus · langkau · kembali · berhenti.",
+  "dictation.denied": "Mikrofon disekat, jadi taip sahaja. Untuk memakai suara, benarkan mikrofon dalam tetapan penyemak imbas.",
+  "dictation.error": "Menaip suara berhenti. Cuba lagi, atau taip.",
+  "dictation.fillByTalking": "Isi dengan bercakap",
+  "dictation.langError": "Penyemak imbas anda tidak boleh mendengar dalam bahasa ini. Isian suara berhenti — tukar bahasa halaman atau terus taip.",
+  "dictation.listening": "Mendengar… bercakap sekarang",
+  "dictation.privacy": "Penyemak imbas anda (Apple atau Google) menukar suara jadi teks. Mind at Ease Solutions hanya menerima teks yang anda simpan.",
+  "dictation.stop": "Berhenti",
+  "dictation.tapToTalk": "Ketik untuk bercakap",
+  "dictation.unsupported": "Menaip suara tiada dalam penyemak imbas ini. Taip, atau guna kekunci mikrofon pada papan kekunci telefon.",
+  "dictation.walkDone": "Siap — semak semua kemudian ketik butang di bawah untuk selesai. Tiada apa dihantar.",
+  "dictation.walkPrompt": "{{label}} — bercakap sekarang, atau kata “terus” untuk langkau.",
+  "dictation.walkStopped": "Isian suara berhenti. Tiada apa dihantar — semak borang, kemudian selesaikan lewat butang.",
+  "dictation.browserNote": "Menaip suara dari penyemak imbas — jalan di Chrome dan Edge, boleh berbeza di Safari, tiada di Firefox. Menaip sentiasa jalan.",
+  "dictation.browserNoteService": "Menaip suara jalan di Chrome, Edge, dan Firefox, boleh berbeza di Safari. Menaip sentiasa jalan.",
+  "dictation.privacyService": "Suara anda dihantar ke perkhidmatan suara kami (Cloudflare) untuk jadi teks. Tiada apa yang anda kata dirakam tapak ini."
+}
