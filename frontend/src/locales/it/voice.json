@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Parlando puoi dire: avanti · salta · indietro · stop.",
+  "dictation.denied": "Microfono bloccato, quindi digita. Per usare la voce, abilita il microfono nelle impostazioni del browser.",
+  "dictation.error": "Dettatura interrotta. Riprova o digita.",
+  "dictation.fillByTalking": "Compila parlando",
+  "dictation.langError": "Il tuo browser non ascolta in questa lingua. Dettatura ferma — cambia lingua o digita.",
+  "dictation.listening": "Ascolto… parla ora",
+  "dictation.privacy": "Il tuo browser (Apple o Google) trasforma la voce in testo. Mind at Ease Solutions riceve solo ciò che tieni.",
+  "dictation.stop": "Stop",
+  "dictation.tapToTalk": "Tocca per parlare",
+  "dictation.unsupported": "La dettatura non c'è in questo browser. Digita, o usa il microfono della tastiera.",
+  "dictation.walkDone": "Fatto — controlla tutto e tocca il pulsante per finire. Niente inviato.",
+  "dictation.walkPrompt": "{{label}} — parla ora, o di' “avanti” per saltare.",
+  "dictation.walkStopped": "Dettatura ferma. Niente inviato — controlla e finisci dal pulsante.",
+  "dictation.browserNote": "La dettatura è del browser — va in Chrome ed Edge, può variare in Safari, non c'è in Firefox. Digitare funziona sempre.",
+  "dictation.browserNoteService": "La dettatura va in Chrome, Edge e Firefox, può variare in Safari. Digitare funziona sempre.",
+  "dictation.privacyService": "La tua voce va al nostro servizio vocale (Cloudflare) per diventare testo. Niente di ciò che dici è registrato da questo sito."
+}

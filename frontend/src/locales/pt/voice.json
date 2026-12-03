@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Falando, diga: próximo · pular · voltar · parar.",
+  "dictation.denied": "Microfone bloqueado — digite. Para falar, libere o microfone nas configurações.",
+  "dictation.error": "Ditado parou. Tente de novo ou digite.",
+  "dictation.fillByTalking": "Preencha falando",
+  "dictation.langError": "Seu navegador não ouve neste idioma. Ditado parado — troque o idioma ou digite.",
+  "dictation.listening": "Ouvindo… fale agora",
+  "dictation.privacy": "Seu navegador (Apple ou Google) vira fala em texto. A Mind at Ease Solutions só recebe o que você guardar.",
+  "dictation.stop": "Parar",
+  "dictation.tapToTalk": "Toque para falar",
+  "dictation.unsupported": "Ditado não disponível aqui. Digite ou use o microfone do teclado.",
+  "dictation.walkDone": "Pronto — confira tudo e toque no botão para terminar. Nada foi enviado.",
+  "dictation.walkPrompt": "{{label}} — fale agora, ou diga “próximo” para pular.",
+  "dictation.walkStopped": "Ditado parado. Nada foi enviado — confira e termine pelo botão.",
+  "dictation.browserNote": "O ditado é do navegador — vai em Chrome e Edge, pode variar no Safari, não há no Firefox. Digitar sempre funciona.",
+  "dictation.browserNoteService": "Ditado funciona em Chrome, Edge e Firefox, pode variar no Safari. Digitar sempre funciona.",
+  "dictation.privacyService": "Sua voz vai ao nosso serviço de fala (Cloudflare) para virar texto. Nada do que diz é gravado por este site."
+}
