@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "બોલતાં કહી શકો: આગળ · છોડો · પાછળ · અટકો.",
+  "dictation.denied": "માઈક બંધ છે, તેથી ટાઈપ કરો. બોલવા બ્રાઉઝર સેટિંગ્સમાં માઈકને મંજૂરી આપો.",
+  "dictation.error": "વૉઈસ ટાઈપિંગ અટક્યું. ફરી પ્રયાસ કરો કે ટાઈપ કરો.",
+  "dictation.fillByTalking": "બોલીને ભરો",
+  "dictation.langError": "બ્રાઉઝર આ ભાષા સાંભળી શકતું નથી. વૉઈસ ભરણ અટક્યું — પાનું ભાષા બદલો કે ટાઈપ ચાલુ રાખો.",
+  "dictation.listening": "સાંભળી રહ્યું છે… હવે બોલો",
+  "dictation.privacy": "બ્રાઉઝર (Apple કે Google) બોલીને લખાણ બનાવે. Mind at Ease Solutions ફક્ત રાખેલું લખાણ લે.",
+  "dictation.stop": "અટકો",
+  "dictation.tapToTalk": "બોલવા ટેપ કરો",
+  "dictation.unsupported": "આ બ્રાઉઝરમાં વૉઈસ ટાઈપિંગ નથી. ટાઈપ કરો કે ફોન કીબોર્ડની માઈક કી વાપરો.",
+  "dictation.walkDone": "પૂર્ણ — બધું તપાસી નીચે બટન દબાવો. કંઈ મોકલાયું નથી.",
+  "dictation.walkPrompt": "{{label}} — હવે બોલો કે છોડવા “આગળ” કહો.",
+  "dictation.walkStopped": "વૉઈસ ભરણ અટક્યું. કંઈ મોકલાયું નથી — ફોર્મ તપાસી જાતે બટનથી પૂરું કરો.",
+  "dictation.browserNote": "વૉઈસ ટાઈપિંગ બ્રાઉઝરની — Chrome અને Edge માં ચાલે, Safari માં જુદી પડી શકે, Firefox માં નથી. ટાઈપ હંમેશ ચાલે.",
+  "dictation.browserNoteService": "વૉઈસ ટાઈપિંગ Chrome, Edge અને Firefox માં ચાલે, Safari માં જુદી પડી શકે. ટાઈપ હંમેશ ચાલે.",
+  "dictation.privacyService": "બોલી અમારી વૉઈસ સેવા (Cloudflare) પાસે જઈ લખાણ બને. સાઈટ બોલેલું રેકોર્ડ કરતી નથી."
+}

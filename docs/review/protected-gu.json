@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "એકાઉન્ટન્ટ / કર પ્રો"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "પાસવર્ડ રીસેટ કરો"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "ખાતા ઇમેઇલ આપો, નવા પાસવર્ડની લિંક મોકલીશું."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "ઇમેઇલ"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "મને લિંક મોકલો"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "મોકલી રહ્યું છે…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "ઇનબૉક્સ જુઓ"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "ઇમેઇલનું ખાતું હોય તો લિંક આવી રહી છે. મુદત ૧ કલાક."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "સાઈન ઇન પર પાછા જાઓ"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "ઇમેઇલ સરનામું આપો"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "નવો પાસવર્ડ સેટ કરો"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "ખાતા માટે નવો પાસવર્ડ પસંદ કરો."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "નવો પાસવર્ડ"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "નવો પાસવર્ડ પાકો કરો"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "૧૨ અક્ષર કે વધુ."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "પાસવર્ડ અદ્યતન કરો"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "અદ્યતન થઈ રહ્યું છે…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "પાસવર્ડ મળતા નથી."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "ઓછામાં ઓછા ૧૨ અક્ષર જોઈએ."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "પાસવર્ડ અદ્યતન થયું"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "પાસવર્ડ બદલાયો, બીજા સત્રો લોગઆઉટ. નવા પાસવર્ડથી સાઈન ઇન કરો."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "સાઈન ઇન તરફ વધો"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "લિંક અમાન્ય છે"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "લિંક અમાન્ય, મુદત પૂરી કે વપરાયેલી. નવી માગી ફરી પ્રયાસ કરો."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "નવી લિંક માગો"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "લિંક તપાસાઈ રહી છે…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "પગાર ટ્રેકિંગ:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "એપ સાચી ૨૦૨૬ કપાત ગણે છે (દરેક કર્મચારીના W-4 માંથી ફેડરલ Pub 15-T, મર્યાદા લાગુ FICA, CA અને NY કોષ્ટકો), દરેક કર દેણું મુદત સાથે ટ્રેક કરે છે, ૯૪૧/૯૪૦/W-2 કાર્ય-કાગળ તૈયાર કરે છે. કર્મચારીઓને પગાર આપતું નથી, કર ભરતું નથી, દાખલ કરતું નથી — દેણું યાદીમાંથી તમે ભરો છો, તેથી રકમો અને તારીખો બરાબર."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "દેણાં"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "સંસ્થા"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "મુદત"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "ભરેલું ચિહ્નિત કરો"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "કુલ જમા (સંસ્થાઓનું કરજ)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "પોસ્ટ કરેલો દરેક રન અહીં પોતાની કર દેણાં મુદતો સાથે ઉમેરે. દરેક સંસ્થાને જાતે આપો (EFTPS / EDD / રાજ્ય પોર્ટલ), પંક્તિ ચિહ્નિત કરો. એપ ક્યારેય પૈસા હલાવતી નથી."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "રન ઉલટાવો"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "રન ઉલટાવ્યો (મહેસૂલ નોંધ પોસ્ટ)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "કુલ માલિક ખર્ચ"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "કાર્ય-કાગળ (ફક્ત તૈયારી — અહીં દાખલ નહીં)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "કર્મચારી કર પ્રોફાઈલ"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "કામ રાજ્ય"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "કર સ્થિતિ"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 આશ્રિત $/વર્ષ"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 અન્ય આવક $/વર્ષ"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 છૂટ $/વર્ષ"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 વધારાની કપાત $/મુદત"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "અનેક નોકરીઓ (W-4 પગલું ૨)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 ફાઈલમાં"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "રાજ્ય ભથ્થાં"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "રાજ્ય છૂટ ભથ્થાં (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "વિભાગ"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "પગાર તારીખ"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA દર: CA ૩.૪% અને NY ૪.૧% (નવા માલિક ડિફોલ્ટ) અંતર્નિર્મિત; બીજા રાજ્યોને API થી દર જોઈએ, નહીંતર NOT_IMPLEMENTED — ક્યારેય શાંત શૂન્ય નહીં."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "ટકેલો રેકોર્ડ પોતાના મૂલ્યો રાખે; ખાલી બીજા રેકોર્ડથી ભરાય. મર્જ રેકોર્ડ રખાય છે (ક્યારેય ભૂંસાતો નથી), મર્જ ઇતિહાસમાંથી પાછો લઈ શકાય."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "સ્વતંત્ર ડેટા-સફાઈ API ની API ચાવીઓ, વપરાશ અને કાગળો — કન્સોલ જ એન્જિન, HTTP થી."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API ચાવીઓ"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "નવી ચાવી જારી કરો"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "ચાવી બનાવો"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "હજુ API ચાવીઓ નથી. API બોલાવવા ઉપર જારી કરો."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "શું આ ચાવી રદ કરવી?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "ચાવીના કૉલ હમણાં અટકશે. પાછું નહીં."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "ચાવી રદ કરો"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "ચાવી રદ થઈ"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "તમારી નવી API ચાવી"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "હમણાં કૉપી કરો — સલામતી માટે પૂરી ચાવી ફક્ત આ વાર દેખાય છે, સાદા લખાણમાં ક્યારેય રખાતી નથી."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "ચાવીના પહેલા કૉલે વપરાશ અહીં દેખાશે."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "ચાવી મુજબ"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "દરેક કૉલમાં ચાવી મોકલો, X-API-Key હેડર કે Bearer ટોકન તરીકે. ચાવી ફક્ત પોતાનું કાર્યસ્થળ જુએ — કાર્યસ્થળ ચાવીમાંથી આવે, વિનંતીમાંથી ક્યારેય નહીં."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API ચાવી"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "મર્યાદા ચાવીદીઠ. મર્યાદિત કૉલ Retry-After હેડર સાથે ૪૨૯ જવાબ આપે, દરેક કૉલ — નકારેલા સહિત — વપરાશ ટેબમાં લખાય."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "માપ નોંધોમાંથી ગણેલો ચાવીનો વપરાશ."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "દુકાનની યોજના અને કિંમત રચના."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "ચાવી ગુમ, અજાણી કે રદ છે."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "કાર્યસ્થળનું DataClean સભ્યપદ સક્રિય નથી — API માટે નવીકરણ કરો."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "ચાવીનો માસિક પંક્તિ ક્વોટા ખૂટ્યો."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "ભાર કૉલ કદ મર્યાદાથી મોટો છે."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "ભાર બગડ્યો — rows કે csv_text મોકલો."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "DataClean ચાવી જોડો"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API પોતાની જ ચાવી વાપરે છે (mdck_ થી શરૂ થાય). ફાઈલો એન્જિનમાં ચલાવવા અહીં ચોંટાડો: ઝલક, ડાઉનલોડલાયક પૂર્ણ સફાઈ, ડુપ્લિકેટ સ્કેન અને એકલ સુધારા — દરેક કૉલ ચાવી પર માપાય."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "DataClean ચાવી લાગતી નથી — mdck_ થી શરૂ થાય."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "ચાવી ફક્ત આ ટેબની સ્મૃતિમાં — ક્યારેય સંઘરાતી નથી. ચાવી જોઈએ?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "ન વંચાતા મૂલ્યો રખાય, અંદાજ નહીં. વપરાશ ચાવીદીઠ માપાય, મર્યાદા સાદા ૪૨૯ જવાબ આપે."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "ચાવી લો"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "કન્સોલમાં API ચાવી જારી કરો. એકવાર દેખાય, હેશમાં સંઘરાય, ફક્ત કાર્યસ્થળની."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "દરેક કૉલ માપાય — કૉલ, પંક્તિઓ, ચાવી અને એન્ડપોઈન્ટદીઠ — કન્સોલ વપરાશ પાને."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "કામચલાઉ કિંમત — અંતિમ કિંમત નક્કી નથી."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "પછી દર ૧,૦૦૦ વધારાની પંક્તિએ {{price}}"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "બંને અડધા ઢાંકતી એક માસિક કિંમત. DataClean આજે તૈયાર છે."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "ચેકઆઉટ ચકાસણી મોડમાં — શુલ્ક નહીં."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean Mind at Ease Solutions નો ભાગ છે. ડેમો કંઈ રાખતું નથી; સભ્યતા Stripe થી બિલ થાય."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "કાર્યસ્થળનું પૂર્ણ DataClean API — સફાઈ, ડીડૂપ અને માનકીકરણ, ચાવીદીઠ માપ, દરેક ફેરફાર સમજાવેલ."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "યાદીઓને થોડો જાદુ આપો"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "એક સભ્યપદ, Stripe ચુકવણી પાકી કરતાં જ શરૂ — સેટઅપ કૉલ નહીં, રાહ ખંડ નહીં."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "યોજના પસંદ કરો"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "ચુકવણી"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "પૂર્ણ"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "ચેકઆઉટ બોલાવી રહ્યું છે…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "ઑનલાઇન ચેકઆઉટ હજુ શરૂ નથી"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean પોતે તૈયાર છે — ફક્ત કાર્યસ્થળનો ચુકવણી સ્વિચ હજુ પડ્યો નથી. અહીં કંઈ તમારી પાસેથી શુલ્ક લઈ શકે નહીં, દેખાવ પણ નહીં કરીએ."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean કાર્યસ્થળમાં પહેલેથી શરૂ છે"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "સભ્યપદ {{status}} છે. ચાવીઓ જારી કરી વપરાશ જોવા કન્સોલ ખોલો."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean કન્સોલ ખોલો"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studio ખોલો"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ મહિનો"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "ટૂંકમાં"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "હમણાં ઉપલબ્ધ"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "દેખરેખ, રક્ષણ અને સ્વયં સુધારો — લૉન્ચ દિવસે વેચાણે."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "કાર્યસ્થળની દરેક યાદી માટે સફાઈ, ડીડૂપ અને માનકીકરણ."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "બે રખેવાળ, એક કિંમત — Empire Security Suite આવતાં બંડલ ખૂલશે."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / મહિનો બચાવો"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} અલગ"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "પસંદ કરેલ"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "ચુકવણી તરફ વધો"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "સલામત ચેકઆઉટ શરૂ થઈ રહ્યું છે…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "ચેકઆઉટ શરૂ થયું નહીં — ફરી પ્રયાસ કરો."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "ચુકવણી Stripe પર ચાલે — કાર્ડ સર્વરોને સ્પર્શતું નથી"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "ગમે ત્યારે રદ કરો — ભરણા મહિનાના અંત સુધી પ્રવેશ"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "યાદીઓ તમારી જ — ગમે ત્યારે ડેટા ભૂંસો"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "ચકાસણી મોડ — ખરું શુલ્ક નહીં"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "અંદર છો — DataClean માં સ્વાગત"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe એ ચુકવણી પાકી કરી. પાકી થતાં જ કાર્યસ્થળ પ્રવેશ શરૂ — સામાન્ય રીતે સેકન્ડોમાં."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean કાર્યસ્થળમાં હમણાં સક્રિય છે. ચાવી જારી કરી વાપરો."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "હજુ Stripe સાથે પાકું થઈ રહ્યું છે — પાનું જાતે ફરી તપાસે અથવા તાજું દબાવો."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "સ્થિતિ તાજી કરો"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "શુલ્ક નહીં, રોષ નહીં"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "ચુકવણી પહેલાં ચેકઆઉટ રદ. તૈયાર થતાં યોજના અહીં જ."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "યોજનાઓ પર પાછા જાઓ"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "વધુ રખેવાળ આવી રહ્યો છે"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite લૉન્ચ દિવસે Empire Digital Data Clean સાથે બંડલમાં જોડાશે — અલગ ખરીદવા કરતાં સભ્યો મહિને {{amount}} બચાવે."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "જોડાવા બે મફત ભેટ — હંમેશ તમારી, યોજના વિના. એક સાચી ફાઈલ સ્વચ્છ કરો, પહેલો ત્રિમાસિક અંદાજ લેખિત લો."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "વર્ષ ક્યાં છે તે સ્થૂળ કહો, કર એન્જિન પહેલો ત્રિમાસિક અંદાજ લખશે — કુલ, વહેંચણી, ચુકવણી યાદી અને સંખ્યાના કાર્ય-કાગળ. અંદાજ જ; અમે ક્યારેય દાખલ કરતા નથી."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "આ વર્ષે અત્યાર સુધી ચોખ્ખો નફો ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 વેતન, હોય તો ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "પહેલાં કરેલા અંદાજિત ચુકવણા ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} રાજ્ય કર મોડ્યુલ હજુ બન્યું નથી — અંદાજ ફક્ત ફેડરલ આવરે, સ્પષ્ટ કહેશે. રાજ્ય ભાગને $0 ભાસાવશે નહીં."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "ત્રિમાસિક ચુકવણી યાદી"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "સલામત-આશ્રય વાર્ષિક ચુકવણી"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "ભેટ કાર્ડ દરવાજા સાથે આવે"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "ફાઈલ સફાઈ સૌને મળે — કાર્ડ ક્યારેય નહીં. લેખિત કર અંદાજ કાર્ડ opt-in સાથે આવે: કાર્ડ દરવાજે જાઓ, ભેટ ખૂલે; પહેલો ભરણો મહિનો અડધો અને પહેલા દિવસથી રેફરલ. ચકાસણીમાં શુલ્ક નહીં; પૂરું થતાં પહેલાં રદ કરો તો ક્યારેય શુલ્ક નહીં."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "એકવાર એક પ્રશ્ન, સાદી ભાષામાં — માર્ગદર્શક બોલીને એ જ ચેકલિસ્ટ ભરે. સેટઅપ બહાર કર/કાનૂની પ્રશ્ન માણસ પાસે, ક્યારેય તત્કાળ નહીં."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "તમારી {{site}} લિંક શેર કરો. અહીંથી આવી ચુકવણી કરતો ગ્રાહક બનનાર તમારો રેફરલ — ખરેખર આપેલાની ટકાવારી ત્રણ વર્ષ મેળવશો."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "પહેલા ત્રણ ચુકવણી રેફરલ હજુ રોકડ લાવતા નથી — પણ ત્રીજો મફત મહિનો આપે. ચોથી ચુકવણીએ તમે પાત્ર ઠરો, તે દિવસથી સૌ પાસેથી મેળવશો. કમિશન પાત્રતા દિવસથી; અગાઉની ચુકવણી ગણાતી નથી — પાછલી તારીખ નહીં. પહેલા ચારની ઘડિયાળો પાત્રતા દિવસે શરૂ; પછીનાની પહેલી ચુકવણીએ. પાત્રતા મહિનો પૂરો ગણાય."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "હજુ નહીં — {{goal}} ચુકવણીમાંથી {{count}}."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "મફત મહિનો કમાયા: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "દરેક રેફરલ પર શું મેળવશો"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "આપેલાનું"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "ફક્ત {{threshold}} કે વધુ સક્રિય ચુકવણી લઈ આવેલા રેફરલ પર. સંખ્યા ઘટે તો પણ ચોથું વર્ષ કાયમ રાખે; ઉંબરા નીચે જાઓ તો નવા અટકતાં પહેલાં {{grace}} મહિને ચડો."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "ફક્ત ખરેખર વસૂલ થયેલ પર મેળવશો — ચલણ/વચનો પર ક્યારેય નહીં. પરત/ચાર્જબેક પર કમિશન સમાયોજિત/ઉલટાવાય; તમને આપેલ હોય તો આગામી ચુકવણીમાં ઋણ સમાયોજન. રેફરલ આપે ત્યાં સુધી કમિશન જીવે: રદ થતાં અટકે; ઘડિયાળ ચાલતી પરત ફરતાં અટક્યાથી ચાલે — ઘડિયાળ ક્યારેય ફરી શરૂ નહીં."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "હમણાં {{rate}} કમાઈ રહ્યા છો"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "કમાણી {{days}} દિવસો પછી ચૂકવાપાત્ર, ચુકવણી માસિક."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "ચુકવણી પાટા હજુ ખૂલ્યા નથી — પાટા (બેંક/ Stripe) જોડાયા નથી તેથી આજે મોકલી શકાશે નહીં. કમાણી જામે ઉપરની યાદી મુજબ ચૂકવાપાત્ર; પાટા જોડાતાં ભાગ પદ્ધતિ કહેશે."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "કમાયા {{earned}} · ચૂકવાપાત્ર {{payable}} · ચૂકવ્યા {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "પોતાને રેફરલ ગણાતું નથી, એક ચુકવણી બે વાર લાવતી નથી. સાબિત ગેરઉપયોગ — રમત માટે ડુપ્લિકેટ સહિત — કાર્યક્રમમાંથી કાઢે: પહેલી ત્રણ મહિના, બીજી કાયમ. ફક્ત કાર્યક્રમમાંથી — {{site}} ખાતામાંથી ક્યારેય નહીં."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "પ્લેટફોર્મ પ્રમાણપત્રો"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "પ્રમાણપત્રો જેનાથી દરેક ઉત્પાદન હોસ્ટને રેફરલ પ્રવૃત્તિ કહે. દરેક પૂરા ઉત્પાદન માટે બોલે, એક કાર્યસ્થળ માટે નહીં."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "પ્લેટફોર્મ પ્રમાણપત્રો કાર્યસ્થળ માલિકના."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "પ્રમાણપત્રો જારી કરો"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "પ્લેટફોર્મ"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "લેબલ"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "દા.ત. AI Office ઉત્પાદન"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(દિવસોમાં) મુદત ખૂટે"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "પ્રમાણપત્રો જારી કરો"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "હયાત પ્રમાણપત્રો"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "હજુ પ્લેટફોર્મ પ્રમાણપત્રો નથી."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ગ્રાહક ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "બનાવેલ"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "મુદત ખૂટે"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "સ્થિતિ"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "છેલ્લો વપરાશ"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "ક્રિયાઓ"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "સક્રિય"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "રદ"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "મુદત પૂરી"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "ક્યારેય નહીં"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} તરફથી"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "ફેરવો"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "રદ કરો"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "પ્રમાણપત્રો ફેરવવાં? જૂનું મૂલ્ય હમણાં અટકશે, નવું એકવાર દેખાશે."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "પ્રમાણપત્રો રદ કરવાં? વાપરતું ઉત્પાદન હમણાં સિંક અટકાવશે. પાછું નહીં."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "તમારાં નવાં પ્રમાણપત્રો — હમણાં કૉપી કરો"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "તમારાં ફેરવેલ પ્રમાણપત્રો — હમણાં કૉપી કરો"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "પૂરાં પ્રમાણપત્રો દેખાવાની એકમાત્ર વાર. હેશમાં સંઘરાય, ફરી દેખાશે નહીં — હમણાં કૉપી કરી ઉત્પાદન સેટિંગ્સમાં રાખો."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "કૉપી કરો"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "કૉપી થયું"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "પૂર્ણ"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "પ્રમાણપત્રો જારી"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "પ્રમાણપત્રો ફેરવાયાં"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "પ્રમાણપત્રો રદ"
     }
   }
 }
