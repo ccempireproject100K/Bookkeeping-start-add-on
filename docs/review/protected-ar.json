@@ -421,6 +421,354 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "المحاسب / الضريبة المحترف"
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "يحتفظ السجل الباقي بقيمه؛ وتُملأ الفراغات من السجل الآخر. يُحفَظ السجل المدمج (لا يُحذف أبدًا) ويمكن التراجع عن هذا الدمج من سجل الدمج."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "مفاتيح API والاستخدام والمستندات لواجهة تنظيف البيانات المستقلة — نفس محرك وحدة التنظيف، عبر HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "مفاتيح API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "إصدار مفتاح جديد"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "إنشاء مفتاح"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "لا مفاتيح API بعد. أصدر واحدًا أعلاه لبدء استدعاء API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "إلغاء هذا المفتاح؟"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "ستتوقف المكالمات بهذا المفتاح فورًا. ولا يمكن التراجع عن ذلك."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "إلغاء المفتاح"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "أُلغي المفتاح"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "مفتاح API الجديد"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "انسخه الآن — لأمانك، يُعرض المفتاح الكامل هذه المرة فقط ولا يُخزَّن بنص صريح أبدًا."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "يظهر الاستخدام هنا فور أول مكالمة لأي مفتاح."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "حسب المفتاح"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "أرسل مفتاحك في كل مكالمة، إما في ترويسة X-API-Key أو كرمز Bearer. لا يرى المفتاح سوى مساحة عمله — وتأتي مساحة العمل من المفتاح، لا من الطلب أبدًا."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "مفتاح API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "الحدود لكل مفتاح. تجيب المكالمة المحدودة بـ 429 مع ترويسة Retry-After، وتُسجَّل كل مكالمة — بما فيها المرفوضة — في تبويب الاستخدام."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "استخدام هذا المفتاح نفسه، محسوبًا من سجلات الاحتساب."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "تكوين الخطة والأسعار للواجهة."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "المفتاح مفقود أو مجهول أو ملغى."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "اشتراك DataClean لمساحة العمل غير نشط — جدّده لاستخدام API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "استُنفدت حصة الصفوف الشهرية للمفتاح."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "يتجاوز الحمولة الحد الأقصى لحجم المكالمة."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "الحمولة مشوهة — أرسل صفوفًا أو csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "اربط مفتاح DataClean الخاص بك"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "تستخدم DataClean API مفتاحها الخاص (يبدأ بـ mdck_). الصقه هنا لتمرير ملفاتك عبر المحرك: معاينة، وتنظيف كامل قابل للتنزيل، وفحص تكرارات، وإصلاحات للقيم المفردة — كل مكالمة محسوبة على مفتاحك."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "هذا لا يبدو مفتاح DataClean — فهو يبدأ بـ mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "يُحفَظ المفتاح في ذاكرة هذا التبويب فقط — ولا يُحفَظ أبدًا. تحتاج مفتاحًا؟"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "القيم غير القابلة للتحليل تُحفَظ ولا تُخمَّن أبدًا. يُحتسب الاستخدام لكل مفتاح، وتجيب الحدود بأكواد 429 عادية."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "احصل على مفتاح"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "أصدر مفتاح API في الوحدة. يُعرض مرة واحدة، ويُخزَّن مجزأً، ومخصص لمساحة عملك فقط."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "كل مكالمة محسوبة — المكالمات والصفوف، لكل مفتاح وكل نقطة نهاية — في صفحة الاستخدام بالوحدة."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "أسعار مؤقتة — لم تُحدَّد الأسعار النهائية بعد."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "ثم {{price}} لكل 1,000 صف إضافي"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "سعر شهري واحد يغطي النصفين. DataClean جاهز للاستخدام اليوم."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "الدفع في وضع الاختبار — لا يُخصم شيء."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean جزء من Mind at Ease Solutions. لا يحفظ العرض شيئًا؛ وتُفوتر الاشتراكات عبر Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "واجهة DataClean الكاملة لمساحة العمل هذه — تنظيف وإزالة تكرارات وتطبيع، محسوب لكل مفتاح، وكل تغيير مشروح."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "امنح قوائمك قليلًا من السحر"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "اشتراك واحد، يُفعَّل لحظة تأكيد Stripe لدفعتك — لا مكالمات إعداد، لا غرفة انتظار."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "اختر خطتك"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "الدفع"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "تم"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "جارٍ استدعاء الدفع…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "الدفع عبر الإنترنت غير مفعّل بعد"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean نفسه جاهز — فقط مفتاح الدفع لم يُفعَّل لمساحة العمل هذه بعد. لا يمكن لشيء هنا أن يفرض عليك رسومًا، ولن نتظاهر بغير ذلك."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean مفعَّل لمساحة العمل هذه"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "اشتراكك {{status}}. توجّه إلى الوحدة لإصدار المفاتيح ومراقبة استخدامك."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "فتح وحدة DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "فتح الاستوديو"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ الشهر"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "قريبًا"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "متاح الآن"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "المراقبة والحماية والمعالجة التلقائية — تُباع يوم إطلاقها."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "التنظيف وإزالة التكرارات والتطبيع لكل قائمة تديرها مساحة العمل هذه."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "حارسان معًا، بسعر واحد — تُفتح الحزمة عند إطلاق Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "وفّر {{amount}} / الشهر"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} بشكل منفصل"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "محدد"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "المتابعة إلى الدفع"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "جارٍ بدء الدفع الآمن…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "تعذّر بدء الدفع — حاول مرة أخرى."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "تعمل المدفوعات على Stripe — لا تلمس بطاقتك خوادمنا أبدًا"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "ألغِ في أي وقت — يستمر الوصول حتى نهاية الشهر المدفوع"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "تبقى قوائمك لك — احذف بياناتك متى شئت"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "وضع الاختبار — لا رسوم حقيقية"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "أهلًا بك — مرحبًا في DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "أكّد Stripe دفعتك. يُفعَّل وصول مساحة عملك فور وصول التأكيد — عادة في ثوانٍ."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean نشط في مساحة العمل هذه الآن. أصدر مفتاحًا وابدأ العمل به."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "ما زال التأكيد جاريًا مع Stripe — تعيد هذه الصفحة الفحص تلقائيًا، أو انقر تحديث."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "تحديث الحالة"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "لا رسوم، ولا ضغينة"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "أُلغي الدفع قبل أي دفعة. خطتك ما زالت هنا متى استعددت."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "العودة إلى الخطط"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "حارس آخر في الطريق"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "ينضم Empire Security Suite إلى Empire Digital Data Clean في الحزمة يوم إطلاقه — يوفّر أعضاء الحزمة {{amount}} شهريًا مقارنة بشراء الاثنين منفصلين."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "هديتان مجانيتان للانضمام — لك تحتفظ بهما، ولا حاجة لأي خطة. نظّف ملفًا حقيقيًا واحدًا، واحصل على تقديرك الضريبي الفصلي الأول مكتوبًا."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "أخبرنا تقريبًا أين تقف السنة وسيكتب محرك الضرائب تقديرك الفصلي الأول — الإجماليات والتفصيل وجدول الدفع وأوراق العمل وراء الأرقام. تقديرات فقط؛ لا نودع شيئًا أبدًا."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "صافي ربح السنة حتى الآن ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "أجور W-2، إن وجدت ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "الدفعات المقدّرة المدفوعة مسبقًا ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "لم تُبنَ وحدة الضرائب الخاصة بولاية {{state}} بعد — سيغطي تقديرك الضريبة الفيدرالية فقط وسيقول ذلك بوضوح. ولن يدّعي أبدًا أن الجزء الخاص بالولاية هو $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "جدول الدفع الفصلي"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "الدفعة السنوية للملاذ الآمن"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "تأتي هذه الهدية مع باب البطاقة التجريبي"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "يحصل الجميع على تنظيف الملف — دون بطاقة أبدًا. يأتي التقدير الضريبي المكتوب مع الاشتراك بالبطاقة: انتقل إلى باب البطاقة التجريبي وستُفتح هذه الهدية، مع خصم نصف أول شهر مدفوع ووصول الإحالة من اليوم الأول. لا رسوم أثناء التجربة؛ ألغِ قبل انتهائها ولن تُفرض عليك رسوم أبدًا."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "سؤال واحد في كل مرة، بلغة بسيطة — يملأ المرشد قائمة الإعداد نفسها أثناء حديثنا. تُوسم الأسئلة الضريبية أو القانونية خارج الإعداد لمراجع بشري، ولا تُرتجل أبدًا."
     }
   }
 }

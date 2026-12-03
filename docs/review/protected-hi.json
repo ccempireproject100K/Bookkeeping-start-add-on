@@ -421,6 +421,354 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "लेखाकार / कर प्रो"
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "बची हुई रिकॉर्ड अपने मान रखती है; खाली स्थान दूसरे रिकॉर्ड से भरे जाते हैं। मर्ज किया गया रिकॉर्ड रखा जाता है (कभी हटाया नहीं जाता) और यह मर्ज, मर्ज इतिहास से पूर्ववत हो सकता है।"
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "स्टैंडअलोन डेटा-सफ़ाई API के लिए API कुंजियाँ, उपयोग और दस्तावेज़ — वही इंजन जो Cleanup Console में है, HTTP पर दिया गया।"
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API कुंजियाँ"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "नई कुंजी जारी करें"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "कुंजी बनाएँ"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "अभी तक कोई API कुंजी नहीं। API कॉल शुरू करने के लिए ऊपर से एक जारी करें।"
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "यह कुंजी रद्द करें?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "इस कुंजी से कॉल तुरंत काम करना बंद कर देंगी। यह पूर्ववत नहीं हो सकता।"
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "कुंजी रद्द करें"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "कुंजी रद्द"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "आपकी नई API कुंजी"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "इसे अभी कॉपी कर लें — आपकी सुरक्षा के लिए, पूरी कुंजी केवल इस बार दिखाई जाती है और सादे टेक्स्ट में कभी संग्रहीत नहीं होती।"
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "किसी कुंजी की पहली कॉल होते ही उपयोग यहाँ दिखेगा।"
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "कुंजी अनुसार"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "हर कॉल पर अपनी कुंजी भेजें, X-API-Key हेडर या Bearer टोकन के रूप में। कुंजी केवल अपना कार्यक्षेत्र देखती है — कार्यक्षेत्र कुंजी से आता है, अनुरोध से कभी नहीं।"
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API कुंजी"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "सीमाएँ प्रति कुंजी हैं। सीमित कॉल Retry-After हेडर सहित 429 देती है, और हर कॉल — अस्वीकृत सहित — उपयोग टैब में दर्ज होती है।"
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "मीटरिंग रिकॉर्डों से गिना गया, इस कुंजी का अपना उपयोग।"
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "स्टोरफ्रंट के लिए योजना और मूल्य विन्यास।"
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "कुंजी गुम, अज्ञात या रद्द है।"
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "कार्यक्षेत्र का DataClean सदस्यता सक्रिय नहीं है — API उपयोग हेतु नवीनीकृत करें।"
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "कुंजी का मासिक पंक्ति कोटा समाप्त।"
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "पेलोड प्रति-कॉल आकार सीमा से बड़ा है।"
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "पेलोड विकृत है — पंक्तियाँ या csv_text भेजें।"
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "अपनी DataClean कुंजी जोड़ें"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API अपनी कुंजी उपयोग करता है (mdck_ से शुरू होती है)। अपनी यहाँ चिपकाएँ और फ़ाइलें इंजन से गुज़ारें: पूर्वावलोकन, डाउनलोड योग्य पूर्ण सफ़ाई, डुप्लिकेट स्कैन और एकल-मान सुधार — हर कॉल आपकी कुंजी पर मापी जाती है।"
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "वह DataClean कुंजी जैसी नहीं लगती — वह mdck_ से शुरू होती है।"
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "कुंजी केवल इस टैब की मेमोरी में रहती है — कभी सहेजी नहीं जाती। कुंजी चाहिए?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "अपार्स योग्य मान जस-के-तस रखे जाते हैं, कभी अनुमान नहीं लगाए जाते। उपयोग प्रति कुंजी मापा जाता है, और सीमाएँ सादे 429 से उत्तर देती हैं।"
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "कुंजी लें"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "कंसोल में API कुंजी जारी करें। वह एक बार दिखाई जाती है, हैश करके संग्रहीत होती है, और केवल आपके कार्यक्षेत्र तक सीमित है।"
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "हर कॉल मापी जाती है — कॉल, पंक्तियाँ, प्रति कुंजी और प्रति एंडपॉइंट — कंसोल के उपयोग पृष्ठ पर।"
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "अस्थायी मूल्य — अंतिम कीमतें अभी तय नहीं हैं।"
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "फिर {{price}} प्रति 1,000 अतिरिक्त पंक्तियाँ"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "दोनों हिस्सों को कवर करती एक मासिक कीमत। DataClean आज उपयोग हेतु तैयार है।"
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "चेकआउट टेस्ट मोड में है — कुछ भी शुल्क नहीं लिया जाता।"
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean, Mind at Ease Solutions का हिस्सा है। डेमो कुछ भी सहेजता नहीं; सदस्यताएँ Stripe से बिल होती हैं।"
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "इस कार्यक्षेत्र के लिए पूर्ण DataClean API — सफ़ाई, डुप्लिकेट हटाना और सामान्यीकरण, प्रति कुंजी मापित, हर बदलाव समझाया गया।"
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "अपनी सूचियों को थोड़ा जादू दें"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "एक सदस्यता, Stripe द्वारा आपका भुगतान पुष्ट होते ही चालू — कोई सेटअप कॉल नहीं, कोई प्रतीक्षा नहीं।"
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "अपनी योजना चुनें"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "भुगतान"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "हो गया"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "आपका चेकआउट बुलाया जा रहा है…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "ऑनलाइन चेकआउट अभी चालू नहीं है"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean खुद तैयार है — बस इस कार्यक्षेत्र के लिए भुगतान स्विच अभी नहीं पलटा गया है। यहाँ कुछ भी आपसे शुल्क नहीं ले सकता, और हम इसके विपरीत दिखावा नहीं करेंगे।"
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean इस कार्यक्षेत्र के लिए पहले से चालू है"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "आपकी सदस्यता {{status}} है। कुंजियाँ जारी करने और उपयोग देखने के लिए कंसोल पर जाएँ।"
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean कंसोल खोलें"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studio खोलें"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ माह"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "जल्द आ रहा है"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "अभी उपलब्ध"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "निगरानी, सुरक्षा और स्वचालित उपचार — जिस दिन आएगा उसी दिन बिक्री पर।"
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "इस कार्यक्षेत्र की हर सूची के लिए सफ़ाई, डुप्लिकेट हटाना और सामान्यीकरण।"
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "दोनों रखवाले, एक कीमत — Empire Security Suite आते ही बंडल खुलेगा।"
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / माह बचाएँ"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} अलग से"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "चुना गया"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "भुगतान हेतु आगे बढ़ें"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "सुरक्षित चेकआउट शुरू हो रहा है…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "चेकआउट शुरू नहीं हो सका — पुनः प्रयास करें।"
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "भुगतान Stripe पर चलते हैं — आपका कार्ड हमारे सर्वरों को कभी छूता नहीं"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "कभी भी रद्द करें — पहुँच भुगतान माह के अंत तक चलती है"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "आपकी सूचियाँ आपकी ही रहती हैं — जब चाहें अपना डेटा हटाएँ"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "टेस्ट मोड — कोई वास्तविक शुल्क नहीं"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "आप आ गए — DataClean में स्वागत है"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ने आपका भुगतान पुष्ट कर दिया। पुष्टि आते ही आपके कार्यक्षेत्र की पहुँच चालू हो जाती है — आमतौर पर कुछ सेकंड में।"
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean इस कार्यक्षेत्र पर अभी सक्रिय है। कुंजी जारी करें और काम पर लगाएँ।"
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "अभी भी Stripe से पुष्टि हो रही है — यह पृष्ठ खुद दोबारा जाँचता है, या ताज़ा करें दबाएँ।"
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "स्थिति ताज़ा करें"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "कोई शुल्क नहीं, कोई मलाल नहीं"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "भुगतान से पहले ही चेकआउट रद्द हो गया। आपकी योजना जब चाहें तब यहाँ है।"
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "योजनाओं पर वापस जाएँ"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "एक और रखवाला आ रहा है"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite उसी दिन बंडल में जुड़ेगा जिस दिन आएगा — बंडल सदस्य दोनों अलग-अलग खरीदने के मुकाबले महीने के {{amount}} बचाते हैं।"
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "जुड़ने पर दो मुफ़्त उपहार — आपके ही रहेंगे, कोई योजना ज़रूरी नहीं। एक असली फ़ाइल साफ़ करें, और अपना पहला तिमाही कर अनुमान लिखित में पाएँ।"
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "हमें मोटे तौर पर बताएँ कि साल कहाँ खड़ा है और कर इंजन आपका पहला तिमाही अनुमान लिखेगा — कुल, विवरण, भुगतान समय-सारणी और संख्याओं के पीछे के वर्कपेपर। केवल अनुमान; हम कभी कुछ दाखिल नहीं करते।"
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "इस साल अब तक का शुद्ध लाभ ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 मज़दूरी, यदि कोई ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "पहले ही किए गए अनुमानित भुगतान ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} का राज्य कर मॉड्यूल अभी बना नहीं है — आपका अनुमान केवल संघीय कर कवर करेगा और यह साफ़ कहेगा। यह कभी राज्य भाग को $0 नहीं बताएगा।"
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "तिमाही भुगतान समय-सारणी"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "सुरक्षित-आश्रय वार्षिक भुगतान"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "यह उपहार कार्ड ट्रायल द्वार के साथ आता है"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "सबको फ़ाइल सफ़ाई मिलती है — कार्ड कभी नहीं। लिखित कर अनुमान कार्ड ऑप्ट-इन के साथ है: कार्ड ट्रायल द्वार पर जाएँ और यह उपहार अनलॉक होगा, साथ ही पहले भुगतान माह में आधी छूट और पहले दिन से रेफ़रल पहुँच। ट्रायल में कोई शुल्क नहीं; समाप्ति से पहले रद्द करें तो कभी शुल्क नहीं।"
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "एक बार में एक सवाल, सरल भाषा में — गाइड बातचीत के साथ वही सेटअप चेकलिस्ट भरता है। सेटअप से आगे के कर या कानूनी सवाल मानव हेतु चिह्नित होते हैं, कभी मनगढ़ंत नहीं।"
     }
   }
 }
