@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Mgbe ị na-ekwu ị nwere ike ịsị: gaba · mafere · laghachi · kwụsị.",
+  "dictation.denied": "A gbochiri igwe okwu, ya mere pịnye. Iji olu, kwe ka igwe okwu na ntọala nchọgharị.",
+  "dictation.error": "Pịnye olu akwụsịla. Nwalee ọzọ, ma ọ bụ pịnye.",
+  "dictation.fillByTalking": "Jupụta site n'ikwu okwu",
+  "dictation.langError": "Nchọgharị anaghị anụ asụsụ a. Njupụta olu akwụsịla — gbanwee asụsụ ibe ma ọ bụ gaa n'ihu pịnye.",
+  "dictation.listening": "Na-ege ntị… kwuo ugbu a",
+  "dictation.privacy": "Nchọgharị gị (Apple ma ọ bụ Google) na-atụgharị olu ka ederede. Mind at Ease Solutions na-anata naanị ederede ị dobere.",
+  "dictation.stop": "Kwụsị",
+  "dictation.tapToTalk": "Pịa ka ikwu okwu",
+  "dictation.unsupported": "Pịnye olu adịghị na nchọgharị a. Pịnye, ma ọ bụ jiri mkpịsị igwe okwu ahụigbe okwu ekwentị.",
+  "dictation.walkDone": "Emechara — lelee ihe niile wee pịa bọtịnụ n'okpuru imecha. Eziteghị ihe.",
+  "dictation.walkPrompt": "{{label}} — kwuo ugbu a ma ọ bụ sị “gaba” ka ịmafe.",
+  "dictation.walkStopped": "Njupụta olu akwụsịla. Eziteghị ihe — lelee fọm, wee mechaa na bọtịnụ.",
+  "dictation.browserNote": "Pịnye olu sitere na nchọgharị — na-arụ ọrụ na Chrome na Edge, nwere ike ịdị iche na Safari, adịghị na Firefox. Mpịnye na-arụ ọrụ mgbe niile.",
+  "dictation.browserNoteService": "Pịnye olu na-arụ ọrụ na Chrome, Edge, na Firefox, nwere ike ịdị iche na Safari. Mpịnye na-arụ ọrụ mgbe niile.",
+  "dictation.privacyService": "Olu gị na-aga ọrụ olu anyị (Cloudflare) wee ghọọ ederede. Saịtị anaghị edekọ ihe ị kwuru."
+}
