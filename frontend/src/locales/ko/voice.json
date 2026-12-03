@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "말하면서 다음 · 건너뛰기 · 뒤로 · 그만이라고 하세요.",
+  "dictation.denied": "마이크가 차단되어 입력하세요. 음성을 쓰려면 브라우저 설정에서 마이크를 허용하세요.",
+  "dictation.error": "음성 입력이 중단됐습니다. 다시 시도하거나 입력하세요.",
+  "dictation.fillByTalking": "말로 채우기",
+  "dictation.langError": "브라우저가 이 언어로 듣지 못합니다. 음성 채우기 중단—페이지 언어를 바꾸거나 계속 입력하세요.",
+  "dictation.listening": "듣는 중… 말씀하세요",
+  "dictation.privacy": "브라우저(Apple 또는 Google)가 음성을 글로 바꿉니다. Mind at Ease Solutions가 받는 것은 보관한 글뿐입니다.",
+  "dictation.stop": "그만",
+  "dictation.tapToTalk": "눌러서 말하기",
+  "dictation.unsupported": "이 브라우저에선 음성 입력 불가. 입력하거나 폰 키보드의 마이크 키를 이용하세요.",
+  "dictation.walkDone": "완료—모두 확인하고 아래 버튼으로 마치세요. 보낸 것은 없습니다.",
+  "dictation.walkPrompt": "{{label}}—말씀하시거나 건너뛰려면 “다음”이라고 하세요.",
+  "dictation.walkStopped": "음성 채우기가 중단됐습니다. 보낸 것 없음—양식을 확인하고 직접 버튼을 눌러 마치세요.",
+  "dictation.browserNote": "음성 입력은 브라우저 제공—Chrome와 Edge에서 동작, Safari에서 다를 수 있음, Firefox에선 불가. 입력은 항상 가능.",
+  "dictation.browserNoteService": "음성 입력은 Chrome·Edge·Firefox에서 동작, Safari에서 다를 수 있음. 입력은 항상 가능.",
+  "dictation.privacyService": "귀하의 음성은 음성 서비스(Cloudflare)로 보내져 글로 바뀝니다. 이 사이트가 녹음·저장하지 않습니다."
+}

@@ -421,6 +421,750 @@
     "teaminvites.inviteYourAccountantOrTaxPro": {
       "en": "Invite your accountant or tax pro — they join with the right permissions\n        and can switch between all the workspaces they serve.",
       "draft": "회계사나 세무 전문가를 초대하세요 — 적절한 권한으로 가입하고\n        담당하는 모든 워크스페이스를 오갈 수 있습니다."
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "비밀번호 재설정"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "계정 이메일을 입력하시면 새 비밀번호용 링크를 보내드립니다."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "이메일"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "재설정 링크 이메일 받기"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "보내는 중…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "받은편지함 확인"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "해당 이메일의 계정이 있으면 재설정 링크가 발송 중입니다. 링크는 1시간 후 만료됩니다."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "로그인으로 돌아가기"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "이메일 주소 입력"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "새 비밀번호 설정"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "계정의 새 비밀번호를 선택하세요."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "새 비밀번호"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "새 비밀번호 확인"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12자 이상."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "비밀번호 업데이트"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "업데이트 중…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "비밀번호가 일치하지 않습니다."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "비밀번호는 12자 이상이어야 합니다."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "비밀번호가 업데이트되었습니다"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "비밀번호가 변경되었고 다른 세션이 로그아웃되었습니다. 새 비밀번호로 로그인하세요."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "로그인으로 계속"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "이 링크는 유효하지 않습니다"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "재설정 링크가 유효하지 않거나 만료되었거나 이미 사용되었습니다. 새로 받아 다시 시도하세요."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "새 링크 요청"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "링크 확인 중…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "급여 추적:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "이 앱은 실제 2026년 원천징수(각 직원의 W-4에서 연방 Pub 15-T, 상한 적용 FICA, CA·NY 주 표)를 계산하고 모든 세금 부채를 기한과 함께 추적하며 941/940/W-2 작업지를 준비합니다. 직원에게 급여를 주지도 세금을 납부하지도 신고하지도 않습니다—부채 일정대로 납부하시면 금액과 날짜가 정확합니다."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "부채"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "기관"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "기한"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "납부 완료로 표시"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "누적액(기관에 진 빚)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "기장된 각 처리는 세금 의무를 기한과 함께 여기에 쌓습니다. 각 기관에 직접 납부하고(EFTPS / EDD / 주 포털) 행을 표시하세요. 이 앱은 돈을 움직이지 않습니다."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "처리 되돌리기"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "처리 되돌림(상계 분개 기장)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "고용주 총비용"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "작업지(준비만—여기서 신고하지 않음)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "직원 세금 프로필"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "근무 주"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "신고 구분"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 부양가족 $/년"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 기타 소득 $/년"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 공제액 $/년"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 추가 원천 $/회"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "여러 직장(W-4 2단계)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 보관됨"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "주 공제 한도"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "주 공제액(CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "부서"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "급여일"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA 세율: CA 3.4%와 NY 4.1%(신규 고용주 기본값) 내장; 다른 주는 API로 세율을 설정해야 하며 없으면 NOT_IMPLEMENTED 표시—0으로 조용히 처리하지 않습니다."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "살아남은 레코드는 자신의 값을 유지합니다; 빈칸은 다른 레코드에서 채웁니다. 병합된 레코드는 보관되며(삭제되지 않음) 병합 기록에서 되돌릴 수 있습니다."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "독립 데이터 정리 API용 API 키·사용량·문서—정리 콘솔과 같은 엔진을 HTTP로 제공."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API 키"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "새 키 발급"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "키 만들기"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "아직 API 키가 없습니다. 위에서 발급하여 API를 호출하세요."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "이 키를 취소할까요?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "이 키의 호출은 즉시 중단됩니다. 되돌릴 수 없습니다."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "키 취소"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "키 취소됨"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "새 API 키"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "지금 복사하세요—안전을 위해 전체 키는 이번에만 표시되며 평문으로 저장되지 않습니다."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "키의 첫 호출 후 여기에 사용량이 표시됩니다."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "키별"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "매 호출마다 키를 보내세요, X-API-Key 헤더나 Bearer 토큰으로. 키는 자신의 워크스페이스만 봅니다—워크스페이스는 키에서 오며 요청에서 오지 않습니다."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API 키"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "제한은 키 단위입니다. 제한된 호출은 429와 Retry-After 헤더로 응답하며 모든 호출—거부 포함—은 사용 탭에 기록됩니다."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "계량 기록에서 센 이 키 자체의 사용량."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "상점의 플랜과 요금 설정."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "키가 없거나 알 수 없거나 취소되었습니다."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "워크스페이스의 DataClean 구독이 비활성입니다—API 이용을 위해 갱신하세요."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "키의 월간 행 할당량을 다 썼습니다."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "페이로드가 호출당 크기 상한을 초과합니다."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "페이로드가 잘못되었습니다—rows나 csv_text를 보내세요."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "DataClean 키 연결"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API는 전용 키를 사용합니다(mdck_로 시작). 여기에 붙여넣어 파일을 엔진에 통과시키세요: 미리 보기, 다운로드 가능한 전체 정리, 중복 검사, 단일 값 수정—모든 호출이 키에 계량됩니다."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "DataClean 키 같지 않습니다—mdck_로 시작합니다."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "키는 이 탭의 메모리 안에만 있습니다—저장되지 않습니다. 키가 필요하신가요?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "파싱할 수 없는 값은 보존되며 추측하지 않습니다. 사용량은 키 단위로 계량되며 제한은 평범한 429로 응답합니다."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "키 가져오기"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "콘솔에서 API 키 발급. 한 번만 표시, 해시 저장, 귀하의 워크스페이스 전용."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "모든 호출이 계량됩니다—호출·행, 키별·엔드포인트별—콘솔 사용 페이지에서."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "임시 요금—최종 요금은 미정입니다."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "그 뒤 1,000개 추가 행당 {{price}}"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "양쪽을 커버하는 월 요금 하나. DataClean은 오늘 이용 가능."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "결제는 테스트 모드—청구 없음."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean은 Mind at Ease Solutions의 일부입니다. 데모는 아무것도 저장하지 않으며 구독은 Stripe 청구입니다."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "이 워크스페이스용 전체 DataClean API—정리·중복 제거·정규화, 키 단위 계량, 모든 변경에 대한 설명 포함."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "목록에 작은 마법을"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Stripe가 결제를 확인하는 순간 켜지는 하나의 구독—설정 통화 없음, 대기실 없음."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "플랜 선택"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "결제"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "완료"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "결제를 소환 중…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "온라인 결제는 아직 켜지지 않음"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean 자체는 준비됨—이 워크스페이스의 결제 스위치만 아직 켜지지 않았습니다. 여기서 청구될 일은 없으며 속이지 않습니다."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean은 이 워크스페이스에 이미 켜져 있음"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "구독은 {{status}}입니다. 키 발급과 사용량 확인은 콘솔로."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean 콘솔 열기"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studio 열기"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ 월"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "출시 예정"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "지금 이용 가능"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "모니터링·보호·자동 복구—출시일에 판매 시작."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "이 워크스페이스의 모든 목록을 위한 정리·중복 제거·정규화."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "두 수호자, 하나의 요금—Empire Security Suite 출시 시 번들 개시."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / 월 절약"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} 별도로"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "선택됨"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "결제로 계속"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "안전 결제 시작 중…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "결제를 시작하지 못했습니다—다시 시도하세요."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "결제는 Stripe 경유—카드가 당사 서버에 닿지 않습니다"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "언제든 취소—유료 월 말일까지 이용"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "목록은 귀하의 것—데이터는 원할 때 삭제"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "테스트 모드—실제 청구 없음"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "환영합니다—DataClean에 오신 것을"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe가 결제를 확인했습니다. 확인 도달 시 워크스페이스 접근이 켜집니다—보통 수 초."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean은 이 워크스페이스에서 지금 활성입니다. 키를 발급하여 활용하세요."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Stripe와 확인 중—이 페이지가 자동으로 다시 확인합니다, 또는 새로고침을 누르세요."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "상태 새로고침"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "청구 없음, 앙금 없음"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "결제 전 결제가 취소되었습니다. 플랜은 준비되면 언제든 여기에."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "플랜으로 돌아가기"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "또 다른 수호자가 오는 중"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite는 출시일에 Empire Digital Data Clean과의 번들에 참여—회원은 개별 구매보다 월 {{amount}} 절약."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "가입 선물 2가지 무료—영원히 귀하의 것, 플랜 불필요. 실제 파일 하나를 정리하고 첫 분기 추정을 문서로 받으세요."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "올해가 어디쯤인지 대략 알려주시면 세금 엔진이 첫 분기 추정을 작성합니다—합계·내역·납부 일정·숫자의 근거 자료. 추정만; 신고는 절대 하지 않습니다."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "올해 지금까지 순이익 ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 임금(있으면) ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "이미 한 추정 납부 ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} 주 세금 모듈은 아직 없습니다—추정은 연방세만 다루며 명확히 밝힙니다. 주 부분을 $0인 척하지 않습니다."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "분기 납부 일정"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "안전항 연간 납부"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "이 선물은 카드 문과 함께 제공"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "파일 정리는 모두에게—카드 절대 불필요. 문서 세금 추정은 카드 opt-in과 함께 제공: 카드 문으로 전환하면 선물 해제, 첫 유료 월 반값＋첫날부터 추천 권한. 체험 중 무료; 종료 전 취소하면 청구 없음."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "한 번에 한 질문, 쉬운 말로—가이드가 대화하며 같은 설정 체크리스트를 채웁니다. 설정 범위를 벗어난 세금·법률 질문은 사람에게 플래그, 즉흥 없음."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} 링크를 공유하세요. 이를 통해 가입하고 유료 고객이 된 사람이 귀하의 추천—실제로 낸 금액의 일정 비율을 최대 3년간 얻습니다."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "처음 세 유료 추천은 아직 현금이 되지 않습니다—하지만 세 번째는 무료 1개월. 네 번째 결제로 자격을 얻고 이후 모두에서 얻습니다. 커미션은 자격일부터; 그 이전 납부는 해당 없음—소급 없음. 처음 네 명의 시계는 자격일에 시작; 이후는 첫 납부에 시작. 자격 월은 통째로 계산."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "아직 미달—유료 {{goal}}명 중 {{count}}명."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "무료 월 획득: {{start}}–{{end}}({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "추천 1명당 버는 것"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "낸 금액의"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "{{threshold}}명 이상 활성 유료 추천을 보유한 동안의 추천만 대상. 이들은 수가 줄어도 4년차를 영구 유지; 임계값 아래로 떨어지면 신규가 대상에서 빠지기까지 {{grace}}개월 유예."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "실제로 걷힌 돈에만 넙니다—청구서나 약속에는 해당 없음. 환불·차지백 시 커미션을 조정·취소; 이미 지급했다면 다음 지급의 마이너스 조정으로. 추천에 대한 커미션은 유료 고객인 동안만 유효: 취소하면 중단; 시계 가동 중 복귀하면 멈춘 지점에서 재개—시계는 다시 시작하지 않습니다."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "현재 {{rate}} 버는 중"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "얻은 것은 {{days}}일 뒤 지급 가능화, 지급은 월별."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "지급 수단은 아직 무효—송금 레일(은행 송금이나 Stripe) 미연결로 오늘 송금 불가. 수익은 쌓이고 위 일정으로 지급 가능화; 연결 후 이 난에 수단 표시."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "얻음 {{earned}} · 지급 가능 {{payable}} · 지급됨 {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "자기 추천은 무효, 한 번의 납부가 두 번 벌 수는 없습니다. 확인된 부정 행위—어뷰징 목적 중복 계정 포함—은 프로그램에서 제외: 첫회 3개월, 2회째 영구. 프로그램만 대상—귀하의 {{site}} 계정에는 영향 없습니다."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "플랫폼 자격 증명"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "각 제품이 추천 활동을 이 호스트에 보고하기 위한 자격 증명. 각각은 워크스페이스 단위가 아닌 제품 전체를 대표."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "플랫폼 자격 증명은 워크스페이스 소유자가 관리."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "자격 증명 발급"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "플랫폼"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "레이블"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "예: AI Office 운영"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "만료(일)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "자격 증명 발급"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "기존 자격 증명"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "아직 플랫폼 자격 증명이 없습니다."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "클라이언트 ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "생성됨"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "만료"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "상태"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "마지막 사용"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "작업"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "활성"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "취소됨"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "만료됨"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "없음"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} 생성"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "순환"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "취소"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "이 자격 증명을 순환할까요? 이전 값은 즉시 중단되며 새 값은 한 번만 표시."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "이 자격 증명을 취소할까요? 사용하는 제품의 동기화가 즉시 중단됩니다. 되돌릴 수 없습니다."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "새 자격 증명—지금 복사"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "순환된 자격 증명—지금 복사"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "전체 자격 증명이 표시되는 것은 이번만. 해시 저장되어 다시 표시 불가—지금 복사하여 제품 설정에 저장."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "복사"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "복사됨"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "완료"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "자격 증명 발급됨"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "자격 증명 순환됨"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "자격 증명 취소됨"
     }
   }
 }
