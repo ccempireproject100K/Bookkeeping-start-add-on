@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Xisaabiye / Xirfadle cashuureed"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Dib u deji furahaaga sirta ah"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Geli email akoonkaaga waxaan kuu soo diri doonnaa link furaha sir cusub."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Ii soo dir link"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Wuu diraya…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Eeg sanduuqaaga"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Haddii akoon email-kani jiro, link baa soo socda. Wuxuu shaqeeyaa 1 saac."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Ku noqo soo galitaanka"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Geli cinwaankaaga email"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Deji fure sir cusub"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Dooro fure sir cusub akoonkaaga."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Fure sir cusub"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Xaqiiji furaha sirta cusub"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 xaraf ama ka badan."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Cusboonaysii furaha sirta"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Wuu cusboonaysiinayaa…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Furayaasha sirtu isma waafaqsana."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Furaha sirtu wuxuu u baahan yahay ugu yaraan 12 xaraf."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Furaha sirta waa la cusboonaysiiyay"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Furahaaga sirta ah waa isbedelay, kalfadhyadii kale waa baxeen. Soo gal fure sir cusub."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Sii wad soo galitaanka"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Link-kani ma saxna"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Link-ku ma saxna, wuu dhacay ama horay loo isticmaalay. Codso mid cusub isku day mar kale."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Codso link cusub"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Wuu hubinayaa link-gaaga…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "La socodka mushaharka:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "App-kani wuxuu xisaabiyaa qodista dhabta ah ee 2026 (federaal Pub 15-T ka W-4 shaqaale kasta, FICA oo saqaf leh, jadwalada CA iyo NY), wuxuu la socdaa deyn canshuureed kasta iyo taariikhdeeda, wuxuuna diyaariyaa waraaqaha 941/940/W-2. Mushahar ma siiyo shaqaalaha, canshuur ma shubo, ma gudbiyo — adaa iska bixiya jadwalka deymaha, sidaa awgeed kaddarada iyo taariikhuhu waa saxan yihiin."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Deymaha"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Hay'ad"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Taariikhda kama dambaysta"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Calaamadee la bixiyey"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Wadarta la ururiyey (lagu leeyahay hay'adaha)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Orod kasta oo la dhigay wuxuu halkan dhigayaa deymihiisa canshuureed iyo taariikhahooda. Bixi hay'ad kasta adigu (EFTPS / EDD / bogga gobolka), safka calaamadee. App-kani marnaba lacag ma dhaqaajiyo."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Noqo orodka"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Orodkii waa la noqday (gelis magdhow ah waa la dhigay)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Wadarta kharashka loo shaqeeyaha"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Waraaqaha shaqada (diyaarin kaliya — halkan laguma gudbiyo)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Profile canshuureedka shaqaalaha"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Gobolka shaqada"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Xaaladda canshuurta"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Ku tiirsanaanta W-4 $/sannadkii"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Dakhliga kale ee W-4 $/sannadkii"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Qodista W-4 $/sannadkii"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Qodis dheeraad ah ee W-4 $/muddada"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Shaqooyin badan (W-4 Tallaabo 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 waa file-ka"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Gunnooyinka gobolka"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Gunnooyinka qodista gobolka (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Waax"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Taariikhda mushaharka"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Heerarka SUTA: CA 3.4% iyo NY 4.1% (caadiga loo shaqeeyaha cusub) waa ku jiraan; gobollada kale waxay u baahan yihiin heer API ama waxay muujinayaan NOT_IMPLEMENTED — marnaba eber aamusan."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Diiwaanka haray wuxuu haynayaa qiimihiisa; meelaha bannaan waxay ka buuxsamaan diiwaan kale. Diiwaanka la isku daray waa la haynayaa (marnaba lama tirtiro) waana la noqon karaa taariikhda isku darka."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Furayaasha API, isticmaalka iyo dukumentiyada API nadiifinta xogta ee madax bannaan — isla mishiinka Console, HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Furayaasha API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Soo saar fure cusub"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Samee fure"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Furayaal API wali ma jiraan. Kor ka soo saar si aad API u wacdo."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Furetan la noqdo?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Wicitaannada furahan way istaagi doonaan isla markiiba. Lama noqon karo."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Noqo furaha"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Furahii waa la noqday"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Furahaaga cusub ee API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Koobi hadda — ammaankaaga, furaha oo dhan mar kan kaliya ayaa muuqda marnaba lama kaydsado qoraal cad."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Isticmaalku halkan buu ka muuqanayaa marka furuhu sameeyo wicitaankiisa koowaad."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Fure ahaan"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Dir furahaaga wicitaan kasta, sida madaxa X-API-Key ama token Bearer. Furuhu wuxuu arkaa oo kaliya goobtiisa — goobtu waxay ka timaadaa furaha, marnaba codsiga."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Furaha API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Xadka waa fure ahaan. Wicitaanka xadidan wuxuu ka jawaabayaa 429 oo leh madaxa Retry-After, wicitaan kastana — oo ay ku jiraan kuwa la diiday — waxaa lagu qoraa tab-ka Isticmaalka."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Isticmaalka furahan, oo laga tiriyey diiwaanadii qiyaasta."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Habaynta qorshaha iyo qiimaha dukaanka."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Furuhu waa maqan yahay, aan la aqoon ama la noqday."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Rukunka DataClean ee goobtu ma shaqeeyo — cusboonaysii si aad API u isticmaasho."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Saamiga safafka bishii ee furuhu waa dhamaaday."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Culaysku wuu dhaafay xadka cabbirka wicitaankii."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Culaysku waa burburay — dir rows ama csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Ku xir furahaaga DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API waxay isticmaashaa furahooda (waxay ku bilaabataa mdck_). Ku dheji kaaga halkan si aad file-yal u mariso mishiinka: fiiri, nadiifin buuxda oo la soo dejin karo, baaritaan nuqullo, iyo saxid kaliya — wicitaan kasta waxaa lagu qiyaasaa furahaaga."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Uma eka furaha DataClean — waxay ku bilaabataa mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Furuhu wuxuu ku jiraa oo kaliya xusuusta tab-kan — marnaba lama kaydsado. Fure ma u baahan tahay?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Qiimaha aan la akhrin karin waa la haynayaa, marnaba lama qiyaaso. Isticmaalku waxaa lagu qiyaasaa fure ahaan, xadkuna waxay ku jawaabaan 429 cad."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Qaado fure"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Soo saar fure API console-ka. Mar kaliya la arkaa, hash lagu kaydiyaa, goobtaada kaliya."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Wicitaan kasta waa la qiyaasaa — wicitaanno, safaf, fure iyo endpoint ahaan — bogga Isticmaalka console-ka."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Qiimo ku meel gaar ah — qiimaha kama dambaysta ah wali lama dejin."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Kadib {{price}} 1,000 saf oo dheeraad ah"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Hal qiimo bille ah oo labada nus daboolaya. DataClean maanta waa diyaar."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Lacag bixintu qaab tijaabo ah — waxba lagama qaadayo."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean waa qayb ka Mind at Ease Solutions. Demo waxba ma kaydiso; rukunka waxaa laga qaadaa Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API oo buuxa goobtan — nadiifin, saarid nuqullo iyo habayn, qiyaas fure ahaan, beddel kasta waa la sharxay."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Sii liisaskaaga sixir yar"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Rukun mid ah, wuu shaqeeyaa marka Stripe xaqiijiso lacag bixintaada — wicitaanno dejin ma jiraan, qol sugitaan ma jiro."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Dooro qorshahaaga"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Lacag bixin"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Waa la dhammeeyey"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Wuu wacayaa lacag bixintaada…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Lacag bixinta khadka wali ma shidna"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean laftiisu waa diyaar yahay — furaha lacag bixinta goobtan oo kaliya wali lama shidin. Waxba halkan kugama qaadi karo, mana iska yeelyeelayno."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean horay goobtan loogu shiday"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Rukunkaagu waa {{status}}. Fur console-ka si aad u soo saarto furayaal u aragto isticmaalka."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Fur Console DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Fur Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ bishii"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Dhawaan"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Wuu heli karaa hadda"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "La socosho, ilaalin iyo hagaajin toos ah — la iibinayo maalinta la bilaabayo."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Nadiifin, saarid nuqullo iyo habayn liis kasta oo goobtan maamusho."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Ilaalayaal laba ah, qiimo mid ah — xirmadu waxay furmaysaa Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Waxaad kaydsanaysaa {{amount}} / bishii"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} kala socda"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "La doortay"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Sii wad lacag bixinta"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Bilaabid lacag bixin ammaan ah…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Lacag bixintu ma bilaaban — isku day mar kale."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Lacag bixintu waxay ku socotaa Stripe — kaarkaagu marnaba taaban mayo adeegayaasheenna"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Jooji goortaad doonto — helitaanku ilaa dhamaadka bisha la bixiyey"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Liisaskaagu waa kuwaaga — tirtir xogtaada goortaad doonto"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Qaab tijaabo — lacag dhab ah ma jirto"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Gudaha baad joogtaa — ku soo dhawoow DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe way xaqiijisay lacag bixintaada. Helitaanka goobtu wuu shaqeeyaa marka xaqiijintu timaado — badanaa ilbiriqsiyo."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean goobtan hadda waa firfircoon yahay. Soo saar fure oo isticmaal."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Wali waxay xaqiijinaysaa Stripe — boggani iskii dib u hubinayaa, ama taabo cusboonaysii."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Cusboonaysii xaaladda"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Lacag ma jirto, xanaaq ma jiro"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Lacag bixinta waa la joojiyey ka hor lacag bixin. Qorshahaagu halkan buu joogaa markaad diyaar tahay."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Ku noqo qorshayaasha"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Ilaaliye kale ayaa wadada ku jira"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite waxay ku biirtaa xirmada Empire Digital Data Clean maalinta la bilaabayo — xubnuhu waxay kaydsadaan {{amount}}/bishii marka la barbardhigo iibsashada kala socota."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Laba hadiyadood oo bilaash ah ku biirista — weligaa adaa leh, qorshe looma baahna. Nadiifi file dhab ah, hel qiyaastaada hore ee bilaha saddexaad, qoraal ahaan."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Noogu sheeg meesha sannadku joogo qiyaas ahaan mishiinka canshuurtuna wuxuu qorayaa qiyaastaada hore — wadarta, kala jabka, jadwalka lacag bixinta, iyo waraaqaha shaqada ee tirooyinka gadaashooda. Qiyaaso kaliya; marnaba ma gudbinno."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Faa'iidada saafiga ah ee sannadkan ilaa hadda ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Mushaharka W-2, haddii uu jiro ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Lacag bixinta la qiyaasay ee horay loo sameeyey ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Qaybta canshuurta {{state}} wali lama dhisin — qiyaastaadu waxay daboolaysaa federaalka kaliya waxayna si cad u sheegi doontaa. Marnaba iska dhigi mayso qaybta gobolku $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Jadwalka lacag bixinta bilaha saddexaad"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Lacag bixinta sannadlaha ah ee ammaanka"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Hadiyaddani waxay la socotaa albaabka kaarka"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Qof kasta wuxuu helayaa nadiifinta file-ka — kaar marnaba. Qiyaasta canshuurta qoraalka ah waxay la socotaa opt-in kaarka: tag albaabka kaarka hadiyadduna way furmaysaa, oo ay la socoto nusha bisha hore ee lacagta iyo helitaanka tixraaca laga bilaabo maalinta koowaad. Tijaabada lacag ma jirto; jooji ka hor dhamaadka marnaba laguma qaadayo."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Hal su'aal markiiba, luuqad fudud — hagahu wuxuu buuxinayaa isla liiska hubinta inta la hadlayo. Su'aalaha canshuurta ama sharciga ee ka baxsan dejinta waxay aadaan qof, marnaba si kedis ah."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "La wadaag link-gaaga {{site}}. Qofkii ku soo gala una noqda macaamiil lacag bixiya waa tixraacaaga — waxaadna helaysaa boqolkiiba wax kasta oo uu dhab ahaan bixiyo, ilaa saddex sano."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Saddexdii tixraac ee hore ee lacag bixiyey wali lacag ma keenaan — laakiin ta saddexaad waxay siinaysaa bil bilaash ah. Marka ta afaraad ee lacag bixisa bixiso waad qalantaa, maalintaasna waxaad ka helaysaa dhammaan. Guddigu wuxuu bilaabmaa maalinta u qalmitaanka; lacag bixintii hore lama tiriyo — dib wax ma aha. Saacadaha afartii hore waxay bilaabmaan maalinta u qalmitaanka; kuwa dambe waxay bilaabmaan lacag bixintoodii koowaad. Bisha u qalmitaanka si buuxda ayaa loo tiriyaa."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Wali maya — {{count}} ee {{goal}} lacag bixiya."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Bil bilaash ah waa la helay: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Maxaad ka helaysaa tixraac kasta"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "waxa ay bixiyaan"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "kaliya tixraacyada la keenay adigoo leh {{threshold}} ama ka badan oo lacag bixiyaasha firfircoon. Waxay haystaan sanadka afaraad weligiis, xataa haddii tiradaadu hoos u dhacdo; haddii ay hoos uga dhacdo xadka, waxaad leedahay {{grace}} bilood inaad fuusho ka hor inta kuwa cusub joojin helitaanka."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Waxaad ka helaysaa oo kaliya lacag dhab ahaan la ururiyey — marnaba qaansheegado ama ballanqaadyo. Haddii lacag bixin la soo celiyo ama la diido, guddigu waa la sixayaa ama la noqonayaa; haddii horay laguu siiyey, waxay ku soo noqonaysaa sida sixid taban lacag bixintaada xigta. Guddigaagu wuu nool yahay inta tixraacu bixinayo: haddii uu joojiyo wuu istaagayaa; haddii uu ku soo noqdo saacaddu socoto wuu ka sii soconayaa meeshii joogsaday — saacaddu marnaba dib u bilaabmayso."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Hadda waxaad helaysaa {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Dakhligu wuxuu noqonayaa la bixin karo {{days}} maalmood kadib kasbashada, lacag bixintuna waa bille ah."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Jidadka lacag bixintu wali ma shidna — jidadka (wareejin bangiga ama Stripe) lama xirin sidaa awgeed maanta lama diri karo. Dakhligaagu wuu ururmayaa wuxuuna noqonayaa la bixin karo jadwalka kore; marka jidadku xirmaan, qaybtani waxay sheegi doontaa hababka aad dooran karto."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "La helay {{earned}} · La bixin karo {{payable}} · La bixiyey {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Is tixraacidu lama tiriyo, lacag bixin midna marnaba laba jeer ma hesho. Isticmaal xun oo la xaqiijiyey — oo ay ku jiraan akoonno nuqullo ah oo lagu khiyaameeyo barnaamijka — wuxuu kaa saarayaa barnaamijka: saddex bilood marka koowaad, weligiis marka labaad. Barnaamijka kaliya — marnaba akoonkaaga {{site}}."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Aqoonsiga madasha"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Aqoonsi kasta oo badeecad kastaa ku soo warranto hawshiisa tixraaca martigeliyahaan. Mid kastaa wuxuu u hadlayaa badeecad oo dhan, ma aha goob mid ah."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Aqoonsiga madasha waxaa maamula milkiilaha goobta."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Soo saar aqoonsi"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Madasha"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Calaamad"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "tusaale AI Office wax soo saar"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Wuu dhacayaa (maalmo gudahood)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Soo saar aqoonsi"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Aqoonsiga jira"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Aqoonsi madasha wali ma jiraan."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "Aqoonsiga macmiilka"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "La abuuray"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Wuu dhacayaa"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Xaalad"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Markii ugu dambeysay la isticmaalay"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Ficillo"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Firfircoon"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "La noqday"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Wuu dhacay"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Marnaba"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} ayaa leh"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Wareeji"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Noqo"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Aqoonsigan la wareejiyo? Qiimihii hore wuu istaagayaa isla markiiba, cusubna mar kaliya ayaa muuqda."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Aqoonsigan la noqdo? Badeecada isticmaashay waxay joojinaysaa isku xidhka isla markiiba. Lama noqon karo."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Aqoonsigaaga cusub — koobi hadda"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Aqoonsigaaga la wareejiyey — koobi hadda"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Mar keliya ayaa aqoonsiga oo dhan muuqda. Hash lagu kaydiyay marnaba dib loo muujin mayo — koobi hadda ku kaydi dejinta badeecada."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Koobi"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "La koobeeyay"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Waa la dhammeeyey"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Aqoonsi waa la soo saaray"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Aqoonsi waa la wareejiyey"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Aqoonsi waa la noqday"
     }
   }
 }

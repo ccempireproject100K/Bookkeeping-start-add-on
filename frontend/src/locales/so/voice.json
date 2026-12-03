@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Intaad hadlayso waxaad dhihi kartaa: xiga · bood · noqo · jooji.",
+  "dictation.denied": "Makarafoonku waa xiran yahay, sidaa awgeed qor. Si aad cod u isticmaasho, oggolow makarafoonka dejinta browser-ka.",
+  "dictation.error": "Qorista codka waa istaagtay. Isku day mar kale, ama qor.",
+  "dictation.fillByTalking": "Ku buuxi hadalka",
+  "dictation.langError": "Browser-ku maqli karo luuqaddan. Buuxinta codka waa istaagtay — beddel luuqadda bogga ama sii wad qorista.",
+  "dictation.listening": "Wuu dhagaysanayaa… hadal hadda",
+  "dictation.privacy": "Browser-kaaga (Apple ama Google) wuxuu codka u rogaa qoraal. Mind at Ease Solutions waxay heshaa oo kaliya qoraalka aad hayso.",
+  "dictation.stop": "Jooji",
+  "dictation.tapToTalk": "Taabo si aad u hadasho",
+  "dictation.unsupported": "Qorista codku kuma jirto browser-kan. Qor, ama isticmaal furaha makarafoonka ee kiiboodhka telefoonka.",
+  "dictation.walkDone": "Waa la dhammeeyey — hubi dhammaan kadibna taabo badhanka hoose si loo dhammaystiro. Waxba lama dirin.",
+  "dictation.walkPrompt": "{{label}} — hadal hadda, ama dheh “xiga” si loo boodo.",
+  "dictation.walkStopped": "Buuxinta codka waa istaagtay. Waxba lama dirin — hubi foomka, kadibna ku dhammee badhanka.",
+  "dictation.browserNote": "Qorista codku waxay ka timaadaa browser-ka — waxay ka shaqeysaa Chrome iyo Edge, Safari way kala duwanaan kartaa, Firefox kuma jirto. Qoristu mar walba way shaqeysaa.",
+  "dictation.browserNoteService": "Qorista codku waxay ka shaqeysaa Chrome, Edge, iyo Firefox, Safari way kala duwanaan kartaa. Qoristu mar walba way shaqeysaa.",
+  "dictation.privacyService": "Codkaagu waxaa loo diraa adeegayaga codka (Cloudflare) si qoraal loo rogo. Goobtan wax aad tiri ma duubto."
+}
