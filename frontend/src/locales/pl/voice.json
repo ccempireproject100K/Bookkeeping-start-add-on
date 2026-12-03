@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Mówiąc, możesz powiedzieć: dalej · pomiń · wstecz · stop.",
+  "dictation.denied": "Mikrofon zablokowany, więc pisz. By mówić, zezwól na mikrofon w ustawieniach przeglądarki.",
+  "dictation.error": "Wpis głosowy zatrzymany. Spróbuj ponownie albo pisz.",
+  "dictation.fillByTalking": "Wypełnij mówiąc",
+  "dictation.langError": "Twoja przeglądarka nie słucha w tym języku. Wstawianie głosowe stop — zmień język strony albo pisz.",
+  "dictation.listening": "Słucham… mów teraz",
+  "dictation.privacy": "Twoja przeglądarka (Apple albo Google) zmienia mowę w tekst. Mind at Ease Solutions dostaje tylko tekst, który zachowasz.",
+  "dictation.stop": "Stop",
+  "dictation.tapToTalk": "Dotknij, by mówić",
+  "dictation.unsupported": "Wpisu głosowego brak w tej przeglądarce. Pisz albo użyj klawisza mikrofonu na klawiaturze telefonu.",
+  "dictation.walkDone": "Gotowe — sprawdź wszystko i dotknij przycisku, by skończyć. Nic nie wysłano.",
+  "dictation.walkPrompt": "{{label}} — mów teraz albo powiedz „dalej”, by pominąć.",
+  "dictation.walkStopped": "Wstawianie głosowe stop. Nic nie wysłano — sprawdź formularz i zakończ przyciskiem sam.",
+  "dictation.browserNote": "Wpis głosowy daje przeglądarka — działa w Chrome i Edge, w Safari może się różnić, w Firefox brak. Pisanie działa zawsze.",
+  "dictation.browserNoteService": "Wpis głosowy działa w Chrome, Edge i Firefox, w Safari może się różnić. Pisanie działa zawsze.",
+  "dictation.privacyService": "Twój głos idzie do naszej usługi mowy (Cloudflare) i zmienia się w tekst. Ta strona niczego mówionego nie nagrywa."
+}
