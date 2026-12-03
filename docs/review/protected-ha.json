@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Akawunta / Ƙwararren haraji"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Sake saita kalmar sirrinka"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Shigar da email asusunka za mu aika maka da hanyar sabuwar kalmar sirri."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Aika mini da hanyar"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Ana aikawa…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Duba akwatin saƙonka"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Idan asusun wannan email akwai, hanya tana kan hanya. Tana aiki awa 1."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Koma shiga"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Shigar da adireshin email naka"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Saita sabuwar kalmar sirri"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Zaɓi sabuwar kalmar sirri ga asusunka."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Sabuwar kalmar sirri"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Tabbatar da sabuwar kalmar sirri"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "Haruffa 12 ko fiye."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Sabunta kalmar sirri"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Ana sabuntawa…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Kalmomin sirri ba su dace ba."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Kalmar sirri tana buƙatar aƙalla haruffa 12."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "An sabunta kalmar sirri"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Kalmar sirrinka ta canza, sauran zamance an fitar. Shiga da sabuwar kalmar sirri."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Ci gaba da shiga"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Hanyar nan ba ta inganci ba"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Hanya ba ta inganci ba, ta ƙare ko an riga an yi amfani da ita. Nemi sabuwa ka sake gwadawa."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Nemi sabuwar hanya"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Ana duba hanyarka…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Bibiyar albashi:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "App yana ƙididdige cirewa na gaskiya na 2026 (tarayya Pub 15-T daga W-4 kowane ma'aikaci, FICA da hula, teburin CA da NY), yana bibiyar kowane bashin haraji da ranarsa, yana shirya takardun aiki 941/940/W-2. Ba ya biyan ma'aikata, ba ya ajiye haraji, ba ya gabatarwa — kai ka biya daga jerin bashi, saboda haka adadi da ranaku daidai ne."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Bashi"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Hukuma"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Ranar ƙarshe"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Yi masa alama an biya"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Jimillar da aka tara (bashin hukumomi)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Kowane gudu da aka wallafa yana sa bashi harajinsa da ranaku anan. Biya kowace hukuma da kanka (EFTPS / EDD / tashar jiha), yi masa alama layi. App ba ya taɓa motsa kuɗi."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Juya gudu"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "An juya gudu (an wallafa shigar daidaitawa)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Jimillar kuɗin mai ɗaukar ma'aikaci"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Takardun aiki (shiri kaɗai — ba a taɓa gabatarwa anan ba)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Bayanan harajin ma'aikaci"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Jihar aiki"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Matsayin haraji"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Masu dogaro na W-4 $/shekara"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Saura kuɗin shiga na W-4 $/shekara"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Rangwamen W-4 $/shekara"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Ƙarin cirewa na W-4 $/lokaci"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Ayyuka da yawa (W-4 Mataki 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 a fayil"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Alawus na jiha"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Alawus rangwame na jiha (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Sashen"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Ranar biya"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Farashin SUTA: CA 3,4% da NY 4,1% (na asalin sabon mai ɗaukar ma'aikaci) an gina; sauran jihohi suna buƙatar farashi via API ko suna nuna NOT_IMPLEMENTED — ba shiru sifili sam-sam."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Rikodin da ya rage yana riƙe ƙimarsa; guraben suna cikowa daga wani rikodin. Rikodin da aka haɗa ana ajiyewa (ba a taɓa gogewa ba) ana iya sokewa daga tarihin haɗuwa."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Maɓallan API, amfani da takardu ga API tsabtace bayanai mai zaman kanta — injin ɗaya da Console, via HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Maɓallan API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Bayar da sabon maɓalli"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Ƙirƙiri maɓalli"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Ba maɓallan API tukuna. Bayar a sama don kiran API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "A soke wannan maɓalli?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Kira da wannan maɓalli za su tsaya nan take. Ba za a iya sokewa ba."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Soke maɓalli"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "An soke maɓalli"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Sabon maɓallin API naka"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kwafa yanzu — don tsaronka, cikakken maɓalli sau ɗaya ne kawai ake nunawa ba a taɓa ajiyewa a bayyane ba."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Amfani yana bayyana anan da zarar maɓalli ya yi kira na farko."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Bisa maɓalli"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Aika maɓallinka a kowane kira, a matsayin taken X-API-Key ko alamar Bearer. Maɓalli yana ganin filinsa kaɗai — fili yana fitowa daga maɓalli, ba daga buƙata sam-sam."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Maɓallin API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Iyakoki bisa maɓalli ne. Kiran da aka iyakance yana amsawa 429 da taken Retry-After, kowane kira — har da aka ƙi — ana rubutawa a shafin Amfani."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Amfanin wannan maɓalli, an ƙididdige daga bayanan aunawa."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Tsarin tsari da farashin shago."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Maɓalli ya ɓace, ba a sani ba ko an soke."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Rajistar DataClean na fili ba ya aiki — sabunta don amfani da API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Kason layukan wata na maɓalli ya ƙare."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Lodi ya wuce iyakar girma a kira."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Lodi ya lalace — aika rows ko csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Haɗa maɓallin DataClean naka"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API yana amfani da maɓallinsa (yana farawa da mdck_). Liƙa naka anan don gudanar da fayiloli ta injin: duba, cikakken tsabtacewa da za a sauke, binciken kwafi, da gyare-gyare ɗaya — kowane kira ana aunawa akan maɓallinka."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Ba ya kama maɓallin DataClean — yana farawa da mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Maɓalli yana zaune a ƙwaƙwalwar wannan shafin kaɗai — ba a taɓa ajiyewa ba. Ana buƙatar maɓalli?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Ƙima marasa karantawa ana ajiyewa, ba a taɓa zato ba. Amfani ana aunawa bisa maɓalli, iyakoki suna amsawa da 429 fili."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Ɗauki maɓalli"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Bayar da maɓallin API a console. Ana nunawa sau ɗaya, ana ajiyewa da hash, na filinka kaɗai."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Kowane kira ana aunawa — kira, layuka, bisa maɓalli da endpoint — a shafin Amfani na console."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Farashi na wucin gadi — farashin ƙarshe ba a saita ba tukuna."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Sannan {{price}} kowane ƙarin layuka 1,000"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Farashin wata ɗaya mai rufe rabi biyu. DataClean a shirye yau."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Biyan kuɗi a yanayin gwaji — ba a caji komai."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean ɓangare ne na Mind at Ease Solutions. Demo ba ya ajiye komai; rajista ana biyan su ta Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Cikakken DataClean API na wannan fili — tsabtacewa, cire kwafi da daidaitawa, aunawa bisa maɓalli, kowane canji an bayyana."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Ba wa jerin abubuwa sihiri kaɗan"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Rajista ɗaya, tana kunna da zarar Stripe ya tabbatar da biyan kuɗinka — babu kiran saiti, babu ɗakin jira."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Zaɓi tsarinka"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Biyan kuɗi"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "An gama"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Ana kiran biyan kuɗinka…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Biyan kuɗi na yanar gizo ba ya kunna tukuna"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean kanta a shirye take — maɓallin biyan kuɗin wannan fili kaɗai ba a kunna ba tukuna. Babu abin da zai iya cajin kuɗinka anan, ba za mu yi riya ba."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean a kunna take a wannan fili"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Rajistarka {{status}} ne. Buɗe console don bayar da maɓallai duba amfani."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Buɗe Console DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Buɗe Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ wata"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Nan ba da jimawa ba"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Akwai yanzu"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Saka idanu, kariya da gyara ta atomatik ci gaba ga shafukanka."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Yi rajista"
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Mafi kyawun ƙima"
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Kana ajiyewa {{amount}} / wata"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "Dabam {{parts}}"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "An zaɓa"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Ci gaba da biyan kuɗi"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Fara biyan kuɗi mai aminci…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Biyan kuɗi ba ta fara ba — sake gwadawa."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Biyan kuɗi yana gudana ta Stripe — katinka ba ya taɓa sabobinmu"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Soke lokacin da kake so — shiga har ƙarshen watan biya"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Jerin abubuwa naka ne — goge bayananka lokacin da kake so"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Yanayin gwaji — babu cajin gaskiya"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Kana ciki — maraba da DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ta tabbatar da biyan kuɗinka. Shiga fili yana kunna da zarar tabbatarwa ta iso — yawanci sakanni."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean yana aiki a wannan fili yanzu. Bayar da maɓalli ka yi amfani."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Tana tabbatarwa da Stripe tukuna — shafin yana sake dubawa da kansa, ko danna sabuntawa."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Sabunta matsayi"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Babu caji, babu haushi"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "An soke biyan kuɗi kafin biya. Tsarinka yana nan idan ka shirya."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Koma tsare-tsare"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Wani mai tsaro yana kan hanya"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite tana shiga taro da Empire Digital Data Clean ranar ƙaddamarwa — mambobi suna ajiyewa {{amount}}/wata sabanin siya dabam."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Kyaututtuka biyu kyauta don shigowa — naka har abada, ba tsari. Tsabtace fayil na gaskiya ɗaya, karɓi ƙiyasin kwata na farko a rubuce."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Faɗa mana inda shekara take daidai injin haraji zai rubuta ƙiyasin kwata na farko naka — jimilla, rarrabuwa, jerin biya, da takardun aiki bayan lambobi. Ƙiyasi kaɗai; ba mu taɓa gabatarwa ba."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Ribar tsabta ta wannan shekara zuwa yanzu ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Albashin W-2, idan akwai ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Biyan kuɗi da aka ƙiyasta da aka riga aka yi ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Tsarin harajin {{state}} ba a gina ba tukuna — ƙiyasinka zai rufe tarayya kaɗai zai faɗa a fili. Ba zai taɓa yin kamar sashin jiha $0 ba."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Jerin biyan kuɗi na kwata"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Biyan kuɗi na shekara mai aminci"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Kyautar nan tana zuwa da ƙofar katin"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Kowa yana samun tsabtace fayil — katin sam-sam. Ƙiyasin haraji a rubuce yana zuwa da opt-in na katin: je ƙofar katin kyauta ta buɗe, tare da rabin watan biya na farko da shiga tura tun rana ta farko. Babu caji a gwaji; soke kafin ƙarewa ba a taɓa cajin ka ba."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Tambaya ɗaya a lokaci, da sauƙin harshe — jagora yana cika checklist ɗaya yayin magana. Tambayoyin haraji ko shari'a bayan saiti suna zuwa ga mutum, ba a taɓa ƙirƙirawa ba."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Raba link ɗinka na {{site}}. Wanda ya shigo ta nan ya zama abokin ciniki mai biya sh/member ne naka — kana samun kaso daga duka abin da ya biya da gaske, har shekaru uku."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Tura uku na farko masu biya ba sa kawo kuɗi tukuna — amma na uku yana baka wata kyauta. Da na huɗu ya biya ka cancanta, daga ranar kana samu daga duka. Kwamiti daga ranar cancanta; biyan da suka gabata ba sa ƙidaya — babu baya. Agogon huɗu na farko suna farawa ranar cancanta; masu biyo baya suna farawa biyan farko. Watan cancanta cikakke."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Ba tukuna ba — {{count}} cikin {{goal}} masu biya."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "An sami wata kyauta: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Abin da kake samu a kowane tura"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "daga abin da suke biya"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "don tura da aka kawo kana da {{threshold}} ko fiye masu biya masu aiki. Suna riƙe shekara ta huɗu har abada, ko da adadinka ya faɗi; idan ya faɗi ƙasa da ma'auni, kana da watanni {{grace}} ka hau kafin sababbi su tsaya."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Kana samu ne daga kuɗin da aka tattara da gaske kaɗai — ba daga rasit ko alkawura sam-sam. Idan aka mayar da biya ko aka ƙi amincewa, kwamiti ana daidaitawa ko sokewa; idan an riga an biya maka, yana dawowa a matsayin daidaitawa mara kyau a biyan gaba. Kwamitinka yana rayuwa muddin turarrenka yana biya: idan ya tsaya yana tsayawa; idan ya dawo agogo yana gudana yana ci gaba daga inda ya tsaya — agogo ba ya sake farawa sam-sam."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Yanzu kana samun {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Kuɗin shiga yana zama ana iya biya {{days}} kwanaki bayan samu, biya kuma wata-wata."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Layukan biya ba su kunna tukuna ba — layuka (canjin banki ko Stripe) ba a haɗa ba saboda haka ba a aika yau ba. Kuɗin shigarka yana taruwa yana zama ana iya biya bisa jerin sama; da layuka suka haɗu, ɓangaren zai faɗi hanyoyin da za ka zaɓa."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "An samu {{earned}} · Ana iya biya {{payable}} · An biya {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Tura kanka ba a ƙidaya ba, biya ɗaya ba ya kawo sau biyu sam-sam. Amfani da aka tabbatar — har da asusun kwafi don yaudarar shiri — yana fitar da kai daga shiri: watanni uku a farko, har abada a na biyu. Daga shiri kaɗai — ba daga asusunka na {{site}} sam-sam."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Takardun shaida na dandali"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Takardun shaida da kowane samfuri yake bayar da rahoton ayyukansa na tura ga mai masaukin nan. Kowanne yana magana ne a madadin cikakken samfuri, ba fili ɗaya ba."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Takardun shaida na dandali na mai filin ne."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Bayar da takardun shaida"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Dandali"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Lakabi"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "mis. AI Office samarwa"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Ya ƙare a (kwanaki)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Bayar da takardun shaida"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Takardun shaida da suke nan"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Ba takardun shaida na dandali tukuna."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID Abokin ciniki"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "An ƙirƙira"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Ya ƙare"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Matsayi"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Amfani na ƙarshe"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Ayyuka"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Mai aiki"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "An soke"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Ya ƙare"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Sam-sam"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "ta {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Juya"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Soke"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "A juya waɗannan takardun shaida? Tsohon ƙima yana tsayawa nan take, sabo yana bayyana sau ɗaya."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "A soke waɗannan takardun shaida? Samfurin da yake amfani yana tsayar da daidaitawa nan take. Ba za a iya sokewa ba."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Sabbin takardun shaida naka — kwafa yanzu"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Takardun shaida da aka juya naka — kwafa yanzu"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Sau ɗaya ne ake nuna cikakkun takardun shaida. An ajiye da hash ba za a sake nunawa ba — kwafa yanzu ka ajiye a saitin samfuri."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kwafa"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "An kwafa"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "An gama"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "An bayar da takardun shaida"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "An juya takardun shaida"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "An soke takardun shaida"
     }
   }
 }

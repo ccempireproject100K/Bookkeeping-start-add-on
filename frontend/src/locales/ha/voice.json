@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Yayin magana za ka iya cewa: gaba · tsallake · baya · tsaya.",
+  "dictation.denied": "An toshe makirifo, don haka rubuta. Don amfani da murya, ba da izinin makirifo a saitin burauza.",
+  "dictation.error": "Rubutun murya ya tsaya. Sake gwadawa, ko rubuta.",
+  "dictation.fillByTalking": "Cika da magana",
+  "dictation.langError": "Burauza ba ya jin wannan harshe. Cikewar murya ta tsaya — canza harshen shafi ko ci gaba da rubutawa.",
+  "dictation.listening": "Ana sauraro… yi magana yanzu",
+  "dictation.privacy": "Burauzanka (Apple ko Google) tana mai da murya rubutu. Mind at Ease Solutions tana karɓar rubutun da ka ajiye kaɗai.",
+  "dictation.stop": "Tsaya",
+  "dictation.tapToTalk": "Taɓa don magana",
+  "dictation.unsupported": "Rubutun murya ba ya nan a wannan burauza. Rubuta, ko amfani da maɓallin makirifo na maballin waya.",
+  "dictation.walkDone": "An gama — duba duka sannan danna maɓalli a ƙasa don ƙarewa. Ba a aika komai ba.",
+  "dictation.walkPrompt": "{{label}} — yi magana yanzu, ko ce “gaba” don tsallakewa.",
+  "dictation.walkStopped": "Cikewar murya ta tsaya. Ba a aika komai ba — duba fom, sannan ƙare da maɓalli.",
+  "dictation.browserNote": "Rubutun murya daga burauza yake — yana aiki a Chrome da Edge, zai iya bambanta a Safari, babu a Firefox. Rubutu kullum yana aiki.",
+  "dictation.browserNoteService": "Rubutun murya yana aiki a Chrome, Edge, da Firefox, zai iya bambanta a Safari. Rubutu kullum yana aiki.",
+  "dictation.privacyService": "Muryarka tana zuwa sabis ɗin muryarmu (Cloudflare) ta zama rubutu. Wannan shafin ba ya rikodin abin da ka faɗa."
+}
