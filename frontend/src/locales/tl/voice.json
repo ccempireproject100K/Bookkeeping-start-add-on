@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Habang nagsasalita puwede mong sabihin: sunod · laktawan · bumalik · hinto.",
+  "dictation.denied": "Naka-block ang mikropono kaya mag-type ka. Para magsalita, payagan ang mikropono sa mga setting ng browser.",
+  "dictation.error": "Huminto ang pag-type gamit ang boses. Subukang muli, o mag-type.",
+  "dictation.fillByTalking": "Punan sa pagsasalita",
+  "dictation.langError": "Hindi nakikinig ang browser mo sa wikang ito. Huminto ang pagpuno gamit ang boses — palitan ang wika ng page o magpatuloy sa pag-type.",
+  "dictation.listening": "Nakikinig… magsalita ka na",
+  "dictation.privacy": "Ang browser mo (Apple o Google) ay gumagawang teksto mula sa boses. Ang natatanggap lang ng Mind at Ease Solutions ay ang tekstong itinira mo.",
+  "dictation.stop": "Hinto",
+  "dictation.tapToTalk": "I-tap para magsalita",
+  "dictation.unsupported": "Walang pag-type gamit ang boses sa browser na ito. Mag-type, o gamitin ang microphone key sa keyboard ng telepono.",
+  "dictation.walkDone": "Tapos — tingnan ang lahat saka i-tap ang button sa ibaba para matapos. Walang naipadala.",
+  "dictation.walkPrompt": "{{label}} — magsalita ka na, o sabihin ang “sunod” para lumaktaw.",
+  "dictation.walkStopped": "Huminto ang pagpuno gamit ang boses. Walang naipadala — tingnan ang form, saka tapusin sa button.",
+  "dictation.browserNote": "Ang pag-type gamit ang boses ay mula sa browser — gumagana sa Chrome at Edge, puwedeng mag-iba sa Safari, wala sa Firefox. Laging gumagana ang pag-type.",
+  "dictation.browserNoteService": "Gumagana ang pag-type gamit ang boses sa Chrome, Edge, at Firefox, puwedeng mag-iba sa Safari. Laging gumagana ang pag-type.",
+  "dictation.privacyService": "Ang boses mo ay ipinapadala sa serbisyo ng boses namin (Cloudflare) para maging teksto. Walang nire-record ang site na ito sa sinabi mo."
+}

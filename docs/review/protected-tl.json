@@ -421,6 +421,750 @@
     "teaminvites.inviteYourAccountantOrTaxPro": {
       "en": "Invite your accountant or tax pro — they join with the right permissions\n        and can switch between all the workspaces they serve.",
       "draft": "Imbitahan ang iyong accountant o tax pro — sasali sila nang may tamang mga pahintulot\nat maaaring lumipat sa lahat ng workspace na kanilang pinaglilingkuran."
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "I-reset ang password mo"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Ilagay ang email ng account mo, padadalhan ka namin ng link ng bagong password."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Padalhan ako ng link"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Nagpapadala…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Tingnan ang inbox mo"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Kung may account para sa email na iyan, paparating na ang link. Wasto ito nang 1 oras."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Bumalik sa pag-sign in"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Ilagay ang email address mo"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Magtakda ng bagong password"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Pumili ng bagong password para sa account mo."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Bagong password"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Kumpirmahin ang bagong password"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 character o higit pa."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "I-update ang password"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Nag-a-update…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Hindi tumutugma ang mga password."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Kailangan ng password ng hindi bababa sa 12 character."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Na-update ang password"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Nagbago ang password mo, na-sign out ang ibang mga session. Mag-sign in gamit ang bagong password."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Magpatuloy sa pag-sign in"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Hindi valid ang link na ito"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Hindi valid, paso, o nagamit na ang link. Humingi ng bago at subukang muli."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Humingi ng bagong link"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Sini-check ang link mo…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Pagsubaybay sa payroll:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Kinakalkula ng app na ito ang totoong withholding ng 2026 (pederal na Pub 15-T mula sa W-4 ng bawat empleyado, FICA na may cap, mga talahanayan ng CA at NY), sinusubaybayan ang bawat pananagutan sa buwis kasama ng takdang petsa, at naghahanda ng mga papel 941/940/W-2. Hindi ito nagbabayad sa mga empleyado, hindi nagdedeposito ng buwis, hindi nagpa-file — ikaw ang nagbabayad ayon sa iskedyul, kaya tama ang mga halaga at petsa."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Mga pananagutan"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Ahensya"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Takdang petsa"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Markahang bayad na"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Kabuuang naipon (utang sa mga ahensya)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Bawat nai-post na takbo ay nagdaragdag dito ng mga obligasyon nito sa buwis kasama ng mga takdang petsa. Bayaran mismo ang bawat ahensya (EFTPS / EDD / portal ng estado) saka markahan ang row. Hindi kailanman ginagalaw ng app na ito ang pera."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Baligtarin ang takbo"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Binaligtad ang takbo (nai-post ang offsetting entry)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Kabuuang gastos ng employer"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Mga papel sa trabaho (paghahanda lang — hindi kailanman fina-file dito)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Profile sa buwis ng empleyado"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Estado ng trabaho"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Katayuan sa buwis"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Mga dependent sa W-4 $/taon"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Ibang kita sa W-4 $/taon"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Mga deduction sa W-4 $/taon"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Dagdag na withholding sa W-4 $/panahon"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Maraming trabaho (W-4 Hakbang 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "Nasa file ang W-4"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Mga allowance ng estado"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Mga allowance sa deduction ng estado (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Departamento"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Petsa ng sahod"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Mga rate ng SUTA: CA 3,4% at NY 4,1% (default ng bagong employer) kasama; ibang estado ay nangangailangan ng rate sa API o magpapakita ng NOT_IMPLEMENTED — hindi kailanman tahimik na zero."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Pinananatili ng natitirang record ang sarili nitong mga halaga; pinupunan ang mga blangko mula sa kabilang record. Nananatili ang pinagsamang record (hindi kailanman binubura) at puwedeng bawiin ang merge mula sa Kasaysayan ng Merge."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Mga API key, paggamit, at dokumento para sa nakapag-iisang data-cleaning API — parehong engine ng Cleanup Console, inihahatid sa HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Mga API key"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Mag-isyu ng bagong key"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Gumawa ng key"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Wala pang mga API key. Mag-isyu sa itaas para tumawag sa API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Bawiin ang key na ito?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Ang mga tawag sa key na ito ay hihinto agad. Hindi na ito mababawi."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Bawiin ang key"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Binawi ang key"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Ang bago mong API key"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kopyahin ngayon — para sa kaligtasan mo, isang beses lang ipapakita ang buong key at hindi kailanman iniimbak nang lantad."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Lilitaw ang paggamit dito sa sandaling gumawa ang key ng unang tawag."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Bawat key"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Ipadala ang key mo sa bawat tawag, bilang X-API-Key header o Bearer token. Ang key ay nakakakita lang ng sarili nitong workspace — ang workspace ay mula sa key, hindi kailanman mula sa request."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API key"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Ang mga limit ay bawat key. Ang nalimitahang tawag ay sumasagot ng 429 na may Retry-After header, at bawat tawag — kasama ang mga tinanggihan — ay naitatala sa tab ng Paggamit."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Paggamit ng key na ito, binilang mula sa mga metering record."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Pag-configure ng plano at presyo ng tindahan."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Nawawala, hindi kilala, o binawi ang key."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Hindi aktibo ang subscription ng DataClean ng workspace — mag-renew para magamit ang API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Naubos na ang buwanang quota ng row ng key."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Lumalampas ang payload sa cap ng laki bawat tawag."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Sira ang payload — magpadala ng rows o csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Ikonekta ang DataClean key mo"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "Ang DataClean API ay gumagamit ng sarili nitong key (nagsisimula sa mdck_). I-paste ang sa iyo rito para patakbuhin ang mga file sa engine: silip, buong linis na mada-download, pag-scan ng duplikado, at isahang pag-aayos — bawat tawag ay sinisingil sa key mo."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Hindi iyan mukhang DataClean key — nagsisimula ito sa mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Ang key ay nasa memory lang ng tab na ito — hindi ito kailanman sine-save. Kailangan ng key?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Pinananatili ang mga hindi mabasa na halaga, hindi kailanman hinuhulaan. Sinusukat ang paggamit bawat key, at sumasagot ang mga limit nang payak na 429."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Kumuha ng key"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Mag-isyu ng API key sa console. Isang beses ipapakita, iniimbak nang naka-hash, sa workspace mo lang."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Bawat tawag ay sinusukat — mga tawag, row, bawat key at endpoint — sa pahina ng Paggamit ng console."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Pansamantalang presyo — hindi pa itinakda ang pinal."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Pagkatapos {{price}} bawat 1,000 dagdag na row"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Isang buwanang presyo na sumasakop sa dalawa. Handa na ang DataClean ngayon."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Nasa test mode ang checkout — walang sinisingil."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "Ang DataClean ay bahagi ng Mind at Ease Solutions. Walang iniimbak ang demo; sinisingil ang mga subscription sa Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Ang buong DataClean API para sa workspace na ito — paglilinis, dedupe at normalisasyon, sinusukat bawat key, ipinaliliwanag ang bawat pagbabago."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Bigyan ng kaunting mahika ang iyong mga listahan"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Isang subscription, bumubukas sa sandaling kumpirmahin ng Stripe ang bayad mo — walang setup call, walang waiting room."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Piliin ang plano mo"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Pagbabayad"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Tapos"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Tinatawag ang checkout mo…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Hindi pa bukas ang online checkout"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "Handa na mismo ang DataClean — hindi pa lang napipitik ang switch ng bayad ng workspace na ito. Walang dito ang makakasingil sa iyo, at hindi kami magkukunwari."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "Bukas na ang DataClean para sa workspace na ito"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Ang subscription mo ay {{status}}. Buksan ang console para mag-isyu ng mga key at makita ang paggamit."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Buksan ang DataClean console"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Buksan ang Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ buwan"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Malapit na"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Mabibili na ngayon"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Pagsubaybay, proteksyon at awtomatikong pag-aayos — ibinebenta sa araw ng paglulunsad."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Paglilinis, dedupe at normalisasyon para sa bawat listahang pinapatakbo ng workspace na ito."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Dalawang tagapagbantay, isang presyo — magbubukas ang bundle sa Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Nakatitipid ka ng {{amount}} / buwan"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} nang hiwalay"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Napili"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Magpatuloy sa pagbabayad"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Sinisimulan ang ligtas na checkout…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Hindi nagsimula ang checkout — subukang muli."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Tumatakbo ang mga pagbabayad sa Stripe — hindi kailanman nahahawakan ng card mo ang aming mga server"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Kanselahin kailanman — may access hanggang katapusan ng bayad na buwan"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Sa iyo pa rin ang mga listahan mo — burahin ang datos mo kailanman"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Test mode — walang tunay na singil"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Nasa loob ka na — maligayang pagdating sa DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Kinumpirma ng Stripe ang bayad mo. Bubukas ang access ng workspace pagdating ng kumpirmasyon — karaniwang ilang segundo."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "Aktibo na ang DataClean sa workspace na ito ngayon. Mag-isyu ng key at gamitin."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Kasalukuyang kinukumpirma sa Stripe — kusang magche-check muli ang page na ito, o i-tap ang refresh."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "I-refresh ang status"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Walang singil, walang sama ng loob"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Kinansela ang checkout bago magbayad. Nandito pa rin ang plano mo kapag handa ka."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Bumalik sa mga plano"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "May isa pang tagapagbantay na parating"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Sasali ang Empire Security Suite sa bundle kasama ng Empire Digital Data Clean sa araw ng paglulunsad — nakatitipid ang mga miyembro ng {{amount}}/buwan kaysa bumili nang hiwalay."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Dalawang libreng regalo sa pagsali — sa iyo magpakailanman, walang planong kailangan. Linisin ang isang totoong file, at kunin ang una mong quarterly estimate nang nakasulat."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Sabihin kung nasaan na taon at isusulat ng tax engine ang una mong quarterly estimate — mga kabuuan, hati, iskedyul ng bayad, at mga papel sa likod ng mga numero. Mga estimate lang; hindi kami kailanman nagpa-file."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Netong kita ng taon sa ngayon ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Sahod na W-2, kung mayroon ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Mga estimate na bayad na ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Hindi pa nabubuo ang module ng buwis ng {{state}} — sasakupin ng estimate mo ang pederal lang at malinaw itong sasabihin. Hindi ito kailanman magkukunwaring $0 ang bahagi ng estado."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Iskedyul ng quarterly na bayad"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Taunang bayad na safe-harbor"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Kasama ng pinto ng card ang regalong ito"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Lahat ay nakakakuha ng paglilinis ng file — hindi kailanman card. Ang nakasulat na estimate sa buwis ay sumasakay sa opt-in ng card: lumipat sa pinto ng card at magbubukas ang regalo, kasama ng kalahati ng unang bayad na buwan at access sa referral mula unang araw. Walang singil sa trial; kanselahin bago matapos at hindi ka kailanman sisingilin."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Isang tanong bawat sandali, sa payak na wika — pinupunan ng guide ang parehong checklist habang nag-uusap. Ang mga tanong sa buwis o batas na lampas sa setup ay minamarkahan sa tao, hindi kailanman iniimproba."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Ibahagi ang {{site}} link mo. Ang papasok dito at magiging nagbabayad na customer ay referral mo — at kikita ka ng porsyento sa lahat ng talagang binabayaran nila, hanggang tatlong taon."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Ang una mong tatlong nagbabayad na referral ay hindi pa kumikita — pero ang ikatlo ay nagbibigay sa iyo ng libreng buwan. Kapag nagbayad ang ikaapat na nagbabayad, kwalipikado ka na, at mula sa araw na iyon kikita ka sa kanilang lahat. Magsisimula ang mga komisyon sa araw ng kwalipikasyon; hindi binibilang ang mga naunang bayad — walang retroactive. Nagsisimula ang mga orasan ng unang apat sa araw ng kwalipikasyon; ang mga susunod sa unang bayad. Binibilang nang buo ang buwan ng kwalipikasyon."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Hindi pa — {{count}} sa {{goal}} nagbabayad."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Nakuha ang libreng buwan: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Ano ang kikitain mo bawat referral"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "sa binabayaran nila"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "para lang sa mga referral na dinala habang mayroon kang {{threshold}} o higit pang aktibong nagbabayad. Pinananatili nila ang ikaapat na taon magpakailanman, kahit bumaba ang bilang mo; kung bumaba sa threshold, mayroon kang {{grace}} buwan para umakyat bago tumigil ang mga bago."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Kikita ka lang sa talagang nakolektang pera — hindi kailanman sa mga invoice o pangako. Kapag na-refund o na-chargeback ang bayad, inaayos o binabaligtad ang komisyon; kung nabayaran na sa iyo, babalik ito bilang negatibong adjustment sa susunod mong payout. Nabubuhay ang komisyon mo habang nagbabayad ang referral: kapag nagkansela, hihinto; kapag bumalik habang tumatakbo pa ang orasan, magpapatuloy ito mula sa narating — hindi kailanman magsisimula muli ang orasan."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Kasalukuyang kumikita ng {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Nagiging mababayaran ang kinita {{days}} araw matapos kitain, at buwanan ang mga payout."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Hindi pa bukas ang mga daanan ng payout — hindi nakakonekta ang mga daanan (bank transfer o Stripe) kaya hindi maipapadala ngayon. Patuloy na naiipon ang kinita mo at nagiging mababayaran ayon sa iskedyul sa itaas; kapag nakakonekta na ang mga daanan, papangalanan ng seksyong ito ang mga paraan na mapipili mo."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Kinita {{earned}} · Mababayaran {{payable}} · Nabayaran {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Hindi binibilang ang pagre-refer sa sarili, at hindi kailanman kumikita nang dalawang beses ang isang bayad. Ang kumpirmadong pang-aabuso — kasama ang mga duplikadong account para dayain ang programa — ay nag-aalis sa iyo sa programa: tatlong buwan sa unang beses, permanente sa ikalawa. Sa programa lang — hindi kailanman sa {{site}}-account mo."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Mga kredensyal ng platform"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Mga kredensyal na nagpapag-ulat sa host na ito ng aktibidad ng referral ng bawat produkto. Bawat isa ay nagsasalita para sa buong produkto, hindi isang workspace."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Ang mga kredensyal ng platform ay pinangangasiwaan ng may-ari ng workspace."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Mag-isyu ng kredensyal"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platform"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Label"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "hal. AI Office produksyon"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Mag-e-expire sa (mga araw)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Mag-isyu ng kredensyal"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Mga kasalukuyang kredensyal"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Wala pang mga kredensyal ng platform."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID ng kliyente"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Nalikha"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Mag-e-expire"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Katayuan"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Huling ginamit"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Mga aksyon"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktibo"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Binawi"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Naso na"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Hindi kailanman"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "ni {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "I-rotate"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Bawiin"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "I-rotate ang kredensyal na ito? Hihinto agad ang lumang halaga, at isang beses lang ipapakita ang bago."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Bawiin ang kredensyal na ito? Hihinto agad sa pag-sync ang produktong gumagamit. Hindi na ito mababawi."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Ang bago mong kredensyal — kopyahin ngayon"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Ang ni-rotate mong kredensyal — kopyahin ngayon"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Tanging pagkakataon na ipapakita ang buong kredensyal. Iniimbak nang naka-hash at hindi na muling ipapakita — kopyahin ngayon at i-save sa mga setting ng produkto."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopyahin"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Nakopya"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Tapos"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Naiisyu ang kredensyal"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Na-rotate ang kredensyal"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Binawi ang kredensyal"
     }
   }
 }
