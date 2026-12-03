@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Бухгалтер / податковий фахівець"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Скиньте пароль"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Введіть email акаунта — надішлемо посилання на новий пароль."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Надішліть мені посилання"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Надсилання…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Перевірте вхідні"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Якщо акаунт для цього email існує, посилання вже летить. Термін — 1 година."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Назад до входу"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Введіть ваш email"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Задати новий пароль"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Виберіть новий пароль для акаунта."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Новий пароль"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Підтвердіть новий пароль"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 символів або більше."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Оновити пароль"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Оновлення…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Паролі не збігаються."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Потрібно не менше 12 символів."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Пароль оновлено"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Пароль змінено, решту сесій завершено. Увійдіть із новим паролем."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Далі до входу"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Посилання недійсне"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Посилання недійсне, прострочене або вже використане. Запросіть нове й спробуйте ще."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Запросити нове посилання"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Перевіряємо посилання…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Облік зарплати:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Застосунок рахує справжнє утримання 2026 (федеральне Pub 15-T із W-4 кожного працівника, FICA із застосуванням стелі, таблиці CA й NY), веде кожне податкове зобов'язання зі строком і готує робочі папери 941/940/W-2. Працівникам не платить, податки не перераховує, звітність не здає — ви платите за графіком, суми й дати правильні."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Зобов'язання"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Відомство"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Строк"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Позначити сплаченим"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Накопичено разом (борг відомствам)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Кожна проведена виплата складає сюди свої податкові борги зі строками. Платіть кожному відомству самі (EFTPS / EDD / портал штату) і позначайте рядок. Застосунок ніколи не рухає гроші."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Сторно виплати"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Виплату сторновано (сторнувальне проведення)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Сукупні витрати роботодавця"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Робочі папери (лише підготовка — тут не здаються)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Податковий профіль працівника"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Робочий штат"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Податковий статус"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Утриманці W-4 $/рік"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Інший дохід W-4 $/рік"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Відрахування W-4 $/рік"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Дод. утримання W-4 $/період"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Кілька робіт (W-4 крок 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 на руках"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Пільги штату"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Відрахування штату (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Відділ"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Дата виплати"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Ставки SUTA: CA 3,4% і NY 4,1% (стандарт нового роботодавця) вбудовано; решті штатів потрібна ставка через API, інакше NOT_IMPLEMENTED — жодного тихого нуля."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Вцілілий запис зберігає свої значення; порожнечі добираються з іншого. Об'єднаний запис зберігається (ніколи не видаляється), скасування — з історії об'єднань."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API-ключі, використання й документи для окремого API очищення даних — той самий рушій, що й у консолі, через HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API-ключі"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Випустити новий ключ"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Створити ключ"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Ключів API поки немає. Випустіть вище, щоб викликати API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Відкликати цей ключ?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Виклики з цим ключем зупиняться негайно. Це незворотно."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Відкликати ключ"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Ключ відкликано"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Ваш новий API-ключ"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Скопіюйте зараз — заради безпеки повний ключ показано лише цього разу й ніколи не зберігається відкритим текстом."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Використання з'явиться тут після першого виклику ключа."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "За ключем"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Надсилайте ключ із кожним викликом: заголовком X-API-Key або Bearer-токеном. Ключ завжди бачить лише свій простір — простір береться з ключа, ніколи із запиту."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API-ключ"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Ліміти — на ключ. Обмежений виклик відповідає 429 із заголовком Retry-After, і кожен виклик — включно з відхиленими — пишеться на вкладку використання."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Використання цього ключа, пораховане за записами обліку."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Налаштування плану й цін вітрини."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Ключ відсутній, невідомий або відкликаний."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Підписка DataClean простору неактивна — продовжіть, щоб користуватися API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Місячна квота рядків ключа вичерпана."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Навантаження перевищує ліміт на виклик."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Навантаження спотворене — надішліть rows або csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Підключіть ваш ключ DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "У DataClean API свій ключ (починається з mdck_). Вставте його сюди, щоб прогнати файли через рушій: попередній перегляд, повне очищення для завантаження, скан дублікатів і точкові виправлення — кожен виклик зараховується на ваш ключ."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Несхоже на ключ DataClean — він починається з mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Ключ живе лише в пам'яті цієї вкладки — він ніколи не зберігається. Потрібен ключ?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Нерозпізнавані значення зберігаються, а не вгадуються. Використання рахується на ключ, ліміти відповідають простими 429."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Отримати ключ"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Випустіть API-ключ у консолі. Показаний один раз, зберігається хешованим, лише для вашого простору."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Кожен виклик враховується — виклики, рядки, на ключ і на ендпоінт — на сторінці використання консолі."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Ціни-заглушки — фінальні ціни не встановлено."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Потім {{price}} за кожні 1 000 зайвих рядків"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Одна місячна ціна за обидві половини. DataClean готовий до використання сьогодні."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Оформлення в тестовому режимі — нічого не списується."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean — частина Mind at Ease Solutions. Демо нічого не зберігає; підписки виставляються через Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Повний DataClean API для цього простору — очищення, дедублікація й нормалізація, облік на ключ, кожну зміну пояснено."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Додайте спискам трохи магії"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Одна підписка, вмикається в момент підтвердження оплати Stripe — без установочних дзвінків, без зали очікування."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Виберіть план"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Оплата"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Готово"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Викликаємо ваше оформлення…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Онлайн-оформлення поки не ввімкнено"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "Сам DataClean готовий — просто платіжний рубильник цього простору ще не ввімкнено. Тут ніщо не може з вас списати, і ми не вдаєтимемо."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean уже ввімкнено для цього простору"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Ваша підписка — {{status}}. Відкрийте консоль, щоб випускати ключі й стежити за використанням."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Відкрити консоль DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Відкрити студію"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ міс"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Скоро"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Доступно зараз"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Моніторинг, захист і автовиправлення — у продажу з дня запуску."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Очищення, дедублікація й нормалізація для кожного списку цього простору."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Обидва стражі, одна ціна — набір відкриється з Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Економія {{amount}} / міс"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} окремо"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Вибрано"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Перейти до оплати"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Запуск безпечного оформлення…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Оформлення не запустилося — спробуйте ще раз."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Платежі йдуть через Stripe — ваша картка ніколи не торкається наших серверів"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Скасування будь-коли — доступ до кінця оплаченого місяця"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Ваші списки залишаються вашими — видаляйте дані, коли захочете"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Тестовий режим — без реального списання"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Ви всередині — ласкаво просимо до DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe підтвердив вашу оплату. Доступ простору ввімкнеться, щойно надійде підтвердження — зазвичай за секунди."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean активний у цьому просторі просто зараз. Випустіть ключ і користуйтеся."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Все ще підтверджуємо зі Stripe — сторінка перевірить сама, або оновіть."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Оновити статус"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Без оплати, без образ"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Оформлення скасовано до будь-якої оплати. Ваш план залишиться тут, коли будете готові."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Назад до планів"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Ще один страж на підході"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite увійде до набору з Empire Digital Data Clean у день запуску — учасники заощаджують {{amount}}/міс проти роздільної купівлі."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Два безкоштовні подарунки за вступ — ваші назавжди, без плану. Почистьте один справжній файл і отримайте першу квартальну оцінку письмово."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Розкажіть приблизно, де стоїть рік, і податковий рушій напише першу квартальну оцінку — підсумки, розбивка, графік платежів і робочі папери. Лише оцінки; ми нічого не подаємо."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Чистий прибуток року поки ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Зарплати W-2, якщо є ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Уже внесені оціночні платежі ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Податкового модуля {{state}} поки немає — оцінка покриє лише федеральний податок і скаже це прямо. Вона ніколи не вдає, що частина штату — $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Графік квартальних платежів"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Річний платіж safe-harbor"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Цей подарунок іде з картковими дверима"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Очищення файлу отримують усі — карток ніколи. Письмова оцінка йде з картковим opt-in: перейдіть до карткових дверей, і подарунок розблокується, плюс півціни першого платного місяця й рекомендації з першого дня. У пробний період безкоштовно; скасуйте до кінця — і ніколи не платіть."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "По одному питанню за раз, простими словами — гід заповнює той самий чек-лист у розмові. Податкові й юридичні питання поза налаштуванням ідуть людині, ніколи не імпровізуються."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Поділіться посиланням {{site}}. Прийшовши за ним і ставши платним — ваша рекомендація, і ви отримуєте відсоток з усього, що він реально платить, до трьох років."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Перші три платні рекомендації поки не приносять грошей — але третя дає безкоштовний місяць. З четвертою платною ви кваліфікуєтесь і далі заробляєте на всіх. Комісії — з дня кваліфікації; ранні платежі не рахуються — жодним заднім числом. Годинники перших чотирьох стартують у день кваліфікації; решти — у перший платіж. Місяць кваліфікації зараховується цілком."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Поки ні — {{count}} з {{goal}} платних."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Зароблено безкоштовний місяць: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Що ви отримуєте за рекомендацію"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "з того, що вони платять"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "лише за рекомендації, приведені за {{threshold}} і більше активних платних. Вони зберігають четвертий рік назавжди, навіть якщо ваш рахунок упаде; якщо впаде нижче порога, у вас {{grace}} місяців, щоб піднятися, перш ніж нові перестануть приносити."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Ви заробляєте лише на реально зібраному — ніколи на рахунках і обіцянках. За повернення чи чарджбеку комісія коригується або розвертається; якщо вже виплачена вам, повернеться від'ємним коригуванням у наступній виплаті. Комісія живе, доки рекомендація платить: за скасування зупиняється; за повернення з ідучим годинником триває з того місця — годинник не перезапускається."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Зараз заробляєте {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Зароблене стає доступним через {{days}} днів, виплати щомісячні."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Виплатні рейки поки не ввімкнено — рейки (переказ або Stripe) не підключено, сьогодні відправлень немає. Заробіток накопичується й стає доступним за графіком; після підключення розділ назве способи."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Зароблено {{earned}} · Доступно {{payable}} · Виплачено {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Саморекомендація не рахується, один платіж двічі не приносить. Підтверджене зловживання — включно з дублікатами ради накрутки — прибирає вас із програми: три місяці вперше, назавжди вдруге. Лише з програми — ніколи з вашого {{site}}-акаунта."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Облікові дані платформи"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Дані, якими кожен продукт звітує хосту про свою реферальну активність. Кожні говорять за цілий продукт, а не простір."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Обліковими даними платформи володіє власник простору."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Випустити дані"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Платформа"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Мітка"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "напр. AI Office прод"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Спливає через (днів)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Випустити дані"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Існуючі дані"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Облікових даних платформи поки немає."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID клієнта"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Створено"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Спливають"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Статус"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Останнє використання"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Дії"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Активні"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Відкликано"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Спливли"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Ніколи"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "від {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Ротувати"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Відкликати"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Ротувати ці дані? Старе значення зупиниться одразу, нове показано один раз."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Відкликати ці дані? Продукт, що використовує, перестане синхронізуватися одразу. Незворотно."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Ваші нові дані — скопіюйте зараз"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Ваші ротовані дані — скопіюйте зараз"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Єдиний раз, коли повні дані показано. Зберігаються хешованими й більше не покажуться — скопіюйте зараз і збережіть у налаштуваннях продукту."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Копіювати"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Скопійовано"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Готово"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Дані випущено"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Дані ротовано"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Дані відкликано"
     }
   }
 }
