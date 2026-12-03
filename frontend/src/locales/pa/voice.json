@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "ਬੋਲਦਿਆਂ ਕਹਿ ਸਕਦੇ ਹੋ: ਅਗਲਾ · ਛੱਡੋ · ਪਿੱਛੇ · ਰੁਕੋ।",
+  "dictation.denied": "ਮਾਈਕ ਬੰਦ ਹੈ, ਇਸ ਲਈ ਟਾਈਪ ਕਰੋ। ਬੋਲਣ ਲਈ ਬ੍ਰਾਊਜ਼ਰ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਮਾਈਕ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।",
+  "dictation.error": "ਵੌਇਸ ਟਾਈਪਿੰਗ ਰੁਕੀ। ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਜਾਂ ਟਾਈਪ ਕਰੋ।",
+  "dictation.fillByTalking": "ਬੋਲ ਕੇ ਭਰੋ",
+  "dictation.langError": "ਬ੍ਰਾਊਜ਼ਰ ਇਸ ਭਾਸ਼ਾ ਵਿੱਚ ਸੁਣ ਨਹੀਂ ਸਕਦਾ। ਵੌਇਸ ਭਰਾਈ ਰੁਕੀ — ਪੰਨਾ ਭਾਸ਼ਾ ਬਦਲੋ ਜਾਂ ਟਾਈਪ ਜਾਰੀ ਰੱਖੋ।",
+  "dictation.listening": "ਸੁਣ ਰਿਹਾ ਹੈ… ਹੁਣ ਬੋਲੋ",
+  "dictation.privacy": "ਬ੍ਰਾਊਜ਼ਰ (Apple ਜਾਂ Google) ਬੋਲੀ ਨੂੰ ਟੈਕਸਟ ਬਣਾਉਂਦਾ ਹੈ। Mind at Ease Solutions ਸਿਰਫ ਰੱਖਿਆ ਟੈਕਸਟ ਲੈਂਦਾ ਹੈ।",
+  "dictation.stop": "ਰੁਕੋ",
+  "dictation.tapToTalk": "ਬੋਲਣ ਲਈ ਟੈਪ ਕਰੋ",
+  "dictation.unsupported": "ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਵੌਇਸ ਟਾਈਪਿੰਗ ਨਹੀਂ ਹੈ। ਟਾਈਪ ਕਰੋ ਜਾਂ ਫੋਨ ਕੀਬੋਰਡ ਦੀ ਮਾਈਕ ਕੁੰਜੀ ਵਰਤੋ।",
+  "dictation.walkDone": "ਪੂਰਾ — ਸਭ ਜਾਂਚ ਕੇ ਹੇਠਾਂ ਬਟਨ ਦਬਾਓ। ਕੁਝ ਨਹੀਂ ਭੇਜਿਆ ਗਿਆ।",
+  "dictation.walkPrompt": "{{label}} — ਹੁਣ ਬੋਲੋ ਜਾਂ ਛੱਡਣ ਲਈ “ਅਗਲਾ” ਕਹੋ।",
+  "dictation.walkStopped": "ਵੌਇਸ ਭਰਾਈ ਰੁਕੀ। ਕੁਝ ਨਹੀਂ ਭੇਜਿਆ — ਫਾਰਮ ਜਾਂਚ ਕੇ ਆਪ ਬਟਨ ਨਾਲ ਮੁਕਾਓ।",
+  "dictation.browserNote": "ਵੌਇਸ ਟਾਈਪਿੰਗ ਬ੍ਰਾਊਜ਼ਰ ਦਿੰਦਾ ਹੈ — Chrome ਤੇ Edge ਵਿੱਚ ਚੱਲਦੀ ਹੈ, Safari ਵਿੱਚ ਵੱਖਰੀ ਹੋ ਸਕਦੀ ਹੈ, Firefox ਵਿੱਚ ਨਹੀਂ ਹੈ। ਟਾਈਪ ਹਮੇਸ਼ਾ ਚੱਲਦੀ ਹੈ।",
+  "dictation.browserNoteService": "ਵੌਇਸ ਟਾਈਪਿੰਗ Chrome, Edge ਤੇ Firefox ਵਿੱਚ ਚੱਲਦੀ ਹੈ, Safari ਵਿੱਚ ਵੱਖਰੀ ਹੋ ਸਕਦੀ ਹੈ। ਟਾਈਪ ਹਮੇਸ਼ਾ ਚੱਲਦੀ ਹੈ।",
+  "dictation.privacyService": "ਬੋਲੀ ਸਾਡੀ ਵੌਇਸ ਸੇਵਾ (Cloudflare) ਕੋਲ ਜਾ ਕੇ ਟੈਕਸਟ ਬਣਦੀ ਹੈ। ਸਾਈਟ ਕਹੀ ਗੱਲ ਰਿਕਾਰਡ ਨਹੀਂ ਕਰਦੀ।"
+}
