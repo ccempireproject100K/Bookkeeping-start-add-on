@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "พูดไปบอกได้: ถัดไป · ข้าม · กลับ · หยุด",
+  "dictation.denied": "ไมค์ถูกบล็อก เลยพิมพ์ ใช้เสียงต้องเปิดไมค์ในการตั้งค่าเบราว์เซอร์",
+  "dictation.error": "พิมพ์ด้วยเสียงหยุดแล้ว ลองอีกครั้งหรือพิมพ์",
+  "dictation.fillByTalking": "กรอกโดยพูด",
+  "dictation.langError": "เบราว์เซอร์ฟังภาษานี้ไม่ได้ พิมพ์ด้วยเสียงหยุด — เปลี่ยนภาษาหน้าหรือพิมพ์ต่อ",
+  "dictation.listening": "กำลังฟัง… พูดเลย",
+  "dictation.privacy": "เบราว์เซอร์ (Apple หรือ Google) แปลงเสียงเป็นข้อความ Mind at Ease Solutions รับแค่ข้อความที่คุณเก็บ",
+  "dictation.stop": "หยุด",
+  "dictation.tapToTalk": "แตะเพื่อพูด",
+  "dictation.unsupported": "พิมพ์ด้วยเสียงไม่มีในเบราว์เซอร์นี้ พิมพ์ หรือใช้ปุ่มไมค์บนคีย์บอร์ดมือถือ",
+  "dictation.walkDone": "เสร็จ — ตรวจทุกอย่างแล้วแตะปุ่มด้านล่างจบ ยังไม่ส่งอะไร",
+  "dictation.walkPrompt": "{{label}} — พูดเลย หรือบอก “ถัดไป” เพื่อข้าม",
+  "dictation.walkStopped": "พิมพ์ด้วยเสียงหยุดแล้ว ยังไม่ส่งอะไร — ตรวจฟอร์มแล้วกดปุ่มจบเอง",
+  "dictation.browserNote": "พิมพ์ด้วยเสียงมาจากเบราว์เซอร์ — ใช้ได้ Chrome Edge อาจต่างใน Safari ไม่มีใน Firefox พิมพ์ใช้ได้เสมอ",
+  "dictation.browserNoteService": "พิมพ์ด้วยเสียงใช้ได้ Chrome Edge Firefox อาจต่างใน Safari พิมพ์ใช้ได้เสมอ",
+  "dictation.privacyService": "เสียงคุณส่งไปบริการเสียงเรา (Cloudflare) แปลงเป็นข้อความ ไซต์นี้ไม่บันทึกสิ่งที่พูด"
+}

@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "นักบัญชี / ภาษี โปร"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "รีเซ็ตรหัสผ่านของคุณ"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "ใส่อีเมลบัญชี เราจะส่งลิงก์รหัสผ่านใหม่ให้"
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "อีเมล"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "ส่งลิงก์ให้ฉัน"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "กำลังส่ง…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "ดูกล่องจดหมาย"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "ถ้ามีบัญชีสำหรับอีเมลนั้น ลิงก์กำลังมา ใช้ได้ 1 ชั่วโมง"
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "กลับเข้าใช้"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "ใส่อีเมลของคุณ"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "ตั้งรหัสผ่านใหม่"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "เลือกรหัสผ่านใหม่สำหรับบัญชี"
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "รหัสผ่านใหม่"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "ยืนยันรหัสผ่านใหม่"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 ตัวอักษรขึ้นไป"
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "อัปเดตรหัสผ่าน"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "กำลังอัปเดต…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "รหัสผ่านไม่ตรงกัน"
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "รหัสผ่านต้องอย่างน้อย 12 ตัวอักษร"
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "อัปเดตรหัสผ่านแล้ว"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "รหัสผ่านเปลี่ยนแล้ว เซสชันอื่นออกแล้ว เข้าใช้ด้วยรหัสใหม่"
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "ไปต่อเข้าใช้"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "ลิงก์นี้ไม่ถูกต้อง"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "ลิงก์ไม่ถูกต้อง หมดอายุ หรือใช้แล้ว ขอลิงก์ใหม่แล้วลองอีกครั้ง"
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "ขอลิงก์ใหม่"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "กำลังตรวจลิงก์…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "ติดตามเงินเดือน:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "แอปนี้คำนวณหักจริงปี 2026 (กลาง Pub 15-T จาก W-4 ของพนักงานแต่ละคน FICA ใช้เพดาน ตาราง CA NY) ติดตามหนี้ภาษีทุกตัวพร้อมกำหนด เตรียมกระดาษทำการ 941/940/W-2 ไม่จ่ายเงินพนักงาน ไม่นำส่งภาษี ไม่ยื่น — คุณจ่ายตามตารางหนี้ จำนวนและวันที่จึงถูก"
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "หนี้"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "หน่วยงาน"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "กำหนด"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "ทำเครื่องหมายว่าจ่ายแล้ว"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "ค้างรวม (ค้างหน่วยงาน)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "ทุกรอบที่ลงบัญชีจะเพิ่มหนี้ภาษีพร้อมกำหนดตรงนี้ จ่ายแต่ละหน่วยงานเอง (EFTPS / EDD / พอร์ทัลรัฐ) แล้วติ๊กแถว แอปนี้ไม่แตะเงิน"
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "กลับรอบ"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "กลับรอบแล้ว (ลงรายการหักล้าง)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "ต้นทุนนายจ้างรวม"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "กระดาษทำการ (เตรียมเท่านั้น — ไม่ยื่นที่นี่)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "โปรไฟล์ภาษีพนักงาน"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "รัฐที่ทำงาน"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "สถานะภาษี"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "ผู้พึ่งพา W-4 $/ปี"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "รายได้อื่น W-4 $/ปี"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "ค่าลดหย่อน W-4 $/ปี"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "หักเพิ่ม W-4 $/งวด"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "หลายงาน (W-4 ขั้น 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 อยู่ในแฟ้ม"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "สิทธิรัฐ"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "สิทธิหักรัฐ (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "แผนก"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "วันจ่าย"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "อัตรา SUTA: CA 3.4% NY 4.1% (ค่าเริ่มนายจ้างใหม่) ฝังใน; รัฐอื่นต้องตั้งอัตราผ่าน API ไม่งั้นขึ้น NOT_IMPLEMENTED — ไม่มีศูนย์เงียบ"
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "ระเบียนที่เหลือคงค่าของมัน; ช่องว่างเติมจากอีกระเบียน ระเบียนที่รวมถูกเก็บ (ไม่ลบเลย) เลิกได้จากประวัติการรวม"
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "คีย์ API การใช้ เอกสารสำหรับ API ล้างข้อมูลเดี่ยว — เอนจินเดียวกับคอนโซล ผ่าน HTTP"
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "คีย์ API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "ออกคีย์ใหม่"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "สร้างคีย์"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "ยังไม่มีคีย์ API ออกข้างบนเพื่อเรียก API"
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "เพิกถอนคีย์นี้?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "เรียกด้วยคีย์นี้หยุดทันที เลิกไม่ได้"
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "เพิกถอนคีย์"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "เพิกถอนคีย์แล้ว"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "คีย์ API ใหม่ของคุณ"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "คัดลอกตอนนี้ — เพื่อความปลอดภัย คีย์เต็มโชว์ครั้งนี้ครั้งเดียว ไม่เก็บเป็นข้อความดิบ"
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "ใช้ครั้งแรกคีย์ไหน การใช้ขึ้นตรงนี้"
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "ตามคีย์"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "ส่งคีย์ทุกครั้ง เป็นหัว X-API-Key หรือ Bearer token คีย์เห็นแค่พื้นที่ของมัน — พื้นที่มาจากคีย์ ไม่เคยมาจากคำขอ"
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "คีย์ API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "ขีดจำกัดตามคีย์ เรียกที่จำกัดตอบ 429 พร้อมหัว Retry-After ทุกเรียก — รวมที่ปฏิเสธ — จดลงแท็บการใช้"
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "ใช้ของคีย์นี้ นับจากบันทึกวัด"
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "ตั้งแผนและราคาหน้าร้าน"
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "คีย์หาย ไม่รู้จัก หรือเพิกถอน"
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "สมาชิก DataClean ของพื้นที่ไม่ใช้งาน — ต่ออายุเพื่อใช้ API"
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "โควตาแถวรายเดือนของคีย์หมด"
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "เพย์โหลดเกินขนาดต่อเรียก"
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "เพย์โหลดเสีย — ส่ง rows หรือ csv_text"
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "เชื่อมคีย์ DataClean ของคุณ"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API ใช้คีย์ตัวเอง (ขึ้นต้น mdck_) วางของคุณที่นี่เพื่อรันไฟล์ผ่านเอนจิน: ดูตัวอย่าง ล้างเต็มดาวน์โหลดได้ สแกนซ้ำ แก้เดี่ยว — ทุกเรียกนับเข้าคีย์คุณ"
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "ไม่เหมือนคีย์ DataClean — ขึ้นต้น mdck_"
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "คีย์อยู่แค่ในหน่วยความจำแท็บนี้ — ไม่บันทึกเลย ต้องการคีย์?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "ค่าอ่านไม่ได้คงไว้ ไม่เดา ใช้วัดตามคีย์ ขีดตอบ 429 ธรรมดา"
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "เอาคีย์"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "ออกคีย์ API ในคอนโซล โชว์ครั้งเดียว เก็บแฮช เฉพาะพื้นที่คุณ"
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "ทุกเรียกถูกวัด — เรียก แถว ตามคีย์ปลายทาง — หน้าการใช้ของคอนโซล"
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "ราคาชั่วคราว — ราคาจริงยังไม่ตั้ง"
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "จากนั้น {{price}} ต่อ 1,000 แถวเพิ่ม"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "ราคาเดือนเดียวคลุมทั้งสองครึ่ง DataClean พร้อมวันนี้"
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "จ่ายอยู่โหมดทดสอบ — ไม่เก็บเงิน"
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean ส่วนหนึ่งของ Mind at Ease Solutions เดโมไม่เก็บอะไร; สมาชิกเก็บผ่าน Stripe"
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API เต็มสำหรับพื้นที่นี้ — ล้าง ตัดซ้ำ ปรับมาตรฐาน วัดตามคีย์ ทุกเปลี่ยนอธิบาย"
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "เสกเวทให้รายการ"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "สมาชิกเดียว เปิดเมื่อ Stripe ยืนยันจ่าย — ไม่มีโทรตั้งค่า ไม่มีห้องรอ"
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "เลือกแผน"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "จ่ายเงิน"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "เสร็จ"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "เรียกจ่ายของคุณ…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "จ่ายออนไลน์ยังไม่เปิด"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean พร้อม — แค่สวิตช์จ่ายของพื้นที่ยังไม่เปิด ไม่มีอะไรที่นี่เก็บเงินคุณได้ และเราจะไม่แกล้ง"
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean เปิดให้พื้นที่นี้แล้ว"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "สมาชิกคือ {{status}} เปิดคอนโซลเพื่อออกคีย์ดูใช้"
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "เปิดคอนโซล DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "เปิด Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ เดือน"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "เร็วๆ นี้"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "ใช้ได้แล้ว"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "เฝ้าระวัง ป้องกัน ซ่อมเอง — ขายวันเปิดตัว"
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "ล้าง ตัดซ้ำ ปรับมาตรฐานทุกรายการที่พื้นที่นี้รัน"
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "ผู้พิทักษ์สอง ราคาเดียว — บันเดิลเปิดพร้อม Empire Security Suite"
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "ประหยัด {{amount}} / เดือน"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} แยก"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "เลือกแล้ว"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "ไปจ่ายเงิน"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "เริ่มจ่ายปลอดภัย…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "จ่ายไม่เริ่ม — ลองอีกครั้ง"
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "จ่ายวิ่งบน Stripe — บัตรคุณไม่แตะเซิร์ฟเวอร์เรา"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "ยกเลิกเมื่อไรก็ได้ — ใช้ถึงสิ้นเดือนที่จ่าย"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "รายการของคุณก็ของคุณ — ลบข้อมูลเมื่อไรก็ได้"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "โหมดทดสอบ — ไม่เก็บจริง"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "เข้ามาแล้ว — ยินดีต้อนรับสู่ DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ยืนยันจ่ายแล้ว สิทธิพื้นที่เปิดเมื่อยืนยันถึง — มักไม่กี่วินาที"
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean ใช้งานในพื้นที่นี้ตอนนี้ ออกคีย์แล้วใช้เลย"
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "ยังยืนยันกับ Stripe — หน้านี้ตรวจเอง หรือแตะรีเฟรช"
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "รีเฟรชสถานะ"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "ไม่เก็บเงิน ไม่งอน"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "ยกเลิกจ่ายก่อนจ่าย แผนยังอยู่ที่นี่เมื่อพร้อม"
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "กลับแผน"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "ผู้พิทักษ์อีกตนกำลังมา"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite เข้าบันเดิลกับ Empire Digital Data Clean วันเปิดตัว — สมาชิกประหยัด {{amount}}/เดือนเทียบซื้อแยก"
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "สองของฟรีเมื่อเข้าร่วม — ของคุณตลอดไป ไม่ต้องแผน ล้างไฟล์จริงหนึ่งไฟล์ รับประมาณการไตรมาสแรกเป็นลายลักษณ์"
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "บอกคร่าวว่าปีอยู่ตรงไหน เอนจินภาษีเขียนประมาณการไตรมาสแรก — รวม แยก ตารางจ่าย กระดาษทำการ ประมาณเท่านั้น; เราไม่ยื่นอะไร"
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "กำไรสุทธิปีนี้ถึงตอนนี้ ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "ค่าจ้าง W-2 ถ้ามี ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "จ่ายประมาณที่ทำไปแล้ว ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "โมดูลภาษีรัฐ {{state}} ยังไม่สร้าง — ประมาณการคลุมแค่กลางและบอกชัด ไม่แกล้งว่าส่วนรัฐคือ $0"
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "ตารางจ่ายรายไตรมาส"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "จ่ายรายปี safe-harbor"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "ของขวัญนี้มากับประตูบัตร"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "ทุกคนได้ล้างไฟล์ — ไม่ใช้บัตรตลอด การประมาณภาษีลายลักษณ์มากับ opt-in บัตร: ไปประตูบัตร ของขวัญปลด พร้อมครึ่งเดือนจ่ายแรก สิทธิแนะนำแต่วันแรก ทดลองไม่เก็บ; ยกเลิกก่อนหมด ไม่เก็บเลย"
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "ทีละคำถาม ภาษาง่าย — ไกด์กรอกเช็กลิสต์เดียวกันขณะคุย คำถามภาษี/กฎหมายนอกตั้งค่าให้คน ไม่ด้นสด"
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "แชร์ลิงก์ {{site}} ใครเข้าทางนี้เป็นลูกค้าจ่ายคือคนที่คุณแนะนำ — ได้ % จากทุกที่จ่ายจริง ถึงสามปี"
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "สามคนจ่ายแรกยังไม่ทำเงิน — แต่คนที่สามให้เดือนฟรี พอคนที่สี่จ่าย คุณผ่านเกณฑ์ จากวันนั้นได้ทุกคน คอมมิชชันเริ่มวันผ่าน; จ่ายก่อนหน้าไม่นับ — ไม่ย้อนหลัง นาฬิกาสี่คนแรกเริ่มวันผ่าน; คนถัดไปเริ่มจ่ายครั้งแรก เดือนผ่านนับเต็ม"
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "ยัง — {{count}} จาก {{goal}} คนจ่าย"
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "ได้เดือนฟรี: {{start}}–{{end}} ({{plan}})"
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "ได้อะไรต่อคนแนะนำ"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "จากที่จ่าย"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "เฉพาะคนแนะนำตอนมี {{threshold}}+ คนจ่ายประจำ คนเหล่านั้นเก็บปีสี่ตลอด แม้ยอดคุณตก; ตกใต้เกณฑ์มี {{grace}} เดือนไต่ก่อนคนใหม่หยุดทำเงิน"
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "ได้เฉพาะเงินเก็บจริง — ไม่ใช่ใบแจ้ง/สัญญา คืน/ชาร์จแบ็กคอมมิชชันปรับ/กลับ; ถ้าจ่ายคุณแล้ว กลับเป็นปรับลบงวดหน้า คอมมิชชันอยู่ตราบคนจ่าย: ยกเลิกหยุด; กลับตอนนาฬิกาเดิน ต่อจากจุดเดิม — นาฬิกาไม่เริ่มใหม่"
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "กำลังได้ {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "ได้เป็นจ่ายได้ {{days}} วันหลังหา จ่ายรายเดือน"
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "รางจ่ายยังไม่เปิด — ราง (โอน/ Stripe) ไม่ต่อ วันนี้ส่งไม่ได้ รายได้สะสมจ่ายได้ตามตารางบน; ต่อรางแล้วส่วนนี้บอกวิธี"
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "หา {{earned}} · จ่ายได้ {{payable}} · จ่ายแล้ว {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "แนะนำตัวเองไม่นับ จ่ายครั้งเดียวไม่ทำเงินสองรอบ โกงยืนยัน — รวมบัญชีซ้ำปั่น — หลุดโปรแกรม: สามเดือนครั้งแรก ถาวรครั้งสอง แค่โปรแกรม — ไม่ใช่บัญชี {{site}}"
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "ข้อมูลประจำแพลตฟอร์ม"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "ข้อมูลให้แต่ละผลิตภัณฑ์รายงานกิจกรรมแนะนำต่อโฮสต์นี้ แต่ละอันพูดแทนทั้งผลิตภัณฑ์ ไม่ใช่พื้นที่เดียว"
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "ข้อมูลแพลตฟอร์มของเจ้าของพื้นที่"
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "ออกข้อมูล"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "แพลตฟอร์ม"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "ป้าย"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "เช่น AI Office ผลิต"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "หมดใน (วัน)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "ออกข้อมูล"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "ข้อมูลที่มี"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "ยังไม่มีข้อมูลแพลตฟอร์ม"
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID ลูกค้า"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "สร้างแล้ว"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "หมดอายุ"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "สถานะ"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "ใช้ล่าสุด"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "การทำงาน"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "ใช้งานอยู่"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "เพิกถอนแล้ว"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "หมดอายุ"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "ไม่เคย"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "โดย {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "หมุน"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "เพิกถอน"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "หมุนข้อมูลนี้? ค่าเก่าหยุดทันที ค่าใหม่โชว์ครั้งเดียว"
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "เพิกถอนข้อมูลนี้? ผลิตภัณฑ์ที่ใช้หยุดซิงก์ทันที เลิกไม่ได้"
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "ข้อมูลใหม่ของคุณ — คัดลอกตอนนี้"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "ข้อมูลที่หมุนของคุณ — คัดลอกตอนนี้"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "ครั้งเดียวที่โชว์ข้อมูลเต็ม เก็บแฮช โชว์อีกไม่ได้ — คัดลอกตอนนี้เก็บในการตั้งค่าผลิตภัณฑ์"
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "คัดลอก"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "คัดลอกแล้ว"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "เสร็จ"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "ออกข้อมูลแล้ว"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "หมุนข้อมูลแล้ว"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "เพิกถอนข้อมูลแล้ว"
     }
   }
 }
