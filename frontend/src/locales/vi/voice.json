@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Vừa nói bạn có thể bảo: tiếp · bỏ qua · quay lại · dừng.",
+  "dictation.denied": "Mic bị chặn nên hãy gõ. Để dùng giọng nói, cho phép mic trong cài đặt trình duyệt.",
+  "dictation.error": "Nhập giọng nói đã dừng. Thử lại hay gõ.",
+  "dictation.fillByTalking": "Điền bằng cách nói",
+  "dictation.langError": "Trình duyệt của bạn không nghe được tiếng này. Điền giọng nói đã dừng — đổi ngôn ngữ trang hay gõ tiếp.",
+  "dictation.listening": "Đang nghe… nói đi",
+  "dictation.privacy": "Trình duyệt của bạn (Apple hay Google) biến giọng nói thành chữ. Mind at Ease Solutions chỉ nhận chữ bạn giữ lại.",
+  "dictation.stop": "Dừng",
+  "dictation.tapToTalk": "Chạm để nói",
+  "dictation.unsupported": "Nhập giọng nói không có trong trình duyệt này. Hãy gõ, hay dùng phím mic trên bàn phím điện thoại.",
+  "dictation.walkDone": "Xong — kiểm tra mọi thứ rồi chạm nút bên dưới để kết thúc. Chưa gửi gì.",
+  "dictation.walkPrompt": "{{label}} — nói ngay, hay bảo “tiếp” để bỏ qua.",
+  "dictation.walkStopped": "Điền giọng nói đã dừng. Chưa gửi gì — kiểm tra biểu mẫu rồi tự bấm nút kết thúc.",
+  "dictation.browserNote": "Nhập giọng nói do trình duyệt cho — chạy trên Chrome và Edge, Safari có thể khác, Firefox không có. Gõ luôn chạy.",
+  "dictation.browserNoteService": "Nhập giọng nói chạy trên Chrome, Edge và Firefox, Safari có thể khác. Gõ luôn chạy.",
+  "dictation.privacyService": "Giọng của bạn gửi tới dịch vụ giọng nói của chúng tôi (Cloudflare) để thành chữ. Trang này không ghi âm gì bạn nói."
+}

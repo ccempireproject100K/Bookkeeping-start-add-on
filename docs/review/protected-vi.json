@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Kế toán / Chuyên gia thuế"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Đặt lại mật khẩu"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Nhập email tài khoản, chúng tôi sẽ gửi liên kết mật khẩu mới."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Gửi tôi liên kết"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Đang gửi…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Kiểm tra hộp thư"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Nếu tài khoản cho email đó tồn tại, liên kết đang bay tới. Hạn 1 giờ."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Về đăng nhập"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Nhập địa chỉ email của bạn"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Đặt mật khẩu mới"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Chọn mật khẩu mới cho tài khoản."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Mật khẩu mới"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Xác nhận mật khẩu mới"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 ký tự trở lên."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Cập nhật mật khẩu"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Đang cập nhật…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Mật khẩu không khớp."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Mật khẩu cần ít nhất 12 ký tự."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Đã cập nhật mật khẩu"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Mật khẩu của bạn đã đổi, các phiên khác đã đăng xuất. Đăng nhập bằng mật khẩu mới."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Tiếp tục đăng nhập"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Liên kết này không hợp lệ"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Liên kết không hợp lệ, hết hạn hay đã dùng. Xin liên kết mới rồi thử lại."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Xin liên kết mới"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Đang kiểm tra liên kết…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Theo dõi bảng lương:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Ứng dụng này tính khấu trừ 2026 thật (liên bang Pub 15-T từ W-4 từng nhân viên, FICA có áp trần, bảng CA và NY), theo dõi từng nghĩa vụ thuế kèm hạn, và soạn giấy tờ 941/940/W-2. Không trả lương nhân viên, không nộp thuế hộ, không khai hộ — bạn nộp theo lịch nghĩa vụ nên số và ngày đều đúng."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Nghĩa vụ"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Cơ quan"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Hạn"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Đánh dấu đã nộp"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Tổng dồn (nợ cơ quan)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Mỗi lượt chạy đã ghi cộng dồn nghĩa vụ thuế kèm hạn vào đây. Tự nộp cho từng cơ quan (EFTPS / EDD / cổng bang) rồi đánh dấu dòng. Ứng dụng này không bao giờ động tiền."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Đảo lượt chạy"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Đã đảo lượt chạy (đã ghi bút toán bù)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Tổng chi phí chủ lao động"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Giấy tờ làm việc (chỉ soạn — không bao giờ khai ở đây)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Hồ sơ thuế nhân viên"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Bang làm việc"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Tình trạng khai thuế"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Người phụ thuộc W-4 $/năm"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Thu nhập khác W-4 $/năm"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Khấu trừ W-4 $/năm"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Khấu trừ thêm W-4 $/kỳ"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Nhiều việc (W-4 Bước 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "Đã có W-4"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Mức miễn trừ bang"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Mức miễn trừ khấu trừ bang (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Phòng ban"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Ngày trả"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Thuế suất SUTA: CA 3,4% và NY 4,1% (mặc định chủ mới) có sẵn; bang khác cần mức qua API nếu không hiện NOT_IMPLEMENTED — không bao giờ số 0 lặng lẽ."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Bản ghi sống giữ giá trị của nó; chỗ trống lấy từ bản ghi kia. Bản ghi gộp được giữ (không bao giờ xóa) và lượt gộp này hoàn tác được từ Lịch sử gộp."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Khóa API, mức dùng và tài liệu cho API dọn dữ liệu độc lập — cùng động cơ với Bảng điều khiển, phục vụ qua HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Khóa API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Cấp khóa mới"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Tạo khóa"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Chưa có khóa API. Cấp một cái ở trên để gọi API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Thu hồi khóa này?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Lượt gọi bằng khóa này dừng ngay. Không hoàn tác được."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Thu hồi khóa"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Đã thu hồi khóa"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Khóa API mới của bạn"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Sao chép ngay — vì an toàn, khóa đầy đủ chỉ hiện lần này và không bao giờ lưu text thô."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Mức dùng hiện ở đây ngay khi khóa có lượt gọi đầu."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Theo khóa"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Gửi khóa của bạn mỗi lượt gọi, dạng header X-API-Key hay token Bearer. Khóa chỉ thấy không gian của nó — không gian từ khóa mà ra, không bao giờ từ yêu cầu."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Khóa API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Giới hạn tính theo khóa. Lượt gọi bị giới hạn trả 429 kèm header Retry-After, và mỗi lượt gọi — kể cả bị từ chối — đều ghi vào tab Mức dùng."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Mức dùng của khóa này, đếm từ bản ghi đo."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Cấu hình gói và giá của cửa hàng."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Khóa thiếu, lạ hay đã thu hồi."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Gói DataClean của không gian chưa hoạt động — gia hạn để dùng API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Hạn mức dòng hằng tháng của khóa đã hết."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Payload vượt giới hạn kích thước mỗi lượt gọi."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Payload hỏng — gửi rows hay csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Kết nối khóa DataClean của bạn"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API dùng khóa riêng (bắt đầu bằng mdck_). Dán của bạn vào đây để chạy tệp qua động cơ: xem trước, dọn đầy đủ để tải, quét trùng lặp, sửa lẻ — mỗi lượt gọi tính vào khóa bạn."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Trông không giống khóa DataClean — nó bắt đầu bằng mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Khóa chỉ nằm trong bộ nhớ của tab này — không bao giờ lưu. Cần khóa?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Giá trị không đọc được thì giữ lại, không bao giờ đoán. Mức dùng tính theo khóa, giới hạn trả 429 trơn."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Lấy khóa"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Cấp khóa API trong bảng điều khiển. Hiện một lần, lưu hash, chỉ của không gian bạn."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Mỗi lượt gọi đều được đo — lượt gọi, dòng, theo khóa và endpoint — trên trang Mức dùng của bảng điều khiển."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Giá giữ chỗ — giá cuối chưa chốt."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Sau đó {{price}} mỗi 1.000 dòng thêm"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Một giá tháng bao cả hai nửa. DataClean sẵn dùng hôm nay."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Thanh toán ở chế độ thử — không thu gì."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean là một phần của Mind at Ease Solutions. Demo không lưu gì; gói thuê tính qua Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API đầy đủ cho không gian này — dọn dẹp, khử trùng lặp và chuẩn hóa, đo theo khóa, mọi thay đổi đều giải thích."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Cho danh sách của bạn chút phép màu"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Một gói thuê, bật ngay khi Stripe xác nhận thanh toán của bạn — không cuộc gọi setup, không phòng chờ."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Chọn gói của bạn"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Thanh toán"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Xong"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Đang gọi thanh toán của bạn…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Thanh toán online chưa bật"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "Bản thân DataClean đã sẵn — chỉ công tắc thanh toán của không gian này chưa bật. Không gì ở đây thu tiền bạn được, và chúng tôi không giả vờ."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean đã bật cho không gian này"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Gói của bạn là {{status}}. Mở bảng điều khiển để cấp khóa và xem mức dùng."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Mở bảng điều khiển DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Mở Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ tháng"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Sắp ra"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Có ngay"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Giám sát, bảo vệ và tự khắc phục — bán từ ngày ra mắt."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Dọn dẹp, khử trùng lặp và chuẩn hóa cho mọi danh sách không gian này chạy."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Hai người bảo vệ, một giá — gói mở khi Empire Security Suite ra."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Tiết kiệm {{amount}} / tháng"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} riêng"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Đã chọn"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Tiếp tục thanh toán"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Bắt đầu thanh toán an toàn…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Thanh toán không khởi động được — thử lại."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Thanh toán chạy trên Stripe — thẻ của bạn không bao giờ chạm máy chủ chúng tôi"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Hủy bất cứ lúc nào — truy cập đến hết tháng đã trả"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Danh sách của bạn vẫn của bạn — xóa dữ liệu bất cứ khi nào"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Chế độ thử — không thu thật"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Bạn vào rồi — chào mừng đến DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe đã xác nhận thanh toán của bạn. Truy cập không gian bật ngay khi xác nhận tới — thường vài giây."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean đang hoạt động trong không gian này ngay bây giờ. Cấp khóa và dùng đi."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Vẫn đang xác nhận với Stripe — trang này tự kiểm tra lại, hoặc chạm làm mới."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Làm mới trạng thái"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Không thu phí, không hậm hực"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Thanh toán đã hủy trước khi trả. Gói của bạn vẫn ở đây whenever bạn sẵn."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Về các gói"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Một người bảo vệ nữa đang tới"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite vào gói cùng Empire Digital Data Clean ngày ra mắt — thành viên tiết kiệm {{amount}}/tháng so với mua lẻ."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Hai quà miễn phí khi tham gia — của bạn mãi mãi, không cần gói. Dọn một tệp thật, và nhận ước tính quý đầu bằng văn bản."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Cho biết đại khái năm nay đang ở đâu và động cơ thuế viết ước tính quý đầu của bạn — tổng, chi tiết, lịch trả và giấy tờ sau các con số. Chỉ ước tính; chúng tôi không bao giờ khai hộ."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Lợi nhuận ròng năm nay đến nay ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Lương W-2, nếu có ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Ước tính đã trả ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Mô-đun thuế bang {{state}} chưa xây — ước tính của bạn chỉ bao thuế liên bang và sẽ nói rõ. Không bao giờ giả vờ phần bang là $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Lịch trả hằng quý"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Khoản trả năm safe-harbor"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Quà này đi kèm cửa thẻ"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Ai cũng được dọn tệp — không bao giờ thẻ. Ước tính thuế bằng văn bản đi kèm opt-in thẻ: sang cửa thẻ và quà mở khóa, kèm nửa tháng trả đầu và quyền giới thiệu từ ngày đầu. Trong thời gian thử không thu; hủy trước khi hết thì không bao giờ bị thu."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Mỗi lần một câu, lời lẽ giản dị — hướng dẫn điền cùng checklist khi trò chuyện. Câu hỏi thuế hay pháp lý ngoài setup gắn cờ cho người, không bao giờ ứng biến."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Chia sẻ liên kết {{site}} của bạn. Ai vào qua đó và thành khách trả tiền là giới thiệu của bạn — và bạn hưởng phần trăm mọi thứ họ thực trả, đến ba năm."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Ba giới thiệu trả tiền đầu của bạn chưa ra tiền — nhưng người thứ ba cho bạn một tháng miễn phí. Khi người trả tiền thứ tư trả, bạn đủ điều kiện, và từ hôm đó bạn hưởng trên tất cả. Hoa hồng tính từ ngày đủ điều kiện; khoản trả trước đó không tính — không hồi tố. Đồng hồ bốn người đầu chạy từ ngày đủ điều kiện; người sau từ lần trả đầu. Tháng đủ điều kiện tính đủ."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Chưa — {{count}} trên {{goal}} người trả."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Được tháng miễn phí: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Bạn hưởng gì mỗi giới thiệu"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "trên số họ trả"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "chỉ cho giới thiệu mang về khi bạn có {{threshold}} người trả hoạt động trở lên. Họ giữ năm thứ tư mãi mãi, dù số của bạn có rớt; nếu rớt dưới ngưỡng, bạn có {{grace}} tháng để leo lại trước khi người mới ngừng hưởng."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Bạn chỉ hưởng trên tiền thực thu — không bao giờ trên hóa đơn hay lời hứa. Nếu khoản trả bị hoàn hay chargeback, hoa hồng điều chỉnh hay đảo; nếu đã trả cho bạn, về lại dưới dạng điều chỉnh âm ở lần trả sau. Hoa hồng của bạn sống khi giới thiệu còn trả: nếu hủy thì dừng; nếu quay lại khi đồng hồ còn chạy, tiếp tục từ chỗ đã tới — đồng hồ không bao giờ chạy lại."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Hiện đang hưởng {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Thu nhập thành được trả {{days}} ngày sau khi kiếm, trả hằng tháng."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Ray trả tiền chưa bật — ray (chuyển khoản hay Stripe) chưa nối nên hôm nay không gửi được. Thu nhập của bạn cứ dồn và thành được trả theo lịch trên; khi ray nối, mục này nêu cách bạn chọn."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Đã kiếm {{earned}} · Được trả {{payable}} · Đã trả {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Tự giới thiệu không tính, và một khoản trả không bao giờ hưởng hai lần. Lạm dụng đã xác nhận — kể cả tài khoản trùng để lách chương trình — loại bạn khỏi chương trình: ba tháng lần đầu, vĩnh viễn lần hai. Chỉ khỏi chương trình — không bao giờ khỏi tài khoản {{site}} của bạn."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Thông tin xác thực nền tảng"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Thông tin để mỗi sản phẩm báo hoạt động giới thiệu về host này. Mỗi cái đại diện cả sản phẩm, không phải một không gian."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Thông tin nền tảng do chủ không gian quản lý."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Cấp thông tin"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Nền tảng"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Nhãn"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "vd. AI Office sản xuất"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Hết hạn sau (ngày)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Cấp thông tin"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Thông tin hiện có"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Chưa có thông tin nền tảng."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID khách hàng"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Đã tạo"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Hết hạn"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Trạng thái"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Dùng lần cuối"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Thao tác"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Đang hoạt động"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Đã thu hồi"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Hết hạn"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Không bao giờ"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "bởi {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Xoay"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Thu hồi"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Xoay thông tin này? Giá trị cũ dừng ngay, giá trị mới chỉ hiện một lần."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Thu hồi thông tin này? Sản phẩm đang dùng ngừng đồng bộ ngay. Không hoàn tác."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Thông tin mới của bạn — sao chép ngay"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Thông tin đã xoay của bạn — sao chép ngay"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Lần duy nhất thông tin đầy đủ hiện ra. Lưu hash và không bao giờ hiện lại — sao chép ngay và lưu vào cài đặt sản phẩm."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Sao chép"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Đã sao chép"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Xong"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Đã cấp thông tin"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Đã xoay thông tin"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Đã thu hồi thông tin"
     }
   }
 }
