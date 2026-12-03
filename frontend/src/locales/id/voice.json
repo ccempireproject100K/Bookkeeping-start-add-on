@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Sambil bicara Anda bisa bilang: lanjut · lewati · kembali · berhenti.",
+  "dictation.denied": "Mikrofon diblokir, jadi ketik saja. Untuk memakai suara, izinkan mikrofon di pengaturan browser.",
+  "dictation.error": "Mengetik suara berhenti. Coba lagi, atau ketik.",
+  "dictation.fillByTalking": "Isi dengan bicara",
+  "dictation.langError": "Browser Anda tak bisa mendengar dalam bahasa ini. Isi suara berhenti — ganti bahasa halaman atau terus ketik.",
+  "dictation.listening": "Mendengarkan… bicara sekarang",
+  "dictation.privacy": "Browser Anda (Apple atau Google) mengubah suara jadi teks. Mind at Ease Solutions hanya menerima teks yang Anda simpan.",
+  "dictation.stop": "Berhenti",
+  "dictation.tapToTalk": "Ketuk untuk bicara",
+  "dictation.unsupported": "Mengetik suara tak ada di browser ini. Ketik, atau pakai tombol mikrofon di keyboard ponsel.",
+  "dictation.walkDone": "Beres — cek semua lalu ketuk tombol di bawah untuk selesai. Tak ada yang terkirim.",
+  "dictation.walkPrompt": "{{label}} — bicara sekarang, atau bilang “lanjut” untuk lewati.",
+  "dictation.walkStopped": "Isi suara berhenti. Tak ada yang terkirim — cek formulir, lalu selesaikan lewat tombol.",
+  "dictation.browserNote": "Mengetik suara dari browser — jalan di Chrome dan Edge, bisa beda di Safari, tak ada di Firefox. Mengetik selalu jalan.",
+  "dictation.browserNoteService": "Mengetik suara jalan di Chrome, Edge, dan Firefox, bisa beda di Safari. Mengetik selalu jalan.",
+  "dictation.privacyService": "Suara Anda dikirim ke layanan suara kami (Cloudflare) untuk jadi teks. Tak ada yang Anda katakan direkam situs ini."
+}

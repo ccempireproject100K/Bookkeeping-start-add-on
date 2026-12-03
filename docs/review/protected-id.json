@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Akuntan / Pajak pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Atur ulang kata sandi Anda"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Masukkan email akun Anda, kami kirimkan tautan kata sandi baru."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Kirimi saya tautan"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Mengirim…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Cek kotak masuk Anda"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Jika akun untuk email itu ada, tautan sedang meluncur. Berlaku 1 jam."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Kembali masuk"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Masukkan alamat email Anda"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Atur kata sandi baru"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Pilih kata sandi baru untuk akun Anda."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Kata sandi baru"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Konfirmasi kata sandi baru"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 karakter atau lebih."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Perbarui kata sandi"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Memperbarui…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Kata sandi tak cocok."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Kata sandi butuh minimal 12 karakter."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Kata sandi diperbarui"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Kata sandi Anda berubah, sesi lain dikeluarkan. Masuk dengan kata sandi baru."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Lanjut masuk"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Tautan ini tak valid"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Tautan tak valid, kedaluwarsa, atau sudah dipakai. Minta yang baru dan coba lagi."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Minta tautan baru"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Memeriksa tautan Anda…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Pelacakan penggajian:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Aplikasi ini menghitung pemotongan 2026 yang sebenarnya (federal Pub 15-T dari W-4 tiap karyawan, FICA dengan batas diterapkan, tabel CA dan NY), melacak tiap kewajiban pajak dengan jatuh tempo, dan menyiapkan kertas kerja 941/940/W-2. Tak membayar karyawan, tak menyetor pajak, tak melaporkan — Anda menyetor via jadwal kewajiban, jadi jumlah dan tanggal tepat."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Kewajiban"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Instansi"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Jatuh tempo"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Tandai disetor"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Total terakumulasi (utang ke instansi)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Setiap proses yang diposting menaruh kewajiban pajaknya dengan jatuh tempo di sini. Bayar tiap instansi sendiri (EFTPS / EDD / portal negara bagian), lalu tandai barisnya. Aplikasi ini tak pernah menggerakkan uang."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Balikkan proses"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Proses dibalik (jurnal penyeimbang diposting)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Total biaya pemberi kerja"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Kertas kerja (hanya persiapan — tak pernah dilaporkan di sini)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Profil pajak karyawan"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Negara bagian kerja"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Status pajak"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Tanggungan W-4 $/thn"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Penghasilan lain W-4 $/thn"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Potongan W-4 $/thn"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Pemotongan ekstra W-4 $/periode"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Banyak pekerjaan (W-4 Langkah 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 tersimpan"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Tunjangan negara bagian"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Tunjangan potongan negara bagian (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Departemen"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Tanggal bayar"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Tarif SUTA: CA 3,4% dan NY 4,1% (bawaan pemberi kerja baru) bawaan; negara bagian lain butuh tarif via API atau tampil NOT_IMPLEMENTED — tak pernah nol diam-diam."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Catatan lestari mempertahankan nilainya; bagian kosong diisi dari catatan lain. Catatan gabungan disimpan (tak pernah dihapus) dan gabungan ini bisa dibatalkan dari Riwayat Gabungan."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Kunci API, pemakaian, dan dokumen untuk API bersih-bersih data mandiri — mesin yang sama dengan Konsol, disajikan via HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Kunci API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Terbitkan kunci baru"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Buat kunci"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Belum ada kunci API. Terbitkan di atas untuk memanggil API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Cabut kunci ini?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Panggilan dengan kunci ini langsung berhenti. Tak bisa dibatalkan."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Cabut kunci"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Kunci dicabut"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Kunci API baru Anda"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Salin sekarang — demi keamanan, kunci penuh hanya tampil sekali ini dan tak pernah disimpan polos."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Pemakaian muncul di sini begitu kunci melakukan panggilan pertama."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Per kunci"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Kirim kunci Anda di setiap panggilan, sebagai header X-API-Key atau token Bearer. Kunci hanya melihat ruang kerjanya — ruang kerja berasal dari kunci, tak pernah dari permintaan."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Kunci API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Batas per kunci. Panggilan terbatas menjawab 429 dengan header Retry-After, dan setiap panggilan — termasuk yang ditolak — tercatat di tab Pemakaian."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Pemakaian kunci ini, dihitung dari catatan metering."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Konfigurasi paket dan harga etalase."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Kunci hilang, tak dikenal, atau dicabut."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Langganan DataClean ruang kerja tak aktif — perpanjang untuk memakai API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Kuota baris bulanan kunci habis."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Payload melampaui batas ukuran per panggilan."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Payload rusak — kirim rows atau csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Hubungkan kunci DataClean Anda"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API memakai kuncinya sendiri (diawali mdck_). Tempel milik Anda di sini untuk menjalankan file lewat mesin: pratinjau, bersih penuh yang bisa diunduh, pindaian duplikat, dan perbaikan tunggal — setiap panggilan terhitung ke kunci Anda."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Itu tak mirip kunci DataClean — diawali mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Kunci hanya tinggal di memori tab ini — tak pernah disimpan. Butuh kunci?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Nilai tak terurai dipertahankan, tak pernah ditebak. Pemakaian dihitung per kunci, dan batas menjawab dengan 429 polos."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Dapatkan kunci"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Terbitkan kunci API di konsol. Tampil sekali, disimpan hash, khusus ruang kerja Anda."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Setiap panggilan terhitung — panggilan, baris, per kunci dan per endpoint — di halaman Pemakaian konsol."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Harga sementara — harga final belum ditetapkan."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Lalu {{price}} per 1.000 baris ekstra"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Satu harga bulanan mencakup kedua bagian. DataClean siap dipakai hari ini."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Checkout dalam mode uji — tak ada yang ditagih."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean bagian dari Mind at Ease Solutions. Demo tak menyimpan apa pun; langganan ditagih via Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API penuh untuk ruang kerja ini — bersih-bersih, dedupe, dan normalisasi, terhitung per kunci, setiap perubahan dijelaskan."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Beri daftar Anda sedikit keajaiban"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Satu langganan, menyala saat Stripe mengonfirmasi pembayaran Anda — tanpa panggilan setup, tanpa ruang tunggu."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Pilih paket Anda"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Pembayaran"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Selesai"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Memanggil checkout Anda…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Checkout online belum menyala"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean sendiri siap — hanya sakelar bayar ruang kerja ini yang belum dijentik. Tak ada di sini yang bisa menagih Anda, dan kami tak berpura-pura."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean sudah menyala untuk ruang kerja ini"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Langganan Anda {{status}}. Buka konsol untuk menerbitkan kunci dan memantau pemakaian."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Buka konsol DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Buka Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ bulan"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Segera"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Tersedia sekarang"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Pemantauan, perlindungan, dan remediasi otomatis — diobral saat rilis."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Bersih-bersih, dedupe, dan normalisasi untuk setiap daftar di ruang kerja ini."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Dua penjaga, satu harga — bundel dibuka saat Empire Security Suite tiba."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Hemat {{amount}} / bulan"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} terpisah"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Dipilih"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Lanjut ke pembayaran"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Memulai checkout aman…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Checkout gagal mulai — coba lagi."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Pembayaran berjalan di Stripe — kartu Anda tak pernah menyentuh server kami"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Batal kapan saja — akses hingga akhir bulan berbayar"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Daftar Anda tetap milik Anda — hapus data Anda kapan saja"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Mode uji — tanpa tagihan nyata"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Anda masuk — selamat datang di DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe mengonfirmasi pembayaran Anda. Akses ruang kerja menyala begitu konfirmasi tiba — biasanya detik."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean aktif di ruang kerja ini sekarang. Terbitkan kunci dan pakai."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Masih konfirmasi dengan Stripe — halaman ini mengecek sendiri, atau ketuk muat ulang."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Muat ulang status"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Tanpa tagihan, tanpa dendam"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Checkout dibatalkan sebelum pembayaran. Paket Anda tetap di sini kapan pun siap."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Kembali ke paket"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Satu penjaga lagi di jalan"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite bergabung ke bundel dengan Empire Digital Data Clean di hari rilis — anggota hemat {{amount}}/bulan dibanding beli terpisah."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Dua hadiah gratis untuk bergabung — milik Anda selamanya, tanpa paket. Bersihkan satu file nyata, dan dapatkan estimasi kuartal pertama Anda secara tertulis."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Beri tahu kira-kira posisi tahun ini dan mesin pajak menulis estimasi kuartal pertama Anda — total, rincian, jadwal bayar, dan kertas kerja di balik angka. Hanya estimasi; kami tak pernah melaporkan."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Laba bersih tahun ini sejauh ini ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Upah W-2, jika ada ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Estimasi pembayaran yang sudah dilakukan ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Modul pajak negara bagian {{state}} belum dibangun — estimasi Anda hanya mencakup pajak federal dan akan mengatakannya jelas. Tak akan pernah berpura-pura bagian negara bagian $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Jadwal bayar kuartalan"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Pembayaran tahunan safe-harbor"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Hadiah ini datang dengan pintu kartu"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Semua orang dapat bersih-bersih file — tanpa kartu, selamanya. Estimasi pajak tertulis menumpang opt-in kartu: beralih ke pintu kartu dan hadiah terbuka, plus setengah bulan berbayar pertama dan akses referral sejak hari pertama. Tanpa tagihan selama uji coba; batal sebelum berakhir dan Anda tak pernah ditagih."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Satu pertanyaan sekali, dengan bahasa sederhana — panduan mengisi checklist yang sama sambil mengobrol. Pertanyaan pajak atau hukum di luar setup ditandai ke manusia, tak pernah dikarang."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Bagikan tautan {{site}} Anda. Yang masuk melaluinya dan menjadi pelanggan berbayar adalah referral Anda — dan Anda dapat persentase dari semua yang benar-benar mereka bayar, hingga tiga tahun."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Tiga referral berbayar pertama Anda belum menghasilkan uang — tapi yang ketiga memberi Anda sebulan gratis. Saat referral berbayar keempat membayar, Anda lolos, dan sejak hari itu Anda dapat dari semuanya. Komisi mulai hari lolos; pembayaran sebelum itu tak dihitung — tak ada surut. Jam keempat referral pertama mulai hari lolos; referral berikutnya mulai pembayaran pertama. Bulan lolos dihitung penuh."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Belum — {{count}} dari {{goal}} berbayar."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Bulan gratis diperoleh: {{start}} s/d {{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Apa yang Anda dapat per referral"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "dari yang mereka bayar"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "hanya untuk referral yang dibawa saat Anda punya {{threshold}} atau lebih referral berbayar aktif. Mereka mempertahankan tahun keempat selamanya, bahkan bila jumlah Anda turun; bila turun di bawah ambang, Anda punya {{grace}} bulan untuk naik sebelum referral baru berhenti menghasilkan."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Anda hanya dapat dari uang yang benar-benar terkumpul — tak pernah dari faktur atau janji. Bila pembayaran dikembalikan atau di-chargeback, komisinya disesuaikan atau dibalikkan; bila sudah dibayarkan ke Anda, kembali sebagai penyesuaian negatif pada pembayaran berikutnya. Komisi Anda hidup selama referral membayar: bila berhenti, berhenti; bila kembali saat jam masih berjalan, lanjut dari titiknya — jam tak pernah mulai ulang."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Kini mendapatkan {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Penghasilan menjadi dapat dibayar {{days}} hari setelah diperoleh, dan pembayaran bulanan."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Rel pembayaran belum menyala — rel (transfer bank atau Stripe) belum tersambung, jadi pembayaran tak bisa dikirim hari ini. Penghasilan Anda terus terakumulasi dan menjadi dapat dibayar sesuai jadwal di atas; begitu rel tersambung, bagian ini menyebut metode yang bisa Anda pilih."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Diperoleh {{earned}} · Dapat dibayar {{payable}} · Dibayar {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Merujuk diri sendiri tak dihitung, dan satu pembayaran tak pernah menghasilkan dua kali. Penyalahgunaan terkonfirmasi — termasuk akun duplikat untuk mengakali program — mengeluarkan Anda dari program referral: tiga bulan untuk teguran pertama, permanen untuk kedua. Hanya dari program — tak pernah dari akun {{site}} Anda."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Kredensial platform"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Kredensial yang membuat setiap produk melaporkan aktivitas referralnya ke host ini. Masing-masing berbicara untuk seluruh produk, bukan satu ruang kerja."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Kredensial platform dikelola pemilik ruang kerja."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Terbitkan kredensial"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platform"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Label"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "mis. AI Office produksi"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Kedaluwarsa dalam (hari)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Terbitkan kredensial"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Kredensial yang ada"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Belum ada kredensial platform."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID Klien"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Dibuat"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Kedaluwarsa"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Status"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Terakhir dipakai"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Aksi"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktif"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Dicabut"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Kedaluwarsa"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Tak pernah"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "oleh {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Putar"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Cabut"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Putar kredensial ini? Nilai lama langsung berhenti, dan nilai baru hanya tampil sekali."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Cabut kredensial ini? Produk yang memakai berhenti sinkron langsung. Tak bisa dibatalkan."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Kredensial baru Anda — salin sekarang"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Kredensial terputar Anda — salin sekarang"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Satu-satunya kali kredensial penuh ditampilkan. Disimpan hash dan tak bisa ditampilkan lagi — salin sekarang dan simpan di pengaturan produk."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Salin"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Tersalin"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Selesai"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Kredensial diterbitkan"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Kredensial diputar"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Kredensial dicabut"
     }
   }
 }
