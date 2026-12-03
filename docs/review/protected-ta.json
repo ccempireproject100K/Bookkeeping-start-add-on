@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "கணக்கர் / வரி புரோ"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "கடவுச்சொல் மீட்டமை"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "கணக்கு மின்னஞ்சல் கொடுங்கள், புது கடவுச்சொல் இணைப்பு அனுப்புகிறோம்."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "மின்னஞ்சல்"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "எனக்கு இணைப்பு அனுப்புங்கள்"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "அனுப்புகிறது…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "உள்பெட்டி பாருங்கள்"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "அந்த மின்னஞ்சல் கணக்கு இருந்தால் இணைப்பு வருகிறது. 1 மணி செல்லும்."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "உள்நுழைவுக்கு திரும்பு"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "மின்னஞ்சல் முகவரி கொடுங்கள்"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "புது கடவுச்சொல் வையுங்கள்"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "கணக்கிற்கு புது கடவுச்சொல் தேர்வு."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "புது கடவுச்சொல்"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "புது கடவுச்சொல் உறுதி"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 எழுத்து அல்லது மேல்."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "கடவுச்சொல் புதுப்பி"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "புதுப்பிக்கிறது…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "கடவுச்சொற்கள் பொருந்தவில்லை."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "குறைந்தது 12 எழுத்து வேண்டும்."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "கடவுச்சொல் புதுப்பிக்கப்பட்டது"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "கடவுச்சொல் மாறியது, மற்ற அமர்வுகள் வெளியேற்றம். புது கடவுச்சொல்லால் உள்நுழையுங்கள்."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "உள்நுழைவுக்கு தொடருங்கள்"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "இணைப்பு செல்லாது"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "இணைப்பு செல்லாது, காலாவதி அல்லது பயன்பட்டது. புதிது கேட்டு மீண்டும் முயலுங்கள்."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "புது இணைப்பு கேளுங்கள்"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "இணைப்பு சரிபார்க்கிறது…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "ஊதிய கண்காணிப்பு:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "செயலி உண்மை 2026 பிடித்தம் கணக்கிடும் (ஒவ்வொரு ஊழியர் W-4 இலிருந்து கூட்டாட்சி Pub 15-T, உச்சவரம்பு FICA, CA, NY அட்டவணைகள்), ஒவ்வொரு வரி பொறுப்பையும் தேதியுடன் கண்காணிக்கும், 941/940/W-2 தாள்கள் தயாரிக்கும். ஊழியர்களுக்கு சம்பளம் தராது, வரி செலுத்தாது, தாக்கல் செய்யாது — பொறுப்பு பட்டியலிலிருந்து நீங்களே செலுத்துவீர்கள், தொகை தேதி சரி."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "பொறுப்புகள்"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "நிறுவனம்"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "முடிவு"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "செலுத்தியதாக குறி"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "மொத்த குவிப்பு (நிறுவன கடன்)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "பதிவு ஒவ்வொரு ஓட்டமும் இங்கே வரி பொறுப்புகளை தேதிகளுடன் சேர்க்கும். ஒவ்வொரு நிறுவனத்திற்கும் நீங்களே செலுத்துங்கள் (EFTPS / EDD / மாநில தளம்), வரிசை குறியுங்கள். செயலி ஒருபோதும் பணம் நகர்த்தாது."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "ஓட்டம் திருப்பு"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "ஓட்டம் திருப்பப்பட்டது (ஈடு பதிவு)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "மொத்த முதலாளி செலவு"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "பணித்தாள்கள் (தயாரிப்பு மட்டும் — இங்கே தாக்கல் இல்லை)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "ஊழியர் வரி சுயவிவரம்"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "பணி மாநிலம்"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "வரி நிலை"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 சார்ந்தோர் $/ஆண்டு"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 மற்ற வருமானம் $/ஆண்டு"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 கழிவுகள் $/ஆண்டு"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 கூடுதல் பிடித்தம் $/காலம்"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "பல வேலைகள் (W-4 படி 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 கோப்பில்"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "மாநில சலுகைகள்"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "மாநில கழிவு சலுகைகள் (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "துறை"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "சம்பள தேதி"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA வீதங்கள்: CA 3.4% மற்றும் NY 4.1% (புது முதலாளி இயல்பு) உள்ளமை; மற்ற மாநிலங்களுக்கு API வழி வீதம் வேண்டும், இல்லையேல் NOT_IMPLEMENTED — ஒருபோதும் அமைதி சுழி இல்லை."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "மீத பதிவு தன் மதிப்புகள் வைக்கும்; காலிகள் மற்ற பதிவிலிருந்து நிரம்பும். இணைந்த பதிவு வைக்கப்படும் (ஒருபோதும் நீக்கப்படாது), இணைப்பு வரலாற்றிலிருந்து மீட்கலாம்."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "தனி தரவு-சுத்த API இன் API விசைகள், பயன், ஆவணங்கள் — கன்சோல் இயந்திரமே, HTTP வழி."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API விசைகள்"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "புது விசை வெளியிடுங்கள்"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "விசை உருவாக்குங்கள்"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "இன்னும் API விசைகள் இல்லை. API அழைக்க மேலே வெளியிடுங்கள்."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "இந்த விசை திரும்பப்பெறவா?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "விசை அழைப்புகள் உடனே நிற்கும். மீளாது."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "விசை திரும்பப்பெறு"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "விசை திரும்பப்பெறப்பட்டது"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "உங்கள் புது API விசை"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "இப்போதே நகலெடுங்கள் — பாதுகாப்பிற்கு முழு விசை இம்முறை மட்டும் தெரியும், வெறும் உரையில் ஒருபோதும் சேமிக்கப்படாது."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "விசை முதல் அழைப்பில் பயன் இங்கே தெரியும்."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "விசைப்படி"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "ஒவ்வொரு அழைப்பிலும் விசை அனுப்புங்கள், X-API-Key தலைப்பு அல்லது Bearer அடையாளமாக. விசை தன் பணியிடம் மட்டும் பார்க்கும் — பணியிடம் விசையிலிருந்து வரும், கோரிக்கையிலிருந்து ஒருபோதும் இல்லை."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API விசை"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "வரம்புகள் விசைக்கு. வரம்பு அழைப்பு Retry-After தலைப்புடன் 429 பதிலளிக்கும், ஒவ்வொரு அழைப்பும் — நிராகரித்தவை உட்பட — பயன் தாவலில் எழுதப்படும்."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "அளவீட்டு பதிவுகளிலிருந்து கணக்கிட்ட விசை பயன்."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "கடை திட்ட, விலை அமைப்பு."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "விசை இல்லை, தெரியாது அல்லது திரும்பப்பெறப்பட்டது."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "பணியிட DataClean சந்தா செயலில் இல்லை — API க்கு புதுப்பியுங்கள்."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "விசை மாத வரிசை ஒதுக்கீடு தீர்ந்தது."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "சுமை அழைப்பு அளவு வரம்பு மீறிவிட்டது."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "சுமை கெட்டது — rows அல்லது csv_text அனுப்புங்கள்."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "DataClean விசை இணையுங்கள்"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API தன் விசையே பயன்படுத்தும் (mdck_ தொடங்கும்). கோப்புகள் இயந்திரம் வழி ஓட்ட இங்கே ஒட்டுங்கள்: முன்னோட்டம், பதிவிறக்க முழு சுத்தம், நகல் ஸ்கேன், தனி சரிகள் — ஒவ்வொரு அழைப்பும் விசையில் அளவிடப்படும்."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "DataClean விசை போலில்லை — mdck_ தொடங்கும்."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "விசை இந்த தாவல் நினைவில் மட்டும் — ஒருபோதும் சேமிக்கப்படாது. விசை வேண்டுமா?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "படிக்க முடியா மதிப்புகள் வைக்கப்படும், யூகிக்கப்படாது. பயன் விசைக்கு அளவிடப்படும், வரம்புகள் வெறும் 429 பதிலளிக்கும்."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "விசை எடுங்கள்"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "கன்சோலில் API விசை வெளியிடுங்கள். ஒருமுறை தெரியும், ஹாஷில் சேமிப்பு, பணியிடத்திற்கு மட்டும்."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "ஒவ்வொரு அழைப்பும் அளவிடப்படும் — அழைப்புகள், வரிசைகள், விசை, முனைக்கு — கன்சோல் பயன் பக்கத்தில்."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "தற்காலிக விலை — இறுதி விலை முடிவாகவில்லை."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "பின் ஒவ்வொரு 1,000 கூடுதல் வரிசைக்கும் {{price}}"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "இரு பாதியும் மூடும் ஒரு மாத விலை. DataClean இன்றே தயார்."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "காசு சோதனை முறையில் — கட்டணம் இல்லை."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean Mind at Ease Solutions பகுதி. டெமோ எதுவும் வைக்காது; சந்தாக்கள் Stripe வழி பில்."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "பணியிட முழு DataClean API — சுத்தம், நகல் நீக்கம், தரப்படுத்தல், விசைக்கு அளவீடு, ஒவ்வொரு மாற்றமும் விளக்கம்."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "பட்டியல்களுக்கு சிறு மாயம் கொடுங்கள்"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "ஒரு சந்தா, Stripe கட்டணம் உறுதி செய்ததும் இயக்கம் — அமைப்பு அழைப்பு இல்லை, காத்திருப்பு அறை இல்லை."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "திட்டம் தேர்வு"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "கட்டணம்"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "முடிந்தது"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "காசு அழைக்கிறது…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "இணைய காசு இன்னும் இயக்கவில்லை"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean தான் தயார் — பணியிட கட்டண சுவிட்ச் மட்டும் இன்னும் விழவில்லை. இங்கே எதுவும் உங்களிடம் வசூலிக்க முடியாது, நடிக்கவும் மாட்டோம்."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean பணியிடத்தில் ஏற்கனவே இயக்கத்தில்"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "சந்தா {{status}}. விசைகள் வெளியிட பயன் பார்க்க கன்சோல் திறவுங்கள்."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean கன்சோல் திறவுங்கள்"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studio திறவுங்கள்"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ மாதம்"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "விரைவில்"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "இப்போது கிடைக்கும்"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "கண்காணிப்பு, பாதுகாப்பு, தானியங்கு சரி — வெளியீட்டு நாள் விற்பனையில்."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "பணியிட ஒவ்வொரு பட்டியலுக்கும் சுத்தம், நகல் நீக்கம், தரப்படுத்தல்."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "இரு காவலர், ஒரு விலை — Empire Security Suite வந்ததும் தொகுப்பு திறக்கும்."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / மாதம் சேமியுங்கள்"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} தனியே"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "தேர்ந்தது"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "கட்டணத்திற்கு செல்லுங்கள்"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "பாதுகாப்பு காசு தொடங்குகிறது…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "காசு தொடங்கவில்லை — மீண்டும் முயலுங்கள்."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "கட்டணங்கள் Stripe மீது ஓடும் — அட்டை சேவையகங்கள் தொடாது"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "எப்போது வேண்டுமானாலும் ரத்து — கட்டண மாத இறுதி வரை அணுகல்"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "பட்டியல்கள் உங்களுடையவை — எப்போது வேண்டுமானாலும் தரவு நீக்குங்கள்"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "சோதனை முறை — உண்மை கட்டணம் இல்லை"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "உள்ளே இருக்கிறீர்கள் — DataClean வருக"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe கட்டணம் உறுதி செய்தது. உறுதி வந்ததும் பணியிட அணுகல் இயக்கம் — பொதுவாக நொடிகளில்."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean பணியிடத்தில் இப்போது செயலில். விசை வெளியிட்டு பயன்படுத்துங்கள்."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "இன்னும் Stripe உடன் உறுதி — பக்கம் தானே மீண்டும் சரிபார்க்கும் அல்லது புதுப்பி தட்டுங்கள்."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "நிலை புதுப்பி"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "கட்டணம் இல்லை, கோபம் இல்லை"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "கட்டணத்திற்கு முன் காசு ரத்து. தயாரானதும் திட்டம் இங்கே."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "திட்டங்களுக்கு திரும்பு"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "மற்றொரு காவலர் வருகிறார்"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite வெளியீட்டு நாள் Empire Digital Data Clean உடன் தொகுப்பில் சேரும் — தனியே வாங்குவதை விட உறுப்பினர்கள் மாதம் {{amount}} சேமிப்பர்."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "சேர இரு இலவச பரிசுகள் — என்றும் உங்களுடையது, திட்டம் தேவையில்லை. ஒரு உண்மை கோப்பு சுத்தம் செய்து முதல் காலாண்டு மதிப்பீடு எழுத்தில் பெறுங்கள்."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "ஆண்டு எங்கே என்று தோராயமாக சொல்லுங்கள், வரி இயந்திரம் முதல் காலாண்டு மதிப்பீடு எழுதும் — மொத்தங்கள், பிரிவு, கட்டண அட்டவணை, எண்களின் பின் தாள்கள். மதிப்பீடுகள் மட்டும்; நாங்கள் ஒருபோதும் தாக்கல் செய்யமாட்டோம்."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "இந்த ஆண்டு இதுவரை நிகர லாபம் ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 ஊதியம், இருந்தால் ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "ஏற்கனவே செய்த மதிப்பீட்டு கொடுப்பனவுகள் ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} மாநில வரி தொகுதி இன்னும் கட்டவில்லை — மதிப்பீடு கூட்டாட்சியை மட்டும் மூடும், தெளிவாக சொல்லும். மாநில பகுதியை $0 என நடிக்காது."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "காலாண்டு கட்டண அட்டவணை"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "பாதுகாப்பு-துறைமுக ஆண்டு கட்டணம்"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "பரிசு அட்டை வாயிலுடன் வரும்"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "கோப்பு சுத்தம் அனைவருக்கும் — அட்டை ஒருபோதும் இல்லை. எழுத்து வரி மதிப்பீடு அட்டை opt-in உடன் வரும்: அட்டை வாயிலுக்கு செல்லுங்கள், பரிசு திறப்பு; முதல் கட்டண மாதம் பாதி, முதல் நாளிலிருந்து பரிந்துரை. சோதனையில் கட்டணம் இல்லை; முடிவதற்கு முன் ரத்து செய்தால் ஒருபோதும் கட்டணம் இல்லை."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "ஒரு நேரத்தில் ஒரு கேள்வி, எளிய மொழியில் — வழிகாட்டி பேசி அதே பட்டியல் நிரப்பும். அமைப்பு தாண்டிய வரி/சட்ட கேள்விகள் மனிதருக்கு, ஒருபோதும் உடனடி இல்லை."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "உங்கள் {{site}} இணைப்பு பகிருங்கள். இதன் வழி வந்து கட்டண வாடிக்கையாளராகுபவர் உங்கள் பரிந்துரை — உண்மையில் செலுத்துவதில் சதவீதம் மூன்றாண்டு வரை பெறுவீர்கள்."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "முதல் மூன்று கட்டண பரிந்துரைகள் இன்னும் பணம் தராது — ஆனால் மூன்றாவது இலவச மாதம் தரும். நான்காவது செலுத்தியதும் நீங்கள் தகுதி, அந்நாளிலிருந்து அனைவரிலும் பெறுவீர்கள். கமிஷன் தகுதி நாளிலிருந்து; முந்தைய கொடுப்பனவுகள் கணக்கில் இல்லை — பின்னோக்கி இல்லை. முதல் நால்வர் கடிகாரங்கள் தகுதி நாள் தொடங்கும்; பின்னவை முதல் கொடுப்பனவில். தகுதி மாதம் முழு கணக்கு."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "இன்னும் இல்லை — {{goal}} கட்டணத்தில் {{count}}."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "இலவச மாதம் ஈட்டியது: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "ஒவ்வொரு பரிந்துரையிலும் பெறுவது"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "செலுத்துவதில்"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "{{threshold}} அல்லது மேல் செயலில் கட்டணத்துடன் கொண்டுவந்த பரிந்துரைகளுக்கு மட்டும். எண்ணிக்கை குறைந்தாலும் நான்காம் ஆண்டு நிரந்தரமாக வைப்பர்; வரம்புக்கு கீழ் சென்றால் புதியவை நிற்பதற்கு முன் {{grace}} மாதங்கள் ஏறுங்கள்."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "உண்மையில் வசூலானதில் மட்டும் பெறுவீர்கள் — விலைப்பட்டியல்/வாக்குறுதிகளில் ஒருபோதும் இல்லை. திருப்பி/சார்ஜ்பேக்கில் கமிஷன் சரி/திருப்பம்; உங்களுக்கு செலுத்தியிருந்தால் அடுத்த கொடுப்பனவில் எதிர்மறை சரி. பரிந்துரை செலுத்தும் வரை கமிஷன் வாழும்: ரத்து செய்தால் நிற்கும்; கடிகாரம் ஓடும்போது திரும்பினால் நின்ற இடத்திலிருந்து தொடரும் — கடிகாரம் ஒருபோதும் மீண்டும் தொடங்காது."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "இப்போது {{rate}} பெறுகிறீர்கள்"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "சம்பாத்தியம் {{days}} நாட்களுக்கு பின் செலுத்தத்தக்கது, கொடுப்பனவுகள் மாதாந்திரம்."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "கொடுப்பனவு தண்டவாளங்கள் இன்னும் திறக்கவில்லை — தண்டவாளங்கள் (வங்கி/ Stripe) இணைக்கவில்லை எனவே இன்று அனுப்ப முடியாது. சம்பாத்தியம் குவிந்து மேலே அட்டவணைப்படி செலுத்தத்தக்கது; தண்டவாளம் இணைந்ததும் பகுதி முறைகள் சொல்லும்."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "ஈட்டியது {{earned}} · செலுத்தத்தக்கது {{payable}} · செலுத்தியது {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "சுய-பரிந்துரை கணக்கில் இல்லை, ஒரு கொடுப்பனவு இருமுறை தராது. நிரூபித்த தவறு — ஆட்டத்திற்கு நகல்களுடன் — திட்டத்திலிருந்து நீக்கும்: முதலில் மூன்று மாதம், இரண்டாவது நிரந்தரம். திட்டத்திலிருந்து மட்டும் — {{site}} கணக்கிலிருந்து ஒருபோதும் இல்லை."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "தள நற்சான்றுகள்"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "ஒவ்வொரு தயாரிப்பும் புரவலருக்கு பரிந்துரை செயல் அறிவிக்கும் நற்சான்றுகள். ஒவ்வொன்றும் முழு தயாரிப்பிற்காக பேசும், ஒரு பணியிடத்திற்காக அல்ல."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "தள நற்சான்றுகள் பணியிட உரிமையாளருடையவை."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "நற்சான்றுகள் வெளியிடுங்கள்"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "தளம்"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "அடையாளம்"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "எ.கா. AI Office உற்பத்தி"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(நாட்களில்) காலாவதி"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "நற்சான்றுகள் வெளியிடுங்கள்"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "உள்ள நற்சான்றுகள்"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "இன்னும் தள நற்சான்றுகள் இல்லை."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "வாடிக்கையாளர் ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "உருவாக்கப்பட்டது"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "காலாவதி"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "நிலை"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "கடைசி பயன்"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "செயல்கள்"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "செயலில்"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "திரும்பப்பெறப்பட்டது"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "காலாவதி"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "ஒருபோதும் இல்லை"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} மூலம்"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "சுழற்று"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "திரும்பப்பெறு"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "நற்சான்றுகள் சுழற்றவா? பழைய மதிப்பு உடனே நிற்கும், புதியது ஒருமுறை தெரியும்."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "நற்சான்றுகள் திரும்பப்பெறவா? பயன்படுத்தும் தயாரிப்பு உடனே ஒத்திசைவு நிறுத்தும். மீளாது."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "உங்கள் புது நற்சான்றுகள் — இப்போதே நகலெடுங்கள்"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "உங்கள் சுழற்றிய நற்சான்றுகள் — இப்போதே நகலெடுங்கள்"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "முழு நற்சான்றுகள் தெரியும் ஒரே முறை. ஹாஷில் சேமிப்பு, மீண்டும் தெரியாது — இப்போதே நகலெடுத்து தயாரிப்பு அமைப்புகளில் வையுங்கள்."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "நகல்"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "நகலானது"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "முடிந்தது"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "நற்சான்றுகள் வெளியீடு"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "நற்சான்றுகள் சுழற்சி"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "நற்சான்றுகள் திரும்பப்பெறல்"
     }
   }
 }
