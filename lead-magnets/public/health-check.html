@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 2-Minute Bookkeeping Health Check</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand"><span class="mark">✓</span> Mind At Ease Solutions · Bookkeeping</div>
+    <span class="coming-soon">Now open</span>
+    <h1>The 2-Minute Bookkeeping <em>Health Check</em></h1>
+    <p class="lede">A Clarifier scorecard: six questions, one at a time, about how your books really run.
+    At the end you get a score and a plain read on where the gaps likely are. No email needed to see your score.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="quiz-shell">
+    <section class="quiz-card" id="quiz" aria-live="polite"></section>
+  </div>
+  <section id="gate" style="max-width:720px;margin-left:auto;margin-right:auto;"></section>
+</main>
+
+<footer>
+  <div class="wrap">This scorecard is a screen, not an audit: it reads patterns in your answers and
+  points at likely gaps. It is not tax or accounting advice.</div>
+</footer>
+
+<script type="module">
+  import { mountGate } from '/gate.js';
+
+  // Points per option: 3 = healthy pattern, 0 = the pattern that typically hurts at tax time.
+  const QUESTIONS = [
+    { id: 'method', text: 'How do you keep your books today?', options: [
+      { label: 'Accounting software, and it is up to date', pts: 3 },
+      { label: 'Accounting software, but I am behind', pts: 1 },
+      { label: 'A spreadsheet I maintain myself', pts: 1 },
+      { label: 'A shoebox, a folder, or my bank balance', pts: 0 },
+    ] },
+    { id: 'behind', text: 'How current are your books right now?', options: [
+      { label: 'Current — this month is already in', pts: 3 },
+      { label: 'About a month behind', pts: 2 },
+      { label: 'About a quarter behind', pts: 1 },
+      { label: 'Six months or more — or I am not sure', pts: 0 },
+    ] },
+    { id: 'separation', text: 'Are business and personal money kept separate?', options: [
+      { label: 'Fully — separate accounts, always', pts: 3 },
+      { label: 'Mostly — a few personal things slip through', pts: 2 },
+      { label: 'Mixed — one account does both', pts: 0 },
+    ] },
+    { id: 'receipts', text: 'Where do your receipts live?', options: [
+      { label: 'Digital and organized as they happen', pts: 3 },
+      { label: 'Some digital, some paper', pts: 1 },
+      { label: 'Paper — a box, a glove compartment, a drawer', pts: 0 },
+      { label: 'Honestly, a lot of them are gone', pts: 0 },
+    ] },
+    { id: 'filings', text: 'Sales tax or payroll filings — ever late or missed?', options: [
+      { label: 'Never — they go out on time', pts: 3 },
+      { label: 'Once that I can remember', pts: 2 },
+      { label: 'More than once', pts: 1 },
+      { label: 'I do not handle those filings', pts: 1 },
+    ] },
+    { id: 'reconcile', text: 'Do you reconcile every account, every month?', options: [
+      { label: 'Yes — every month, every account', pts: 3 },
+      { label: 'Most months', pts: 2 },
+      { label: 'Rarely', pts: 1 },
+      { label: 'I am not sure what reconciling means', pts: 0 },
+    ] },
+  ];
+
+  const BANDS = [
+    { min: 85, band: 'Tax-season ready', text: 'Your answers describe a tidy pattern: current books, separated money, monthly closes. Books like these typically make tax season a paperwork exercise instead of a project. The gap to watch is keeping the rhythm when business gets busy — that is exactly the rhythm a bookkeeper holds for you.' },
+    { min: 60, band: 'Close, with a few gaps', text: 'The bones look sound, and your answers point at a few spots that typically cause trouble — often receipts or a month that quietly slips. Gaps like these usually stay cheap to fix while they are small, and tend to get expensive when a tax deadline is the thing that finds them.' },
+    { min: 35, band: 'Behind in places', text: 'Your answers suggest the books have drifted: some catching up, some sorting out, likely a tangle where personal and business money meet. That pattern is common in busy small businesses, and it is usually very fixable — it mainly takes a steady weekly rhythm most owners do not have spare hours for.' },
+    { min: 0, band: 'A fresh start would help', text: 'From these answers, the books likely need a rescue before they need maintenance: catch-up first, then a simple monthly system. That is a normal place for a growing business to land — the work that built the business tends to crowd out the books. The good news in the pattern: owners who start from here usually feel the difference fastest.' },
+  ];
+
+  const el = document.getElementById('quiz');
+  let step = 0;
+  const answers = [];
+
+  function renderQuestion() {
+    const q = QUESTIONS[step];
+    el.innerHTML = `
+      <div class="progress"><div style="width:${(step / QUESTIONS.length) * 100}%"></div></div>
+      <div class="progress-text">Question ${step + 1} of ${QUESTIONS.length}</div>
+      <div class="q-text">${q.text}</div>
+      ${q.options.map((o, i) => `<button type="button" class="opt" data-i="${i}">${o.label}</button>`).join('')}`;
+    el.querySelectorAll('.opt').forEach((b) => b.addEventListener('click', () => {
+      answers[step] = q.options[Number(b.dataset.i)].pts;
+      step += 1;
+      if (step < QUESTIONS.length) renderQuestion(); else renderResult();
+    }));
+  }
+
+  function renderResult() {
+    const raw = answers.reduce((a, b) => a + b, 0);
+    const score = Math.round((raw / (QUESTIONS.length * 3)) * 100);
+    const band = BANDS.find((b) => score >= b.min);
+    el.innerHTML = `
+      <div class="progress"><div style="width:100%"></div></div>
+      <div class="progress-text">Your Bookkeeping Health Check result</div>
+      <div class="score-ring">
+        <div class="score-num">${score}</div>
+        <div><div class="band">${band.band}</div><div class="diagnosis">out of 100</div></div>
+      </div>
+      <p class="diagnosis" style="margin-top:16px;">${band.text}</p>
+      <p class="diagnosis">Keeping books in this shape, month after month, is the job our bookkeeping
+      service takes off your plate — and it is open now. Join the list below and we will email you
+      the full written report for your score.</p>`;
+    document.getElementById('gate').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  renderQuestion();
+
+  mountGate(document.getElementById('gate'), {
+    magnet: 'health-check',
+    heading: 'Get the full health-check report',
+    blurb: 'Sign up and we will email you the full written report for your score.',
+  });
+</script>
+</body>
+</html>

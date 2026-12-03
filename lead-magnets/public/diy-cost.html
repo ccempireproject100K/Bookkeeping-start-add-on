@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is DIY Bookkeeping Costing You?</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand"><span class="mark">✓</span> Mind At Ease Solutions · Bookkeeping</div>
+    <span class="coming-soon">Now open</span>
+    <h1>What Is DIY Bookkeeping <em>Costing You?</em></h1>
+    <p class="lede">A Clarifier calculator: your own time is the price nobody invoices you for. Move the
+    three sliders and see what a year of doing your own books adds up to — in hours, and in what those
+    hours are worth.</p>
+  </div>
+</header>
+
+<main class="wrap" style="max-width:820px;">
+  <section class="quiz-card">
+    <div class="calc-grid">
+      <div class="field">
+        <label for="hours">Hours a week you spend on the books</label>
+        <div class="val"><span id="hours-val">3</span> hrs</div>
+        <input type="range" id="hours" min="0" max="15" step="0.5" value="3">
+      </div>
+      <div class="field">
+        <label for="rate">What one hour of your time is worth</label>
+        <div class="val">$<span id="rate-val">50</span></div>
+        <input type="range" id="rate" min="15" max="250" step="5" value="50">
+      </div>
+      <div class="field">
+        <label for="cpa">Extra tax-prep cost from messy books, per year</label>
+        <div class="val">$<span id="cpa-val">400</span></div>
+        <input type="range" id="cpa" min="0" max="3000" step="50" value="400">
+      </div>
+    </div>
+
+    <div class="result-strip">
+      <div class="result-cell"><div class="n" id="r-hours">156</div><div class="l">hours a year in the books</div></div>
+      <div class="result-cell"><div class="n" id="r-time">$7,800</div><div class="l">of your time, per year</div></div>
+      <div class="result-cell"><div class="n" id="r-total">$8,200</div><div class="l">estimated total yearly cost</div></div>
+    </div>
+    <p class="diagnosis" style="margin-top:16px;">This is an estimate built from your own three numbers —
+    your hours, your rate, your tax-prep experience. It does not count late fees, missed deductions, or the
+    evenings. Owners typically find the hours figure is the one that stings: those hours come straight out of
+    the work that actually grows the business.</p>
+  </section>
+
+  <section id="gate"></section>
+</main>
+
+<footer>
+  <div class="wrap">Estimates only — your real figures depend on your books. This calculator shows
+  the cost of the DIY route; it does not quote any service.</div>
+</footer>
+
+<script type="module">
+  import { mountGate } from '/gate.js';
+  const $ = (id) => document.getElementById(id);
+  const fmt = (n) => '$' + Math.round(n).toLocaleString('en-US');
+  function update() {
+    const h = Number($('hours').value), r = Number($('rate').value), c = Number($('cpa').value);
+    $('hours-val').textContent = h;
+    $('rate-val').textContent = r;
+    $('cpa-val').textContent = c.toLocaleString('en-US');
+    const yearHours = h * 52;
+    $('r-hours').textContent = Math.round(yearHours).toLocaleString('en-US');
+    $('r-time').textContent = fmt(yearHours * r);
+    $('r-total').textContent = fmt(yearHours * r + c);
+  }
+  ['hours', 'rate', 'cpa'].forEach((id) => $(id).addEventListener('input', update));
+  update();
+
+  mountGate(document.getElementById('gate'), {
+    magnet: 'diy-cost',
+    heading: 'Hand those hours back',
+    blurb: 'Sign up and we will send you a free catch-up assessment of where your books stand.',
+  });
+</script>
+</body>
+</html>

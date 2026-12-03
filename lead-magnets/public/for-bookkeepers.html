@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Bookkeepers &amp; Accountants — Partners | Mind At Ease Solutions</title>
+<meta name="description" content="Bookkeepers and accountants: join the Mind At Ease bookkeeping partner list. Settled referral terms, stated plainly. Bookkeeping is open now — join the partner list.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand"><span class="mark">✓</span> Mind At Ease Solutions · Bookkeeping — For Partners</div>
+    <span class="coming-soon">Now open</span>
+    <h1>Your clients' books, <em>caught up</em> — and credit where it's due.</h1>
+    <p class="lede">Our bookkeeping service for small businesses is open now, built to work the way
+    bookkeepers and accountants actually work. This page is the partner door:
+    join the partner list and your referrals count on the
+    referral terms below — settled terms, stated plainly, not a teaser rate.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <article class="card">
+      <div class="type">The offer</div>
+      <h3>Referrals that pay from the fourth client</h3>
+      <p>Referral payments begin at your <strong>4th paying referral</strong> and continue from there.
+      Referrals count across all Mind At Ease products, not just bookkeeping — a client you send to
+      any of our products counts the same way.</p>
+    </article>
+    <article class="card">
+      <div class="type">The milestone</div>
+      <h3>12 referrals earns a year free</h3>
+      <p>At <strong>12 paying referrals</strong>, your next year is free — delivered in four 25%
+      chunks as you reach each step, not held to the end. The program is <strong>one level only</strong>:
+      you earn on the clients you refer, full stop.</p>
+    </article>
+    <article class="card">
+      <div class="type">The house cut</div>
+      <h3>A flat 3%, where a handoff applies</h3>
+      <p>Where work passes through one of our marketplace handoffs, the house cut is a
+      <strong>flat 3%</strong> — the same 3% across the overflow handoff, the lead marketplace, and
+      the equipment rental exchange. No tiers, no surprises.</p>
+    </article>
+  </div>
+
+  <section class="gate" id="partner-gate">
+    <h3>Join the partner list</h3>
+    <p>Tell us your firm and where to reach you. Firms on this list are in the partner program —
+    your referrals count from the clients you send.</p>
+    <form novalidate id="partner-form">
+      <div>
+        <label>Your name
+          <input type="text" name="name" autocomplete="name" required placeholder="Jane Alvarez">
+        </label>
+      </div>
+      <div>
+        <label>Firm name
+          <input type="text" name="firm" autocomplete="organization" required placeholder="Alvarez Bookkeeping LLC">
+        </label>
+      </div>
+      <div>
+        <label>Email
+          <input type="email" name="email" autocomplete="email" required placeholder="jane@alvarezbooks.com">
+        </label>
+      </div>
+      <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="cta" type="submit">Join the partner list</button>
+    </form>
+    <p class="status" role="status"></p>
+    <p class="fineprint">No card, nothing to buy today, and joining
+    this list commits your firm to nothing. We will email you when there is partner news worth your time.
+    Your details stay with Mind At Ease Solutions and are never sold.</p>
+  </section>
+
+  <p style="margin-top:26px"><a href="/">← Back to the free-tools hub</a> — the free tools for your
+  clients are there too: a bookkeeping health check, a month-end close checklist, and a DIY cost calculator.</p>
+</main>
+
+<footer>
+  <div class="wrap">Mind At Ease Solutions · Bookkeeping is open now. Referral terms on this page are the
+  settled house terms.</div>
+</footer>
+
+<script type="module">
+  // Partner intake: same house store as every magnet (magnet 'partner-door');
+  // the firm name rides in `source` so the list row names the firm.
+  const form = document.getElementById('partner-form');
+  const status = form.parentElement.querySelector('.status');
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    status.className = 'status';
+    const data = new FormData(form);
+    const name = String(data.get('name') ?? '').trim();
+    const firm = String(data.get('firm') ?? '').trim();
+    const email = String(data.get('email') ?? '').trim();
+    if (!name || !firm || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      status.textContent = 'Please add your name, your firm, and a valid email so we can reach you.';
+      status.classList.add('err');
+      return;
+    }
+    const btn = form.querySelector('.cta');
+    btn.disabled = true;
+    try {
+      const res = await fetch('/api/signup', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          name, email,
+          magnet: 'partner-door',
+          company_website: data.get('company_website') ?? '',
+          source: `firm: ${firm}`.slice(0, 200),
+        }),
+      });
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok || !out.ok) throw new Error(out.error ?? 'failed');
+      status.textContent = out.duplicate
+        ? 'Your firm is already on the partner list — we have you.'
+        : 'Your firm is on the partner list. Watch your inbox for partner updates.';
+      status.classList.add('ok');
+      form.reset();
+    } catch {
+      status.textContent = 'Something went wrong saving that. Please try again in a moment.';
+      status.classList.add('err');
+    } finally {
+      btn.disabled = false;
+    }
+  });
+</script>
+</body>
+</html>

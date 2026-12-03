@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Month-End Close Checklist</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand"><span class="mark">✓</span> Mind At Ease Solutions · Bookkeeping</div>
+    <span class="coming-soon">Now open</span>
+    <h1>The Month-End Close <em>Checklist</em></h1>
+    <p class="lede">A Shortcut: the sequence a bookkeeper runs to close a month cleanly, written as a
+    checklist you can work through yourself. Tick items off as you go — the whole pass typically
+    takes about fifteen minutes once your papers are in reach.</p>
+  </div>
+</header>
+
+<main class="wrap" style="max-width:820px;">
+  <section class="quiz-card">
+    <div class="progress"><div id="bar" style="width:0%"></div></div>
+    <div class="progress-text" id="bar-text">0 of 12 done</div>
+
+    <div class="phase">Phase 1 · Gather</div>
+    <ul class="check-list">
+      <li><input type="checkbox"><div><div class="t">Pull every statement</div><div class="d">Bank, credit card, and loan statements for the month — all accounts, business only.</div></div></li>
+      <li><input type="checkbox"><div><div class="t">Collect the month's receipts</div><div class="d">Photos, email receipts, and the paper pile. If it is not captured now, it tends to vanish.</div></div></li>
+      <li><input type="checkbox"><div><div class="t">List invoices still open</div><div class="d">Who owes you, since when. Old open invoices are a cash-flow problem wearing a bookkeeping costume.</div></div></li>
+    </ul>
+
+    <div class="phase">Phase 2 · Record</div>
+    <ul class="check-list">
+      <li><input type="checkbox"><div><div class="t">Enter every transaction</div><div class="d">Income and spending for the month, each in its proper category — no "miscellaneous" bucket.</div></div></li>
+      <li><input type="checkbox"><div><div class="t">Record bills you received but have not paid</div><div class="d">Owing money is a fact about the month even when the cash has not moved yet.</div></div></li>
+      <li><input type="checkbox"><div><div class="t">Note owner draws and contributions</div><div class="d">Money you took out or put in gets labeled as exactly that — never as income or expense.</div></div></li>
+    </ul>
+
+    <div class="phase">Phase 3 · Reconcile</div>
+    <ul class="check-list">
+      <li><input type="checkbox"><div><div class="t">Reconcile the bank account</div><div class="d">Books match the statement, line by line, to the penny. Differences get found, not carried.</div></div></li>
+      <li><input type="checkbox"><div><div class="t">Reconcile every card</div><div class="d">Same pass for each credit card. Card spending is where personal items most often slip in.</div></div></li>
+      <li><input type="checkbox"><div><div class="t">Untangle anything personal</div><div class="d">Personal charges on business money (or the reverse) get moved to the owner column now, not at tax time.</div></div></li>
+    </ul>
+
+    <div class="phase">Phase 4 · Review</div>
+    <ul class="check-list">
+      <li><input type="checkbox"><div><div class="t">Read the month's profit and loss</div><div class="d">What came in, what went out, what is left. If a number surprises you, that is the system working.</div></div></li>
+      <li><input type="checkbox"><div><div class="t">Check sales tax collected</div><div class="d">Set aside what you collected for the state so filing day is a transfer, not a scramble.</div></div></li>
+      <li><input type="checkbox"><div><div class="t">File the month's papers</div><div class="d">Statements and receipts stored together, labeled by month. Future you says thanks.</div></div></li>
+    </ul>
+  </section>
+
+  <section id="gate"></section>
+</main>
+
+<footer>
+  <div class="wrap">A checklist keeps a clean month clean. If your months are behind, the catch-up
+  comes first — that is the work our bookkeeping service does.</div>
+</footer>
+
+<script type="module">
+  import { mountGate } from '/gate.js';
+  const boxes = [...document.querySelectorAll('.check-list input')];
+  const bar = document.getElementById('bar');
+  const text = document.getElementById('bar-text');
+  function update() {
+    const done = boxes.filter((b) => b.checked).length;
+    bar.style.width = `${(done / boxes.length) * 100}%`;
+    text.textContent = `${done} of ${boxes.length} done`;
+  }
+  boxes.forEach((b) => b.addEventListener('change', update));
+  update();
+
+  mountGate(document.getElementById('gate'), {
+    magnet: 'close-checklist',
+    heading: 'Get the printable checklist pack',
+    blurb: 'Sign up and we will send this checklist as a printable pack — month-end, quarter-end, and year-end versions — to everyone on the list.',
+  });
+</script>
+</body>
+</html>
