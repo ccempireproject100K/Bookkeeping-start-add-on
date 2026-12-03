@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "רואה חשבון / מס מקצועי"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "אפס סיסמה"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "הכנס אימייל חשבון ונשלח קישור לסיסמה חדשה."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "אימייל"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "שלח לי קישור"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "שולח…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "בדוק תיבת דואר"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "אם יש חשבון לאימייל הזה, קישור בדרך. תוקף שעה."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "חזרה לכניסה"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "הכנס כתובת אימייל"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "קבע סיסמה חדשה"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "בחר סיסמה חדשה לחשבון."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "סיסמה חדשה"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "אשר סיסמה חדשה"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 תווים או יותר."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "עדכן סיסמה"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "מעדכן…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "סיסמאות לא תואמות."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "סיסמה צריכה 12 תווים לפחות."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "סיסמה עודכנה"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "סיסמה השתנתה, הפעלות אחרות נותקו. היכנס עם סיסמה חדשה."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "המשך לכניסה"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "קישור לא תקף"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "קישור לא תקף, פג תוקף או שומש. בקש חדש ונסה שוב."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "בקש קישור חדש"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "בודק קישור…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "מעקב שכר:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "אפליקציה מחשבת ניכוי אמיתי 2026 (פדרלי Pub 15-T מ-W-4 כל עובד, FICA עם תקרה, טבלאות CA ו-NY), עוקבת כל חובת מס עם מועד, ומכינה ניירות 941/940/W-2. לא משלמת לעובדים, לא מפקידה מס, לא מגישה — אתה מפקיד מלוח חובות, אז סכומים ותאריכים נכונים."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "התחייבויות"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "רשות"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "מועד"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "סמן שולם"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "סך מצטבר (חייב לרשויות)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "כל ריצה שנרשמה שמה כאן חובות מס עם מועדים. שלם לכל רשות בעצמך (EFTPS / EDD / פורטל מדינה) וסמן שורה. אפליקציה אף פעם לא מזיזה כסף."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "הפוך ריצה"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "ריצה הותהפכה (רשומת קיזוז נרשמה)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "סך עלות מעסיק"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "ניירות עבודה (הכנה בלבד — כאן אף פעם לא מוגש)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "פרופיל מס עובד"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "מדינת עבודה"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "מצב מס"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "תלויים W-4 $/שנה"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "הכנסה אחרת W-4 $/שנה"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "ניכויים W-4 $/שנה"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "ניכוי נוסף W-4 $/תקופה"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "עבודות מרובות (W-4 שלב 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 בתיק"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "פטורים מדינתיים"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "פטורי ניכוי מדינתיים (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "מחלקה"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "תאריך תשלום"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "שיעורי SUTA: CA 3.4% ו-NY 4.1% (ברירת מעסיק חדש) מובנים; מדינות אחרות צריכות שיעור דרך API או מציגות NOT_IMPLEMENTED — אף פעם לא אפס שקט."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "רשומה שורדת שומרת ערכיה; ריקים מתמלאים מרשומה אחרת. רשומה ממוזגת נשמרת (אף פעם לא נמחקת) וניתנת לביטול מהיסטוריית מיזוג."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "מפתחות API, שימוש ומסמכים ל-API ניקוי נתונים עצמאי — אותו מנוע כמו מסוף, דרך HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "מפתחות API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "הנפק מפתח חדש"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "צור מפתח"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "עוד אין מפתחות API. הנפק למעלה כדי לקרוא ל-API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "לבטל מפתח זה?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "קריאות עם מפתח זה עוצרות מיד. בלתי הפיך."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "בטל מפתח"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "מפתח בוטל"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "מפתח API חדש שלך"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "העתק עכשיו — לבטיחותך, מפתח מלא מוצג רק הפעם ואף פעם לא נשמר כטקסט גלוי."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "שימוש מופיע כאן ברגע שמפתח עושה קריאה ראשונה."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "לפי מפתח"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "שלח מפתחך בכל קריאה, ככותרת X-API-Key או אסימון Bearer. מפתח רואה רק סביבתו — סביבה באה ממפתח, אף פעם לא מבקשה."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "מפתח API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "מגבלות לפי מפתח. קריאה מוגבלת עונה 429 עם כותרת Retry-After, וכל קריאה — כולל נדחות — נרשמת בלשונית שימוש."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "שימוש מפתח זה, נספר מרשומות מדידה."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "הגדרת תוכנית ומחיר לחנות."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "מפתח חסר, לא ידוע או מבוטל."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "מנוי DataClean של סביבה לא פעיל — חדש כדי להשתמש ב-API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "מכסת שורות חודשית של מפתח נגמרה."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "מטען חורג ממגבלת גודל לקריאה."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "מטען פגום — שלח rows או csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "חבר מפתח DataClean שלך"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API משתמש במפתח משלו (מתחיל ב-mdck_). הדבק שלך כאן להרצת קבצים במנוע: תצוגה, ניקוי מלא להורדה, סריקת כפילויות ותיקונים בודדים — כל קריאה נספרת על מפתחך."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "לא נראה כמו מפתח DataClean — מתחיל ב-mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "מפתח נשאר רק בזיכרון לשונית זו — אף פעם לא נשמר. צריך מפתח?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "ערכים לא קריאים נשמרים, אף פעם לא מנוחשים. שימוש נספר לפי מפתח, ומגבלות עונות ב-429 פשוטים."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "קח מפתח"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "הנפק מפתח API במסוף. מוצג פעם אחת, נשמר מוצפן, רק של סביבתך."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "כל קריאה נמדדת — קריאות, שורות, לפי מפתח ו-endpoint — בדף שימוש במסוף."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "מחיר זמני — מחיר סופי עוד לא נקבע."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "אז {{price}} לכל 1,000 שורות נוספות"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "מחיר חודשי אחד מכסה שני חצאים. DataClean מוכן היום."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "תשלום במצב בדיקה — שום דבר לא מחויב."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean חלק מ-Mind at Ease Solutions. דמו לא שומר דבר; מנויים מחויבים דרך Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API מלא לסביבה זו — ניקוי, הסרת כפילויות ונרמול, נמדד לפי מפתח, כל שינוי מוסבר."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "תן לרשימות קצת קסם"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "מנוי אחד, נדלק ברגע ש-Stripe מאשר תשלומך — בלי שיחות הגדרה, בלי חדר המתנה."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "בחר תוכנית"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "תשלום"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "נעשה"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "מזמן תשלומך…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "תשלום מקוון עוד לא דלוק"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean עצמו מוכן — רק מתג תשלום של סביבה זו עוד לא הועבר. שום דבר כאן לא יכול לחייב אותך, ולא נעמיד פנים."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean כבר דלוק לסביבה זו"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "מנוי {{status}}. פתח מסוף להנפקת מפתחות וצפייה בשימוש."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "פתח מסוף DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "פתח Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ חודש"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "בקרוב"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "זמין עכשיו"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "ניטור, הגנה ותיקון אוטומטי — נמכר ביום השקה."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "ניקוי, הסרת כפילויות ונרמול לכל רשימה שסביבה זו מריצה."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "שני שומרים, מחיר אחד — חבילה נפתחת עם Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "חוסך {{amount}} / חודש"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} בנפרד"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "נבחר"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "המשך לתשלום"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "מתחיל תשלום מאובטח…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "תשלום לא התחיל — נסה שוב."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "תשלומים רצים על Stripe — כרטיסך אף פעם לא נוגע בשרתינו"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "בטל מתי שתרצה — גישה עד סוף חודש משולם"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "רשימותיך שלך — מחק נתונים מתי שתרצה"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "מצב בדיקה — בלי חיוב אמיתי"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "בפנים — ברוך הבא ל-DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe אישר תשלומך. גישת סביבה נדלקת עם הגעת אישור — בדרך כלל שניות."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean פעיל בסביבה זו עכשיו. הנפק מפתח והשתמש."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "עוד מאשר עם Stripe — דף בודק לבד, או רענן."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "רענן מצב"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "בלי חיוב, בלי טינה"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "תשלום בוטל לפני תשלום. תוכניתך כאן כשתהיה מוכן."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "חזרה לתוכניות"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "שומר נוסף בדרך"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite מצטרף לחבילה עם Empire Digital Data Clean ביום השקה — חברים חוסכים {{amount}}/חודש מול קנייה נפרדת."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "שתי מתנות חינם להצטרפות — שלך לתמיד, בלי תוכנית. נקה קובץ אמיתי אחד, וקבל הערכה רבעונית ראשונה בכתב."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "ספר בערך איפה השנה עומדת ומנוע מס כותב הערכה רבעונית ראשונה שלך — סכומים, פירוט, לוח תשלומים וניירות מאחורי מספרים. הערכות בלבד; אנחנו אף פעם לא מגישים."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "רווח נקי השנה עד כה ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "שכר W-2, אם יש ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "תשלומים משוערים שכבר נעשו ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "מודול מס {{state}} עוד לא נבנה — הערכה תכסה פדרלי בלבד ותאמר זאת בגלוי. לעולם לא תעמיד פנים שחלק מדינה הוא $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "לוח תשלומים רבעוני"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "תשלום שנתי safe-harbor"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "מתנה באה עם דלת כרטיס"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "ניקוי קובץ לכולם — אף פעם לא כרטיס. הערכת מס בכתב באה עם opt-in כרטיס: עבור לדלת כרטיס ומתנה נפתחת, עם חצי חודש תשלום ראשון וגישת הפניה מיום ראשון. בלי חיוב בניסיון; בטל לפני סוף ולעולם לא תחויב."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "שאלה אחת בכל פעם, בשפה פשוטה — מדריך ממלא אותה צ'קליסט תוך שיחה. שאלות מס או משפט מעבר להגדרה הולכות לאדם, אף פעם לא מאולתר."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "שתף קישור {{site}} שלך. מי שבא דרכו והופך לקוח משלם הוא הפניה שלך — ואתה מרוויח אחוז מכל מה ששילם באמת, עד שלוש שנים."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "שלוש הפניות משלמות ראשונות שלך עוד לא מרוויחות כסף — אבל שלישית נותנת חודש חינם. כשרביעית משלמת אתה זכאי, ומאותו יום אתה מרוויח על כולן. עמלות מיום זכייה; תשלומים קודמים לא נספרים — לא רטרו. שעוני ארבע ראשונות מתחילים ביום זכייה; מאוחרות בתשלום ראשון. חודש זכייה נספר מלא."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "עוד לא — {{count}} מתוך {{goal}} משלמים."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "חודש חינם הורווח: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "מה אתה מרוויח לכל הפניה"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "ממה שמשלמים"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "רק להפניות שהובאו עם {{threshold}} משלמים פעילים או יותר. הן שומרות שנה רביעית לתמיד, גם אם מספרך יורד; אם יורד מתחת לסף, יש לך {{grace}} חודשים לעלות לפני שחדשות מפסיקות להרוויח."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "אתה מרוויח רק על כסף שנאסף באמת — אף פעם לא על חשבוניות או הבטחות. אם תשלום הוחזר או הוכחש, עמלה מותאמת או מתהפכת; אם כבר שולמה לך, חוזרת כהתאמה שלילית בתשלום הבא. עמלתך חיה כל עוד הפניה משלמת: אם מבטלת עוצרת; אם חוזרת עם שעון פועל ממשיכה מאיפה שעצרה — שעון אף פעם לא מתחיל מחדש."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "עכשיו מרוויח {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "רווחים נעשים ניתנים לתשלום {{days}} ימים אחרי הרווחה, ותשלומים חודשיים."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "מסילות תשלום עוד לא דלוקות — מסילות (העברה בנקאית או Stripe) לא מחוברות אז היום לא נשלח. רווחיך מצטברים ונעשים ניתנים לתשלום לפי לוח למעלה; אחרי חיבור חלק זה יאמר שיטות."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "הורווח {{earned}} · ניתן לתשלום {{payable}} · שולם {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "הפניה עצמית לא נספרת, ותשלום אחד אף פעם לא מרוויח פעמיים. שימוש לרעה מאושר — כולל חשבונות כפולים לרמאות — מסיר אותך מהתוכנית: שלושה חודשים בפעם ראשונה, לצמיתות בשנייה. רק מהתוכנית — אף פעם מחשבון {{site}} שלך."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "אישורי פלטפורמה"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "אישורים שכל מוצר מדווח בהם פעילות הפניה למארח זה. כל אחד מדבר עבור מוצר שלם, לא סביבה אחת."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "אישורי פלטפורמה של בעל סביבה."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "הנפק אישורים"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "פלטפורמה"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "תווית"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "למשל AI Office ייצור"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "פג בתוך (ימים)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "הנפק אישורים"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "אישורים קיימים"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "עוד אין אישורי פלטפורמה."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "מזהה לקוח"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "נוצר"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "פג"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "מצב"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "בשימוש אחרון"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "פעולות"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "פעיל"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "מבוטל"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "פג תוקף"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "אף פעם"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "מאת {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "סובב"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "בטל"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "לסובב אישורים אלה? ערך ישן עוצר מיד, וחדש מוצג פעם אחת."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "לבטל אישורים אלה? מוצר משתמש מפסיק סנכרון מיד. בלתי הפיך."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "אישורים חדשים שלך — העתק עכשיו"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "אישורים מסובבים שלך — העתק עכשיו"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "פעם יחידה שאישורים מלאים מוצגים. נשמר מוצפן ולא יוצג שוב — העתק עכשיו ושמור בהגדרות מוצר."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "העתק"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "הועתק"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "נעשה"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "אישורים הונפקו"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "אישורים סובבו"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "אישורים בוטלו"
     }
   }
 }

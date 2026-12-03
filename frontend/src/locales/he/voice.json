@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "תוך דיבור אפשר לומר: הבא · דלג · חזור · עצור.",
+  "dictation.denied": "מיקרופון חסום, אז הקלד. לשימוש בקול, אשר מיקרופון בהגדרות דפדפן.",
+  "dictation.error": "הקלדה קולית נעצרה. נסה שוב או הקלד.",
+  "dictation.fillByTalking": "מלא בדיבור",
+  "dictation.langError": "דפדפן לא שומע בשפה זו. מילוי קולי נעצר — החלף שפת דף או המשך להקליד.",
+  "dictation.listening": "מקשיב… דבר עכשיו",
+  "dictation.privacy": "דפדפן שלך (Apple או Google) הופך קול לטקסט. Mind at Ease Solutions מקבל רק טקסט ששמרת.",
+  "dictation.stop": "עצור",
+  "dictation.tapToTalk": "הקש לדבר",
+  "dictation.unsupported": "הקלדה קולית אין בדפדפן זה. הקלד, או השתמש במקש מיקרופון במקלדת טלפון.",
+  "dictation.walkDone": "נעשה — בדוק הכל ולחץ כפתור למטה לסיום. שום דבר לא נשלח.",
+  "dictation.walkPrompt": "{{label}} — דבר עכשיו או אמור “הבא” לדלג.",
+  "dictation.walkStopped": "מילוי קולי נעצר. שום דבר לא נשלח — בדוק טופס וסיים בכפתור.",
+  "dictation.browserNote": "הקלדה קולית מהדפדפן — עובד ב-Chrome ו-Edge, עשוי להשתנות ב-Safari, אין ב-Firefox. הקלדה תמיד עובדת.",
+  "dictation.browserNoteService": "הקלדה קולית עובדת ב-Chrome, Edge ו-Firefox, עשויה להשתנות ב-Safari. הקלדה תמיד עובדת.",
+  "dictation.privacyService": "קולך נשלח לשירות קול שלנו (Cloudflare) והופך לטקסט. אתר זה לא מקליט דבר שאמרת."
+}
