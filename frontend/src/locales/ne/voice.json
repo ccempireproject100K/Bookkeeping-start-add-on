@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "बोल्दा भन्न सक्नुहुन्छ: अर्को · छोड्नुहोस् · फर्कनुहोस् · रोक्नुहोस्।",
+  "dictation.denied": "माइक बन्द छ, त्यसैले टाइप गर्नुहोस्। बोल्न ब्राउजर सेटिङमा माइक अनुमति दिनुहोस्।",
+  "dictation.error": "भ्वाइस टाइपिङ रोकियो। पुनः प्रयास वा टाइप गर्नुहोस्।",
+  "dictation.fillByTalking": "बोलेर भर्नुहोस्",
+  "dictation.langError": "ब्राउजरले भाषामा सुन्न सक्दैन। भ्वाइस भरण रोकियो — पृष्ठ भाषा बदल्नुहोस् वा टाइप जारी राख्नुहोस्।",
+  "dictation.listening": "सुन्दैछ… अब बोल्नुहोस्",
+  "dictation.privacy": "ब्राउजर (Apple वा Google) ले बोली पाठ बनाउँछ। Mind at Ease Solutions ले राखेको पाठ मात्र पाउँछ।",
+  "dictation.stop": "रोक्नुहोस्",
+  "dictation.tapToTalk": "बोल्न ट्याप गर्नुहोस्",
+  "dictation.unsupported": "ब्राउजरमा भ्वाइस टाइपिङ छैन। टाइप गर्नुहोस् वा फोन किबोर्डको माइक कुञ्जी प्रयोग गर्नुहोस्।",
+  "dictation.walkDone": "पूरा — सबै जाँचेर तल बटन थिच्नुहोस्। केही पठाइएन।",
+  "dictation.walkPrompt": "{{label}} — अब बोल्नुहोस् वा छोड्न “अर्को” भन्नुहोस्।",
+  "dictation.walkStopped": "भ्वाइस भरण रोकियो। केही पठाइएन — फारम जाँचेर आफै बटनले सक्नुहोस्।",
+  "dictation.browserNote": "भ्वाइस टाइपिङ ब्राउजरको हो — Chrome र Edge मा चल्छ, Safari मा फरक हुन सक्छ, Firefox मा छैन। टाइप सधैँ चल्छ।",
+  "dictation.browserNoteService": "भ्वाइस टाइपिङ Chrome, Edge र Firefox मा चल्छ, Safari मा फरक हुन सक्छ। टाइप सधैँ चल्छ।",
+  "dictation.privacyService": "बोली हाम्रो भ्वाइस सेवा (Cloudflare) मा गएर पाठ बन्छ। साइटले भनेको रेकर्ड गर्दैन।"
+}
