@@ -18,7 +18,7 @@ import { toast } from "sonner";
 // market face composed by /edition), via the app's shared moneyFor —
 // a GB workspace's payouts read in £, not a hard-coded $.
 const INPUT_CLS = "bg-[#0F1218] border-[#222838]";
-const PRODUCTS = ["trade_circle", "books", "momo"];
+const PRODUCTS = ["trade_circle", "books", "momo", "deep_end"];
 const NEXT_STATES = {
   queued: ["sent_to_melio", "failed"],
   sent_to_melio: ["awaiting_claim", "claimed", "completed", "failed"],

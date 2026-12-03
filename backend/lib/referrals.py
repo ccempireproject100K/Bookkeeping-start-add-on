@@ -37,6 +37,9 @@ The law implemented here:
   through a link: tier_up (one tier above the signup plan for 14 days
   from plan start) or, for top-tier signups, half_off for the first
   two paid months. Books ladder: light -> medium -> heavy (top).
+  A product may carry its own friend benefit in CONFIG
+  friend_benefit_by_product (The Deep End DP, owner word 2026-12-03:
+  one free week of Premium from signup through a link).
 * Payouts trigger only on money actually arrived; 60-day clearing;
   rails unchanged (Stripe Connect batch, Melio queue with the $2
   paper-check fee disclosed, manual recording, pay-file export) —
@@ -104,6 +107,17 @@ CONFIG = {
     # Referrer's current-plan fallback for the R-2 free month when the
     # referrer is a free member on the site: a Starter month.
     "free_month_free_member_plan": "starter",
+    # The Deep End DP (product "deep_end"), owner word 2026-12-03: the
+    # free month (R-2) and the bonus year apply as on every site; the
+    # referred friend gets one free week of Premium from signup through
+    # a link. DP plans: Free, Plus, Premium, All Access. DP has no
+    # Starter plan, so a free member's free month is a Plus month (its
+    # entry paid plan).
+    "friend_benefit_by_product": {
+        "deep_end": {"type": "free_days", "plan": "premium", "days": 7,
+                     "starts": "signup", "requires_plan_signup": False},
+    },
+    "free_month_free_member_plan_by_product": {"deep_end": "plus"},
 }
 
 CLEARING_DAYS = CONFIG["clearing_days"]
@@ -114,7 +128,7 @@ PAPER_CHECK_FEE_CENTS = CONFIG["paper_check_fee_cents"]
 SHARE = CONFIG["bands"][0][1]
 UNLOCK_REFERRALS = CONFIG["qualify_at"]
 ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"  # no 0/O or 1/I (TC's)
-PRODUCTS = ("trade_circle", "books", "momo")
+PRODUCTS = ("trade_circle", "books", "momo", "deep_end")
 PAYOUT_PREFERENCES = ("stripe", "bank_transfer", "paper_check")
 
 
@@ -324,12 +338,18 @@ def band_for(month_idx: int, bonus_locked: bool):
     return None
 
 
-def friend_benefit_for(signup_plan: str = None) -> dict:
+def friend_benefit_for(signup_plan: str = None, product: str = None) -> dict:
     """The R-3 friend benefit for a signup on `signup_plan` (books
     ladder). Top tier has no tier above: half off the first two paid
-    months instead of the 14-day tier-up."""
-    ladder = CONFIG["books_plan_ladder"]
+    months instead of the 14-day tier-up. A product listed in
+    friend_benefit_by_product gets its own benefit instead."""
     plan = (signup_plan or "").strip().lower() or None
+    rule = CONFIG["friend_benefit_by_product"].get(product)
+    if rule:
+        out = {k: v for k, v in rule.items() if k != "requires_plan_signup"}
+        out["signup_plan"] = plan
+        return out
+    ladder = CONFIG["books_plan_ladder"]
     if plan not in ladder:
         # Unknown/no plan named: the benefit attaches at plan signup;
         # default to a tier-up from the ladder's first rung.
@@ -516,7 +536,8 @@ async def _grant_referral_free_month(referrer: dict, product: str,
         if a.get("product") == product and a.get("paying"):
             plan = a.get("plan") or "paid"
     if plan is None:
-        plan = CONFIG["free_month_free_member_plan"]
+        plan = CONFIG["free_month_free_member_plan_by_product"].get(
+            product, CONFIG["free_month_free_member_plan"])
     start = at
     for w in await free_month_windows(referrer["id"], product):
         wend = _parse(w["end"])
@@ -629,6 +650,9 @@ async def apply_attribution(*, product: str, account_id: str,
     att = await db.referral_attributions.find_one({"id": att_id})
     if att is None:
         plan = signup_plan or (standing or {}).get("signup_plan")
+        needs_plan = CONFIG["friend_benefit_by_product"].get(
+            product, {}).get("requires_plan_signup",
+                             CONFIG["friend_benefit_requires_plan_signup"])
         att = {
             "id": att_id,
             "product": product,
@@ -642,8 +666,9 @@ async def apply_attribution(*, product: str, account_id: str,
             "at": _iso(_parse(at)) if at else now_iso(),
             "schedule_anchor_at": None,
             "bonus_year_locked": False,
-            "friend_benefit": (friend_benefit_for(plan)
-                               if referral_code and plan else None),
+            "friend_benefit": (friend_benefit_for(plan, product)
+                               if referral_code and (plan or not needs_plan)
+                               else None),
         }
         try:
             await db.referral_attributions.insert_one(att)
@@ -1265,6 +1290,12 @@ def terms_payload() -> dict:
                                CONFIG["friend_benefit_half_off_months"],
                            "books_plan_ladder":
                                CONFIG["books_plan_ladder"]},
+        "friend_benefit_by_product": {
+            p: {k: v for k, v in rule.items()}
+            for p, rule in CONFIG["friend_benefit_by_product"].items()},
+        "free_month_free_member_plan": CONFIG["free_month_free_member_plan"],
+        "free_month_free_member_plan_by_product":
+            dict(CONFIG["free_month_free_member_plan_by_product"]),
     }
 
 

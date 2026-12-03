@@ -46,7 +46,7 @@ CREDENTIAL_SCOPES = ["books:sync"]
 # referral reporting is platform-level (a product reporting its own
 # members' payments), so the tenant-bound class cannot express it.
 PLATFORM_SCOPES = ["referrals:sync"]
-PLATFORMS = ["trade_circle", "books", "momo"]
+PLATFORMS = ["trade_circle", "books", "momo", "deep_end"]
 DEFAULT_EXPIRES_DAYS = 365
 MAX_EXPIRES_DAYS = 730
 

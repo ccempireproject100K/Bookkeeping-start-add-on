@@ -405,3 +405,87 @@ def test_friend_benefit_tier_up_consumed_by_effective_plan():
     top = {"plan": "heavy",
            "friend_benefit": {"type": "half_off", "months": 2}}
     assert PLANS.effective_plan(top) == "heavy"
+
+
+# ------------------------------------------------- The Deep End DP (deep_end)
+def test_deep_end_is_a_registered_product():
+    assert "deep_end" in RL.PRODUCTS
+    from lib import integration_auth as IA
+    assert "deep_end" in IA.PLATFORMS
+
+
+def test_deep_end_friend_gets_a_free_premium_week_without_a_plan(monkeypatch):
+    async def _run():
+        fdb = _wire(monkeypatch)
+        referrer = await _referrer(fdb)
+        code = referrer["code"]
+        # A free-plan signup through a link still gets the week.
+        res = await RL.apply_attribution(
+            product="deep_end", account_id="dp-free",
+            email="dp-free@money.example", referral_code=code)
+        fb = res["friend_benefit"]
+        assert fb == {"type": "free_days", "plan": "premium", "days": 7,
+                      "starts": "signup", "signup_plan": None}
+        res = await RL.apply_attribution(
+            product="deep_end", account_id="dp-plus",
+            email="dp-plus@money.example", referral_code=code,
+            signup_plan="Plus")
+        assert res["friend_benefit"]["plan"] == "premium"
+        assert res["friend_benefit"]["signup_plan"] == "plus"
+        # No link, no benefit.
+        res = await RL.apply_attribution(
+            product="deep_end", account_id="dp-nolink",
+            email="dp-nolink@money.example")
+        assert res["friend_benefit"] is None
+        # Books keeps its own R-3 rule: no plan named, nothing recorded.
+        res = await RL.apply_attribution(
+            product="books", account_id="bk-noplan",
+            email="bk-noplan@money.example", referral_code=code)
+        assert res["friend_benefit"] is None
+        terms = RL.terms_payload()
+        assert terms["friend_benefit_by_product"]["deep_end"]["days"] == 7
+        assert terms["free_month_free_member_plan_by_product"] == {
+            "deep_end": "plus"}
+    run(_run())
+
+
+def test_deep_end_third_paying_referral_grants_a_free_month(monkeypatch):
+    async def _run():
+        fdb = _wire(monkeypatch)
+        # A free member (no paying DP account) gets a Plus month.
+        referrer = await _referrer(fdb, "dpfree@money.example", paying=False)
+        for i in range(1, 4):
+            await _pay(fdb, referrer["code"], f"dp{i}", f"dpp{i}", 699, T0,
+                       product="deep_end")
+        grant = next(d for d in fdb.referral_free_months.docs
+                     if d["id"] == f"grant3:{referrer['id']}:deep_end")
+        assert grant["source"] == "third_paying_referral"
+        assert grant["plan"] == "plus"
+        assert grant["start"] == _iso(T0)
+        assert grant["end"] == _iso(_add_months(T0, 1))
+        # Other sites keep the Starter fallback.
+        other = await _referrer(fdb, "tcfree@money.example", paying=False)
+        for i in range(1, 4):
+            await _pay(fdb, other["code"], f"tc{i}", f"tcp{i}", 900, T0)
+        tc = next(d for d in fdb.referral_free_months.docs
+                  if d["id"] == f"grant3:{other['id']}:trade_circle")
+        assert tc["plan"] == "starter"
+    run(_run())
+
+
+def test_deep_end_earns_on_the_shared_schedule_with_bonus_year(monkeypatch):
+    async def _run():
+        fdb = _wire(monkeypatch)
+        referrer = await _referrer(fdb)
+        code = referrer["code"]
+        for i in range(1, 5):
+            await _pay(fdb, code, f"dq{i}", f"dqp{i}", 699, T0,
+                       product="deep_end")
+        person = await RL.person_by_id(referrer["id"])
+        assert (person.get("qualified_at_by_product") or {}).get("deep_end")
+        e = await _pay(fdb, code, "dq1", "dq-m1", 10000, T0,
+                       product="deep_end")
+        assert e["rate"] == 0.25 and e["share_cents"] == 2500
+        assert RL.band_for(37, True) == 0.01
+        assert RL.band_for(37, False) is None
+    run(_run())

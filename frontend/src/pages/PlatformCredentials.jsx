@@ -31,7 +31,7 @@ import { fmtDate } from "@/lib/format";
 // the UI shows the console only to owners.
 const INPUT_CLS = "bg-[#0F1218] border-[#222838]";
 // Mirrors PLATFORMS in backend/lib/integration_auth.py.
-const PLATFORMS = ["trade_circle", "books", "momo"];
+const PLATFORMS = ["trade_circle", "books", "momo", "deep_end"];
 const MAX_EXPIRES_DAYS = 730; // mirrors MAX_EXPIRES_DAYS backend-side
 
 function CopyRow({ value, copyLabel, copiedLabel }) {

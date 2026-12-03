@@ -590,6 +590,10 @@
     },
     "bonus_threshold": 250,
     "clearing_days": 60,
+    "free_month_free_member_plan": "starter",
+    "free_month_free_member_plan_by_product": {
+     "deep_end": "plus"
+    },
     "friend_benefit": {
      "books_plan_ladder": [
       "light",
@@ -598,6 +602,15 @@
      ],
      "days": 14,
      "half_off_months": 2
+    },
+    "friend_benefit_by_product": {
+     "deep_end": {
+      "days": 7,
+      "plan": "premium",
+      "requires_plan_signup": false,
+      "starts": "signup",
+      "type": "free_days"
+     }
     },
     "grace_months": 3,
     "milestone_threshold": 100,
@@ -745,6 +758,10 @@
     },
     "bonus_threshold": 250,
     "clearing_days": 60,
+    "free_month_free_member_plan": "starter",
+    "free_month_free_member_plan_by_product": {
+     "deep_end": "plus"
+    },
     "friend_benefit": {
      "books_plan_ladder": [
       "light",
@@ -753,6 +770,15 @@
      ],
      "days": 14,
      "half_off_months": 2
+    },
+    "friend_benefit_by_product": {
+     "deep_end": {
+      "days": 7,
+      "plan": "premium",
+      "requires_plan_signup": false,
+      "starts": "signup",
+      "type": "free_days"
+     }
     },
     "grace_months": 3,
     "milestone_threshold": 100,
@@ -900,6 +926,10 @@
     },
     "bonus_threshold": 250,
     "clearing_days": 60,
+    "free_month_free_member_plan": "starter",
+    "free_month_free_member_plan_by_product": {
+     "deep_end": "plus"
+    },
     "friend_benefit": {
      "books_plan_ladder": [
       "light",
@@ -908,6 +938,15 @@
      ],
      "days": 14,
      "half_off_months": 2
+    },
+    "friend_benefit_by_product": {
+     "deep_end": {
+      "days": 7,
+      "plan": "premium",
+      "requires_plan_signup": false,
+      "starts": "signup",
+      "type": "free_days"
+     }
     },
     "grace_months": 3,
     "milestone_threshold": 100,
@@ -1031,6 +1070,10 @@
     },
     "bonus_threshold": 250,
     "clearing_days": 60,
+    "free_month_free_member_plan": "starter",
+    "free_month_free_member_plan_by_product": {
+     "deep_end": "plus"
+    },
     "friend_benefit": {
      "books_plan_ladder": [
       "light",
@@ -1039,6 +1082,15 @@
      ],
      "days": 14,
      "half_off_months": 2
+    },
+    "friend_benefit_by_product": {
+     "deep_end": {
+      "days": 7,
+      "plan": "premium",
+      "requires_plan_signup": false,
+      "starts": "signup",
+      "type": "free_days"
+     }
     },
     "grace_months": 3,
     "milestone_threshold": 100,
@@ -1233,6 +1285,10 @@
     },
     "bonus_threshold": 250,
     "clearing_days": 60,
+    "free_month_free_member_plan": "starter",
+    "free_month_free_member_plan_by_product": {
+     "deep_end": "plus"
+    },
     "friend_benefit": {
      "books_plan_ladder": [
       "light",
@@ -1241,6 +1297,15 @@
      ],
      "days": 14,
      "half_off_months": 2
+    },
+    "friend_benefit_by_product": {
+     "deep_end": {
+      "days": 7,
+      "plan": "premium",
+      "requires_plan_signup": false,
+      "starts": "signup",
+      "type": "free_days"
+     }
     },
     "grace_months": 3,
     "milestone_threshold": 100,
@@ -1400,6 +1465,10 @@
     },
     "bonus_threshold": 250,
     "clearing_days": 60,
+    "free_month_free_member_plan": "starter",
+    "free_month_free_member_plan_by_product": {
+     "deep_end": "plus"
+    },
     "friend_benefit": {
      "books_plan_ladder": [
       "light",
@@ -1408,6 +1477,15 @@
      ],
      "days": 14,
      "half_off_months": 2
+    },
+    "friend_benefit_by_product": {
+     "deep_end": {
+      "days": 7,
+      "plan": "premium",
+      "requires_plan_signup": false,
+      "starts": "signup",
+      "type": "free_days"
+     }
     },
     "grace_months": 3,
     "milestone_threshold": 100,
@@ -1639,6 +1717,10 @@
     },
     "bonus_threshold": 250,
     "clearing_days": 60,
+    "free_month_free_member_plan": "starter",
+    "free_month_free_member_plan_by_product": {
+     "deep_end": "plus"
+    },
     "friend_benefit": {
      "books_plan_ladder": [
       "light",
@@ -1647,6 +1729,15 @@
      ],
      "days": 14,
      "half_off_months": 2
+    },
+    "friend_benefit_by_product": {
+     "deep_end": {
+      "days": 7,
+      "plan": "premium",
+      "requires_plan_signup": false,
+      "starts": "signup",
+      "type": "free_days"
+     }
     },
     "grace_months": 3,
     "milestone_threshold": 100,
@@ -1785,6 +1876,10 @@
     },
     "bonus_threshold": 250,
     "clearing_days": 60,
+    "free_month_free_member_plan": "starter",
+    "free_month_free_member_plan_by_product": {
+     "deep_end": "plus"
+    },
     "friend_benefit": {
      "books_plan_ladder": [
       "light",
@@ -1793,6 +1888,15 @@
      ],
      "days": 14,
      "half_off_months": 2
+    },
+    "friend_benefit_by_product": {
+     "deep_end": {
+      "days": 7,
+      "plan": "premium",
+      "requires_plan_signup": false,
+      "starts": "signup",
+      "type": "free_days"
+     }
     },
     "grace_months": 3,
     "milestone_threshold": 100,
@@ -1905,6 +2009,10 @@
     },
     "bonus_threshold": 250,
     "clearing_days": 60,
+    "free_month_free_member_plan": "starter",
+    "free_month_free_member_plan_by_product": {
+     "deep_end": "plus"
+    },
     "friend_benefit": {
      "books_plan_ladder": [
       "light",
@@ -1913,6 +2021,15 @@
      ],
      "days": 14,
      "half_off_months": 2
+    },
+    "friend_benefit_by_product": {
+     "deep_end": {
+      "days": 7,
+      "plan": "premium",
+      "requires_plan_signup": false,
+      "starts": "signup",
+      "type": "free_days"
+     }
     },
     "grace_months": 3,
     "milestone_threshold": 100,
@@ -4003,6 +4120,10 @@
     },
     "bonus_threshold": 250,
     "clearing_days": 60,
+    "free_month_free_member_plan": "starter",
+    "free_month_free_member_plan_by_product": {
+     "deep_end": "plus"
+    },
     "friend_benefit": {
      "books_plan_ladder": [
       "light",
@@ -4011,6 +4132,15 @@
      ],
      "days": 14,
      "half_off_months": 2
+    },
+    "friend_benefit_by_product": {
+     "deep_end": {
+      "days": 7,
+      "plan": "premium",
+      "requires_plan_signup": false,
+      "starts": "signup",
+      "type": "free_days"
+     }
     },
     "grace_months": 3,
     "milestone_threshold": 100,
@@ -4107,6 +4237,10 @@
     },
     "bonus_threshold": 250,
     "clearing_days": 60,
+    "free_month_free_member_plan": "starter",
+    "free_month_free_member_plan_by_product": {
+     "deep_end": "plus"
+    },
     "friend_benefit": {
      "books_plan_ladder": [
       "light",
@@ -4115,6 +4249,15 @@
      ],
      "days": 14,
      "half_off_months": 2
+    },
+    "friend_benefit_by_product": {
+     "deep_end": {
+      "days": 7,
+      "plan": "premium",
+      "requires_plan_signup": false,
+      "starts": "signup",
+      "type": "free_days"
+     }
     },
     "grace_months": 3,
     "milestone_threshold": 100,
