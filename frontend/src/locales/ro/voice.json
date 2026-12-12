@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Când vorbești poți spune: următor · sari · înapoi · stop.",
+  "dictation.denied": "Microfonul e blocat, deci tastează. Ca să folosești vocea, permite microfonul în setările browserului.",
+  "dictation.error": "Tastarea vocală oprită. Încearcă din nou, sau tastează.",
+  "dictation.fillByTalking": "Completează vorbind",
+  "dictation.langError": "Browserul nu aude în limba asta. Completarea vocală oprită — schimbă limba paginii sau continuă să tastezi.",
+  "dictation.listening": "Ascultă… vorbește acum",
+  "dictation.privacy": "Browserul tău (Apple sau Google) transformă vocea în text. Mind at Ease Solutions primește doar textul pe care îl păstrezi.",
+  "dictation.stop": "Stop",
+  "dictation.tapToTalk": "Atinge ca să vorbești",
+  "dictation.unsupported": "Tastarea vocală nu există în browserul ăsta. Tastează, sau folosește tasta microfon de pe tastatura telefonului.",
+  "dictation.walkDone": "Gata — verifică tot și apasă butonul de mai jos ca să termini. Nimic trimis.",
+  "dictation.walkPrompt": "{{label}} — vorbește acum sau zi “următor” ca să sari.",
+  "dictation.walkStopped": "Completarea vocală oprită. Nimic trimis — verifică formularul și termină singur cu butonul.",
+  "dictation.browserNote": "Tastarea vocală vine de la browser — funcționează în Chrome și Edge, poate diferi în Safari, nu e în Firefox. Tastarea merge mereu.",
+  "dictation.browserNoteService": "Tastarea vocală funcționează în Chrome, Edge și Firefox, poate diferi în Safari. Tastarea merge mereu.",
+  "dictation.privacyService": "Vocea ta merge la serviciul nostru vocal (Cloudflare) și devine text. Site-ul nu înregistrează nimic din ce spui."
+}

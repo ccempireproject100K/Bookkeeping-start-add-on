@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Contabil / Taxă pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Resetează parola"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Introdu emailul contului, îți trimitem link de parolă nouă."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Trimite-mi link"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Se trimite…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Verifică inboxul"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Dacă există cont pentru emailul ăsta, linkul e pe drum. Valabil 1 oră."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Înapoi la autentificare"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Introdu adresa ta de email"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Setează parolă nouă"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Alege o parolă nouă pentru cont."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Parolă nouă"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Confirmă parola nouă"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 caractere sau mai multe."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Actualizează parola"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Se actualizează…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Parolele nu se potrivesc."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Parola cere cel puțin 12 caractere."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Parola actualizată"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Parola s-a schimbat, celelalte sesiuni au fost delogate. Autentifică-te cu parola nouă."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Continuă la autentificare"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Link nevalid"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Link nevalid, expirat sau deja folosit. Cere unul nou și încearcă din nou."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Cere link nou"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Se verifică linkul…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Urmărire salarii:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Aplicația calculează reținerea reală 2026 (federal Pub 15-T din W-4 al fiecărui angajat, FICA cu plafon aplicat, tabelele CA și NY), urmărește fiecare obligație fiscală cu scadența și pregătește foi de lucru 941/940/W-2. Nu plătește angajați, nu depune taxe și nu declară — plătești tu după lista obligațiilor, deci sumele și datele sunt corecte."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Obligații"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Autoritate"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Scadență"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Marchează ca plătit"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Total acumulat (datorat autorităților)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Fiecare rulare înregistrată își pune aici obligațiile fiscale cu scadențe. Plătește fiecare autoritate singur (EFTPS / EDD / portal stat) și marchează rândul. Aplicația nu mișcă niciodată bani."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Inversează rularea"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Rulare inversată (înregistrare de compensare postată)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Cost total angajator"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Foi de lucru (doar pregătire — niciodată declarate aici)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Profil fiscal angajat"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Stat de lucru"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Stare fiscală"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Întreținuți W-4 $/an"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Alt venit W-4 $/an"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Deduceri W-4 $/an"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Reținere extra W-4 $/perioadă"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Joburi multiple (W-4 Pasul 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 la dosar"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Scutiri stat"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Scutiri deducere stat (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Departament"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Zi de plată"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Cote SUTA: CA 3,4% și NY 4,1% (implicit angajator nou) încorporate; alte state cer cotă via API altfel arată NOT_IMPLEMENTED — niciodată zero tăcut."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Înregistrarea supraviețuitoare își păstrează valorile; golurile se umplu din cealaltă înregistrare. Înregistrarea unită se păstrează (niciodată ștearsă) și poate fi anulată din istoricul unirilor."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Chei API, utilizare și documente pentru API-ul independent de curățare date — același motor ca Consola, via HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Chei API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Emite cheie nouă"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Creează cheie"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Nicio cheie API încă. Emite mai sus ca să apelezi API-ul."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Revocăm această cheie?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Apelurile cu cheia se opresc imediat. Ireversibil."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Revocă cheia"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Cheie revocată"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Noua ta cheie API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Copiaz-o acum — pentru siguranța ta, cheia completă se arată doar de data asta și nu e stocată niciodată ca text simplu."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Utilizarea apare aici imediat ce cheia face primul apel."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Per cheie"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Trimite-ți cheia la fiecare apel, ca header X-API-Key sau token Bearer. Cheia vede doar spațiul ei — spațiul vine din cheie, niciodată din cerere."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Cheie API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Limitele sunt per cheie. Apelul limitat răspunde 429 cu header Retry-After, iar fiecare apel — inclusiv respinse — se înregistrează în tab-ul Utilizare."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Utilizarea acestei chei, numărată din înregistrările de măsurare."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Configurare plan și prețuri vitrină."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Cheie lipsă, necunoscută sau revocată."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Abonamentul DataClean al spațiului nu e activ — reînnoiește ca să folosești API-ul."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Cota lunară de rânduri a cheii epuizată."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Sarcina depășește limita de mărime per apel."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Sarcină malformată — trimite rows sau csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Conectează-ți cheia DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API folosește propria cheie (începe cu mdck_). Lipește-o pe a ta aici ca să treci fișiere prin motor: previzualizare, curățare completă de descărcat, scanare duplicate și corecturi unice — fiecare apel măsurat pe cheia ta."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Nu arată a cheie DataClean — începe cu mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Cheia rămâne doar în memoria acestui tab — nu e stocată niciodată. Îți trebuie cheie?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Valorile ilizibile se păstrează, niciodată ghicite. Utilizarea se măsoară per cheie, limitele răspund cu 429 simple."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Ia cheie"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Emite cheie API în consolă. Arătată o dată, stocată hash, doar a spațiului tău."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Fiecare apel e măsurat — apeluri, rânduri, per cheie și endpoint — pe pagina Utilizare a consolei."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Prețuri temporare — prețurile finale nestabilite."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Apoi {{price}} per 1.000 rânduri extra"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Un preț lunar acoperă ambele jumătăți. DataClean gata de folosit azi."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Checkout în mod test — nimic taxat."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean e parte din Mind at Ease Solutions. Demo-ul nu stochează nimic; abonamentele se facturează via Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API complet pentru acest spațiu — curățare, deduplicare și normalizare, măsurat per cheie, fiecare schimbare explicată."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Dă listelor tale puțină magie"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Un abonament, pornit în clipa în care Stripe confirmă plata ta — fără apeluri de setup, fără sală de așteptare."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Alege planul"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Plată"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Gata"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Îți chemăm checkoutul…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Checkoutul online nu e pornit încă"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean însuși e gata — doar comutatorul de plată al acestui spațiu nu s-a răsturnat încă. Nimic aici nu te poate taxa, și n-o să ne prefacem."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean e deja pornit pentru acest spațiu"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Abonamentul tău e {{status}}. Deschide consola ca să emiți chei și să vezi utilizarea."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Deschide consola DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Deschide Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ lună"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "În curând"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Disponibil acum"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Monitorizare, protecție și remediere automată — la vânzare în ziua lansării."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Curățare, deduplicare și normalizare fiecărei liste pe care spațiul o rulează."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Doi gardieni, un preț — pachetul se deschide cu Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Economisești {{amount}} / lună"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} separat"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Selectat"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Continuă la plată"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Pornește checkout sigur…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Checkoutul n-a pornit — încearcă din nou."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Plățile merg pe Stripe — cardul tău nu atinge niciodată serverele noastre"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Anulează oricând — acces până la finele lunii plătite"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Listele tale rămân ale tale — șterge-ți datele oricând"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Mod test — nicio taxare reală"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Ești înăuntru — bun venit la DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ți-a confirmat plata. Accesul spațiului pornește cum sosește confirmarea — de obicei în secunde."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean activ în acest spațiu chiar acum. Emite o cheie și folosește."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Încă se confirmă cu Stripe — pagina verifică singură din nou, sau apasă reîmprospătare."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Reîmprospătează starea"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Fără taxă, fără ranchiună"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Checkout anulat înainte de plată. Planul tău rămâne aici când ești gata."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Înapoi la planuri"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Încă un gardian pe drum"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite intră în pachet cu Empire Digital Data Clean în ziua lansării — membrii economisesc {{amount}}/lună față de cumpărarea separată."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Două cadouri gratis la înscriere — ale tale pentru totdeauna, fără plan. Curăță un fișier real și primește prima estimare trimestrială în scris."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Spune cam unde stă anul și motorul fiscal scrie prima ta estimare trimestrială — totaluri, detaliere, program de plăți și foile de lucru din spatele numerelor. Doar estimări; nu declarăm niciodată nimic."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Profit net anul acesta până acum ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Salarii W-2, dacă ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Plăți estimate deja făcute ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Modulul fiscal {{state}} nu e construit încă — estimarea ta va acoperi doar taxa federală și o va spune clar. Nu va pretinde niciodată că partea statului e $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Program trimestrial de plăți"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Plată anuală safe-harbor"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Cadoul vine cu ușa cardului"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Toată lumea primește curățarea fișierului — card niciodată. Estimarea fiscală scrisă vine cu opt-in-ul cardului: mergi la ușa cardului și cadoul se deblochează, cu jumătate prima lună plătită și acces recomandare din prima zi. Fără taxare în probă; anulează înainte de final și nu ești taxat niciodată."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "O întrebare pe rând, în limbaj simplu — ghidul completează același checklist vorbind. Întrebările fiscale sau juridice dincolo de setup merg la un om, niciodată improvizate."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Distribuie-ți linkul {{site}}. Cine intră prin el și devine client plătitor e recomandarea ta — și câștigi un procent din tot ce plătește efectiv, până la trei ani."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Primele tale trei recomandări plătitoare nu aduc încă bani — dar a treia îți dă o lună gratis. Când plătește a patra plătitoare te califici, și din ziua aia câștigi pe toate. Comisioanele curg din ziua calificării; plățile anterioare nu se pun — nimic retroactiv. Ceasurile primelor patru pornesc în ziua calificării; ale următoarelor la prima plată. Luna calificării se numără întreagă."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Încă nu — {{count}} din {{goal}} plătitori."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Lună gratis câștigată: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Ce câștigi per recomandare"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "din ce plătesc"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "doar pentru recomandările aduse cât ai {{threshold}} sau mai mulți plătitori activi. Păstrează anul patru pentru totdeauna, chiar dacă numărul tău scade; dacă scade sub prag ai {{grace}} luni să urci înainte ca noile să înceteze."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Câștigi doar pe bani efectiv încasați — niciodată pe facturi sau promisiuni. La rambursare sau chargeback comisionul se ajustează sau se inversează; dacă ți-a fost deja plătit, revine ca ajustare negativă la plata următoare. Comisionul tău trăiește cât recomandarea plătește: la anulare se oprește; dacă revine cu ceasul mergând continuă de unde rămăsese — ceasul nu repornește niciodată."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Acum câștigi {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Câștigul devine plătibil {{days}} zile după câștigare, plățile lunar."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Șinele de plată încă nepornite — șinele (transfer bancar sau Stripe) neconectate deci azi nu se trimite nimic. Câștigul tău se adună și devine plătibil după programul de sus; când șinele se conectează secțiunea va numi metodele."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Câștigat {{earned}} · Plătibil {{payable}} · Plătit {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Autorecomandarea nu se pune, și o plată nu câștigă niciodată dublu. Abuzul confirmat — inclusiv conturi duplicat ca să păcălească programul — te scoate din program: trei luni prima oară, permanent a doua. Doar din program — niciodată din contul tău {{site}}."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Acreditări platformă"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Acreditări cu care fiecare produs raportează hostului activitatea de recomandare. Fiecare vorbește pentru un produs întreg, nu un spațiu."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Acreditările platformă sunt ale proprietarului spațiului."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Emite acreditări"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platformă"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Etichetă"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "ex. AI Office producție"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Expiră în (zile)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Emite acreditări"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Acreditări existente"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Nicio acreditare platformă încă."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID Client"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Creat"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Expiră"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Stare"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Ultima utilizare"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Acțiuni"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Activ"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Revocat"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Expirat"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Niciodată"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "de {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Rotește"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Revocă"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Rotim aceste acreditări? Valoarea veche se oprește imediat, cea nouă se arată o dată."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Revocăm aceste acreditări? Produsul care folosește oprește sincronizarea imediat. Ireversibil."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Noile tale acreditări — copiază acum"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Acreditările tale rotite — copiază acum"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Singura dată când acreditările complete se arată. Stocate hash, nu se mai arată — copiază acum și păstrează în setările produsului."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Copiază"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Copiat"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Gata"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Acreditări emise"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Acreditări rotite"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Acreditări revocate"
     }
   }
 }
