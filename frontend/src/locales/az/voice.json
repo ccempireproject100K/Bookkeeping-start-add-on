@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Danışarkən deyə bilərsiniz: sonrakı · atla · geri · dayan.",
+  "dictation.denied": "Mikrofon bloklanıb, ona görə yazın. Səsdən istifadə üçün brauzer parametrlərində mikrofona icazə verin.",
+  "dictation.error": "Səs yazısı dayandı. Yenidən cəhd edin və ya yazın.",
+  "dictation.fillByTalking": "Danışaraq doldurun",
+  "dictation.langError": "Brauzer bu dildə eşitmir. Səs doldurulması dayandı — səhifə dilini dəyişin və ya yazmağa davam edin.",
+  "dictation.listening": "Dinləyir… indi danışın",
+  "dictation.privacy": "Brauzeriniz (Apple və ya Google) səsi mətnə çevirir. Mind at Ease Solutions yalnız saxladığınız mətni alır.",
+  "dictation.stop": "Dayan",
+  "dictation.tapToTalk": "Danışmaq üçün toxunun",
+  "dictation.unsupported": "Bu brauzerdə səs yazısı yoxdur. Yazın və ya telefon klaviaturasındakı mikrofon düyməsini istifadə edin.",
+  "dictation.walkDone": "Hazırdır — hamısını yoxlayın və bitirmək üçün aşağıdakı düyməni basın. Heç nə göndərilmədi.",
+  "dictation.walkPrompt": "{{label}} — indi danışın və ya atlamaq üçün “sonrakı” deyin.",
+  "dictation.walkStopped": "Səs doldurulması dayandı. Heç nə göndərilmədi — formanı yoxlayın və düymə ilə özünüz bitirin.",
+  "dictation.browserNote": "Səs yazısı brauzerdəndir — Chrome və Edge-də işləyir, Safari-də fərqlənə bilər, Firefox-da yoxdur. Yazı həmişə işləyir.",
+  "dictation.browserNoteService": "Səs yazısı Chrome, Edge və Firefox-da işləyir, Safari-də fərqlənə bilər. Yazı həmişə işləyir.",
+  "dictation.privacyService": "Səsiniz səs xidmətimizə (Cloudflare) gedir və mətnə çevrilir. Bu sayt dediklərinizi yazmır."
+}

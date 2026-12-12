@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Mühasib / Vergi pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Şifrənizi sıfırlayın"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Hesab e-poçtunuzu daxil edin, yeni şifrə bağlantısı göndərəcəyik."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "E-poçt"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Mənə bağlantı göndərin"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Göndərilir…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Gələn qutunuza baxın"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Bu e-poçt üçün hesab varsa, bağlantı yoldadır. 1 saat keçərlidir."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Girişə qayıdın"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "E-poçt ünvanınızı daxil edin"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Yeni şifrə təyin edin"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Hesabınız üçün yeni şifrə seçin."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Yeni şifrə"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Yeni şifrəni təsdiqləyin"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 simvol və ya daha çox."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Şifrəni yeniləyin"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Yenilənir…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Şifrələr uyğun gəlmir."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Şifrə ən azı 12 simvol tələb edir."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Şifrə yeniləndi"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Şifrəniz dəyişdi, digər sessiyalar çıxarıldı. Yeni şifrə ilə daxil olun."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Girişə davam edin"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Bağlantı yanlışdır"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Bağlantı yanlışdır, müddəti bitib və ya artıq istifadə edilib. Yenisini istəyin və yenidən cəhd edin."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Yeni bağlantı istəyin"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Bağlantı yoxlanılır…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Əməkhaqqı izləmə:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Tətbiq real 2026 tutulmanı hesablayır (hər işçinin W-4-dən federal Pub 15-T, tavan tətbiq FICA, CA və NY cədvəlləri), hər vergi öhdəliyini müddəti ilə izləyir və 941/940/W-2 iş vərəqləri hazırlayır. İşçilərə maaş vermir, vergi yığmır və bəyan etmir — öhdəlik siyahısından özünüz ödəyirsiniz, məbləğlər və tarixlər düzdür."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Öhdəliklər"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Orqan"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Müddət"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Ödənilmiş kimi işarələ"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Cəmi yığılmış (orqanlara borc)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Yazılmış hər işəsalma öz vergi öhdəliklərini müddətləri ilə bura qoyur. Hər orqana özünüz ödəyin (EFTPS / EDD / ştat portalı) və sətri işarələyin. Tətbiq heç vaxt pul hərəkət etdirmir."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "İşəsalmanı tərsinə çevir"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "İşəsalma tərsinə çevrildi (əvəzləşdirici yazı yazıldı)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Cəmi işəgötürən xərci"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "İş vərəqləri (yalnız hazırlıq — burada heç vaxt bəyan edilmir)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "İşçinin vergi profili"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "İş ştatı"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Vergi statusu"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 himayədə olanlar $/il"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 digər gəlir $/il"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 çıxılmalar $/il"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 əlavə tutulma $/dövr"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Birdən çox iş (W-4 Addım 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 faylda"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Ştat güzəştləri"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Ştat çıxılma güzəştləri (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Şöbə"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Maaş günü"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA dərəcələri: CA 3,4% və NY 4,1% (yeni işəgötürən standartı) daxili; digər ştatlar API ilə dərəcə istəyir, əks halda NOT_IMPLEMENTED göstərir — heç vaxt səssiz sıfır."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Qalan qeyd dəyərlərini saxlayır; boşluqlar digər qeyddən doldurulur. Birləşdirilmiş qeyd saxlanılır (heç vaxt silinmir) və birləşmə tarixçəsindən qaytarıla bilər."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Müstəqil məlumat təmizləmə API üçün API açarları, istifadə və sənədlər — konsolla eyni mühərrik, HTTP üzərindən."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API açarları"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Yeni açar çıxar"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Açar yarat"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Hələ API açarı yoxdur. API çağırmaq üçün yuxarıda çıxarın."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Bu açar ləğv edilsin?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Bu açarla zənglər dərhal dayanır. Geri qaytarılmaz."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Açarı ləğv et"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Açar ləğv edildi"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Yeni API açarınız"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "İndi kopyalayın — təhlükəsizliyiniz üçün tam açar yalnız bu dəfə göstərilir və heç vaxt açıq mətn kimi saxlanılmır."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "İstifadə açarın ilk zəngini edən kimi burada görünür."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Açar üzrə"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Hər zəngdə açarınızı göndərin, X-API-Key başlığı və ya Bearer token kimi. Açar yalnız öz sahəsini görür — sahə açardan gəlir, sorğudan heç vaxt."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API açarı"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Limitlər açar üzrədir. Məhdud zəng Retry-After başlığı ilə 429 cavablandırır, hər zəng — rədd edilənlər daxil — İstifadə vərəqində qeyd olunur."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Bu açarın istifadəsi, ölçmə qeydlərindən sayılmış."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Vitrin plan və qiymət konfiqurasiyası."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Açar yoxdur, naməlumdur və ya ləğv edilib."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Sahənin DataClean abunəliyi aktiv deyil — API üçün yeniləyin."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Açarın aylıq sətir kvotası bitib."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Yük zəng başına ölçü limitini aşır."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Yük pozulub — rows və ya csv_text göndərin."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "DataClean açarınızı qoşun"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API öz açarını istifadə edir (mdck_ ilə başlayır). Faylları mühərrikdən keçirmək üçün sizinkini bura yapışdırın: önizləmə, yüklənə bilən tam təmizlik, dublikat skanı və tək düzəlişlər — hər zəng açarınıza ölçülür."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "DataClean açarına oxşamır — mdck_ ilə başlayır."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Açar yalnız bu vərəqin yaddaşında qalır — heç vaxt saxlanılmır. Açar lazımdır?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Oxunmayan dəyərlər saxlanılır, heç vaxt təxmin edilmir. İstifadə açar üzrə ölçülür, limitlər sadə 429-larla cavablandırır."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Açar götür"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Konsolda API açarı çıxarın. Bir dəfə göstərilir, heşlənmiş saxlanılır, yalnız sahənizə."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Hər zəng ölçülür — zənglər, sətirlər, açar və endpoint üzrə — konsolun İstifadə səhifəsində."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Müvəqqəti qiymətlər — yekun qiymətlər müəyyən edilməyib."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Sonra hər 1.000 əlavə sətirə görə {{price}}"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Hər iki yarını əhatə edən aylıq qiymət. DataClean bu gün istifadəyə hazırdır."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Kassa test rejimində — heç nə tutulmur."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean Mind at Ease Solutions-un bir hissəsidir. Demo heç nə saxlamır; abunəliklər Stripe ilə hesablanır."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Bu sahə üçün tam DataClean API — təmizlik, dublikatların aradan qaldırılması və normallaşdırma, açar üzrə ölçülmüş, hər dəyişiklik izah edilmiş."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Siyahılarınıza bir az sehr verin"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Stripe ödənişinizi təsdiqləyən andan açılan bir abunəlik — quraşdırma zəngləri yoxdur, gözləmə otağı yoxdur."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Plan seçin"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Ödəniş"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Hazırdır"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Ödənişinizi çağırır…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Onlayn kassa hələ açılmayıb"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean özü hazırdır — yalnız bu sahənin ödəniş açarı hələ çevrilməyib. Burada sizdən heç nə tutula bilməz, yalan danışmayacağıq."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean bu sahə üçün artıq açıqdır"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Abunəliyiniz {{status}}. Açar çıxarmaq və istifadəni görmək üçün konsolu açın."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean konsolunu açın"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studionu açın"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ ay"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Tezliklə"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "İndi mövcuddur"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Müşahidə, müdafiə və avtomatik düzəliş — buraxılış günü satışda."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Sahənin işlətdiyi hər siyahı üçün təmizlik, dublikatların aradan qaldırılması və normallaşdırma."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "İki qoruyucu, bir qiymət — paket Empire Security Suite ilə açılır."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / ay qənaət edirsiniz"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} ayrıca"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Seçildi"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Ödənişə davam et"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Təhlükəsiz kassa başlayır…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Kassa başlamadı — yenidən cəhd edin."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Ödənişlər Stripe üzərindən gedir — kartınız serverlərimizə heç vaxt toxunmur"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "İstəyəndə ləğv edin — ödənilmiş ayın sonunadək giriş"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Siyahılarınız sizinki qalır — istəyəndə məlumatları silin"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Test rejimi — real tutulma yoxdur"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "İçəridesiniz — DataClean-ə xoş gəldiniz"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ödənişinizi təsdiqlədi. Təsdiq çatan kimi sahə girişi açılır — adətən saniyələr içində."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean bu sahədə indi aktivdir. Açar çıxarın və istifadə edin."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Hələ Stripe ilə təsdiqləyir — səhifə özü yenidən yoxlayır, ya yeniləyin."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Statusu yenilə"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Xərc yoxdur, küsmə yoxdur"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Ödənişdən əvvəl kassa ləğv edildi. Planınız hazır olanda buradadır."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Planlara qayıt"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Yolda daha bir qoruyucu"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite buraxılış günü Empire Digital Data Clean ilə paketə qoşulur — üzvlər ayrıca alışa nisbətən ayda {{amount}} qənaət edirlər."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Qoşulmaq üçün iki pulsuz hədiyyə — həmişəlik sizin, plan lazım deyil. Bir real faylı təmizləyin və ilk rüblük qiymətləndirmənizi yazılı alın."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "İlin harada olduğunu təxmini deyin, vergi mühərriki ilk rüblük qiymətləndirmənizi yazacaq — cəmlər, bölgü, ödəniş cədvəli və rəqəmlərin arxasındakı iş vərəqləri. Yalnız qiymətləndirmələr; heç vaxt heç nə bəyan etmirik."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Bu il indiyədək xalis mənfəət ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 əməkhaqqı, varsa ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Artıq edilmiş təxmini ödənişlər ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} ştat vergi modulu hələ qurulmayıb — qiymətləndirməniz yalnız federal vergini əhatə edəcək və aydın deyəcək. Ştat hissəsinin $0 olduğunu heç vaxt iddia etməyəcək."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Rüblük ödəniş cədvəli"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Təhlükəsiz liman illik ödənişi"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Hədiyyə kart qapısı ilə gəlir"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Fayl təmizliyini hamı alır — kart heç vaxt. Yazılı vergi qiymətləndirməsi kart opt-in ilə gəlir: kart qapısına gedin, hədiyyə açılır, ilk ödənişli ay yarı və ilk gündən tövsiyə girişi ilə. Sınaqda xərc yoxdur; bitmədən ləğv edin, heç vaxt tutulmur."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Birdəfəyə bir sual, sadə dildə — bələdçi eyni yoxlama siyahısını danışaraq doldurur. Quraşdırmadan kənar vergi/hüquq sualları insana gedir, heç vaxt improvizə edilmir."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} bağlantınızı paylaşın. Oradan gəlib ödəyən müştəri olan sizin tövsiyənizdir — həqiqətən ödədiyinin faizini üç ilədək qazanırsınız."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "İlk üç ödəyən tövsiyəniz hələ pul gətirmir — amma üçüncüsü sizə pulsuz ay verir. Dördüncü ödəyən ödəyəndə uyğun olursunuz, o gündən hamıdan qazanırsınız. Komissiyalar uyğunluq günündən; əvvəlki ödənişlər sayılmır — geriyə heç nə. İlk dördün saatları uyğunluq günü başlayır; sonrakıların ilk ödənişində. Uyğunluq ayı tam sayılır."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Hələ yox — {{goal}} ödəyəndən {{count}}."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Pulsuz ay qazanıldı: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Tövsiyə başına nə qazanırsınız"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "ödədiyindən"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "yalnız {{threshold}} və daha çox aktiv ödəyəni varkən gətirilən tövsiyələrə. Sayı düşsə də dördüncü ili həmişəlik saxlayırlar; həddən aşağı düşsə, yenilər dayanmazdan əvvəl {{grace}} ayınız qalxmağa var."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Yalnız həqiqətən yığılmış puldan qazanırsınız — hesab-fakturalarda və ya vədlərdə heç vaxt. Qaytarılma/chargeback zamanı komissiya düzəldilir və ya qaytarılır; artıq sizə ödənibsə, növbəti ödənişdə mənfi düzəliş kimi qayıdır. Komissiyanız tövsiyə ödədikcə yaşayır: ləğv ediləndə dayanır; saat işləyərkən qayıtsa dayandığı yerdən davam edir — saat heç vaxt yenidən başlamır."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "İndi {{rate}} qazanırsınız"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Qazanc {{days}} gün sonra ödənilə bilən olur, ödənişlər aylıq."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Ödəniş relsləri hələ açılmayıb — relslər (bank köçürməsi və ya Stripe) qoşulmayıb, ona görə bu gün heç nə göndərilmir. Qazancınız yığılır və yuxarıdakı cədvələ görə ödənilə bilən olur; relslər qoşulanda bölmə üsulları adlandıracaq."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Qazanıldı {{earned}} · Ödənilə bilər {{payable}} · Ödənildi {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Özünütövsiyə sayılmır, bir ödəniş heç vaxt ikiqat qazandırmır. Təsdiqlənmiş sui-istifadə — proqramı aldatmaq üçün dublikat hesablar daxil — sizi proqramdan çıxarır: birinci üç ay, ikinci həmişəlik. Yalnız proqramdan — heç vaxt {{site}} hesabınızdan."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Platforma etimadnamələri"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Etimadnamələr ki, hər məhsul tövsiyə fəaliyyətini bu hosta bildirir. Hər biri bütün məhsul üçün danışır, bir sahə üçün yox."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Platforma etimadnamələri sahə sahibinə məxsusdur."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Etimadnamə çıxar"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platforma"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Etiket"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "məs. AI Office istehsal"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(günlərdə) başa çatır"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Etimadnamə çıxar"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Mövcud etimadnamələr"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Hələ platforma etimadnaməsi yoxdur."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "Müştəri ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Yaradıldı"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Başa çatır"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Status"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Son istifadə"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Əməliyyatlar"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktiv"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Ləğv edildi"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Başa çatdı"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Heç vaxt"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} tərəfindən"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Döndər"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Ləğv et"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Bu etimadnamələr döndərilsin? Köhnə dəyər dərhal dayanır, yeni yalnız bir dəfə göstərilir."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Bu etimadnamələr ləğv edilsin? İstifadə edən məhsul dərhal sinxronu dayandırır. Geri qaytarılmaz."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Yeni etimadnamələriniz — indi kopyalayın"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Döndərilmiş etimadnamələriniz — indi kopyalayın"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Tam etimadnamələrin göstərildiyi yeganə an. Heşlənmiş saxlanılır, bir daha göstərilmir — indi kopyalayın və məhsul parametrlərində saxlayın."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopyala"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Kopyalandı"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Hazırdır"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Etimadnamələr çıxarıldı"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Etimadnamələr döndərildi"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Etimadnamələr ləğv edildi"
     }
   }
 }
