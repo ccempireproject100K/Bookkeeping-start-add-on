@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Rääkides võite öelda: järgmine · jäta vahele · tagasi · peata.",
+  "dictation.denied": "Mikrofon on blokeeritud, seepärast kirjutage. Hääle kasutamiseks lubage mikrofon brauseri seadetes.",
+  "dictation.error": "Häälsalvestus peatus. Proovige uuesti või kirjutage.",
+  "dictation.fillByTalking": "Täitke rääkides",
+  "dictation.langError": "Brauser ei kuula selles keeles. Häältäitmine peatus — muutke lehe keelt või jätkake kirjutamist.",
+  "dictation.listening": "Kuulan… rääkige nüüd",
+  "dictation.privacy": "Teie brauser (Apple või Google) muudab hääle tekstiks. Mind at Ease Solutions saab ainult teksti, mille salvestate.",
+  "dictation.stop": "Peata",
+  "dictation.tapToTalk": "Hääle panemiseks puudutage",
+  "dictation.unsupported": "Sellel brauseril pole häälsalvestust. Kirjutage või kasutage telefoni klaviatuuri mikrofoni nuppu.",
+  "dictation.walkDone": "Valmis — kontrollige kõik üle ja vajutage lõpetamiseks allolevat nuppu. Midagi pole saadetud.",
+  "dictation.walkPrompt": "{{label}} — rääkige nüüd või öelge vahelejätmiseks “järgmine”.",
+  "dictation.walkStopped": "Häältäitmine peatus. Midagi pole saadetud — kontrollige vormi ja lõpetage ise nupuga.",
+  "dictation.browserNote": "Häälsalvestus tuleb brauserist — töötab Chrome'is ja Edge'is, võib Safaris erineda, Firefoxis pole. Kirjutamine töötab alati.",
+  "dictation.browserNoteService": "Häälsalvestus töötab Chrome'is, Edge'is ja Firefoxis, võib Safaris erineda. Kirjutamine töötab alati.",
+  "dictation.privacyService": "Teie hääl läheb meie häälteenusesse (Cloudflare) ja muudetakse tekstiks. See sait ei salvesta seda, mida ütlete."
+}

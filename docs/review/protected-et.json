@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Raamatupidaja / Maks pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Lähtestage parool"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Sisestage oma konto e-post ja saadame teile uue parooli lingi."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "E-post"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Saada mulle link"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Saatmine…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Kontrollige postkasti"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Kui selle e-posti jaoks konto on, on link teel. Kehtib 1 tund."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Tagasi sisselogimisele"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Sisestage oma e-posti aadress"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Määrake uus parool"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Valige oma kontole uus parool."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Uus parool"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Kinnitage uus parool"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 märki või rohkem."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Värskenda parooli"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Värskendamine…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Paroolid ei ühti."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Parool nõuab vähemalt 12 märki."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Parool värskendatud"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Teie parool muutus, teised seansid logiti välja. Logige sisse uue parooliga."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Jätka sisselogimise juurde"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Link kehtetu"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Link on kehtetu, aegunud või juba kasutatud. Küsige uus ja proovige uuesti."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Küsi uut linki"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Lingi kontrollimine…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Palgaarvestuse jälgimine:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Rakendus arvutab tegelikke 2026. aasta kinnipidamisi (iga töötaja W-4-st föderaalne Pub 15-T, ülemmäärasid rakendav FICA, CA ja NY tabelid), jälgib iga maksukohustust selle tähtajaga ja koostab töölehed 941/940/W-2. See ei maksa töötajatele palka, ei kogu ega deklareeri makse — maksate ise kohustuste nimekirjast, summad ja kuupäevad on õiged."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Kohustused"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Asutus"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Tähtaeg"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Märgi makstuks"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Kokku kogunenud (asutustele võlgu)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Iga kirjendatud väljamakse paneb oma maksukohustused siia koos tähtaegadega. Makske igale asutusele ise (EFTPS / EDD / osariigi portaal) ja märkige rida. Rakendus ei liiguta kunagi raha."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Pööra väljamakse tagasi"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Väljamakse tagasi pööratud (tasakaalustav kanne kirjendatud)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Tööandja kogukulu"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Töölehed (ainult ettevalmistus — siin ei deklareerita kunagi)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Töötaja maksuprofiil"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Töö osariik"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Maksustaatus"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 ülalpeetavad $/aasta"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 muu tulu $/aasta"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 mahaarvamised $/aasta"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 lisakinnipidamine $/periood"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Rohkem kui üks töö (W-4 samm 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 failis"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Osariigi vabastused"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Osariigi mahaarvamisvabastused (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Osakond"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Palgapäev"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA määrad: CA 3,4% ja NY 4,1% (uue tööandja standard) sees; teised osariigid nõuavad määra API kaudu, muidu kuvavad NOT_IMPLEMENTED — kunagi vaikset nulli."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Säilitab kirje ülejäänud väärtused; lüngad täidetakse teisest kirjest. Ühendatud kirje säilitatakse (ei kustutata kunagi) ja seda saab ühendamiste ajaloost tagasi võtta."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API-võtmed, kasutus ja dokumentatsioon eraldiseisva andmepuhastuse API jaoks — sama mootor mis konsool, HTTP kaudu."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API-võtmed"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Väljasta uus võti"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Loo võti"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "API-võtmeid veel pole. API kutsumiseks väljastage üks ülal."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Kas see võti tühistada?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Selle võtmega kõned peatuvad kohe. Pöördumatu."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Tühista võti"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Võti tühistatud"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Teie uus API-võti"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kopeerige kohe — täisvõti kuvatakse ainult sel korral teie turvalisuse huvides ja seda ei salvestata kunagi avatekstina."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Kasutus ilmub siia kohe, kui võti teeb oma esimese kõne."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Võtme kaupa"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Saatke oma võti iga kõnega, X-API-Key päise või Bearer-tokenina. Võti näeb ainult oma ulatust — ulatus tuleb võtmest, mitte kunagi päringust."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API-võti"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Piirangud on võtme kaupa. Piiratud kõne vastab 429-ga Retry-After päisega, iga kõne — ka tagasilükatud — logitakse kasutuse lehele."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Selle võtme kasutus, loetud mõõtmis kirjetest."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Plaani- ja hinnavitriini konfiguratsioon."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Võti puudub, on tundmatu või tühistatud."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Ulatusel pole aktiivset DataClean-tellimust — API jaoks uuendage."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Võtme kuine reakvoot on otsas."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Koorem ületab kõne kohta suuruse limiiti."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Koorem on rikutud — saatke rows või csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Ühendage oma DataClean-võti"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API kasutab oma võtit (algab mdck_-ga). Kleepige enda oma siia, et faile mootorist läbi lasta: eelvaade, allalaaditav täispuhastus, duplikaadiskannimine ja üksikparandused — iga kõne mõõdetakse teie võtmele."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Ei näe välja nagu DataClean-võti — algab mdck_-ga."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Võti jääb ainult selle lehe mällu — ei salvestata kunagi. Vajatete võtit?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Loetamatud väärtused säilitatakse, neid ei arvata kunagi. Kasutust mõõdetakse võtme kaupa, piirangud vastavad lihtsa 429-ga."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Hankige võti"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Väljastage konsoolis API-võti. Kuvatakse üks kord, salvestatakse räsituna, ainult teie ulatusele."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Iga kõnet mõõdetakse — kõned, read, võtme ja lõpp-punkti kaupa — konsooli kasutuse lehel."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Ajutised hinnad — lõplikud hinnad määramata."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Seejärel {{price}} iga täiendava 1000 rea eest"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Kuuhind, mis katab mõlemad pooled. DataClean on täna kasutusvalmis."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Kassa on testrežiimis — midagi ei peeta kinni."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean on osa Mind at Ease Solutionsist. Demo ei salvesta midagi; tellimusi arveldab Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Täis DataClean API sellele ulatusele — puhastus, duplikaatide eemaldamine ja normaliseerimine, mõõdetud võtme kaupa, iga muudatus selgitatud."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Andke oma loenditele veidi maagiat"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Tellimus, mis avaneb hetkel, mil Stripe teie makse kinnitab — pole seadistuskõnesid, pole ooteruumi."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Valige plaan"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Makse"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Valmis"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Teie makse kutsumine…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Veebikassa pole veel avatud"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean on valmis — ainult selle ulatuse maksuvõti pole veel keeratud. Siin ei saa teilt midagi arveldada ja me ei teeskle teisiti."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean on sellele ulatusele juba avatud"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Teie tellimus on {{status}}. Avage konsool võtme väljastamiseks ja kasutuse nägemiseks."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Avage DataClean konsool"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Ava stuudio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ kuu"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Peatselt"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Saadaval kohe"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Seire, kaitse ja automaatsed parandused — müügil stardipäeval."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Puhastus, duplikaatide eemaldamine ja normaliseerimine iga loendi jaoks, mida ulatus haldab."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Kaks kaitset, üks hind — pakett avaneb koos Empire Security Suite'iga."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / kuu säästate"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} eraldi"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Valitud"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Jätka makse juurde"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Turvalise kassa alustamine…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Kassa ei käivitunud — proovige uuesti."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Maksed käivad Stripe'i kaudu — teie kaart ei puutu kunagi meie servereid"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Tühistage millal tahes — juurdepääs tasutud kuu lõpuni"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Teie loendid jäävad teie omaks — kustutage andmed millal tahes"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Testrežiim — tegelikku kinnipidamist pole"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Olete sees — tere tulemast DataCleani"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe kinnitas teie makse. Ulatuse juurdepääs avaneb kohe, kui kinnitus saabub — tavaliselt sekunditega."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean on selles ulatuses nüüd aktiivne. Väljastage võti ja kasutage seda."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Alles kinnitatakse Stripe'iga — leht kontrollib ise uuesti või värskendage."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Värskenda olekut"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Kulu pole, vimma pole"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Kassa tühistati enne makset. Teie plaan on siin, kui valmis."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Tagasi plaanide juurde"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Teel veel üks kaitse"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite liitub paketis koos Empire Digital Data Cleaniga stardipäeval — liikmed säästavad {{amount}} kuus eraldi ostuga võrreldes."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Hankige kaks tasuta kingitust liitumiseks — teie igavesti, plaani pole vaja. Puhastage üks päris fail ja hankige esimene kvartalihinnang kirjalikult."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Öelge, kus aastas olete, ja maksumootor kirjutab teie esimese kvartalihinnangu — kogusummad, jaotus, maksegraafik ja töölehed numbrite taga. Ainult hinnangud; me ei deklareeri kunagi midagi."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Puhaskasum sel aastal seni ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 palk, kui on ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Juba tehtud hinnangulised maksed ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} maksumoodul pole veel ehitatud — teie hinnang katab ainult föderaalmaksu ja ütleb seda selgelt. See ei väida kunagi, et osariigi osa on $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Kvartalimaksete graafik"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Turvasadama aastamakse"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Kingitus tuleb kaardiga"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Failipuhastuse saavad kõik — kaarti kunagi. Kirjalik maksuhinnang tuleb kaardi opt-in'iga: minge kaardile, kingitus avaneb, esimene tasuline kuu poole hinnaga ja soovitusjuurdepääs esimesest päevast. Proovis kulu pole; tühistage enne lõppu, arvet ei esitata kunagi."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Üks küsimus korraga, lihtsas keeles — juht täidab sama kontrollnimekirja rääkides. Seadistusvälised maksu/õiguse küsimused lähevad inimesele, neid ei improviseerita kunagi."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} jagage oma linki. Klient, kes tuleb sealt ja maksab, on teie soovitus — teenite protsendi tegelikult makstust, kuni kolm aastat."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Teie esimesed kolm maksva soovitust ei too veel raha — aga kolmas annab teile tasuta kuu. Kui neljas maksja maksab, saate kõlblikuks, sellest päevast teenite kõigilt. Komisjonid kõlblikkuse päevast; varasemaid makseid ei loeta — midagi tagasiulatuvalt. Esimese nelja kellad algavad kõlblikkuse päeval; hilisemate oma esimesel maksel. Kõlblikkuse kuu loetakse täielikult."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Veel mitte — {{count}} {{goal}}-st maksjast."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Tasuta kuu teenitud: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Mida teenite soovituse kohta"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "makstust"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "ainult soovituste eest, mis toodi ajal, mil teil on vähemalt {{threshold}} aktiivset maksjat. Nad hoiavad neljandat aastat igavesti, isegi kui loendus langeb; kui langete läve alla, on teil {{grace}} kuud tõusta, enne kui uued peatuvad."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Teenite ainult tegelikult kogutud rahast — mitte kunagi arvetest ega lubadustest. Tagasimakse/chargeback'i korral korrigeeritakse komisjon või tagastatakse; kui teile on juba makstud, naaseb see negatiivse korrigeerimisena teie järgmisel maksel. Teie komisjon elab, kuni soovitus maksab: peatub tühistamisel; kui naaseb kella töötades, jätkab sealt, kus peatus — kell ei käivitu kunagi uuesti."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Teenite praegu {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Tulu muutub väljamakstavaks {{days}} päeva hiljem, maksed kuus."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Makserööpad pole veel avatud — rööpad (pangaülekanne või Stripe) pole ühendatud, seepärast ei saadeta täna midagi. Teie tulu koguneb ja muutub väljamakstavaks ülaloleva graafiku järgi; jaotis nimetab meetodid, kui rööpad ühendatakse."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Teenitud {{earned}} · Väljamakstav {{payable}} · Makstud {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Isesoovitus ei loe, üks makse ei teeni kunagi kahekordselt. Kinnitatud väärkasutus — sealhulgas duplikaatkontod programmi petmiseks — eemaldab teid programmist: esimene kolm kuud, teine igavesti. Ainult programmist — mitte kunagi teie {{site}} kontolt."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Platvormi mandaadid"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Mandaadid, et iga toode teataks soovitusaktiivsusest sellele hostile. Igaüks räägib kogu toote eest, mitte ühe ulatuse eest."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Platvormi mandaadid kuuluvad ulatuse omanikule."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Väljasta mandaadid"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platvorm"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Silt"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "nt AI Office tootmine"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Aegub (päevades)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Väljasta mandaadid"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Olemasolevad mandaadid"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Platvormi mandaate veel pole."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "Kliendi ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Loodud"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Aegub"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Olek"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Viimane kasutus"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Toimingud"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktiivne"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Tühistatud"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Aegunud"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Mitte kunagi"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} poolt"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Pööra"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Tühista"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Kas need mandaadid pöörata? Vana väärtus peatub kohe, uus kuvatakse ainult üks kord."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Kas need mandaadid tühistada? Toode, mis neid kasutab, peatab sünkroonimise kohe. Pöördumatu."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Teie uued mandaadid — kopeerige kohe"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Teie pööratud mandaadid — kopeerige kohe"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Ainus hetk, mil täismandaate kuvatakse. Salvestatakse räsituna, ei kuvata enam kunagi — kopeerige kohe ja salvestage toote seadetes."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopeeri"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Kopeeritud"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Valmis"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Mandaadid väljastatud"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Mandaadid pööratud"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Mandaadid tühistatud"
     }
   }
 }
