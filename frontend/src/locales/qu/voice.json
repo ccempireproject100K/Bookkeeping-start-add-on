@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Rimashaspa niyta atinki: qhipa · saltay · kutimuy · sayay.",
+  "dictation.denied": "Microfonoharkasqa, chayrayku qillqay. Voztapas apaychanapaq navegador configuracionpi microfonota permitiy.",
+  "dictation.error": "Voz grabación sayarqan. Huktawan pruebay icha qillqay.",
+  "dictation.fillByTalking": "Rimaspa huntay",
+  "dictation.langError": "Navegador kay idiomapi mana uyarinchu. Voz huntay sayarqan — pagina idiomata tikray icha qillqashallay.",
+  "dictation.listening": "Uyarishan… kunan rimay",
+  "dictation.privacy": "Navegadorniyki (Apple icha Google) vozta textoman tikran. Mind at Ease Solutions waqaychasqa textollatan japin.",
+  "dictation.stop": "Sayay",
+  "dictation.tapToTalk": "Rimanapaq ñitiy",
+  "dictation.unsupported": "Kay navegador voz grabaciónniyuqchu. Qillqay icha telefono tecladopa microfono botoninta apaychay.",
+  "dictation.walkDone": "Kamachisqa — tukuyta cheqeaytaq tukuchinapaq urapi botonta ñitiy. Mana ima apachisqachu.",
+  "dictation.walkPrompt": "{{label}} — kunan rimay icha saltanapaq “qhipa” niy.",
+  "dictation.walkStopped": "Voz huntay sayarqan. Mana ima apachisqachu — formulariota cheqeaytaq botonwan kikiyki tukuchiy.",
+  "dictation.browserNote": "Voz grabación navegadorllamanta — Chrome y Edgepi llamkan, Safaripi wakinchanman, Firefoxpi mana. Qillqay haykapis llamkan.",
+  "dictation.browserNoteService": "Voz grabación Chrome, Edge y Firefoxpi llamkan, Safaripi wakinchanman. Qillqay haykapis llamkan.",
+  "dictation.privacyService": "Vozniyki voz servicionikuman (Cloudflare) rin textoman tikrakun. Kay sitio rimasqaykita mana grabachu."
+}

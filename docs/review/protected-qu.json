@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Contador / Impuesto pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Contraseñaykita musuqchay"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Cuentaykipa emailninta yaykuchiy, mosoq contraseña linktan apachisun."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Linkta apachimuway"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Apachishan…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Bandejaykita qhaway"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Kay emailpaq cuenta kachkaptin, link ñanpi. 1 hora válido."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Ingresoman kutimuy"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Email direccionniykita yaykuchiy"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Mosoq contraseñata churay"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Cuentaykipaq mosoq contraseñata akllay."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Mosoq contraseña"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Mosoq contraseñata takyachay"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 letraskuna icha aswan."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Contraseñata musuqchay"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Musuqchashan…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Contraseñakuna mana tinkinchu."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Contraseña 12 letratakama mañan."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Contraseña musuqchasqa"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Contraseñayki tikrasqa, huk sesionkuna lloqsirqan. Mosoq contraseñawan ingresay."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Ingresoman qatiy"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Link mana válidochu"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Link mana válidochu, tukusqaña icha ñan apaychasqaña. Mosoqta mañakuytaq huktawan pruebay."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Mosoq linkta mañakuy"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Link cheqeashkan…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Planilla qatipay:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "App cheqa 2026 retencionkuna calculan (sapa llamkaypa W-4ninmanta federal Pub 15-T, FICA topes aplicasqa, CA y NY tablakuna), sapa impuesto obligacionta tiemponwan qatipan y 941/940/W-2 trabajo hojakunata wakichin. Manan llamkaykunaman sueldota paganchu, impuestota cobranchu ni declaranchu — obligación listamanta kikiyki pagay, cantidades y fechakuna cheqan."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Obligacionkuna"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Autoridad"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Tiempo"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Pagasqahina señalay"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Tukuy huñusqa (autoridadkunaman deuda)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Sapa registrasqa pago impuesto obligacionninta tiemponkunawan kaypi churan. Sapa autoridadta kikiyki pagay (EFTPS / EDD / estado portal) y filata señalay. App haykapis qullqita kuyunchu."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Pagota kutichiy"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Pago kutichisqa (compensación asiento registrasqa)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Tukuy empleador gasto"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Trabajo hojakuna (preparaciónlla — kaypi haykapis declaranchu)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Llamkaypa impuesto perfil"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Llamkay estado"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Impuesto estado"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 dependientes $/wata"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 huk ingreso $/wata"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 descuentos $/wata"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 yapasqa retención $/mitma"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Huk llamkaymanta aswan (W-4 Paso 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 archivopi"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Estado exencionkuna"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Estado descuento exencionkuna (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Departamento"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Paga punchaw"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA tasakuna: CA 3,4% y NY 4,1% (mosoq empleador estándar) ukhupi; huk estadokuna API ukhupi tasata mañakun, mana chayqa NOT_IMPLEMENTED rikuchin — haykapis chinkalla cero."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Registropa puchuq valorinkunata waqaychan; chusaqkunata huk registromanta huntan. Fusionasqa registro waqaychasqa (haykapis qichusqachu) y fusión historiamanta kutichiy atina."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API llaves, uso y documentación sapallaq datokuna limpieza APInpaq — kikillan motor consolawan, HTTPpa."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API llaves"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Mosoq llaveta hurquy"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Llaveta kamariy"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Manaraq API llaves. APIta waqyachinapaq hukta hananpi hurquy."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "¿Kay llaveta cancelachun?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Kay llavawan llamadokuna chaylla sayan. Mana kutichiy atina."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Llaveta cancela"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Llave cancelasqa"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Mosoq API llaveyki"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kunan copiay — huntay llave kay kutilla seguridaykipaq rikuchkan haykapis mana claro textohina waqaychasqachu."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Uso kaypi rikukun llaveta ñawpaq llamadanta ruwaptin."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Llavellapi"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Llavaykita sapa llamadawan apachiy, X-API-Key cabeceralla icha Bearer tokenhina. Llave qhawananllanta rikun — qhaway llavemanta hamun, haykapis mañakuyhina."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API llave"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Limiteskuna llave ukhupi. Limitasqa llamada 429 kutichin Retry-After cabecerawan, sapa llamada — rechazasaqakuna chayasqa — uso hojapi registrasqa."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Kay llavepa uso, medición registroymanta yupasqa."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Plan y precio vitrina configuración."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Llave chinkasqa, mana riqsisqa icha cancelasqa."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Qhaway mana DataClean suscricionniyuqchu — APInpaq actualizay."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Llavepa killa fila cuotan tukusqa."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Carga llamada tamaño limitemanta pasan."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Carga waqllisqa — rows icha csv_text apachiy."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "DataClean llaveykita tinkiy"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API kikin llaventa apaychan (mdck_wan qallarin). Qanta kayman pasteyay archivokunata motor ukhupi purichinapaq: ñawpaq qhawarina, descargana huntay limpieza, duplicado escaneo y sapa allchaykuna — sapa llamada llaveykipi medisqa."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Mana DataClean llavehina rikukunchu — mdck_wan qallarin."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Llave kay paginapa yuyayninllapi qhipan — haykapis waqaychasqachu. ¿Llaveta necesitankichu?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Mana leiy atina valorkuna waqaychasqa, haykapis adivinanchu. Uso llavepi medisqa, limiteskuna simple 429wan kutichin."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Llaveta hapiy"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Consolapi API llaveta hurquy. Huk kutilla rikuchkan, hasheasqa waqaychasqa, qhawallaykipaqlla."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Sapa llamada medisqa — llamadokuna, filakuna, llave y endpoint ukhupi — consola Uso paginapi."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Temporal preciokuna — tukuy preciokuna manaraq decidisqachu."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Chaymanta {{price}} sapa yapasqa 1,000 filakunapaq"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Killa precio iskay kutinkunata paktachkan. DataClean kunan apaychanapaq kamachisqan."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Caja pruebapin — mana ima hapipanchu."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean Mind at Ease Solutionspa parten. Demo mana imatapas waqaychanchu; suscripcionkuna Stripe facturan."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Huntay DataClean API kay qhawapay — limpieza, duplicado qichuy y normalización, llavepi medisqa, sapa cambio explicasqa."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Listaykikunaman pisilla magiata quy"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Suscripción chay pachalla desbloqueakun Stripe pagoykita confirmaruptin — mana configuración llamadokuna, mana suyana cuarto."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Planta akllay"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Pago"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Kamachisqa"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Pagoykita waqyashan…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Internet cajapa manaraq kichasqachu"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean kamachisqan — kay qhawapa pago llavechalla manaraq kutirisqachu. Kaypi qammanta mana ima cobrayta atikunchu manan hukshinata tucunchu."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean kay qhawapay ñan kichasqan"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Suscripcionniyki {{status}}. Llaveta hurqunapaq y usota qhawanapaq consolata kichay."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean consolata kichay"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Estudiota kichay"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ killa"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Sisalla"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Kunan tarikuq"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Qhaway, amparo y automatico arreglochaykunakuna sitiokunapaq — ventapi lanzamiento punchaw."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Limpieza, duplicado qichuy y normalización sapa listapaq qhawataq kamachin."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Iskay amparo, huk precio — paquete Empire Security Suitewan kicharin."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / killa qespichinki"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} rakisqa"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Akllasqa"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Pagoman qatiy"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Seguro cajata qallarishan…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Caja mana qallarirqanchu — huktawan pruebay."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Pagokuna Stripe ukhupi rin — tarjetayki servidornikunata haykapis llaminchu"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Munaspayki cancela — pagasqa killa tukukuykama acceso"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Listaykikuna qampa qhipan — datokunata munaspayki qichuy"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Prueba modo — mana cheqa hapiy"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Ukhuypi kachkanki — DataCleanman hamuspa welcome"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe pagoykita confirmarqan. Qhaway acceso kicharin confirmación chayamuqtin — yaqapasqa segundokunapi."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean kay qhawapi kunan activo. Llaveta hurquytaq apaychay."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Stripewanraq confirmarashan — pagina kikinmanta huktawan cheqean, icha refrescay."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Estadota refrescay"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Mana gasto, mana rencor"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Caja pagomanta ñawpaq cancelasqa. Planni kaypi kachkan kamachisqaptin."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Plankunaman kutimuy"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Huk amparo ñanpi"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite lanzamiento punchawpi Empire Digital Data Cleanwan paquetepi huñun — miembronkuna {{amount}} sillapi qespichinku sapa compramanta."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Iskay gratis regalokunata huñunapaq hapiy — qanpaq wiñaypaq, mana plan necesitachu. Cheqa archivota pichaytaq ñawpaq trimestre estimacionniykita qillqasqata japiy."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Watapi maypi kachkanki niytaq impuesto motor ñawpaq trimestre estimacionniykita qillqanqa — totales, rakina, pago horario y trabajo hojakuna yupaykunapa qhipan. Estimacionkunalla; haykapis ima declaranchu."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Kay watapi kamakay ganancia ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 sueldo, kaptin ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Ñan ruwasqa estimasqa pagokuna ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} impuesto modulon manaraq ruwasqachu — estimacionniyki federal impuestollata paktaqkan cheqatata ninqan. Haykapis estado parten $0 ninqachu."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Trimestre pago horario"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Seguro puerto wata pago"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Regalo tarjetawan hamun"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Archivo limpieza tukuy japin — tarjeta haykapis. Qillqasqa impuesto estimacion tarjeta opt-inwan hamun: tarjetaman riy, regalo desbloqueasqa, ñawpaq pagasqa killa kuskan y recomendación acceso ñawpaq punchawmanta. Pruebapi mana gasto; tukukuymanta ñawpaq cancela, haykapis cobrasqachu."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Huk tapukuy huk kutipi, simple rimaypi — guia kikillan checklistata rimaspa huntan. Configuración hawapi impuesto/ley tapukuykuna runaman rin, haykapis improvisanchu."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} linkniykita rakiy. Cliente chaymanta hamuspa pagaq recomendacionniyki — cheqaq pagasqapa porcentajenta, kimsa watakama ganay."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Ñawpaq kimsa pagaq recomendacionikikuna manaraq qullqita apamunchu — ichaqa kimsakaq gratis killata qon. Tawa pagaq pagaptin, elegible kanki, chay punchawmanta tukuyta gananki. Comisionkuna elegibilidad punchawmanta; ñawpaq pagokuna mana yupasqachu — qhepaman mana ima. Ñawpaq tawapa relojkuna elegibilidad punchawpi qallarin; qhipakuna ñawpaq pagonkupi. Elegibilidad killan huntan yupasqa."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Manaraq — {{count}} {{goal}} pagaqkunamanta."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Gratis killa ganasqa: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Iman gananki recomendacionmanta"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "pagasqamanta"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "recomendacionkuna apamusqalla kaptin {{threshold}} activo pagaqniyuq. Tawa watata wiñaypaq hapinku yupay uraptinpas; umbral urapi urmaptin, {{grace}} killayuq wicharinapaq manaraq mosoqkuna sayanchu."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Cheqaq huñusqa qullqillamanta gananki — haykapis facturakunamanta icha promesakunamanta. Devolución/chargebackpi comision allchasqa icha kutichisqa; qampaq ñan pagasqa kaptin, qhipa pagoykipi negativo ajuste hina kutimun. Comisionniyki kawsan recomendacion pagakama: cancelaypi sayan; reloj purichkaptin kutimuptin, sayasqanmanta qatiy — reloj haykapis mosoqmanta qallarinchu."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Kunan {{rate}} ganashanki"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Ganancia {{days}} punchaw qhipa pagana tukun, pagokuna killa."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Pago rielkuna manaraq kichasqachu — rielkuna (banco transferencia icha Stripe) mana tinkisqachu, chayrayku kunan mana ima apachinchu. Gananciayki huñukun y hanan horario ukhupi pagana tukun; sección metodokunata sutinchanqa rielkuna tinkikuptin."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Ganasqa {{earned}} · Pagana {{payable}} · Pagasqa {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Kikin recomendación mana yupasqachu, huk pago haykapis iskay kutita gananchu. Confirmasqa mal uso — programa engañanapaq duplicado cuentakuna chayasqa — programamanta hurqun: ñawpaq kimsa killa, iskaykaq wiñaypaq. Programamantalla — {{site}} cuentaykimanta haykapis."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Plataforma credencialkuna"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Credencialkuna sapa producto recomendación ruwayta kay hostman reportachun. Sapa kikillan productopaq riman, mana huk qhawapay."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Plataforma credencialkuna qhawa dueñonpan."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Credencialkunata hurquy"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Plataforma"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Etiqueta"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "qhawarina AI Office producción"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(punchawkuna) tukukun"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Credencialkunata hurquy"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Kachkaq credencialkuna"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Manaraq plataforma credencialkuna."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "Cliente ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Kamarisqa"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Tukukun"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Estado"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Qhipa uso"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Operacionkuna"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Ruwaynin"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Cancelasqa"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Tukusqa"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Haykapis"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}}pa"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Muyuchiy"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Cancela"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "¿Kay credencialkunata muyuchin? Mawkay valor chaylla sayan, mosoq huk kutilla rikuchkan."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "¿Kay credencialkunata cancelan? Producto chaykunata apaychachkan chaylla sincronizaciónta sayachin. Mana kutichiy atina."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Mosoq credencialniykikuna — kunan copiay"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Muyuchisqa credencialniykikuna — kunan copiay"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Sapa kuti huntay credencialkuna rikuchkan chay momento. Hasheasqa waqaychasqa, haykapis huktawan mana rikuchkanchu — kunan copiaytaq producto configuracionkunapi waqaychay."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Copiay"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Copiasqa"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Kamachisqa"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Credencialkuna hurqusqa"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Credencialkuna muyuchisqa"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Credencialkuna cancelasqa"
     }
   }
 }
