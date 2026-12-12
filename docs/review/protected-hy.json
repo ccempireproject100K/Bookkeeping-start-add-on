@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Հաշվապահ / Հարկ պրո"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Վերականգնել գաղտնաբառը"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Մուտքագրեք ձեր հաշվի էլ․ հասցեն, և մենք ձեզ նոր գաղտնաբառի հղում կուղարկենք։"
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Էլ․ փոստ"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Ուղարկեք ինձ հղում"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Ուղարկվում է…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Ստուգեք ձեր ներարկղը"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Եթե այդ էլ․ հասցեի համար հաշիվ կա, հղումը ճանապարհին է։ Վավեր է 1 ժամ։"
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Վերադառնալ մուտք"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Մուտքագրեք ձեր էլ․ հասցեն"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Սահմանեք նոր գաղտնաբառ"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Ընտրեք նոր գաղտնաբառ ձեր հաշվի համար։"
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Նոր գաղտնաբառ"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Հաստատեք նոր գաղտնաբառը"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 նիշ կամ ավելի։"
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Թարմացնել գաղտնաբառը"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Թարմացվում է…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Գաղտնաբառերը չեն համապատասխանում։"
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Գաղտնաբառը պահանջում է առնվազն 12 նիշ։"
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Գաղտնաբառը թարմացվեց"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Ձեր գաղտնաբառը փոխվեց, մյուս սեանսները դուրս եկան։ Մուտք գործեք նոր գաղտնաբառով։"
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Շարունակել դեպի մուտք"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Հղումն անվավեր է"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Հղումն անվավեր է, ժամկետանց է կամ արդեն օգտագործված։ Խնդրեք նորը և փորձեք կրկին։"
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Խնդրել նոր հղում"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Հղումը ստուգվում է…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Աշխատավարձի հետևում."
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Հավելվածը հաշվարկում է իրական 2026 թ․ պահումները (յուրաքանչյուր աշխատողի W-4-ից դաշնային Pub 15-T, շեմերով FICA, CA և NY աղյուսակներ), հետևում է յուրաքանչյուր հարկային պարտավորությանը իր ժամկետով և պատրաստում 941/940/W-2 աշխատանքային թերթեր։ Այն աշխատողներին աշխատավարձ չի վճարում, հարկ չի հավաքում և չի հայտարարում — վճարեք ինքներդ պարտավորությունների ցուցակից, գումարներն ու ամսաթվերը ճիշտ են։"
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Պարտավորություններ"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Մարմին"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Ժամկետ"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Նշել որպես վճարված"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Ընդհանուր կուտակված (մարմիններին պարտք)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Յուրաքանչյուր գրանցված վճարում իր հարկային պարտավորությունները դնում է այստեղ՝ իրենց ժամկետներով։ Վճարեք յուրաքանչյուր մարմնի ինքներդ (EFTPS / EDD / նահանգային պորտալ) և նշեք տողը։ Հավելվածը երբեք փող չի շարժում։"
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Հետարկել վճարումը"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Վճարումը հետարկվեց (գրանցվեց փոխհատուցող գրառում)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Գործատուի ընդհանուր ծախս"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Աշխատանքային թերթեր (միայն նախապատրաստում — այստեղ երբեք չի հայտարարվում)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Աշխատողի հարկային պրոֆիլ"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Աշխատանքի նահանգ"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Հարկային կարգավիճակ"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 խնամակալներ $/տարի"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 այլ եկամուտ $/տարի"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 նվազեցումներ $/տարի"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 լրացուցիչ պահում $/ժամանակաշրջան"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Մեկից ավելի աշխատանք (W-4 Քայլ 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 ֆայլում"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Նահանգային արտոնություններ"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Նահանգային նվազեցման արտոնություններ (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Բաժին"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Վճարման օր"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA դրույքներ․ CA 3,4% և NY 4,1% (նոր գործատուի ստանդարտ) ներսում; այլ նահանգները դրույք են պահանջում API-ով, հակառակ դեպքում ցույց են տալիս NOT_IMPLEMENTED — երբեք լուռ զրո։"
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Պահպանում է գրառման մնացած արժեքները; բացերը լրացվում են մյուս գրառումից։ Միաձուլված գրառումը պահպանվում է (երբեք չի ջնջվում) և կարող է հետարկվել միաձուլումների պատմությունից։"
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API բանալիներ, օգտագործում և փաստաթղթեր առանձին տվյալների մաքրման API-ի համար — նույն շարժիչը, ինչ վահանակը, HTTP-ով։"
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API բանալիներ"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Թողարկել նոր բանալի"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Ստեղծել բանալի"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "API բանալիներ դեռ չկան։ API կանչելու համար թողարկեք մեկը վերևում։"
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Չեղարկե՞լ այս բանալին։"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Այս բանալիով զանգերն անմիջապես դադարում են։ Անշրջելի է։"
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Չեղարկել բանալին"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Բանալին չեղարկվեց"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Ձեր նոր API բանալին"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Պատճենեք հիմա — ամբողջ բանալին ցույց է տրվում միայն այս անգամ ձեր անվտանգության համար և երբեք չի պահպանվում որպես բաց տեքստ։"
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Օգտագործումը հայտնվում է այստեղ, հենց բանալին կատարի իր առաջին զանգը։"
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Ըստ բանալիի"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Ուղարկեք ձեր բանալին յուրաքանչյուր զանգով՝ որպես X-API-Key վերնագիր կամ Bearer թոքեն։ Բանալին տեսնում է միայն իր շրջանակը — շրջանակը գալիս է բանալիից, երբեք հարցումից։"
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API բանալի"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Սահմաններն ըստ բանալիի են։ Սահմանափակված զանգը պատասխանում է 429՝ Retry-After վերնագրով, յուրաքանչյուր զանգ — ներառյալ մերժվածները — գրանցվում է օգտագործման թերթում։"
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Այս բանալիի օգտագործումը՝ հաշվված չափման գրառումներից։"
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Պլանների և գների ցուցափեղկի կազմաձևում։"
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Բանալին բացակայում է, անհայտ է կամ չեղարկված։"
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Շրջանակը չունի ակտիվ DataClean բաժանորդագրություն — թարմացրեք API-ի համար։"
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Բանալիի ամսական տողերի քվոտան սպառված է։"
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Բեռը գերազանցում է մեկ զանգի չափի սահմանը։"
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Բեռը վնասված է — ուղարկեք rows կամ csv_text։"
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Միացրեք ձեր DataClean բանալին"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API-ն օգտագործում է իր սեփական բանալին (սկսվում է mdck_-ով)։ Տեղադրեք ձերը այստեղ՝ ֆայլերը շարժիչով անցկացնելու համար․ նախադիտում, ներբեռնվող լրիվ մաքրում, կրկնօրինակների սկանավորում և միայնակ շտկումներ — յուրաքանչյուր զանգ չափվում է ձեր բանալիին։"
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "DataClean բանալի չի թվում — սկսվում է mdck_-ով։"
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Բանալին մնում է միայն այս էջի հիշողության մեջ — երբեք չի պահպանվում։ Բանալի՞ է հարկավոր։"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Անընթեռնելի արժեքները պահպանվում են, երբեք չեն գուշակվում։ Օգտագործումը չափվում է բանալիով, սահմանները պատասխանում են պարզ 429-ով։"
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Վերցնել բանալի"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Թողարկեք API բանալի վահանակում։ Ցույց է տրվում մեկ անգամ, պահպանվում է հեշավորված, միայն ձեր շրջանակի համար։"
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Յուրաքանչյուր զանգ չափվում է — զանգեր, տողեր, ըստ բանալիի և վերջնակետի — վահանակի Օգտագործում էջում։"
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Ժամանակավոր գներ — վերջնական գները որոշված չեն։"
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Հետո {{price}} յուրաքանչյուր լրացուցիչ 1,000 տողի համար"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Ամսական գին, որն ընդգրկում է երկու կեսերը։ DataClean-ը պատրաստ է օգտագործման այսօր։"
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Դրամարկղը թեստային ռեժիմում է — ոչինչ չի պահվում։"
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean-ը Mind at Ease Solutions-ի մաս է։ Ցուցադրությունը ոչինչ չի պահում; բաժանորդագրությունները հաշվարկվում են Stripe-ով։"
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Ամբողջ DataClean API-ն այս շրջանակի համար — մաքրում, կրկնօրինակների հեռացում և նորմալացում՝ չափված բանալիով, յուրաքանչյուր փոփոխություն բացատրված։"
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Տվեք ձեր ցուցակներին մի փոքր կախարդանք"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Բաժանորդագրություն, որը ապակողպվում է այն պահին, երբ Stripe-ը հաստատի ձեր վճարումը — առանց կարգավորման զանգերի, առանց սպասասրահի։"
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Ընտրեք պլան"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Վճարում"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Պատրաստ"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Կանչում է ձեր վճարումը…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Առցանց դրամարկղը դեռ բաց չէ"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean-ը պատրաստ է — միայն այս շրջանակի վճարման բանալին դեռ շրջված չէ։ Այստեղ ձեզանից ոչինչ չի կարող գանձվել, և մենք այլ բան չենք ձևացնի։"
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean-ն արդեն բաց է այս շրջանակի համար"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Ձեր բաժանորդագրությունը {{status}} է։ Բացեք վահանակը բանալի թողարկելու և օգտագործումը տեսնելու համար։"
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Բացել DataClean վահանակը"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Բացել ստուդիան"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ ամիս"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Շուտով"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Հասանելի է հիմա"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Դիտարկում, պաշտպանություն և ավտոմատ ուղղումներ — վաճառքում թողարկման օրը։"
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Մաքրում, կրկնօրինակների հեռացում և նորմալացում յուրաքանչյուր ցուցակի համար, որը շրջանակը կառավարում է։"
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Երկու պաշտպանություն, մեկ գին — փաթեթը բացվում է Empire Security Suite-ի հետ։"
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / ամիս խնայում եք"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} առանձին"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Ընտրված"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Շարունակել դեպի վճարում"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Սկսվում է անվտանգ դրամարկղ…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Դրամարկղը չսկսվեց — փորձեք կրկին։"
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Վճարումներն անցնում են Stripe-ով — ձեր քարտը երբեք չի դիպչում մեր սերվերներին"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Չեղարկեք երբ ցանկանաք — մուտք մինչև վճարված ամսվա վերջ"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Ձեր ցուցակները մնում են ձերը — ջնջեք տվյալները երբ ցանկանաք"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Թեստային ռեժիմ — իրական պահում չկա"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Դուք ներսում եք — բարի գալուստ DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe-ը հաստատեց ձեր վճարումը։ Շրջանակի մուտքը բացվում է հենց հաստատումը հասնի — սովորաբար վայրկյանների ընթացքում։"
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean-ն այժմ ակտիվ է այս շրջանակում։ Թողարկեք բանալի և օգտագործեք այն։"
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Դեռ հաստատվում է Stripe-ի հետ — էջն ինքը կրկին է ստուգում, կամ թարմացրեք։"
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Թարմացնել կարգավիճակը"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Ծախս չկա, թշնամանք չկա"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Դրամարկղը չեղարկվեց մինչև վճարումը։ Ձեր պլանն այստեղ է, երբ պատրաստ լինի։"
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Վերադառնալ պլաններին"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Ճանապարհին ևս մեկ պաշտպանություն"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite-ը միանում է փաթեթին Empire Digital Data Clean-ի հետ թողարկման օրը — անդամները խնայում են {{amount}} ամսական առանձին գնման համեմատ։"
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Վերցրեք երկու անվճար նվեր միանալու համար — ձերը ընդմիշտ, պլան հարկավոր չէ։ Մաքրեք մեկ իրական ֆայլ և ստացեք ձեր առաջին եռամսյակային գնահատականը գրավոր։"
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Ասեք, թե տարվա որտեղ եք, և հարկային շարժիչը կգրի ձեր առաջին եռամսյակային գնահատականը — գումարներ, բաշխում, վճարումների ժամանակացույց և աշխատանքային թերթեր թվերի հետևում։ Միայն գնահատականներ; մենք երբեք ոչինչ չենք հայտարարում։"
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Զուտ շահույթ այս տարի մինչ այժմ ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 աշխատավարձ, եթե կա ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Արդեն կատարված գնահատված վճարումներ ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} հարկային մոդուլը դեռ կառուցված չէ — ձեր գնահատականը կընդգրկի միայն դաշնային հարկը և դա հստակ կասի։ Այն երբեք չի պնդի, որ նահանգային մասը $0 է։"
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Եռամսյակային վճարումների ժամանակացույց"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Անվտանգ նավահանգստի տարեկան վճարում"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Նվերը գալիս է քարտով"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Ֆայլերի մաքրումը ստանում են բոլորը — քարտը երբեք։ Գրավոր հարկային գնահատականը գալիս է քարտի opt-in-ով․ գնացեք քարտին, նվերն ապակողպվում է, առաջին վճարովի ամիսը կես գնով և ուղղորդման մուտք առաջին օրվանից։ Փորձարկում արժեք չկա; չեղարկեք մինչև ավարտը, երբեք չի գանձվում։"
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Մեկ հարց միաժամանակ, պարզ լեզվով — ուղեցույցը լրացնում է նույն ստուգացանկը խոսելով։ Տեղադրումից դուրս հարկային/իրավական հարցերը գնում են մարդու մոտ, երբեք չեն իմպրովիզացվում։"
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} կիսվեք ձեր հղումով։ Հաճախորդը, որը գալիս է այնտեղից և վճարում է, ձեր ուղղորդումն է — վաստակեք իրականում վճարվածի տոկոսը՝ մինչև երեք տարի։"
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Ձեր առաջին երեք վճարող ուղղորդումները դեռ փող չեն բերում — բայց երրորդը ձեզ անվճար ամիս է տալիս։ Երբ չորրորդ վճարողը վճարի, դուք դառնում եք իրավասու, այդ օրվանից վաստակում եք բոլորից։ Միջնորդավճարներն իրավասության օրվանից; նախորդ վճարումները չեն հաշվվում — ոչինչ հետադարձ։ Առաջին չորսի ժամացույցները սկսվում են իրավասության օրը; հետագաներինը՝ իրենց առաջին վճարմանը։ Իրավասության ամիսը հաշվվում է ամբողջությամբ։"
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Դեռ ոչ — {{count}}-ը {{goal}} վճարողներից։"
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Անվճար ամիս վաստակվեց․ {{start}}–{{end}} ({{plan}})։"
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Ինչ եք վաստակում ուղղորդման համար"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "վճարվածից"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "միայն այն ուղղորդումների համար, որոնք բերվել են, մինչ դուք ունեք առնվազն {{threshold}} ակտիվ վճարող։ Նրանք պահպանում են չորրորդ տարին ընդմիշտ, նույնիսկ եթե հաշվարկն ընկնի; եթե ընկնեք շեմից ցածր, ունեք {{grace}} ամիս բարձրանալու, մինչ նորերը կանգնեն։"
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Դուք վաստակում եք միայն իրականում հավաքված փողից — երբեք հաշիվ-ապրանքագրերից կամ խոստումներից։ Վերադարձի/chargeback-ի դեպքում միջնորդավճարը շտկվում կամ վերադարձվում է; եթե արդեն վճարվել է ձեզ, այն վերադառնում է որպես բացասական ճշգրտում ձեր հաջորդ վճարմանը։ Ձեր միջնորդավճարը ապրում է, քանի դեռ ուղղորդումը վճարում է․ կանգնում է չեղարկման դեպքում; եթե վերադառնա, մինչ ժամացույցն աշխատում է, շարունակում է այնտեղից, որտեղ կանգնեց — ժամացույցը երբեք չի վերագործարկվում։"
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Դուք այժմ վաստակում եք {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Վաստակը դառնում է վճարվելի {{days}} օր անց, վճարումներն ամսական են։"
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Վճարման ռելսերը դեռ բաց չեն — ռելսերը (բանկային փոխանցում կամ Stripe) միացված չեն, ուստի այսօր ոչինչ չի ուղարկվում։ Ձեր վաստակը կուտակվում է և դառնում վճարվելի վերը նշված ժամանակացույցով; բաժինը կնշի մեթոդները, երբ ռելսերը միացվեն։"
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Վաստակված {{earned}} · Վճարվելի {{payable}} · Վճարված {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Ինքնաուղղորդումը չի հաշվվում, մեկ վճարումը երբեք երկու անգամ չի վաստակում։ Հաստատված չարաշահումը — ներառյալ ծրագիրը խաբելու համար կրկնօրինակ հաշիվները — հեռացնում է ձեզ ծրագրից․ առաջինը երեք ամիս, երկրորդը ընդմիշտ։ Միայն ծրագրից — երբեք ձեր {{site}} հաշվից։"
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Հարթակի հավատարմագրեր"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Հավատարմագրեր, որպեսզի յուրաքանչյուր ապրանք զեկուցի ուղղորդման գործունեությունն այս հոսթին։ Յուրաքանչյուրը խոսում է ամբողջ ապրանքի համար, ոչ մեկ շրջանակի։"
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Հարթակի հավատարմագրերը պատկանում են շրջանակի սեփականատիրոջը։"
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Թողարկել հավատարմագրեր"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Հարթակ"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Պիտակ"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "օր․ AI Office արտադրություն"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Ժամկետը լրանում է (օրերով)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Թողարկել հավատարմագրեր"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Գոյություն ունեցող հավատարմագրեր"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Հարթակի հավատարմագրեր դեռ չկան։"
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "Հաճախորդի ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Ստեղծված"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Ժամկետը լրանում է"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Կարգավիճակ"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Վերջին օգտագործում"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Գործողություններ"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Ակտիվ"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Չեղարկված"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Ժամկետանց"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Երբեք"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}}-ի կողմից"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Պտտել"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Չեղարկել"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Պտտե՞լ այս հավատարմագրերը։ Հին արժեքը անմիջապես կանգնում է, նորը ցույց է տրվում միայն մեկ անգամ։"
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Չեղարկե՞լ այս հավատարմագրերը։ Դրանք օգտագործող ապրանքն անմիջապես դադարեցնում է համաժամացումը։ Անշրջելի է։"
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Ձեր նոր հավատարմագրերը — պատճենեք հիմա"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Ձեր պտտված հավատարմագրերը — պատճենեք հիմա"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Միակ պահը, երբ ցույց են տրվում ամբողջ հավատարմագրերը։ Պահպանվում են հեշավորված, այլևս երբեք չեն ցույց տրվում — պատճենեք հիմա և պահպանեք ապրանքի կարգավորումներում։"
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Պատճենել"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Պատճենված"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Պատրաստ"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Հավատարմագրերը թողարկվեցին"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Հավատարմագրերը պտտվեցին"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Հավատարմագրերը չեղարկվեցին"
     }
   }
 }
