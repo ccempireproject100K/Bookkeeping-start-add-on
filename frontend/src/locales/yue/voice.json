@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "講嘢可以講：下個 · 跳過 · 返 · 停。",
+  "dictation.denied": "咪封咗，所以打字。要用聲，喺browser設定畀咪。",
+  "dictation.error": "聲錄音停咗。再試過或打字。",
+  "dictation.fillByTalking": "講嘢填",
+  "dictation.langError": "browser聽唔到呢種話。聲填停咗 — 轉版話或繼續打字。",
+  "dictation.listening": "聽緊…而家講",
+  "dictation.privacy": "你browser（Apple或Google）轉聲做字。Mind at Ease Solutions淨收你留低字。",
+  "dictation.stop": "停",
+  "dictation.tapToTalk": "㩒去講",
+  "dictation.unsupported": "呢個browser無聲錄音。打字或用電話keyboard咪掣。",
+  "dictation.walkDone": "搞掂 — check晒㩒下面掣去完。無send。",
+  "dictation.walkPrompt": "{{label}} — 而家講或講“下個”去跳過。",
+  "dictation.walkStopped": "聲填停咗。無send — check表自己用掣去完。",
+  "dictation.browserNote": "聲錄音由browser嚟 — Chrome同Edge做到，Safari可能唔同，Firefox無。打字成日做到。",
+  "dictation.browserNoteService": "聲錄音喺Chrome, Edge同Firefox做到，Safari可能唔同。打字成日做到。",
+  "dictation.privacyService": "你聲去我哋聲服務（Cloudflare）變字。呢個網唔錄你講嘢。"
+}
