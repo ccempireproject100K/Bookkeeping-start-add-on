@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Puhuessasi voit sanoa: seuraava · ohita · takaisin · stop.",
+  "dictation.denied": "Mikrofoni on estetty, joten kirjoita. Käyttääksesi ääntä, salli mikrofoni selaimen asetuksissa.",
+  "dictation.error": "Äänisyöttö pysähtyi. Yritä uudelleen tai kirjoita.",
+  "dictation.fillByTalking": "Täytä puhumalla",
+  "dictation.langError": "Selain ei kuuntele tällä kielellä. Äänitäyttö pysähtyi — vaihda sivun kieli tai jatka kirjoittamista.",
+  "dictation.listening": "Kuunnellaan… puhu nyt",
+  "dictation.privacy": "Selaimesi (Apple tai Google) muuttaa puheen tekstiksi. Mind at Ease Solutions vastaanottaa vain tekstin jonka säilytät.",
+  "dictation.stop": "Stop",
+  "dictation.tapToTalk": "Napauta puhuaksesi",
+  "dictation.unsupported": "Äänisyöttöä ei ole tässä selaimessa. Kirjoita tai käytä puhelimen näppäimistön mikrofoninäppäintä.",
+  "dictation.walkDone": "Valmis — tarkista kaikki ja paina alla olevaa painiketta lopettaaksesi. Mitään ei ole lähetetty.",
+  "dictation.walkPrompt": "{{label}} — puhu nyt tai sano “seuraava” ohittaaksesi.",
+  "dictation.walkStopped": "Äänitäyttö pysähtyi. Mitään ei lähetetty — tarkista lomake ja viimeistele itse painikkeella.",
+  "dictation.browserNote": "Äänisyöttö tulee selaimesta — toimii Chromessa ja Edgessä, voi erota Safarissa, ei Firefoxissa. Kirjoittaminen toimii aina.",
+  "dictation.browserNoteService": "Äänisyöttö toimii Chromessa, Edgessä ja Firefoxissa, voi erota Safarissa. Kirjoittaminen toimii aina.",
+  "dictation.privacyService": "Äänesi lähetetään puhepalveluumme (Cloudflare) ja muuttuu tekstiksi. Tämä sivusto ei tallenna mitään sanomaasi."
+}
