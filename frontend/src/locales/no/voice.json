@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Mens du snakker kan du si: neste · hopp over · tilbake · stopp.",
+  "dictation.denied": "Mikrofonen er blokkert, så skriv. For å bruke stemmen, tillat mikrofonen i nettleserinnstillingene.",
+  "dictation.error": "Taleinndata stoppet. Prøv igjen, eller skriv.",
+  "dictation.fillByTalking": "Fyll ut ved å snakke",
+  "dictation.langError": "Nettleseren kan ikke lytte på dette språket. Talefylling stoppet — bytt sidespråk eller fortsett å skrive.",
+  "dictation.listening": "Lytter… snakk nå",
+  "dictation.privacy": "Nettleseren din (Apple eller Google) gjør tale om til tekst. Mind at Ease Solutions mottar bare teksten du beholder.",
+  "dictation.stop": "Stopp",
+  "dictation.tapToTalk": "Trykk for å snakke",
+  "dictation.unsupported": "Taleinndata finnes ikke i denne nettleseren. Skriv, eller bruk mikrofontasten på telefonens tastatur.",
+  "dictation.walkDone": "Ferdig — sjekk alt og trykk på knappen nedenfor for å avslutte. Ingenting er sendt.",
+  "dictation.walkPrompt": "{{label}} — snakk nå, eller si “neste” for å hoppe over.",
+  "dictation.walkStopped": "Talefylling stoppet. Ingenting sendt — sjekk skjemaet og avslutt selv med knappen.",
+  "dictation.browserNote": "Taleinndata kommer fra nettleseren — fungerer i Chrome og Edge, kan avvike i Safari, finnes ikke i Firefox. Å skrive fungerer alltid.",
+  "dictation.browserNoteService": "Taleinndata fungerer i Chrome, Edge og Firefox, kan avvike i Safari. Å skrive fungerer alltid.",
+  "dictation.privacyService": "Stemmen din sendes til taletjenesten vår (Cloudflare) og blir tekst. Ingenting du sier tas opp av dette nettstedet."
+}

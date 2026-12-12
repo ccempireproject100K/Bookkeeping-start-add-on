@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Regnskapsfører / Skatt pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Tilbakestill passord"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Oppgi kontoens e-post så sender vi lenke til nytt passord."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "E-post"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Send meg lenke"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Sender…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Sjekk innboksen"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Hvis en konto finnes for e-posten er en lenke på vei. Gyldig i 1 time."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Tilbake til innlogging"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Oppgi e-postadressen din"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Sett nytt passord"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Velg et nytt passord for kontoen."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Nytt passord"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Bekreft nytt passord"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 tegn eller flere."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Oppdater passord"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Oppdaterer…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Passordene stemmer ikke."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Passordet trenger minst 12 tegn."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Passord oppdatert"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Passordet ble endret, andre økter logget ut. Logg inn med det nye passordet."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Fortsett til innlogging"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Lenken er ugyldig"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Lenken er ugyldig, har gått ut eller er allerede brukt. Be om en ny og prøv igjen."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Be om ny lenke"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Kontrollerer lenken…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Lønnssporing:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Appen beregner reell trekking 2026 (føderal Pub 15-T fra hver ansatts W-4, FICA med tak anvendt, CA- og NY-tabeller), sporer hver skattegjeld med forfallsdato og forbereder 941/940/W-2-arbeidspapirer. Den betaler ingen ansatte, setter ikke inn skatt og deklarerer ikke — du betaler inn etter gjeldslisten, så beløp og datoer stemmer."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Gjeld"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Myndighet"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Forfallsdato"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Marker som innbetalt"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Totalt påløpt (skyldig myndigheter)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Hver bokført kjøring legger sine skattegjeld med forfallsdatoer her. Betal hver myndighet selv (EFTPS / EDD / delstatsportal) og marker raden. Appen flytter aldri penger."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Vend kjøring"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Kjøring vendt (motpostering bokført)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Total arbeidsgiverkostnad"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Arbeidspapirer (kun forberedelse — deklareres aldri her)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Ansatts skatteprofil"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Arbeidsdelstat"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Skattestatus"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4-forsørgede $/år"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4-annen inntekt $/år"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4-fradrag $/år"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4-ekstratrekking $/periode"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Flere jobber (W-4 trinn 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 på plass"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Delstatsfradrag"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Delstatsfradrag fradrag (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Avdeling"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Betalingsdag"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA-satser: CA 3,4 % og NY 4,1 % (ny arbeidsgiver-standard) innebygd; andre delstater trenger sats via API ellers vises NOT_IMPLEMENTED — aldri en stille null."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Overlevende post beholder sine verdier; tomrom fylles fra andre post. Sammenslått post beholdes (slettes aldri) og kan angrs fra sammenslåingshistorikken."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API-nøkler, bruk og dokumenter for det frittstående datarens-APIet — samme motor som konsollen, via HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API-nøkler"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Utsted ny nøkkel"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Opprett nøkkel"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Ingen API-nøkler ennå. Utsted ovenfor for å kalle APIet."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Tilbakekalle denne nøkkelen?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Kall med nøkkelen stopper umiddelbart. Kan ikke angrs."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Tilbakekall nøkkel"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Nøkkel tilbakekalt"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Din nye API-nøkkel"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kopier nå — for din sikkerhet vises hele nøkkelen bare denne gangen og lagres aldri i klartekst."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Bruk vises her så snart en nøkkel gjør sitt første kall."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Per nøkkel"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Send nøkkelen ved hvert kall, som X-API-Key-header eller Bearer-token. Nøkkelen ser bare sin arbeidsplass — arbeidsplassen kommer fra nøkkelen, aldri fra forespørselen."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API-nøkkel"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Grenser gjelder per nøkkel. Begrenset kall svarer 429 med Retry-After-header, og hvert kall — inkludert avviste — logges på Bruk-fanen."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Nøkkelens bruk, talt fra måleregistrene."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Butikkens plan- og priskonfigurasjon."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Nøkkel mangler, ukjent eller tilbakekalt."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Arbeidsplassens DataClean-abonnement er ikke aktivt — forny for å bruke APIet."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Nøkkelens månedlige radkvote er brukt opp."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Nyttelasten overskrider størrelsesgrensen per kall."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Nyttelasten feilformet — send rows eller csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Koble til din DataClean-nøkkel"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API bruker en egen nøkkel (begynner med mdck_). Lim inn din her for å kjøre filer gjennom motoren: forhåndsvisning, full rensing å laste ned, dublettsøk og enkeltfikser — hvert kall måles på din nøkkel."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Ser ikke ut som en DataClean-nøkkel — begynner med mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Nøkkelen blir bare i minnet til denne fanen — lagres aldri. Trenger nøkkel?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Uleselige verdier bevares, gjettes aldri. Bruk måles per nøkkel, grenser svarer med enkle 429ere."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Hent nøkkel"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Utsted API-nøkkel i konsollen. Vises én gang, lagres hashet, kun din arbeidsplass."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Hvert kall måles — kall, rader, per nøkkel og endepunkt — på konsollens Bruk-side."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Plassholderpriser — sluttpriser ikke fastsatt."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Deretter {{price}} per 1 000 ekstra rader"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Én månedspris som dekker begge halvdelene. DataClean klar til bruk i dag."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Kassen i testmodus — ingenting belastes."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean er del av Mind at Ease Solutions. Demoen sparer ingenting; abonnement faktureres via Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Fullstendige DataClean API for denne arbeidsplassen — rensing, dublettfjerning og normalisering, målt per nøkkel, hver endring forklart."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Gi listene dine litt magi"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Ett abonnement, slått på i samme stund Stripe bekrefter betalingen din — ingen oppsettssamtaler, intet venterom."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Velg plan"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Betaling"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Ferdig"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Kaller på kassen din…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Onlinekassen er ikke slått på ennå"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean selv er klar — bare betalingsbryteren for denne arbeidsplassen er ikke slått om ennå. Ingenting her kan belaste deg, og vi later ikke."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean er allerede på for denne arbeidsplassen"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Abonnementet er {{status}}. Åpne konsollen for å utstede nøkler og se bruk."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Åpne DataClean-konsollen"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Åpne Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ måned"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Kommer snart"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Tilgjengelig nå"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Overvåking, beskyttelse og automatisk utbedring — til salgs lanseringsdagen."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Rensing, dublettfjerning og normalisering for hver liste arbeidsplassen kjører."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "To voktere, én pris — pakken åpner med Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Spar {{amount}} / måned"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} separat"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Valgt"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Fortsett til betaling"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Starter sikker kasse…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Kassen startet ikke — prøv igjen."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Betalinger går via Stripe — kortet ditt berører aldri serverne våre"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Avslutt når du vil — tilgang til slutten av betalt måned"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Listene dine forblir dine — slett dataene dine når du vil"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Testmodus — ingen reell belastning"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Du er inne — velkommen til DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe bekreftet betalingen din. Arbeidsplasstilgang slås på når bekreftelsen lander — oftest innen sekunder."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean aktivt i denne arbeidsplassen akkurat nå. Utsted en nøkkel og kjør."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Bekrefter fortsatt med Stripe — siden sjekker selv igjen, eller trykk oppdater."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Oppdater status"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Ingen kostnad, ingen agg"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Kassen avbrutt før betaling. Planen blir her til du er klar."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Tilbake til planene"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Enda en vokter på vei"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite blir med i pakken med Empire Digital Data Clean lanseringsdagen — medlemmer sparer {{amount}}/mnd mot å kjøpe separat."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "To gratisgaver for at du blir med — dine for alltid, ingen plan kreves. Rydd én ekte fil og få ditt første kvartalsestimat skriftlig."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Fortell omtrent hvor året står og skattemotoren skriver ditt første kvartalsestimat — summer, fordeling, betalingsplan og arbeidsbladene bak tallene. Kun estimater; vi deklarerer aldri noe."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Årets nettoresultat hittil ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2-lønn, eventuelt ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Gjorte estimerte betalinger ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}}s delstatlige skattemodul er ikke bygget ennå — estimatet ditt dekker bare føderal skatt og sier det tydelig. Det later aldri som delstatsdelen er $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Kvartalsvis betalingsplan"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Safe harbor-årsbetaling"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Gaven kommer med kortdøren"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Alle får filryddingen — aldri kort. Skriftlig skatteestimat følger med kort-opt-in: gå til kortdøren og gaven låses opp, med halv første betalte måned og anbefalingstilgang fra dag én. Ingen belastning under testen; avslutt før slutt så belastes du aldri."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Ett spørsmål om gangen, på enkelt språk — guiden fyller ut samme sjekkliste mens vi snakker. Skatte- eller jusspørsmål utenfor oppsett flagges til et menneske, improviseres aldri."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Del din {{site}}-lenke. Den som kommer inn den veien og blir betalende kunde er din anbefaling — og du tjener en andel av alt de faktisk betaler, i opptil tre år."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Dine tre første betalende anbefalinger tjener ennå ingen penger — men den tredje gir deg en gratis måned. Når den fjerde betalende betaler kvalifiserer du deg, og fra den dagen tjener du på alle. Provisjoner gjelder fra kvalifiseringsdagen; tidligere betalinger telles ikke — intet tilbakevirkende. De første fires klokker starter på kvalifiseringsdagen; senres ved første betaling. Kvalifiseringsmåneden telles fullt."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Ikke ennå — {{count}} av {{goal}} betalende."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Gratismåned opptjent: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Hva du tjener per anbefaling"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "av det de betaler"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "kun for anbefalinger vervet mens du har {{threshold}} eller flere aktive betalende. De beholder fjerde året for alltid, selv om antallet ditt synker; synker det under terskelen har du {{grace}} måneder å klatre før nye slutter å tjene."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Du tjener bare på penger som virkelig er samlet inn — aldri på fakturaer eller løfter. Ved refusjon eller chargeback justeres eller tilbakeføres provisjonen; var den allerede utbetalt til deg kommer den tilbake som negativ justering på neste utbetaling. Provisjonen din lever så lenge anbefalingen betaler: ved avslutning stopper den; kommer den tilbake med klokken i gang fortsetter den der klokken nådde — klokken starter aldri på nytt."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Tjener nå {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Opptjening blir utbetalbar {{days}} dager etter opptjening, utbetalinger månedlig."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Utbetalings skinner ennå ikke på — skinner (bankoverføring eller Stripe) ikke koblet så ingenting sendes i dag. Inntektene dine vokser og blir utbetalbare etter skjemaet ovenfor; når skinnene kobles navngir avsnittet metodene."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Opptjent {{earned}} · Utbetalbart {{payable}} · Utbetalt {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Selvanbefaling teller ikke, og én betaling tjener aldri dobbelt. Bekreftet misbruk — inkludert duplikatkontoer for å spille programmet — fjerner deg fra programmet: tre måneder første gang, permanent andre. Kun fra programmet — aldri fra din {{site}}-konto."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Plattformlegitimasjon"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Legitimasjon som hvert produkt rapporterer sin anbefalingsaktivitet til denne verten med. Hver snakker for et helt produkt, ikke en arbeidsplass."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Plattformlegitimasjon eies av arbeidsplasseieren."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Utsted legitimasjon"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Plattform"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Etikett"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "f.eks. AI Office produksjon"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Utløper om (dager)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Utsted legitimasjon"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Eksisterende legitimasjon"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Ingen plattformlegitimasjon ennå."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "Klient-ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Opprettet"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Utløper"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Status"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Sist brukt"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Handlinger"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktiv"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Tilbakekalt"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Utløpt"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Aldri"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "av {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Roter"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Tilbakekall"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Rotere denne legitimasjonen? Gamle verdier stopper umiddelbart, nye vises bare én gang."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Tilbakekalle denne legitimasjonen? Produktet som bruker slutter å synke umiddelbart. Uopprettelig."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Din nye legitimasjon — kopier nå"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Din roterte legitimasjon — kopier nå"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Eneste gang full legitimasjon vises. Lagret hashet, vises aldri igjen — kopier nå og lagre i produktinnstillingene."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopier"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Kopiert"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Ferdig"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Legitimasjon utstedt"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Legitimasjon rotert"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Legitimasjon tilbakekalt"
     }
   }
 }
