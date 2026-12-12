@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Herregaa / Gibira oogummaa"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Password haaraa saagi"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Email herrega kee galchi, linkii password haaraa siif erga."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Linkii naa ergi"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Ergamaa jira…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Inbox kee ilaali"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Email kanaaf herregni yoo jiraate, linkiin karaa irra jira. Sa'aa 1 mafdoo dha."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Gara seenutti deebi'i"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Teessoo email kee galchi"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Password haaraa saagi"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Herrega keeti password haaraa filadhu."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Password haaraa"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Password haaraa mirkaneessi"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "Qubee 12 yookiin ol."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Password haaromsi"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Haaromfamaa jira…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Password wal hin simne."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Password qubee 12 xiqqaa barbaada."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Password haaromfameera"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Password kee jijjiirameera, session biroo ba'an. Password haaraan seeni."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Gara seenutti itti fufi"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Linkiin sirrii miti"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Linkiin sirrii miti, yeroon darbeera yookiin duraan fayyadameera. Haaraa gaafadhu irra deebi'i yaali."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Linkii haaraa gaafadhu"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Linkiin qoramaa jira…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Hordoffii mindaa:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Appiin tuttuqaa dhugaa 2026 herrega (Pub 15-T federaala W-4 hojjetaa hundumaa irraa, FICA cap hojiirra olee, gabatee CA fi NY), liability gibiraa hundumaa yeroo isaa waliin hordofa waraqaa hojii 941/940/W-2 qopheessa. Hojjettootaaf mindaa hin kaffalu, gibira hin sassaabu hin galchisu — tarree liability irraa ofuma kaffali, gatiin fi guyyaan sirrii dha."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Liability"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Angoo"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Yeroo"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Akkuma kaffalameetti mallatteessi"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Walumaagalatti kuufameera (angootaaf liqaa)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Kaffaltiin galmaa'e hunduma liability gibiraa isaa yeroo isaa waliin as kaa'a. Angoo hundumaaf ofuma kaffali (EFTPS / EDD / portal naannoo) sarara mallatteessi. Appiin gonkumaa maallaqa hin sochoosu."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Kaffaltii deebisi"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Kaffaltiin deebiseera (galmeen offset galmaa'eera)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Baasii employer waliigalaa"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Waraqaa hojii (qopheessaa qofa — as gonkumaa hin galchifamu)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Profile gibiraa hojjetaa"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Naannoo hojii"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Sadarkaa gibiraa"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 maatii $/bara"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 galii biraa $/bara"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 hir'ina $/bara"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 tuttuqaa dabalataa $/yeroo"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Hojii tokkoo ol (W-4 Tarkaanfii 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 faayilii keessaa"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Dhiifama naannoo"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Dhiifama hir'ina naannoo (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Damee"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Guyyaa mindaa"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Gatii SUTA: CA 3,4% fi NY 4,1% (standard employer haaraa) keessaa; naannolee biroo API gatii barbaadu, yoo kana hin taane NOT_IMPLEMENTED agarsiisa — gonkumaa suuta zero."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Gatii hafee galmee qaba; bakka duwwaa galmee biraa irraa guutama. Galmeen merge godhameera kuufama (gonkumaa hin haqamu) seenaa merge irraa deebisuu danda'ama."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Furtoowwan API, itti fayyadama fi dokumantii API qulqullina dataa of danda'eef — mootora tokko console waliin, HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Furtoowwan API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Furtoo haaraa baasi"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Furtoo uumi"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Hamma furtoowwan API hin jiru. API waamachuuf tokko ol baasi."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Furtoon kun haqamuu?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Bilbilawwan furtoo kana waliin battalumatti dhaabu. Deebisuu hin danda'amu."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Furtoo haqi"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Furtoon haqameera"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Furtoon kee haaraan API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Amma garagalchi — furtoon guutuun amma qofa nagaadhaaf agarsiifama gonkumaa akka barruu ifaatti hin kuufamu."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Itti fayyadamni furtoon bilbila isaa jalqabaa yoo godhe as mul'ata."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Furtootti"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Bilbila hundumaa furtoo kee waliin ergi, akka mata duree X-API-Key yookiin token Bearer. Furtoon qooda isaa qofa arga — qoodni furtoo irraa dhufa, gaaffii irraa gonkumaa miti."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Furtoo API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Daangawwan furtootti. Bilbilni daanga'e 429 mata duree Retry-After waliin deebisa, bilbilni hunduma — kan gaman dabalatee — sheet itti fayyadamaa keessaa galmaa'a."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Itti fayyadamni furtoo kanaa, galmeewwan safaraa irraa lakkaa'ameera."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Qindaa'ina agarsiisa sagantaa fi gatii."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Furtoon dhabameera, hin beekamu yookiin haqameera."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Qoodni moosaajii DataClean socho'aa hin qabu — API moosaajii haaromsi."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Quota sararaa ji'aa furtoo dhumeera."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Ba'aan daangaa guddinaa bilbila tokkoo caala."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Ba'aan cabeera — rows yookiin csv_text ergi."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Furtoo kee DataClean walqabi"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API furtoo isaa fayyadama (mdck_ jalqaba). Kee as maxxansi faayilawwan mootora keessa dabarsuuf: dursee ilaaluu, qulqullina guutuu buufamu, scan duplicate fi sirreeffama tokko — bilbilni hunduma furtoo kee irratti safarama."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Furtoo DataClean fakkaata miti — mdck_ jalqaba."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Furtoon yaadannoo fuula kana qofa keessa taa'a — gonkumaa hin kuufamu. Furtoo barbaaddaa?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Gatii dubbifamuu hin dandeenye kuufamu, gonkumaa hin tilmaamamu. Itti fayyadamni furtootti safarama, daangawwan 429 salphaa deebisu."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Furtoo fudhadhu"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Console API furtoo baasi. Tokkoo agarsiifama, hash kuufama, qooda keeti qofa."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Bilbilni hunduma safarama — bilbilawwan, sararawwan, furtoo fi endpoint — fuula Itti fayyadama console."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Gatii yeroo — gatii dhumaa hamma murtaa'eera."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Ergasii gatii {{price}} sarara 1,000 dabalataa hundumaaf"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Gatii ji'aa walakkaa lamaanuu haguuga. DataClean har'a itti fayyadamuuf qophii dha."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Kassiin mode qormaataa keessa — homtuu hin qabamu."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean kutaa Mind at Ease Solutions. Demo homaa hin kuusu; moosaajii Stripe kaffaltii."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API guutuu qooda kanaaf — qulqullina, balleessuu duplicate fi normal, furtootti safarameera, jijjiiramni hunduma ibsameera."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Tarree kee sihira xiqqoo kenni"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Moosaajii yoo Stripe kaffaltii kee mirkaneesse banamu — bilbilawwan qopheessaa hin jiru, kutaa eegaa hin jiru."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Sagantaa filadhu"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Kaffaltii"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Qophii"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Kaffaltii kee waamamaa jira…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Kassii online hamma hin banamne"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean qophii dha — furtoon kaffaltii qooda kanaa qofa hamma hin garagalchamne. As ati irraa homtuu kaffalchuu hin danda'amu hin fakkeessinu."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean qooda kanaaf duraan banameera"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Moosaajin kee {{status}} dha. Furtoo baasuufi itti fayyadama ilaaluuf console bani."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Console DataClean bani"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studio bani"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ ji'a"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Dhihootti"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Amma argama"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Hordoffii, eegumsa fi sirreeffama of-atuurii — guyyaa eebba gurgurtaa."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Qulqullina, balleessuu duplicate fi normal tarree hundumaaf qoodni bulchuuf."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Eegumsi lama, gatiin tokko — paakeejin Empire Security Suite waliin banama."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / ji'a qusatta"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "Adda {{parts}}"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Filatameera"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Gara kaffaltiitti itti fufi"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Kassii nagaadhaa jalqabaa jira…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Kassiin hin jalqabne — irra deebi'i yaali."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Kaffaltiwwan Stripe keessa darbu — kaardiin kee serveroota keenya gonkumaa hin tuqu"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Yoom barbaadde haqii — hamma dhuma ji'a kaffalameetti argama"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Tarree kee keeti taa'u — data yoom barbaadde haqi"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Mode qormaataa — tuttuqi dhugaa hin jiru"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Keessa jirta — gara DataClean baga nagaan dhuftan"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe kaffaltii kee mirkaneesseera. Eeyyama qoodaa yoo mirkaneessni gaye banama — baayyee sekondoota keessaa."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean amma qooda kana keessaa socho'aa dha. Furtoo baasi itti fayyadami."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Stripe waliin hamma mirkaneessaa jira — fuulli ofuma irra deebi'a qorata, yookiin haaromsi."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Sadarkaa haaromsi"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Baasii hin jiru, aarii hin jiru"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Kassiin kaffaltii dura haqameera. Sagantaan kee yoo qophaa'e as jira."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Gara sagantaatti deebi'i"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Eegumsi biraa karaa irra"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite guyyaa eebba Empire Digital Data Clean waliin paakeejitti makama — miseensonni bittaa addaa waliin ji'atti {{amount}} qusatu."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Makamuuf kennaa tolaa lama fudhadhu — kee hamma bara baraa, sagantaan hin barbaachisu. Faayilii dhugaa tokko qulqulleessi tilmaama kee jalqabaa kurmaanii barreeffamaan argadhu."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Bara keessaa eessa akka jirtu himi mootorri gibiraa tilmaama kee jalqabaa kurmaanii barreessa — walumaagal, qoodinsa, sagantaa kaffaltii fi waraqaa hojii lakkoofsawwan duubaa. Tilmaama qofa; homaa gonkumaa hin galchino."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Bu'aa qulqulluu bara kana hamma amma ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Mindaa W-2, yoo jiraate ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Kaffaltii tilmaame duraan godhaman ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Module gibiraa {{state}} hamma hin ijaaramne — tilmaamni kee gibira federaala qofa haguuga ifatti jedha. Kutaan naannoo $0 akka ta'e gonkumaa hin jedhu."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Sagantaa kaffaltii kurmaanii"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Kaffaltii baraa buufata nagaadhaa"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Kennaan kaardii waliin dhufa"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Qulqullinni faayilii hunda argata — kaardiin gonkumaa. Tilmaamni gibiraa barreeffamaan opt-in kaardii waliin dhufa: gara kaardii deemi, kennan banama, ji'in kaffaltii jalqabaa walakkaa ergawwan argamuu guyyaa jalqabaa irraa. Qormaata keessaa baasii hin jiru; osoo hin xumuramin haqii, gonkumaa hin kaffalchifamu."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Yeroo tokko gaaffii tokko, afaan salphaan — qajeelchni checklist tokko haasawuun guuta. Gaaffii gibiraa/seeraa qopheessaa alaa namaaf deema, gonkumaa ofumaa hin uumu."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} linkii kee qoodi. Maamilni achi ka'ee kaffale ergaa keeti — dhibbeentaa dhugaa kaffalamee, hanga waggaa sadii argadhu."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Ergawwan kee kaffalan sadii jalqabaa hamma maallaqa hin fidan — garuu sadaffaan ji'a tolaa siif kenna. Kaffalaan 4ffaan yoo kaffale, mafdoo taata, guyyaa achii hundumaa irraa argatta. Komishinawwan guyyaa mafdoo irraa; kaffaltii duraa hin lakkaa'amu — duubatti homaa. Sa'aantonni afran jalqabaa guyyaa mafdoo jalqabu; biroon kaffaltii isaan jalqabaatti. Ji'in mafdoo guutummaatti lakkaa'ama."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Hamma miti — {{goal}} kaffalootaa {{count}}."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Ji'in tolaa argameera: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Ergaatti maal argatta"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "kaffalame irraa"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "ergawwan yoo {{threshold}} kaffaloota socho'an qabaattee fide qofa. Lakkoofsni yoo hir'ate illee bara 4ffaa hamma bara baraa qabu; sadarkaa gaditti yoo buute, haaraan osoo hin dhaabin {{grace}} ji'a ol ba'i."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Maallaqa dhugaa sassaabame irraa qofa argatta — kaffaltii yookiin waadaa irraa gonkumaa miti. Deebisii/chargeback komishiniin sirreeffama yookiin deebisa; sii kaffalamee yoo jiraate, kaffaltii kee itti aanu keessaa akka sirreeffama gadi bu'aa deebi'a. Komishiniin kee ergaan yoo kaffalu jiraata: yoo haqame dhaabata; sa'aatni osoo hojjetuu yoo deebi'e bakka dhaabe itti fufa — sa'aatni gonkumaa irra deebi'i hin jalqabu."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Amma {{rate}} argatta"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Argatni guyyaawwan {{days}} booda kaffalamuu danda'a, kaffaltiwwan ji'a ji'aan."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Daandiiwwan kaffaltii hamma hin banamne — daandiin (dabarsii baankii yookiin Stripe) hin walqabanne, kanaaf har'a homtuu hin ergamu. Argatni kee walitti qab anii sagantaa armaan oliin kaffalamuu danda'a; qoodni yoo daandiin walqabate mala loca."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Argameera {{earned}} · Kaffalamuu danda'a {{payable}} · Kaffalameera {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Of-ergaan hin lakkaa'amu, kaffaltiin tokko gonkumaa dachaa hin argattu. Fayyadama sobaa mirkanaa'e — herregawwan duplicate daldala sobuuf dabalatee — sagantaa irraa si baasa: jalqabaa ji'oota sadii, lammaffaa hamma bara baraa. Sagantaa irraa qofa — herrega kee {{site}} irraa gonkumaa miti."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Ragawwan platformaa"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Ragawwan akka oomishni hunduma sochii ergawwanii host kanaaf gabaasu. Hunduma oomisha guutuuf haasawa, qooda tokkoof miti."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Ragawwan platformaa abbaa qoodaati."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Ragawwan baasi"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platform"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Label"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "fakkeenya AI Office oomisha"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(guyyaawwan) xumurama"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Ragawwan baasi"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Ragawwan jiran"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Hamma ragawwan platformaa hin jiru."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID maamilaa"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Uumameera"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Xumurama"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Sadarkaa"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Itti fayyadama dhumaa"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Hojiiwwan"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Socho'aa"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Haqameera"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Yeroon darbeera"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Gonkumaa"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} irraa"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Naannessii"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Haqi"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Ragawwan kun naannessamuu? Gatiin durii battalumatti dhaabata, haaraan tokkoo qofa agarsiifama."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Ragawwan kun haqamuu? Oomishni isaan fayyadamu battalumatti sync dhaaba. Deebisuu hin danda'amu."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Ragawwan kee haaraan — amma garagalchi"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Ragawwan kee naannessian — amma garagalchi"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Yeroon ragawwan guutuun agarsiifamu tokkoo qofa. Hash kuufama, deebi'ee gonkumaa hin agarsiifamu — amma garagalchi setting oomishaa keessaa kuusi."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Garagalchi"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Garagalchameera"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Qophii"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Ragawwan baafaman"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Ragawwan naannessan"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Ragawwan haqaman"
     }
   }
 }

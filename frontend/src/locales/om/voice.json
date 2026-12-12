@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Yoo haasoftu akkas jetta: itti aanu · darbi · deebi'i · dhaabi.",
+  "dictation.denied": "Maaykiin cufameera, kanaaf barreessi. Sagalee fayyadamuuf setting browser keessaa maaykii eeyyami.",
+  "dictation.error": "Waraabni sagalee dhaabateera. Irra deebi'i yaali yookiin barreessi.",
+  "dictation.fillByTalking": "Haasawuun guuti",
+  "dictation.langError": "Browser afaan kanaan hin dhageenyu. Guutni sagalee dhaabateera — afaan fuulaa jijjiiri yookiin barreessuu itti fufi.",
+  "dictation.listening": "Dhaggeeffachaa jira… amma haasawi",
+  "dictation.privacy": "Browser kee (Apple yookiin Google) sagalee barruutti jijjiira. Mind at Ease Solutions barruu ati kuufte qofa argata.",
+  "dictation.stop": "Dhaabi",
+  "dictation.tapToTalk": "Haasawuuf tuqi",
+  "dictation.unsupported": "Browser kun waraabaa sagalee hin qabu. Barreessi yookiin qurxii maaykii keyboard bilbilaa fayyadami.",
+  "dictation.walkDone": "Qophii — hunda ilaali xumuruuf qurxii gaditti tuqi. Homtuu hin ergamne.",
+  "dictation.walkPrompt": "{{label}} — amma haasawi yookiin darbuuf “itti aanu” jedhi.",
+  "dictation.walkStopped": "Guutni sagalee dhaabateera. Homtuu hin ergamne — foormii ilaali qurxiin ofuma xumuri.",
+  "dictation.browserNote": "Waraabni sagalee browser irraa — Chrome fi Edge keessaa hojjeta, Safari keessaa garaagaruu danda'a, Firefox keessaa hin jiru. Barreessun yeroo hundumaa hojjeta.",
+  "dictation.browserNoteService": "Waraabni sagalee Chrome, Edge fi Firefox keessaa hojjeta, Safari keessaa garaagaruu danda'a. Barreessun yeroo hundumaa hojjeta.",
+  "dictation.privacyService": "Sagaleen kee tajaajila sagalee keenya (Cloudflare) deema barruu ta'a. Websiitiin kun waan jettu hin waraabu."
+}
