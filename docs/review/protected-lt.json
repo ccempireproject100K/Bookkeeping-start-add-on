@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Buhalteris / Mokestis pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Nustatyti slaptažodį iš naujo"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Įveskite savo paskyros el. paštą ir atsiųsime naujo slaptažodžio nuorodą."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "El. paštas"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Atsiųskite man nuorodą"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Siunčiama…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Patikrinkite gautuosius"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Jei šiam el. paštui paskyra yra, nuoroda jau pakeliui. Galioja 1 valandą."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Grįžti į prisijungimą"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Įveskite savo el. pašto adresą"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Nustatyti naują slaptažodį"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Pasirinkite naują savo paskyros slaptažodį."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Naujas slaptažodis"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Patvirtinti naują slaptažodį"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 ženklų ar daugiau."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Atnaujinti slaptažodį"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Atnaujinama…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Slaptažodžiai nesutampa."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Slaptažodis reikalauja bent 12 ženklų."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Slaptažodis atnaujintas"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Jūsų slaptažodis pakeistas, kitos sesijos atjungtos. Prisijunkite su nauju slaptažodžiu."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Tęsti į prisijungimą"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Nuoroda neteisinga"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Nuoroda neteisinga, pasibaigusi arba jau panaudota. Paprašykite naujos ir bandykite dar kartą."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Paprašyti naujos nuorodos"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Nuoroda tikrinama…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Darbo užmokesčio stebėjimas:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Programėlė skaičiuoja tikrus 2026 sulaikymus (federalinį Pub 15-T iš kiekvieno darbuotojo W-4, FICA su taikomomis ribomis, CA ir NY lenteles), stebi kiekvieną mokestinę prievolę su jos terminu ir rengia 941/940/W-2 darbo lapus. Ji nemoka darbuotojams atlyginimų, nerenka ir nedeklaruoja mokesčių — mokate patys iš prievolių sąrašo, sumos ir datos teisingos."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Prievolės"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Institucija"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Terminas"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Pažymėti kaip sumokėta"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Iš viso sukaupta (skola institucijoms)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Kiekvienas įrašytas mokėjimas savo mokestines prievoles padeda čia su jų terminais. Kiekvienai institucijai mokate patys (EFTPS / EDD / valstijos portalas) ir pažymite eilutę. Programėlė niekada nejuda pinigų."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Atšaukti mokėjimą"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Mokėjimas atšauktas (įrašytas kompensuojantis įrašas)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Bendra darbdavio kaina"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Darbo lapai (tik rengimas — čia niekada nedeklaruojama)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Darbuotojo mokesčių profilis"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Darbo valstija"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Mokesčių statusas"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 išlaikytiniai $/metai"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 kitos pajamos $/metai"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 atskaitymai $/metai"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 papildomas sulaikymas $/laikotarpis"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Daugiau nei vienas darbas (W-4 2 veiksmas)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 byloje"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Valstijos lengvatos"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Valstijos atskaitymų lengvatos (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Skyrius"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Mokėjimo diena"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA tarifai: CA 3,4% ir NY 4,1% (naujo darbdavio standartas) viduje; kitos valstijos tarifo prašo per API, kitaip rodo NOT_IMPLEMENTED — niekada tylaus nulio."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Išlaiko likusias įrašo reikšmes; tuštumos pildomos iš kito įrašo. Sujungtas įrašas išsaugomas (niekada neištrinamas) ir gali būti anuliuotas iš sujungimų istorijos."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API raktai, naudojimas ir dokumentacija atskiram duomenų valymo API — tas pats variklis kaip konsolė, per HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API raktai"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Išduoti naują raktą"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Sukurti raktą"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "API raktų dar nėra. API kviesti išduokite vieną aukščiau."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Atšaukti šį raktą?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Skambučiai su šiuo raktu sustoja nedelsiant. Negrįžtama."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Atšaukti raktą"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Raktas atšauktas"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Jūsų naujas API raktas"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Nukopijuokite dabar — visas raktas rodomas tik šį kartą jūsų saugumui ir niekada nesaugomas kaip atviras tekstas."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Naudojimas atsiranda čia, kai raktas atlieka pirmą skambutį."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Pagal raktą"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Siųskite savo raktą su kiekvienu skambučiu, kaip X-API-Key antraštę ar Bearer žetoną. Raktas mato tik savo sritį — sritis ateina iš rakto, niekada iš užklausos."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API raktas"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Ribos yra pagal raktą. Ribotas skambutis atsako 429 su Retry-After antrašte, kiekvienas skambutis — įskaitant atmestus — įrašomas naudojimo lape."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Šio rakto naudojimas, suskaičiuotas iš matavimo įrašų."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Planų ir kainų vitrinos konfigūracija."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Raktas dingęs, nežinomas ar atšauktas."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Sritis neturi aktyvios DataClean prenumeratos — atnaujinkite API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Rakto mėnesinė eilučių kvota baigta."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Apkrova viršija vieno skambučio dydžio ribą."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Apkrova sugadinta — siųskite rows arba csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Susieti savo DataClean raktą"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API naudoja savo raktą (prasideda mdck_). Įklijuokite savąjį čia, kad failus leistumėte per variklį: peržiūra, atsisiunčiamas pilnas valymas, dublikatų skenavimas ir pavieniai taisymai — kiekvienas skambutis matuojamas jūsų raktui."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Nepanašu į DataClean raktą — prasideda mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Raktas lieka tik šio puslapio atmintyje — niekada nesaugomas. Reikia rakto?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Neįskaitomos reikšmės išsaugomos, niekada nespėjamos. Naudojimas matuojamas pagal raktą, ribos atsako paprastais 429."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Gauti raktą"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Išduokite API raktą konsolėje. Rodomas vieną kartą, saugomas maišytas, tik jūsų sričiai."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Kiekvienas skambutis matuojamas — skambučiai, eilutės, pagal raktą ir galinį tašką — konsolės Naudojimo puslapyje."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Laikinos kainos — galutinės kainos nenustatytos."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Paskui {{price}} už kiekvienas papildomas 1 000 eilučių"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Mėnesinė kaina, apimanti abi puses. DataClean paruoštas naudoti šiandien."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Kasa bandomuoju režimu — niekas nelaikoma."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean yra Mind at Ease Solutions dalis. Demonstracinė versija nieko nesaugo; prenumeratas išrašo Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Pilnas DataClean API šiai sričiai — valymas, dublikatų šalinimas ir normalizavimas, matuojama pagal raktą, kiekvienas pakeitimas paaiškintas."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Suteikite savo sąrašams šiek tiek magijos"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Prenumerata, atrakinama tą akimirką, kai Stripe patvirtina jūsų mokėjimą — jokių nustatymo skambučių, jokio laukiamojo."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Pasirinkti planą"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Mokėjimas"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Paruošta"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Kviesdamas jūsų mokėjimą…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Internetinė kasa dar neatidaryta"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean paruoštas — tik šios srities mokėjimo raktas dar nepasuktas. Čia iš jūsų niekas negali būti nuskaičiuota ir neapsimetinėsime kitaip."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean jau atidarytas šiai sričiai"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Jūsų prenumerata yra {{status}}. Atidarykite konsolę raktui išduoti ir naudojimui matyti."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Atidaryti DataClean konsolę"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Atidaryti studiją"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ mėn"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Netrukus"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Prieinama dabar"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Stebėsena, apsauga ir automatiniai taisymai — parduodama paleidimo dieną."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Valymas, dublikatų šalinimas ir normalizavimas kiekvienam sąrašui, kurį sritis valdo."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Dvi apsaugos, viena kaina — paketas atidaromas su Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / mėn sutaupote"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} atskirai"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Pasirinkta"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Tęsti į mokėjimą"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Pradedama saugi kasa…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Kasa neprasidėjo — bandykite dar kartą."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Mokėjimai eina per Stripe — jūsų kortelė niekada neliečia mūsų serverių"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Atšaukite kada norite — prieiga iki apmokėto mėnesio pabaigos"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Jūsų sąrašai lieka jūsų — ištrinkite duomenis kada norite"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Bandomasis režimas — tikro sulaikymo nėra"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Esate viduje — sveiki atvykę į DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe patvirtino jūsų mokėjimą. Srities prieiga atsidaro kai tik ateina patvirtinimas — paprastai per sekundes."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean dabar aktyvus šioje srityje. Išduokite raktą ir naudokite jį."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Dar tvirtinama su Stripe — puslapis pats patikrina dar kartą arba atnaujinkite."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Atnaujinti būseną"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Jokių išlaidų, jokio pykčio"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Kasa atšaukta prieš mokėjimą. Jūsų planas čia, kai paruoštas."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Grįžti į planus"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Pakeliui dar viena apsauga"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite jungiasi į paketą su Empire Digital Data Clean paleidimo dieną — nariai sutaupo {{amount}} per mėnesį, palyginti su atskiru pirkimu."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Gaukite dvi nemokamas dovanas prisijungimui — jūsų visam laikui, plano nereikia. Išvalykite vieną tikrą failą ir gaukite pirmą ketvirčio įvertinimą raštu."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Pasakykite, kur metuose esate, ir mokesčių variklis parašys pirmą ketvirčio įvertinimą — sumos, skirstymas, mokėjimų tvarkaraštis ir darbo lapai už skaičių. Tik įvertinimai; niekada nieko nedeklaruojame."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Grynasis pelnas šiais metais iki šiol ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 atlyginimas, jei yra ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Jau atlikti numatomi mokėjimai ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} mokesčių modulis dar nesukurtas — jūsų įvertinimas apims tik federalinį mokestį ir tai pasakys aiškiai. Jis niekada neteigs, kad valstijos dalis yra $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Ketvirčio mokėjimų tvarkaraštis"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Saugaus uosto metinis mokėjimas"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Dovana ateina su kortele"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Failų valymą gauna visi — kortelės niekada. Rašytinis mokesčių įvertinimas ateina su kortelės opt-in: eikite į kortelę, dovana atrakinama, pirmas mokamas mėnuo perpus ir rekomendacijų prieiga nuo pirmos dienos. Bandyme išlaidų nėra; atšaukite iki pabaigos, niekada nenuskaičiuojama."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Vienas klausimas vienu metu, paprasta kalba — vadovas pildo tą patį kontrolinį sąrašą kalbėdamas. Mokesčių/teisės klausimai už nustatymo ribų keliauja pas žmogų, niekada neimprovizuojami."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} bendrinkite savo nuorodą. Klientas, atėjęs iš ten ir mokantis, yra jūsų rekomendacija — uždirbkite procentą to, kas tikrai sumokėta, iki trejų metų."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Pirmos trys mokančios jūsų rekomendacijos dar neatneša pinigų — bet trečioji duoda nemokamą mėnesį. Kai ketvirtas mokėtojas sumoka, tampate tinkamu, nuo tos dienos uždirbate iš visų. Komisijos nuo tinkamumo dienos; ankstesni mokėjimai neskaičiuojami — nieko atgal. Pirmų keturių laikrodžiai prasideda tinkamumo dieną; vėlesnių — jų pirmu mokėjimu. Tinkamumo mėnuo skaičiuojamas visas."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Dar ne — {{count}} iš {{goal}} mokančių."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Nemokamas mėnuo uždirbtas: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Ką uždirbate už rekomendaciją"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "iš sumokėto"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "tik už rekomendacijas, atvestas turint bent {{threshold}} aktyvius mokėtojus. Jie išlaiko ketvirtuosius metus visam laikui, net jei skaičius krenta; jei nukrentate žemiau slenksčio, turite {{grace}} mėnesius pakilti, kol nauji sustoja."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Uždirbate tik iš tikrai surinktų pinigų — niekada iš sąskaitų faktūrų ar pažadų. Grąžinimo/chargeback atveju komisija koreguojama arba grąžinama; jei jums jau sumokėta, ji grįžta kaip neigiamas koregavimas kitame jūsų mokėjime. Jūsų komisija gyvena, kol rekomendacija moka: sustoja atšaukus; jei grįžta laikrodžiui veikiant, tęsia ten, kur sustojo — laikrodis niekada nepaleidžiamas iš naujo."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Dabar uždirbate {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Uždarbis tampa mokėtinas po {{days}} dienų, mokėjimai mėnesiniai."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Mokėjimo bėgiai dar neatidaryti — bėgiai (banko pavedimas ar Stripe) nesusieti, todėl šiandien niekas nesiunčiama. Jūsų uždarbis kaupiasi ir tampa mokėtinas pagal aukščiau esantį tvarkaraštį; skyrius įvardys metodus, kai bėgiai susies."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Uždirbta {{earned}} · Mokėtina {{payable}} · Sumokėta {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Savirekomendacija neskaičiuojama, vienas mokėjimas niekada neuždirba dvigubai. Patvirtintas piktnaudžiavimas — įskaitant dublikatų paskyras programai apgauti — šalina jus iš programos: pirmą tris mėnesius, antrą visam laikui. Tik iš programos — niekada iš jūsų {{site}} paskyros."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Platformos kredencialai"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Kredencialai, kad kiekvienas produktas praneštų rekomendacijų veiklą šiam prieglobai. Kiekvienas kalba už visą produktą, ne už vieną sritį."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Platformos kredencialai priklauso srities savininkui."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Išduoti kredencialus"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platforma"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Etiketė"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "pvz. AI Office gamyba"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Baigiasi (dienomis)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Išduoti kredencialus"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Esami kredencialai"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Platformos kredencialų dar nėra."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "Kliento ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Sukurtas"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Baigiasi"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Būsena"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Paskutinis naudojimas"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Operacijos"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktyvus"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Atšauktas"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Pasibaigęs"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Niekada"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Pasukti"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Atšaukti"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Pasukti šiuos kredencialus? Sena reikšmė sustoja nedelsiant, nauja rodoma tik vieną kartą."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Atšaukti šiuos kredencialus? Produktas, kuris juos naudoja, nedelsiant sustabdo sinchronizavimą. Negrįžtama."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Jūsų nauji kredencialai — nukopijuokite dabar"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Jūsų pasukti kredencialai — nukopijuokite dabar"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Vienintelis momentas, kai rodomi pilni kredencialai. Saugomi maišyti, daugiau niekada nerodomi — nukopijuokite dabar ir išsaugokite produkto nustatymuose."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopijuoti"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Nukopijuota"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Paruošta"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Kredencialai išduoti"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Kredencialai pasukti"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Kredencialai atšaukti"
     }
   }
 }

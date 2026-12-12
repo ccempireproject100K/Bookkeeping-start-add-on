@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Kalbėdami galite sakyti: kitas · praleisti · atgal · sustabdyti.",
+  "dictation.denied": "Mikrofonas užblokuotas, todėl rašykite. Norėdami naudoti balsą, naršyklės nustatymuose leiskite mikrofoną.",
+  "dictation.error": "Balso įrašymas sustojo. Bandykite dar kartą arba rašykite.",
+  "dictation.fillByTalking": "Pildyti kalbant",
+  "dictation.langError": "Naršyklė negirdi šia kalba. Balso pildymas sustojo — pakeiskite puslapio kalbą arba toliau rašykite.",
+  "dictation.listening": "Klausoma… kalbėkite dabar",
+  "dictation.privacy": "Jūsų naršyklė (Apple arba Google) paverčia balsą tekstu. Mind at Ease Solutions gauna tik tekstą, kurį išsaugote.",
+  "dictation.stop": "Sustabdyti",
+  "dictation.tapToTalk": "Palieskite kalbėti",
+  "dictation.unsupported": "Ši naršyklė neturi balso įrašymo. Rašykite arba naudokite telefono klaviatūros mikrofono mygtuką.",
+  "dictation.walkDone": "Paruošta — viską patikrinkite ir paspauskite toliau esantį mygtuką baigti. Nieko neišsiųsta.",
+  "dictation.walkPrompt": "{{label}} — kalbėkite dabar arba sakykite „kitas“, kad praleistumėte.",
+  "dictation.walkStopped": "Balso pildymas sustojo. Nieko neišsiųsta — patikrinkite formą ir baikite patys mygtuku.",
+  "dictation.browserNote": "Balso įrašymas ateina iš naršyklės — veikia Chrome ir Edge, gali skirtis Safari, nėra Firefox. Rašymas veikia visada.",
+  "dictation.browserNoteService": "Balso įrašymas veikia Chrome, Edge ir Firefox, gali skirtis Safari. Rašymas veikia visada.",
+  "dictation.privacyService": "Jūsų balsas keliauja į mūsų balso tarnybą (Cloudflare) ir paverčiamas tekstu. Ši svetainė neįrašo to, ką sakote."
+}
