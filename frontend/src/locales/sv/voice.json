@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Medan du pratar kan du säga: nästa · hoppa över · tillbaka · stopp.",
+  "dictation.denied": "Mikrofonen är blockerad, så skriv. För att använda rösten, tillåt mikrofonen i webbläsarinställningarna.",
+  "dictation.error": "Röstinmatning stoppad. Försök igen, eller skriv.",
+  "dictation.fillByTalking": "Fyll i genom att prata",
+  "dictation.langError": "Webbläsaren kan inte lyssna på detta språk. Röstfyllning stoppad — byt sidans språk eller fortsätt skriva.",
+  "dictation.listening": "Lyssnar… prata nu",
+  "dictation.privacy": "Din webbläsare (Apple eller Google) gör om röst till text. Mind at Ease Solutions tar bara emot texten du behåller.",
+  "dictation.stop": "Stopp",
+  "dictation.tapToTalk": "Tryck för att prata",
+  "dictation.unsupported": "Röstinmatning finns inte i denna webbläsare. Skriv, eller använd mikrofonknappen på telefonens tangentbord.",
+  "dictation.walkDone": "Klart — kolla allt och tryck på knappen nedan för att avsluta. Inget har skickats.",
+  "dictation.walkPrompt": "{{label}} — prata nu, eller säg “nästa” för att hoppa över.",
+  "dictation.walkStopped": "Röstfyllning stoppad. Inget skickat — kolla formuläret och avsluta själv med knappen.",
+  "dictation.browserNote": "Röstinmatning kommer från webbläsaren — fungerar i Chrome och Edge, kan skilja i Safari, finns inte i Firefox. Att skriva fungerar alltid.",
+  "dictation.browserNoteService": "Röstinmatning fungerar i Chrome, Edge och Firefox, kan skilja i Safari. Att skriva fungerar alltid.",
+  "dictation.privacyService": "Din röst skickas till vår rösttjänst (Cloudflare) och blir text. Inget du säger spelas in av denna webbplats."
+}
