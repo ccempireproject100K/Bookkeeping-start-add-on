@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Samtang mosulti mahimo nimong isulti: sunod · laktawi · balik · hunong.",
+  "dictation.denied": "Ang mikropono gibabagan, mao nga mag-type. Aron mogamit og tingog, tugoti ang mikropono sa mga setting sa browser.",
+  "dictation.error": "Mihunong ang pagrekord sa tingog. Sulayi pag-usab o mag-type.",
+  "dictation.fillByTalking": "Pun-a pinaagi sa pagsulti",
+  "dictation.langError": "Ang browser dili makadungog niini nga pinulongan. Mihunong ang pagpuno sa tingog — usba ang pinulongan sa panid o padayon sa pag-type.",
+  "dictation.listening": "Namati… mosulti karon",
+  "dictation.privacy": "Ang imong browser (Apple o Google) naghimo sa tingog ngadto sa teksto. Ang madawat lamang sa Mind at Ease Solutions kay ang teksto nga imong gitipigan.",
+  "dictation.stop": "Hunong",
+  "dictation.tapToTalk": "Pag-tap aron mosulti",
+  "dictation.unsupported": "Kini nga browser walay pagrekord sa tingog. Mag-type o gamita ang butones sa mikropono sa keyboard sa telepono.",
+  "dictation.walkDone": "Andam — susiha ang tanan ug ipadayon ang butones sa ubos aron mahuman. Walay gipadala.",
+  "dictation.walkPrompt": "{{label}} — mosulti karon o isulti ang “sunod” aron laktawan.",
+  "dictation.walkStopped": "Mihunong ang pagpuno sa tingog. Walay gipadala — susiha ang porma ug tapusa mismo uban ang butones.",
+  "dictation.browserNote": "Ang pagrekord sa tingog gikan sa browser — molihok sa Chrome ug Edge, mahimong magkalainlain sa Safari, wala sa Firefox. Ang pag-type kanunay molihok.",
+  "dictation.browserNoteService": "Ang pagrekord sa tingog molihok sa Chrome, Edge ug Firefox, mahimong magkalainlain sa Safari. Ang pag-type kanunay molihok.",
+  "dictation.privacyService": "Ang imong tingog moadto sa among serbisyo sa tingog (Cloudflare) ug mahimong teksto. Kini nga site wala magrekord sa imong gisulti."
+}
