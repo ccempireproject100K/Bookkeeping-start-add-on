@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Gapirganda aytishingiz mumkin: keyingi · o'tkazib yuborish · orqaga · to'xtatish.",
+  "dictation.denied": "Mikrofon bloklangan, shuning uchun yozing. Ovozdan foydalanish uchun brauzer sozlamalarida mikrofonga ruxsat bering.",
+  "dictation.error": "Ovoz yozish to'xtadi. Qayta urinib ko'ring yoki yozing.",
+  "dictation.fillByTalking": "Gapirib to'ldirish",
+  "dictation.langError": "Brauzer bu tilda eshitmaydi. Ovoz to'ldirish to'xtadi — sahifa tilini o'zgartiring yoki yozishda davom eting.",
+  "dictation.listening": "Tinglamoqda… hozir gapiring",
+  "dictation.privacy": "Brauzeringiz (Apple yoki Google) ovozni matnga aylantiradi. Mind at Ease Solutions faqat saqlagan matningizni oladi.",
+  "dictation.stop": "To'xtatish",
+  "dictation.tapToTalk": "Gapirish uchun bosing",
+  "dictation.unsupported": "Bu brauzerda ovoz yozish yo'q. Yozing yoki telefon klaviaturasidagi mikrofon tugmasidan foydalaning.",
+  "dictation.walkDone": "Tayyor — hammasini tekshiring va tugatish uchun pastdagi tugmani bosing. Hech narsa yuborilmadi.",
+  "dictation.walkPrompt": "{{label}} — hozir gapiring yoki o'tkazib yuborish uchun “keyingi” deng.",
+  "dictation.walkStopped": "Ovoz to'ldirish to'xtadi. Hech narsa yuborilmadi — shaklni tekshiring va tugma bilan o'zingiz tugating.",
+  "dictation.browserNote": "Ovoz yozish brauzerdan — Chrome va Edge'da ishlaydi, Safari'da farq qilishi mumkin, Firefox'da yo'q. Yozuv har doim ishlaydi.",
+  "dictation.browserNoteService": "Ovoz yozish Chrome, Edge va Firefox'da ishlaydi, Safari'da farq qilishi mumkin. Yozuv har doim ishlaydi.",
+  "dictation.privacyService": "Ovozingiz ovoz xizmatimizga (Cloudflare) borib matnga aylanadi. Bu sayt aytganingizni yozmaydi."
+}
