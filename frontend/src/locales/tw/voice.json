@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Bere a woreakasa wobetumi aka: nea edi hɔ · twa ho · san bra · gyae.",
+  "dictation.denied": "Wɔasi mikrofon, enti kyerɛw. Sɛ wode nne di dwuma a, ma mikrofon ho kwan wɔ browser nhyehyɛeɛ mu.",
+  "dictation.error": "Nne ho kyerɛw agyae. Sɔ hwɛ bio anaa kyerɛw.",
+  "dictation.fillByTalking": "Hyɛ mu wɔ kasa mu",
+  "dictation.langError": "Browser nte saa kasa yi mu. Nne ho hyɛmu agyae — sesa krataa no kasa anaa kɔ so kyerɛw.",
+  "dictation.listening": "Ɛretie… kasa seesei",
+  "dictation.privacy": "Wo browser (Apple anaa Google) dane nne ma ɛyɛ nsɛm. Mind at Ease Solutions nya nsɛm a wokora nko.",
+  "dictation.stop": "Gyae",
+  "dictation.tapToTalk": "Ka na kasa",
+  "dictation.unsupported": "Saa browser yi nni nne ho kyerɛw. Kyerɛw anaa fa telefon keyboard so mikrofon bɔtn no di dwuma.",
+  "dictation.walkDone": "Yɛ ready — hwɛ nyinaa na mia bɔtn a ɛwɔ ase no na wie. Wɔannsoma biribiara.",
+  "dictation.walkPrompt": "{{label}} — kasa seesei anaa ka “nea edi hɔ” na twa ho.",
+  "dictation.walkStopped": "Nne ho hyɛmu agyae. Wɔannsoma biribiara — hwɛ fɔm no na fa bɔtn no wie wo ankasa.",
+  "dictation.browserNote": "Nne ho kyerɛw firi browser — ɛyɛ adwuma wɔ Chrome ne Edge, ebetumi asesa wɔ Safari, ɛnni Firefox. Kyerɛw yɛ adwuma daa.",
+  "dictation.browserNoteService": "Nne ho kyerɛw yɛ adwuma wɔ Chrome, Edge ne Firefox, ebetumi asesa wɔ Safari. Kyerɛw yɛ adwuma daa.",
+  "dictation.privacyService": "Wo nne kɔ yɛn nne ho dwumadie (Cloudflare) na dane nsɛm. Saa site yi nkyerɛw deɛ wokasa."
+}
