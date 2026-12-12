@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "እትዛረብ ከለኻ ክትብል ትኽእል: ዝመጽእ · ሕለፍ · ተመለስ · ኣቁም።",
+  "dictation.denied": "ማይክሮፎን ተዐጽዩ ስለዚ ጽሓፍ። ድምጺ ንምጥቃም ኣብ ምምርሕ ብራውዘር ማይክሮፎን ፍቀድ።",
+  "dictation.error": "ምቅዳሕ ድምጺ ቆይሉ። እንደገና ፈትን ወይ ጽሓፍ።",
+  "dictation.fillByTalking": "ብምዝራብ ምላእ",
+  "dictation.langError": "ብራውዘር ብዚ ቋንቋ ኣይሰምዕን። ምምላእ ድምጺ ቆይሉ — ቋንቋ ገጽ ቀይር ወይ ብጽሕፈት ቀጽል።",
+  "dictation.listening": "ይሰምዕ ኣሎ… ሕጂ ዛረብ",
+  "dictation.privacy": "ብራውዘርኻ (Apple ወይ Google) ድምጺ ጽሑፍ ይገብሮ። Mind at Ease Solutions ጥራይ እትሕዞ ጽሑፍ ይረኽብ።",
+  "dictation.stop": "ኣቁም",
+  "dictation.tapToTalk": "ንምዝራብ ንኻእ",
+  "dictation.unsupported": "እዚ ብራውዘር ምቅዳሕ ድምጺ የለን። ጽሓፍ ወይ ቁልፊ ማይክሮፎን ኪቦርድ ቴሌፎን ተጠቀም።",
+  "dictation.walkDone": "ድሉው — ኩሉ መርምር ንምውዳእ ታሕተዋይ ቁልፊ ጫን። ዝኾነ ኣይተላእከን።",
+  "dictation.walkPrompt": "{{label}} — ሕጂ ዛረብ ወይ ንምሕላፍ “ዝመጽእ” በል።",
+  "dictation.walkStopped": "ምምላእ ድምጺ ቆይሉ። ዝኾነ ኣይተላእከን — ቅጽ መርምር ባዕልኻ ብቁልፊ ውድእ።",
+  "dictation.browserNote": "ምቅዳሕ ድምጺ ካብ ብራውዘር እዩ — ኣብ Chrome Edge ይሰርሕ, ኣብ Safari ክፈላለ ይኽእል, ኣብ Firefox የለን። ጽሕፈት ኩሉ ግዜ ይሰርሕ።",
+  "dictation.browserNoteService": "ምቅዳሕ ድምጺ ኣብ Chrome, Edge Firefox ይሰርሕ, ኣብ Safari ክፈላለ ይኽእል። ጽሕፈት ኩሉ ግዜ ይሰርሕ።",
+  "dictation.privacyService": "ድምጽኻ ናብ ድምጺ ኣገልግሎትና (Cloudflare) ይኸይድ ጽሑፍ ይኸውን። እዚ ወብሳይት እትዛረቦ ኣይመዝግብን።"
+}
