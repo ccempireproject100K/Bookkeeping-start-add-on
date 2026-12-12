@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Boo waxee mën nga wax: li toop · soril · dellu · taxaw.",
+  "dictation.denied": "Mikro bi tëj nañ, kon bind. Ngir jëfandikoo kàddu, bayiil mikro bi ci montal browser bi.",
+  "dictation.error": "Njang mi taxaw na. Jéema kaat walla bind.",
+  "dictation.fillByTalking": "Feesal ci wax",
+  "dictation.langError": "Browser bi déggul ci làkk bii. Feesal ci kàddu taxaw na — soppi làkku paas bi walla kontine ci bind.",
+  "dictation.listening": "Mingiy déglu… wax legi",
+  "dictation.privacy": "Sa browser (Apple walla Google) soppi kàddu mu bind. Mind at Ease Solutions jël nañ bind bu nga denc rekk.",
+  "dictation.stop": "Taxaw",
+  "dictation.tapToTalk": "Laal ngir wax",
+  "dictation.unsupported": "Bii browser amul njang mi. Bind walla jëfandikoo butoŋ mikro clavier telefon bi.",
+  "dictation.walkDone": "Paré — xool lépp te cuq butoŋ bu ci suuf ngir jeexal. Yónnee wuñu dara.",
+  "dictation.walkPrompt": "{{label}} — wax legi walla wax “li toop” ngir soril.",
+  "dictation.walkStopped": "Feesal ci kàddu taxaw na. Yónnee wuñu dara — xool formu bi te jeexalal sa bopp ak butoŋ bi.",
+  "dictation.browserNote": "Njang mi joge nañ ci browser bi — liggéey nañ ci Chrome ak Edge, mën nañ soppi ci Safari, amul ci Firefox. Bind liggéey nañ saa su nekk.",
+  "dictation.browserNoteService": "Njang mi liggéey nañ ci Chrome, Edge ak Firefox, mën nañ soppi ci Safari. Bind liggéey nañ saa su nekk.",
+  "dictation.privacyService": "Sa kàddu dem nañ ci sunu servis kàddu (Cloudflare) te soppi nañ ku bind. Bii site du njang li nga wax."
+}
