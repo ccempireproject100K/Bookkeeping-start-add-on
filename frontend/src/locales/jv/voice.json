@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Nalika ngomong bisa kandha: sabanjure · lewati · bali · mandheg.",
+  "dictation.denied": "Mikrofon diblokir, mula nulis. Kanggo nggunakake swara, idinana mikrofon ing setelan browser.",
+  "dictation.error": "Rekaman swara mandheg. Coba maneh utawa nulis.",
+  "dictation.fillByTalking": "Isenana kanthi ngomong",
+  "dictation.langError": "Browser ora krungu ing basa iki. Isen swara mandheg — owahi basa kaca utawa terus nulis.",
+  "dictation.listening": "Ngrungokake… ngomong saiki",
+  "dictation.privacy": "Browser-mu (Apple utawa Google) ngowahi swara dadi teks. Mind at Ease Solutions mung nampa teks sing koksimpan.",
+  "dictation.stop": "Mandheg",
+  "dictation.tapToTalk": "Tutul kanggo ngomong",
+  "dictation.unsupported": "Browser iki ora ana rekaman swara. Nulis utawa gunakake tombol mikrofon keyboard telpon.",
+  "dictation.walkDone": "Siyap — priksa kabeh lan pencet tombol ing ngisor kanggo ngrampungake. Ora ana sing dikirim.",
+  "dictation.walkPrompt": "{{label}} — ngomong saiki utawa kandha “sabanjure” kanggo nglewati.",
+  "dictation.walkStopped": "Isen swara mandheg. Ora ana sing dikirim — priksa formulir lan rampungake dhewe nganggo tombol.",
+  "dictation.browserNote": "Rekaman swara saka browser — mlaku ing Chrome lan Edge, bisa beda ing Safari, ora ana ing Firefox. Nulis tansah mlaku.",
+  "dictation.browserNoteService": "Rekaman swara mlaku ing Chrome, Edge lan Firefox, bisa beda ing Safari. Nulis tansah mlaku.",
+  "dictation.privacyService": "Swaramu menyang layanan swara kita (Cloudflare) lan dadi teks. Situs iki ora nyathet sing kokomongake."
+}
