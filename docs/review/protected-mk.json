@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Сметководител / Данок pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Ресетирајте лозинка"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Внесете е-пошта на сметката, ќе испратиме врска за нова лозинка."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Е-пошта"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Испратете ми врска"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Се испраќа…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Проверете го сандачето"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Ако за таа е-пошта има сметка, врската е на пат. Валидна 1 час."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Назад на најава"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Внесете ја вашата е-адреса"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Поставете нова лозинка"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Изберете нова лозинка за сметката."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Нова лозинка"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Потврдете ја новата лозинка"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 знаци или повеќе."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Ажурирај лозинка"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Се ажурира…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Лозинките не се совпаѓаат."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Лозинката бара најмалку 12 знаци."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Лозинката ажурирана"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Лозинката е променета, другите сесии се одјавени. Најавете се со новата лозинка."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Продолжи на најава"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Врската е неважечка"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Врската е неважечка, истечена или веќе употребена. Побарајте нова и обидете се повторно."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Побарај нова врска"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Проверка на врска…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Следење на плати:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Апликацијата пресметува вистинско задржување 2026 (федерално Pub 15-T од W-4 на секој вработен, FICA со применет плафон, табели CA и NY), следи секоја даночна обврска со рок и подготвува работни хартии 941/940/W-2. Не им плаќа на вработените, не уплатува данок и не поднесува — вие плаќате сами по списокот на обврски, па износите и датумите се точни."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Обврски"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Орган"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Рок"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Маркирај како платено"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Вкупно натрупано (должи на органи)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Секое прокнижено пуштање ги става своите даночни обврски со рокови овде. Платете му на секој орган сами (EFTPS / EDD / портал на држава) и маркирајте го редот. Апликацијата никогаш не движи пари."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Преврти пуштање"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Пуштањето превртено (компензациски запис прокнижен)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Вкупен трошок работодавач"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Работни хартии (само подготовка — никогаш не се поднесуваат овде)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Даночен профил вработен"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Работна држава"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Даночен статус"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 издржувани $/година"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 друг доход $/година"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 одбитоци $/година"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 дополнително задржување $/период"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Повеќе работи (W-4 Чекор 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 во датотека"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Државни ослободувања"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Државни ослободувања одбитоци (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Оддел"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Датум на плаќање"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Стапки SUTA: CA 3,4% и NY 4,1% (стандард нов работодавач) вградени; другите држави бараат стапка преку API инаку покажуваат NOT_IMPLEMENTED — никогаш тивка нула."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Преживеаниот запис ги чува своите вредности; празнините се полнат од другиот запис. Споениот запис се чува (никогаш не се брише) и може да се врати од историјата на спојувања."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API клучеви, користење и документи за самостојниот API за чистење податоци — ист мотор како конзолата, преку HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API клучеви"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Издај нов клуч"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Создај клуч"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Сè уште нема API клучеви. Издадете горе за да го викате API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Да се отповика овој клуч?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Повиците со овој клуч запираат веднаш. Неповратно."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Отповикај клуч"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Клучот отповикан"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Вашиот нов API клуч"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Копирајте сега — заради вашата безбедност, целиот клуч се прикажува само овој пат и никогаш не се чува како обичен текст."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Користењето се појавува овде штом клучот го направи првиот повик."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "По клуч"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Испраќајте го клучот при секој повик, како X-API-Key заглавие или Bearer токен. Клучот гледа само свој простор — просторот доаѓа од клучот, никогаш од барањето."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API клуч"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Лимитите се по клуч. Ограничениот повик одговара 429 со заглавие Retry-After, а секој повик — вклучувајќи одбиени — се запишува во табот Користење."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Користењето на овој клуч, изброено од записите за мерење."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Конфигурација план и цени на витрина."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Клучот недостасува, непознат или отповикан."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Претплатата DataClean на просторот не е активна — обновете за да го користите API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Месечната квота редови на клучот е потрошена."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Товарот ја надминува границата на големина по повик."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Товарот е оштетен — испратете rows или csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Поврзете го вашиот DataClean клуч"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API користи сопствен клуч (започнува со mdck_). Залепете го вашиот овде за да пуштите датотеки низ моторот: преглед, целосно чистење за преземање, скенирање дупликати и поединечни поправки — секој повик измерен на вашиот клуч."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Не личи на DataClean клуч — започнува со mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Клучот останува само во меморијата на овој таб — никогаш не се чува. Ви треба клуч?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Нечитливите вредности се чуваат, никогаш не се погодуваат. Користењето се мери по клуч, лимитите одговараат со обични 429."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Земете клуч"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Издадете API клуч во конзолата. Се прикажува еднаш, се чува хаширано, само на вашиот простор."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Секој повик се мери — повици, редови, по клуч и крајна точка — на страницата Користење на конзолата."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Привремени цени — финалните цени неопределени."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Потоа {{price}} за секои 1.000 дополнителни редови"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Една месечна цена ги покрива двете половини. DataClean подготвен за употреба денес."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Плаќањето во тест режим — ништо не се наплатува."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean е дел од Mind at Ease Solutions. Демото не чува ништо; претплатите се фактурираат преку Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Целосниот DataClean API за овој простор — чистење, отстранување дупликати и нормализација, измерено по клуч, секоја промена објаснета."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Дајте им на списоците малку магија"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Една претплата, вклучена во мигот кога Stripe ќе ја потврди вашата уплата — без повици за поставување, без чекална."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Изберете план"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Плаќање"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Готово"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Го повикува вашето плаќање…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Онлајн плаќањето сè уште не е вклучено"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "Самиот DataClean е подготвен — само прекинувачот за плаќање на овој простор сè уште не е вклучен. Ништо овде не може да ви наплати, и нема да се преправаме."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean е веќе вклучен за овој простор"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Претплатата ви е {{status}}. Отворете ја конзолата за да издадете клучеви и видите користење."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Отворете ја конзолата DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Отвори Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ месец"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Наскоро"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Достапно сега"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Следење, заштита и автоматска поправка — во продажба на денот на пуштање."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Чистење, отстранување дупликати и нормализација на секој список што го работи просторот."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Двајца чувари, една цена — пакетот се отвора со Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Заштедувате {{amount}} / месец"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} одделно"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Избрано"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Продолжи кон плаќање"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Стартува безбедно плаќање…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Плаќањето не стартуваше — обидете се повторно."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Плаќањата одат преку Stripe — вашата картичка никогаш не ги допира нашите сервери"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Откажете кога сакате — пристап до крајот на платениот месец"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Вашите списоци остануваат ваши — избришете ги податоците кога сакате"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Тест режим — никакво реално наплатување"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Внатре сте — добредојдовте во DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ја потврди вашата уплата. Пристапот до просторот се вклучува штом пристигне потврдата — обично за секунди."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean активен во овој простор токму сега. Издадете клуч и користете."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Сè уште потврдува со Stripe — страницата сама повторно проверува, или притиснете освежи."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Освежи статус"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Без такса, без лутина"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Плаќањето откажано пред плаќање. Вашиот план останува овде кога ќе бидете подготвени."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Назад на планови"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Уште еден чувар на пат"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite влегува во пакетот со Empire Digital Data Clean на денот на пуштање — членовите заштедуваат {{amount}}/мес. во однос на одделно купување."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Два бесплатни подароци за приклучување — ваши засекогаш, без план. Исчистете една вистинска датотека и земете ја вашата прва тримесечна проценка писмено."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Кажете грубо каде стои годината и даночниот мотор ја пишува вашата прва тримесечна проценка — суми, разбивка, распоред на плаќања и работните хартии зад бројките. Само проценки; никогаш ништо не поднесуваме."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Нето добивка годината досега ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 плати, ако има ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Извршени проценети плаќања ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Даночниот модул {{state}} сè уште не е изграден — вашата проценка ќе покрие само федерален данок и ќе го каже јасно. Никогаш нема да се преправа дека штатскиот дел е $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Тримесечен распоред на плаќања"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Годишно плаќање safe-harbor"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Подарокот доаѓа со вратата за картичка"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Чистењето на датотека го добиваат сите — картичка никогаш. Писмената даночна проценка доаѓа со opt-in на картичка: одете на вратата за картичка и подарокот се отклучува, со половина прв платен месец и пристап до препораки од првиот ден. Без наплата во пробата; откажете пред крајот и никогаш не ви се наплатува."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Едно прашање одеднаш, на едноставен јазик — водичот ја пополнува истата контролна листа зборувајќи. Даночните или правните прашања надвор од поставувањето одат кај човек, никогаш импровизирано."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Споделете ја вашата {{site}} врска. Кој влегува преку неа и станува клиент што плаќа е ваша препорака — и заработувате процент од сè што реално плаќа, до три години."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Вашите први три платени препораки сè уште не носат пари — но третата ви дава бесплатен месец. Кога четвртата платена ќе плати, се квалификувате и од тој ден заработувате на сите. Провизиите течат од денот на квалификација; претходните плаќања не се бројат — ништо ретроактивно. Часовниците на првите четири започнуваат на денот на квалификација; на следните при прво плаќање. Месецот на квалификација се брои целосно."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Сè уште не — {{count}} од {{goal}} платени."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Заработен бесплатен месец: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Што заработувате по препорака"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "од тоа што плаќаат"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "само за препораки донесени додека имате {{threshold}} или повеќе активни платени. Четвртата година ја држат засекогаш, дури и бројот да ви падне; ако падне под прагот, имате {{grace}} месеци да се искачите пред новите да запрат."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Заработувате само на реално собрани пари — никогаш на фактури или ветувања. При враќање или chargeback провизијата се прилагодува или се врти; ако веќе ви е исплатена, се враќа како негативна корекција во следната исплата. Вашата провизија живее додека препораката плаќа: при откажување запира; врати ли се со часовникот во тек продолжува од каде што стигнал — часовникот никогаш не стартува одново."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Сега заработувате {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Заработката станува исплатлива {{days}} дена по заработувањето, исплатите месечни."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Шините за исплата сè уште не се вклучени — шините (банкарски трансфер или Stripe) не се поврзани па денес ништо не се испраќа. Вашата заработка расте и станува исплатлива по горниот распоред; кога ќе се поврзат шините, делот ќе ги именува методите."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Заработено {{earned}} · Исплатливо {{payable}} · Исплатено {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Самопрепораката не се брои, а едно плаќање никогаш не заработува двојно. Потврдената злоупотреба — вклучувајќи дупликат сметки за измама на програмата — ве вади од програмата: три месеца прв пат, засекогаш втор. Само од програмата — никогаш од вашата {{site}} сметка."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Акредитиви на платформа"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Акредитиви со кои секој производ ѝ пријавува на домаќинот своја активност на препораки. Секој зборува за цел производ, не еден простор."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Акредитивите на платформата му припаѓаат на сопственикот на просторот."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Издај акредитиви"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Платформа"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Етикета"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "на пр. AI Office производство"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Истекува за (дена)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Издај акредитиви"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Постоечки акредитиви"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Сè уште нема акредитиви на платформа."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID клиент"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Создаден"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Истекува"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Статус"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Последно користено"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Дејства"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Активно"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Отповикано"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Истечено"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Никогаш"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "од {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Ротирај"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Отповикај"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Да се ротираат овие акредитиви? Старата вредност запира веднаш, новата се прикажува еднаш."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Да се отповикаат овие акредитиви? Производот што користи веднаш престанува да синхронизира. Неповратно."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Вашите нови акредитиви — копирајте сега"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Вашите ротирани акредитиви — копирајте сега"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Единствен пат кога се прикажуваат целосни акредитиви. Зачувани хаширано, никогаш не се прикажуваат повторно — копирајте сега и зачувајте во поставките на производот."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Копирај"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Копирано"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Готово"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Акредитивите издадени"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Акредитивите ротирани"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Акредитивите отповикани"
     }
   }
 }
