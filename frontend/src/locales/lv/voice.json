@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Runājot varat teikt: tālāk · izlaist · atpakaļ · apturēt.",
+  "dictation.denied": "Mikrofons ir bloķēts, tāpēc rakstiet. Lai izmantotu balsi, pārlūkprogrammas iestatījumos atļaujiet mikrofonu.",
+  "dictation.error": "Balss ierakstīšana apstājās. Mēģiniet vēlreiz vai rakstiet.",
+  "dictation.fillByTalking": "Aizpildīt runājot",
+  "dictation.langError": "Pārlūkprogramma nedzird šajā valodā. Balss aizpildīšana apstājās — mainiet lapas valodu vai turpiniet rakstīt.",
+  "dictation.listening": "Klausās… runājiet tūlīt",
+  "dictation.privacy": "Jūsu pārlūkprogramma (Apple vai Google) pārvērš balsi tekstā. Mind at Ease Solutions saņem tikai tekstu, ko saglabājat.",
+  "dictation.stop": "Apturēt",
+  "dictation.tapToTalk": "Pieskarieties, lai runātu",
+  "dictation.unsupported": "Šai pārlūkprogrammai nav balss ierakstīšanas. Rakstiet vai izmantojiet tālruņa tastatūras mikrofona pogu.",
+  "dictation.walkDone": "Gatavs — pārbaudiet visu un nospiediet tālāk esošo pogu, lai pabeigtu. Nekas nav nosūtīts.",
+  "dictation.walkPrompt": "{{label}} — runājiet tūlīt vai sakiet “tālāk”, lai izlaistu.",
+  "dictation.walkStopped": "Balss aizpildīšana apstājās. Nekas nav nosūtīts — pārbaudiet veidlapu un pabeidziet paši ar pogu.",
+  "dictation.browserNote": "Balss ierakstīšana nāk no pārlūkprogrammas — darbojas Chrome un Edge, var atšķirties Safari, nav Firefox. Rakstīšana darbojas vienmēr.",
+  "dictation.browserNoteService": "Balss ierakstīšana darbojas Chrome, Edge un Firefox, var atšķirties Safari. Rakstīšana darbojas vienmēr.",
+  "dictation.privacyService": "Jūsu balss nonāk mūsu balss pakalpojumā (Cloudflare) un tiek pārvērsta tekstā. Šī vietne neieraksta to, ko sakāt."
+}
