@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Dema diaxivî tu dikarî bibêjî: paşê · derbas bike · vegere · rawestîne.",
+  "dictation.denied": "Mîkrofon hatîye astengkirin, lewma binivîse. Ji bo bikaranîna deng, di mîhengên gerokê de destûrê bide mîkrofonê.",
+  "dictation.error": "Tomarkirina deng sekinî. Dîsa biceribîne an binivîse.",
+  "dictation.fillByTalking": "Bi axaftinê tije bike",
+  "dictation.langError": "Gerok bi vê zimanî nabihîze. Tijekirina deng sekinî — zimanê rûpelê biguherîne an bi nivîsînê berdewam bike.",
+  "dictation.listening": "Guhdarî dike… niha biaxive",
+  "dictation.privacy": "Geroka te (Apple an Google) deng dike nivîs. Mind at Ease Solutions tenê nivîsa ku tu diparêzî distîne.",
+  "dictation.stop": "Rawestîne",
+  "dictation.tapToTalk": "Ji bo axaftinê dest lê de",
+  "dictation.unsupported": "Vê gerokê tomarkirina deng tune. Binivîse an bişkok mîkrofonê ya klavyeya telefonê bikar bîne.",
+  "dictation.walkDone": "Amade — hemûyan kontrol bike û ji bo bidawîkirinê bişkok li jêr pê bike. Tiştek nehat şandin.",
+  "dictation.walkPrompt": "{{label}} — niha biaxive an ji bo derbaskirinê “paşê” bêje.",
+  "dictation.walkStopped": "Tijekirina deng sekinî. Tiştek nehat şandin — formê kontrol bike û bixwe bi bişkokê biqedîne.",
+  "dictation.browserNote": "Tomarkirina deng ji gerokê ye — di Chrome û Edge de dixebite, dibe di Safari de cuda be, di Firefox de tune. Nivîsîn herdem dixebite.",
+  "dictation.browserNoteService": "Tomarkirina deng di Chrome, Edge û Firefox de dixebite, dibe di Safari de cuda be. Nivîsîn herdem dixebite.",
+  "dictation.privacyService": "Dengê te diçe xizmeta me ya deng (Cloudflare) û dibe nivîs. Ev malper tomar nake ka tu çi dibêjî."
+}

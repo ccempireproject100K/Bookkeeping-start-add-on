@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Hesabdar / Bac pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Şîfreya xwe vesaz bike"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "E-nameya hesabê xwe binivîse, em ê girêdanek şîfreya nû ji te re bişînin."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "E-name"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Girêdanek ji min re bişîne"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Tê şandin…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Qutîka xwe kontrol bike"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Ger ji bo vê e-nameyê hesabek hebe, girêdan di rê de ye. 1 saet derbasdar e."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Vegere têketinê"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Navnîşana e-nameya xwe binivîse"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Şîfreyek nû deyne"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Ji bo hesabê xwe şîfreyek nû hilbijêre."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Şîfreya nû"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Şîfreya nû piştrast bike"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 tîp an zêdetir."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Şîfreyê nû bike"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Tê nûkirin…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Şîfre li hev nakin."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Şîfre herî kêm 12 tîpan dixwaze."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Şîfre hat nûkirin"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Şîfreya te guherî, danişînên din hatin derxistin. Bi şîfreya nû têkeve."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Berdewam bike têketinê"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Girêdan nederust e"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Girêdan nederust e, qedîyaye an jixwe hatîye bikaranîn. Yekî nû bixwaze û dîsa biceribîne."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Girêdanek nû bixwaze"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Girêdan tê kontrolkirin…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Şopandina meaşan:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Sepan texmînên 2026 ên rast dijmêre (federal Pub 15-T ji W-4 ya her karkerî, FICA bi sepanan, tabloyên CA û NY), her berpirsyarîya bacê bi dema wê dişopîne û pelên xebatê yên 941/940/W-2 amade dike. ew meaş nade karkeran, bacê kom nake û radest nake — tu bixwe ji lîsteya berpirsyarîyan dide, hejmar û dîrok rast in."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Berpirsyarî"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Desthilat"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Dem"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Wekî hatî dravdan nîşan bike"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Giştî hatîye komkirin (deynê desthilatan)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Her dravdana hatî tomarkirin berpirsyarîyên xwe yên bacê li vir datîne bi demên wan. Her desthilatek bixwe bide (EFTPS / EDD / portala dewletê) û rêzê nîşan bike. Sepan qet pere najoqîne."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Dravdanê vegerîne"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Dravdan hat vegerandin (tomara hevseng hat tomarkirin)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Mesrefa giştî ya kardêr"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Pelên xebatê (tenê amadekirin — li vir qet nayê radestkirin)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Profîla bacê ya karker"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Dewleta kar"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Rewşa bacê"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Girêdayîyên W-4 $/sal"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Dahatina din a W-4 $/sal"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Daketinên W-4 $/sal"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Girtina zêde ya W-4 $/dem"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Ji karek zêdetir (W-4 Gava 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 di pelê de"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Bexşên dewletê"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Bexşên daketinê yên dewletê (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Beş"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Roja meaş"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Rêjeyên SUTA: CA 3,4% û NY 4,1% (standarda kardêrê nû) hundir; dewletên din bi API rêje dixwazin, na NOT_IMPLEMENTED nîşan didin — qet sifireke bêdeng."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Nirxên mayî yên tomarê diparêze; valahî ji tomara din têne tijekirin. Tomara hevkirî tê parastin (qet nayê jêbirin) û dikare ji dîroka hevgirtinan bê vegerandin."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Miftên API, bikaranîn û belge ji bo APIya paqijkirina daneyan a serbixwe — heman motor wekî konsolê, bi HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Miftên API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Mifteke nû derxe"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Miftek çêbike"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Hê miftên API tunin. Ji bo banka API yek li jor derxe."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Ev mift bê betalkirin?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Bangên bi vê miftê tavilê disekinin. Venager e."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Miftê betal bike"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Mift hat betalkirin"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Mifta te ya nû ya API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Niha kopî bike — mifta temam tenê vê carê ji bo ewlehîya te tê nîşandan û qet wekî nivîsa vekirî nayê tomarkirin."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Bikaranîn li vir xuya dike dema mift banga xwe ya pêşîn bike."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Li gor miftê"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Mifta xwe bi her bangê bişîne, wekî sernavê X-API-Key an nîşana Bearer. Mift tenê qada xwe dibîne — qad ji miftê tê, qet ji daxwazê nayê."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Mifta API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Sînor li gor miftê ne. Banga sînorkirî bi 429 bersiv dide bi sernavê Retry-After, her bang — yên hatine redkirin jî — di pela bikaranînê de tê tomarkirin."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Bikaranîna vê miftê, ji tomarên pîvanê hatîye hejmartin."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Mîhengkirina pêşangeha plan û bihayan."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Mift wenda ye, nenas e an hatîye betalkirin."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Qad abonetîya DataClean a çalak tune — ji bo API nû bike."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Kotaya rêzên mehane ya miftê qedîya."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Bar ji sînorê mezinahîyê ya bangê derbas dibe."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Bar xera bûye — rows an csv_text bişîne."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Mifta xwe ya DataClean girê bide"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API mifta xwe bikar tîne (bi mdck_ dest pê dike). Ya xwe li vir bipêçe da pelan bi motorê derbas bikî: pêşdîtin, paqijkirina temam a daxistinê, skana dubareyan û rastkirinên tak — her bang li ser mifta te tê pîvandin."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Wekî mifta DataClean xuya nake — bi mdck_ dest pê dike."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Mift tenê di bîra vê rûpelê de dimîne — qet nayê tomarkirin. Miftek lazim e?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Nirxên nexwendî têne parastin, qet nayên texmînkirin. Bikaranîn li gor miftê tê pîvandin, sînor bi 429ên sade bersiv didin."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Miftek bistîne"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Di konsolê de mifteke API derxe. Carekê tê nîşandan, hatîye hashkirin tê tomarkirin, tenê ji bo qada te."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Her bang tê pîvandin — bang, rêz, li gor mift û xala dawî — di rûpela Bikaranîn a konsolê de."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Bihayên demkî — bihayên dawî nehatine destnîşankirin."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Paşê {{price}} ji bo her 1.000 rêzên zêde"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Bihayê mehane ku herdu nîvan digire. DataClean îro ji bo bikaranînê amade ye."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Derxistina pere di moda testê de ye — tiştek nayê girtin."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean beşek ji Mind at Ease Solutions e. Demo tiştek tomar nake; abonetî bi Stripe têne fatûrekirin."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean APIya temam ji bo vê qadê — paqijkirin, rakirina dubareyan û normalîzekirin, li gor miftê hatîye pîvandin, her guhertin hatîye ravekirin."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Lîsteyên xwe sêrbaziyek bidin"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Abonetîyek ku di kêlîya Stripe dravdana te piştrast dike vedibe — bangên sazkirinê tunin, odeya bendê tunin."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Planek hilbijêre"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Dravdan"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Amade"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Bang li dravdana te dike…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Derxistina pere ya serhêl hê venebûye"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean amade ye — tenê mifta dravdanê ya vê qadê hê nehatîye zivirandin. Li vir tiştek nikare ji te bê standin û em ê derewan nekin."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean jixwe ji bo vê qadê vekirî ye"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Abonetîya te {{status}} e. Konsolê veke da miftek derxî û bikaranînê bibînî."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Konsola DataClean veke"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studyoyê veke"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ meh"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Nêzîk"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Niha berdest"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Şopandin, parastin û rastkirinên otomatîk — di roja destpêkê de firotanê."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Paqijkirin, rakirina dubareyan û normalîzekirin ji bo her lîsteya ku qad birêve dibe."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Du parastin, biha yek — pakêt bi Empire Security Suite vedibe."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / meh tu teserûf dikî"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} cuda"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Hat hilbijartin"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Berdewam bike dravdanê"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Derxistineke ewle dest pê dike…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Derxistin dest pê nekir — dîsa biceribîne."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Dravdan bi Stripe derbas dibin — karta te qet dest nade serverên me"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Kengî bixwazî betal bike — gihîştin heta dawîya meha dravî"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Lîsteyên te yên te dimînin — daneyan kengî bixwazî jê bibe"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Moda testê — girtineke rast tune"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Tu hundir î — bi xêr hatî DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe dravdana te piştrast kir. Gihîştina qadê vedibe dema piştrastî bê — bi gelemperî di sanîyan de."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean niha di vê qadê de çalak e. Miftek derxe û bikar bîne."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Hê bi Stripe tê piştrastkirin — rûpel bixwe dîsa kontrol dike, an nû bike."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Rewşê nû bike"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Mesref tune, kîn tune"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Derxistin berî dravdanê hat betalkirin. Plana te li vir e dema amade be."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Vegere planan"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Parastinek din li rê"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite di roja destpêkê de bi Empire Digital Data Clean re dikeve pakêtê — endam li gor kirîna cuda {{amount}} mehane teserûf dikin."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Ji bo tevlêbûnê du diyarîyên belaş bistîne — yên te hetahetayî, plan nehewce ye. Pelekî rast paqij bike û texmîna te ya çaryeka pêşîn binivîsî bistîne."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Bêje tu li ku derê salê yî û motora bacê wê texmîna te ya çaryeka pêşîn binivîse — giştî, dabeşkirin, bernameya dravdanan û pelên xebatê yên li pişt hejmaran. Tenê texmîn; em qet tiştek radest nakin."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Qezenca safî ya îsal heta niha ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Meaşê W-2, hebe ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Dravdanên texmînkirî yên berê hatine kirin ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Modula bacê ya {{state}} hê nehatîye avakirin — texmîna te wê tenê bacê federal bigire û wê zelal bêje. Ew ê qet îdia neke ku beşa dewletê $0 ye."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Bernameya dravdanên çaryekî"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Dravdana salane ya bendera ewle"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Diyarî bi kartê tê"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Paqijkirina pelan hemû distînin — kart qet. Texmîna bacê ya binivîsî bi opt-in a kartê tê: here kartê, diyarî vedibe, meha dravî ya pêşîn nîv û gihîştina sewqê ji roja pêşîn. Di ceribandinê de mesref tune; berî bidawîbûnê betal bike, qet nayê standin."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Pirsek carekê, bi zimanekî hêsan — rêber heman kontrolê bi axaftinê tije dike. Pirsên bac/destûrê yên li derveyî sazkirinê diçin ba mirovan, qet nayên xeyalkirin."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} girêdana xwe parve bike. Mişterîyek ku ji wir tê û dide sewqa te ye — ji sedî ya rast hatî dayîn, heta sê salan qezenc bike."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Sê sewqeyên te yên dravî yên pêşîn hê pere naynin — lê ya sêyem mehek belaş dide te. Dema dravdêrê çarem bide, tu dibî mafdar, ji wê rojê ji hemûyan qezenc dikî. Komîsyon ji roja mafdarbûnê; dravdanên berê nayên hejmartin — tiştek paşve. Demjimêrên çarên pêşîn roja mafdarbûnê dest pê dikin; yên paşê di dravdana xwe ya pêşîn de. Meha mafdarbûnê temam tê hejmartin."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Hê na — {{count}} ji {{goal}} dravdêran."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Meha belaş hat qezenckirin: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Tu ji sewqekê çi qezenc dikî"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "ji dayînê"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "tenê ji bo sewqeyên hatine anîn dema te herî kêm {{threshold}} dravdêrên çalak hebin. Ew sala çarem hetahetayî diparêzin heta hejmar bikeve jî; ger tu bikevî bin bendê, {{grace}} mehên te hene hilkişî berî yên nû bisekinin."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Tu tenê ji pereyên rast hatine komkirin qezenc dikî — qet ji fatûre an sozan na. Di vegerandin/chargeback de komîsyon tê rastkirin an vegerandin; ger jixwe hatibe dayîn, ew wekî sererastkirineke neyînî di dravdana te ya bê de vedigere. Komîsyona te dijî dema sewqe dide: di betalkirinê de disekine; ger vegere dema demjimêr dixebite, ji cihê sekinî berdewam dike — demjimêr qet ji nû ve dest pê nake."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Tu niha {{rate}} qezenc dikî"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Qezenc {{days}} rojan paşê dibe dravdan, dravdan mehane ne."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Rêyên dravdanê hê venebûne — rê (veguhastina bankê an Stripe) nehatine girêdan, lewma îro tiştek nayê şandin. Qezenca te kom dibe û li gor bernameya jor dibe dravdan; beş wê rêbazan bi nav bike dema rê bên girêdan."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Hat qezenckirin {{earned}} · Dibe dravdan {{payable}} · Hat dayîn {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Xwesewqe nayê hejmartin, dravdanek qet du qat qezenc nake. Bikaranîna xerab a hatî piştrastkirin — hesabên dubare jî ji bo xapandina bernameyê — te ji bernameyê derdixe: ya pêşîn sê meh, ya duyem hetahetayî. Tenê ji bernameyê — qet ji hesabê te yê {{site}} na."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Bawernameyên platformê"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Bawername da her berhem çalakîya sewqê ji vê hostê re ragihîne. Her yek ji bo tevahîya berhemê diaxive, ne ji bo qadekê."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Bawernameyên platformê yên xwedîyê qadê ne."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Bawernameyan derxe"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platform"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Etîket"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "wek AI Office hilberîn"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(rojan) diqede"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Bawernameyan derxe"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Bawernameyên heyî"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Hê bawernameyên platformê tunin."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "IDya miştirî"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Hat çêkirin"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Diqede"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Rewş"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Bikaranîna dawî"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Operasyon"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Çalak"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Hat betalkirin"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Qedîyaye"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Qet"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "ji alîyê {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Bizivirîne"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Betal bike"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Ev bawername bêne zivirandin? Nirxa kevin tavilê disekine, ya nû tenê carekê tê nîşandan."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Ev bawername bêne betalkirin? Berhema ku wan bikar tîne tavilê hevdemkirinê disekinîne. Venager e."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Bawernameyên te yên nû — niha kopî bike"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Bawernameyên te yên hatine zivirandin — niha kopî bike"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Yekane kêlîya ku bawernameyên temam têne nîşandan. Hatîye hashkirin tê tomarkirin, qet dîsa nayê nîşandan — niha kopî bike û di mîhengên berhemê de biparêze."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopî bike"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Hat kopîkirin"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Amade"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Bawername hatin derxistin"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Bawername hatin zivirandin"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Bawername hatin betalkirin"
     }
   }
 }
