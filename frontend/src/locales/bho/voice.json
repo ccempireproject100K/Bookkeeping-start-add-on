@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "बोलत घरी कह सकीलें: अगिला · छोड़ीं · पीछे · रोकीं।",
+  "dictation.denied": "माइक बंद बा, एही से लिखीं। आवाज इस्तेमाल खातिर ब्राउजर सेटिंग में माइक के अनुमति दीं।",
+  "dictation.error": "आवाज रिकॉर्डिंग रुक गइल। फेर से कोशिश करीं या लिखीं।",
+  "dictation.fillByTalking": "बोल के भरीं",
+  "dictation.langError": "ब्राउजर एह भाषा में ना सुनत। आवाज भरण रुक गइल — पेज भाषा बदलीं या लिखते रहीं।",
+  "dictation.listening": "सुन रहल बा… अभी बोलीं",
+  "dictation.privacy": "राउर ब्राउजर (Apple या Google) आवाज के पाठ बनावेला। Mind at Ease Solutions सिर्फ ओह पाठ के पावेला जे रउरा सहेजेनीं।",
+  "dictation.stop": "रोकीं",
+  "dictation.tapToTalk": "बोले खातिर छुईं",
+  "dictation.unsupported": "एह ब्राउजर में आवाज रिकॉर्डिंग नइखे। लिखीं या फोन कीबोर्ड के माइक बटन इस्तेमाल करीं।",
+  "dictation.walkDone": "तैयार — सब जांचीं आ पूरा करे खातिर नीचे बटन दबाईं। कुछो भेजल ना गइल।",
+  "dictation.walkPrompt": "{{label}} — अभी बोलीं या छोड़े खातिर “अगिला” कहीं।",
+  "dictation.walkStopped": "आवाज भरण रुक गइल। कुछो भेजल ना गइल — फॉर्म जांचीं आ बटन से खुद पूरा करीं।",
+  "dictation.browserNote": "आवाज रिकॉर्डिंग ब्राउजर से आवेला — Chrome आ Edge में काम करेला, Safari में अलग हो सकेला, Firefox में नइखे। लिखाई हमेशा काम करेला।",
+  "dictation.browserNoteService": "आवाज रिकॉर्डिंग Chrome, Edge आ Firefox में काम करेला, Safari में अलग हो सकेला। लिखाई हमेशा काम करेला।",
+  "dictation.privacyService": "राउर आवाज हमार आवाज सेवा (Cloudflare) लगे जाला आ पाठ बन जाला। ई साइट रउरा कहल ना लिखेला।"
+}
