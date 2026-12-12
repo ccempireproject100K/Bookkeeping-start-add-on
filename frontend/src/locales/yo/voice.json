@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Nígbà tí o bá ń sọ̀rọ̀ o lè sọ: tẹ̀síwájú · fò · padà · dúró.",
+  "dictation.denied": "A dí mọ́ ìróhùn, nítorí náà tẹ̀. Láti lo ohùn, jọ̀wọ́ gba ìróhùn láàyè nínú ètò aṣàwárí.",
+  "dictation.error": "Títẹ̀ ohùn dúró. Gbìyànjú lẹ́ẹ̀kansí, tàbí tẹ̀.",
+  "dictation.fillByTalking": "Kún pẹ̀lú sísọ̀",
+  "dictation.langError": "Aṣàwárí kò gbọ́ èdè yìí. Ìkún ohùn dúró — yí èdè ojú-ewé padà tàbí tẹ̀síwájú láti tẹ̀.",
+  "dictation.listening": "Ń fetísílẹ̀… sọ̀rọ̀ nísinsìnyí",
+  "dictation.privacy": "Aṣàwárí rẹ (Apple tàbí Google) ń yí ohùn padà sí ọ̀rọ̀. Mind at Ease Solutions ń gba ọ̀rọ̀ tí o pa mọ́ nìkan.",
+  "dictation.stop": "Dúró",
+  "dictation.tapToTalk": "Tẹ láti sọ̀rọ̀",
+  "dictation.unsupported": "Títẹ̀ ohùn kò sí nínú aṣàwárí yìí. Tẹ̀, tàbí lo kọ́kọ́rọ́ ìróhùn lórí pátákó fóònù.",
+  "dictation.walkDone": "Ó parí — wo gbogbo kí o sì tẹ bọ́tìnì ní ìsàlẹ̀ láti parí. A kò rán nkankan.",
+  "dictation.walkPrompt": "{{label}} — sọ̀rọ̀ nísinsìnyí tàbí sọ “tẹ̀síwájú” láti fò.",
+  "dictation.walkStopped": "Ìkún ohùn dúró. A kò rán nkankan — wo fọ́ọ̀mù, kí o sì parí pẹ̀lú bọ́tìnì.",
+  "dictation.browserNote": "Títẹ̀ ohùn wá láti ọ̀dọ̀ aṣàwárí — ó ń ṣiṣẹ́ lórí Chrome àti Edge, ó lè yàtọ̀ lórí Safari, kò sí lórí Firefox. Títẹ̀ ń ṣiṣẹ́ nígbàgbogbo.",
+  "dictation.browserNoteService": "Títẹ̀ ohùn ń ṣiṣẹ́ lórí Chrome, Edge, àti Firefox, ó lè yàtọ̀ lórí Safari. Títẹ̀ ń ṣiṣẹ́ nígbàgbogbo.",
+  "dictation.privacyService": "Ohùn rẹ ń lọ sí iṣẹ́ ohùn wa (Cloudflare) ó sì di ọ̀rọ̀. Ojú-òpó yìí kò gbasilẹ̀ ohun tí o sọ."
+}

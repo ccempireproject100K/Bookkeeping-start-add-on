@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Akanti / Alamọran owo-ori"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Tún ọ̀rọ̀ aṣínà rẹ"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Tẹ imeèlì àkọọ́lẹ̀ rẹ, a ó rán ọ ní ìjápọ̀ ọ̀rọ̀ aṣínà tuntun."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Imeèlì"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Rán mi ní ìjápọ̀"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Ń rán…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Wo àpótí ìwọlé rẹ"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Bí àkọọ́lẹ̀ bá wà fún imeèlì náà, ìjápọ̀ ń bọ̀. Ó wúlò fún wákàtí kan."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Padà sí ìwọlé"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Tẹ àdírẹ́sì imeèlì rẹ"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Ṣe ọ̀rọ̀ aṣínà tuntun"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Yan ọ̀rọ̀ aṣínà tuntun fún àkọọ́lẹ̀ rẹ."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Ọ̀rọ̀ aṣínà tuntun"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Jẹ́rìí ọ̀rọ̀ aṣínà tuntun"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "Lẹ́tà 12 tàbí jù."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Ṣe ìmúdójú ọ̀rọ̀ aṣínà"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Ń ṣe ìmúdójú…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Àwọn ọ̀rọ̀ aṣínà kò bá ara wọn mu."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Ọ̀rọ̀ aṣínà nílò lẹ́tà 12 ó kéré tán."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "A ti ṣe ìmúdójú ọ̀rọ̀ aṣínà"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Ọ̀rọ̀ aṣínà rẹ ti yípadà, àwọn ìgbà mìíràn ti jáde. Wọlé pẹ̀lú ọ̀rọ̀ aṣínà tuntun."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Tẹ̀síwájú sí ìwọlé"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Ìjápọ̀ kò wúlò"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Ìjápọ̀ kò wúlò, ó ti kọjá tàbí a ti lò ó. Béèrè tuntun kí o sì gbìyànjú lẹ́ẹ̀kansí."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Béèrè ìjápọ̀ tuntun"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Ń ṣàyẹ̀wò ìjápọ̀…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Ìtọpinpin owó oṣù:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "App yìí ń kà ìyọkúrò gidi 2026 (Pub 15-T àpapọ̀ láti W-4 òṣìṣẹ́ kọ̀ọ̀kan, FICA pẹ̀lú agbègbè, tábìlì CA àti NY), ó ń tọpinpin gbèsè oríṣì-owó kọ̀ọ̀kan pẹ̀lú ọjọ́ rẹ̀, ó sì ń pèsè àwọn ìwé iṣẹ́ 941/940/W-2. Kò sanwó fún àwọn òṣìṣẹ́, kò gba owó oríṣì-owó, kò fi sílẹ̀ — ìwọ sanwó láti inú àtòjọ gbèsè, nítorí náà iye àti ọjọ́ tọ́."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Àwọn gbèsè"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Ilé-iṣẹ́"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Ọjọ́ ìkẹyìn"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Samì tí a ti sanwó"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Àpapọ̀ tí a kó jọ (gbèsè àwọn ilé-iṣẹ́)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Ìgbà kọ̀ọ̀kan tí a fi sílẹ̀ ń fi gbèsè oríṣì-owó rẹ̀ pẹ̀lú ọjọ́ síbí. San fún ilé-iṣẹ́ kọ̀ọ̀kan fúnra rẹ (EFTPS / EDD / ojú-òpó ìpínlẹ̀), kí o sì samì ìlà. App yìí kì í gbé owó rárá."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Yí ìgbà padà"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "A yí ìgbà padà (a fi ìforúkọsílẹ̀ ìṣàtúnṣe sílẹ̀)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Àpapọ̀ iye owó agbanisiṣẹ́"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Àwọn ìwé iṣẹ́ (ìpèsè nìkan — a kì í fi síbí)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Profaili oríṣì-owó òṣìṣẹ́"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Ìpínlẹ̀ iṣẹ́"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Ipò oríṣì-owó"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Àwọn tí W-4 ń bójútó $/ọdún"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Owó míràn W-4 $/ọdún"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Ìyọkúrò W-4 $/ọdún"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Ìyọkúrò kún W-4 $/àkókò"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Iṣẹ́ púpọ̀ (W-4 Ìgbésẹ̀ 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 wà nínú fáìlì"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Àwọn ìyọ̀ndà ìpínlẹ̀"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Àwọn ìyọ̀ndà ìyọkúrò ìpínlẹ̀ (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Ẹ̀ka"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Ọjọ́ ìsanwó"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Owó SUTA: CA 3,4% àti NY 4,1% (àìyípadà agbanisiṣẹ́ tuntun) wà nínú; àwọn ìpínlẹ̀ mìíràn nílò owó nípa API tàbí wọn fi NOT_IMPLEMENTED hàn — kì í ṣe òfo ìdákẹ́jẹ́ẹ́."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Àkọsílẹ̀ tó kù ń pa ìní rẹ̀ mọ́; àwọn òfo ń kún láti inú àkọsílẹ̀ mìíràn. A pa àkọsílẹ̀ tí a dapọ̀ mọ́ (a kì í pa á rárá) a sì lè yípadà láti inú ìtàn ìdàpọ̀."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Àwọn kọ́kọ́rọ́ API, ìlò àti ìwé fún API ìwẹ̀nùmọ́ dátà adadá — ẹ̀rọ kan náà bí Console, nípa HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Àwọn kọ́kọ́rọ́ API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Ṣẹ̀dá kọ́kọ́rọ́ tuntun"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Ṣẹ̀dá kọ́kọ́rọ́"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Kò tíì sí kọ́kọ́rọ́ API. Ṣẹ̀dá lókè láti pè API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Ṣé ká fagilé kọ́kọ́rọ̀ yìí?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Àwọn ìpè pẹ̀lú kọ́kọ́rọ̀ yìí yóò dúró lẹ́sẹ̀kẹsẹ̀. Kò lè yípadà."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Fagilé kọ́kọ́rọ́"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "A ti fagilé kọ́kọ́rọ́"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Kọ́kọ́rọ́ API tuntun rẹ"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Dàkọ nísinsìnyí — fún ààbò rẹ, kọ́kọ́rọ́ pípé hàn ní ìgbà yìí nìkan kì í pamọ́ bí ọ̀rọ̀ gbangba."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Ìlò hàn níbí nígbà tí kọ́kọ́rọ̀ bá ṣe ìpè àkọ́kọ́."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Gẹ́gẹ́ bí kọ́kọ́rọ́"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Rán kọ́kọ́rọ́ rẹ ní ìpè kọ̀ọ̀kan, bí àkọlé X-API-Key tàbí àmì Bearer. Kọ́kọ́rọ́ rí ààyè rẹ̀ nìkan — ààyè wá láti inú kọ́kọ́rọ́, kì í ṣe láti inú ìbéèrè."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Kọ́kọ́rọ́ API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Ààlà ni gẹ́gẹ́ bí kọ́kọ́rọ́. Ìpè tí a dínà dáhùn 429 pẹ̀lú àkọlé Retry-After, ìpè kọ̀ọ̀kan — pẹ̀lú àwọn tí a kọ̀ — a kọ sí taabu Ìlò."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Ìlò kọ́kọ́rọ̀ yìí, a kà láti inú àwọn àkọsílẹ̀ wíwọ̀n."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Ètò ètò àti owó ilé ìtajà."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Kọ́kọ́rọ̀ sọnù, a kò mọ̀ tàbí a ti fagilé."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Ìforúkọsílẹ̀ DataClean ààyè kò ṣiṣẹ́ — túnṣe láti lo API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Ìpín ìlà oṣù kọ́kọ́rọ́ ti parí."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Ẹrù ju ààlà ìtóbi lọ ní ìpè."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Ẹrù bàjẹ́ — rán rows tàbí csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "So kọ́kọ́rọ́ DataClean rẹ pọ̀"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API ń lo kọ́kọ́rọ̀ tirẹ̀ (ó bẹ̀rẹ̀ pẹ̀lú mdck_). Lẹ̀ mọ́ tirẹ síbí láti ṣiṣẹ́ fáìlì nípa ẹ̀rọ: wo, ìwẹ̀nùmọ́ pípé tí a lè gbà, àyẹ̀wò méjì, àti àtúnṣe kan — ìpè kọ̀ọ̀kan a wọ̀n lórí kọ́kọ́rọ́ rẹ."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Kò dàbí kọ́kọ́rọ́ DataClean — ó bẹ̀rẹ̀ pẹ̀lú mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Kọ́kọ́rọ̀ dúró nínú ìrántí taabu yìí nìkan — a kì í pamọ́ rárá. Ṣé o nílò kọ́kọ́rọ́?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Àwọn ìní tí a kò lè kà dúró, a kì í ṣe àfojúsùn. A wọ̀n ìlò gẹ́gẹ́ bí kọ́kọ́rọ́, ààlà ń dáhùn 429 gbangba."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Mú kọ́kọ́rọ́"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Ṣẹ̀dá kọ́kọ́rọ́ API ní console. Ó hàn lẹ́ẹ̀kan, a pamọ́ ní hash, ti ààyè rẹ nìkan."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "A wọ̀n ìpè kọ̀ọ̀kan — ìpè, ìlà, gẹ́gẹ́ bí kọ́kọ́rọ́ àti endpoint — ní ojú-ewé Ìlò console."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Owó ìgbà díẹ̀ — owó ìkẹyìn kò tíì pinnu."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Lẹ́yìn {{price}} fún 1,000 ìlà àfikún"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Owó oṣù kan tí ó bo méjèèjì. DataClean ti ṣetán lónìí."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Ìsanwó wà ní ìmúṣẹ̀ àdánwò — kò sí owó."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean jẹ́ apá Mind at Ease Solutions. Demo kò pamọ́ nkankan; a ń gba owó ìforúkọsílẹ̀ nípa Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API pípé ààyè yìí — ìwẹ̀nùmọ́, yíyọ méjì àti ṣíṣe déédé, wíwọ̀n gẹ́gẹ́ bí kọ́kọ́rọ́, ìyípadà kọ̀ọ̀kan ṣàlàyé."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Fún àwọn àtòjọ rẹ ní ìdán díẹ̀"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Ìforúkọsílẹ̀ kan, ó ń tàn nígbà tí Stripe bá jẹ́rìí ìsanwó rẹ — kò sí ìpè ètò, kò sí yàrá ìdúró."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Yan ètò rẹ"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Ìsanwó"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Ó parí"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Ń pè ìsanwó rẹ…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Ìsanwó online kò tíì tàn"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean fúnraẹ̀ ti ṣetán — swíìṣì ìsanwó ààyè yìí nìkan kò tíì yí. Kò sí nkankan níbí tí ó lè gba owó rẹ, a kì í ṣe bí ẹni pé."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean ti tàn fún ààyè yìí"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Ìforúkọsílẹ̀ rẹ ni {{status}}. Ṣí console láti ṣẹ̀dá kọ́kọ́rọ́ kí o sì wo ìlò."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Ṣí Console DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Ṣí Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ oṣù"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Láìpẹ́"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Ó wà nísinsìnyí"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Ìṣọ́ tẹ̀síwájú, ààbò àti àtúnṣe aládàáṣe — ó wà fún títà ní ọjọ́ ìfilọ́lẹ̀."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Ìwẹ̀nùmọ́, yíyọ méjì àti ṣíṣe déédé fún àtòjọ kọ̀ọ̀kan tí ààyè yìí ń ṣiṣẹ́."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Olùṣọ́ méjì, owó kan — ìdìpọ̀ ṣí pẹ̀lú Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "O ń pamọ́ {{amount}} / oṣù"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} lọ́tọ̀"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "A yàn"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Tẹ̀síwájú sí ìsanwó"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Ń bẹ̀rẹ̀ ìsanwó ààbò…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Ìsanwó kò bẹ̀rẹ̀ — gbìyànjú lẹ́ẹ̀kansí."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Àwọn ìsanwó ń lọ lórí Stripe — káàdì rẹ kì í fọwọ́ kan àwọn olupin wa"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Fagilé nígbàkúgbà tí o bá fẹ́ — ìwọlé títí dé òpin oṣù ìsanwó"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Àwọn àtòjọ rẹ ni tirẹ — pa dátà rẹ rẹ́ nígbàkúgbà tí o bá fẹ́"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Ìmúṣẹ̀ àdánwò — kò sí owó gidi"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "O wà nínú — káàbọ̀ sí DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ti jẹ́rìí ìsanwó rẹ. Ìwọlé ààyè ń tàn nígbà tí ìjẹ́rìí bá dé — ní fẹ́rẹ̀ẹ́ ìṣẹ́jú."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean ń ṣiṣẹ́ ní ààyè yìí nísinsìnyí. Ṣẹ̀dá kọ́kọ́rọ́ kí o sì lò."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Ṣì ń jẹ́rìí pẹ̀lú Stripe — ojú-ewé yìí ń ṣàyẹ̀wò fúnraẹ̀, tàbí tẹ tuntun."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Tún ipò ṣe"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Kò sí owó, kò sí ìbínú"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "A fagilé ìsanwó kí a tó sanwó. Ètò rẹ wà níbí nígbà tí o bá ṣetán."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Padà sí àwọn ètò"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Olùṣọ́ mìíràn ń bọ̀"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite dara pọ̀ mọ́ ìdìpọ̀ pẹ̀lú Empire Digital Data Clean ní ọjọ́ ìfilọ́lẹ̀ — àwọn ọmọ ẹgbẹ́ ń pamọ́ {{amount}}/oṣù ju ríra lọ́tọ̀ lọ."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Ẹ̀bùn ọ̀fẹ́ méjì fún dídarapọ̀ — tirẹ láéláé, kò sí ètò. Wẹ̀ fáìlì gidi kan, kí o sì gba ìṣirò mẹ́rìndínlógún àkọ́kọ́ rẹ ní ìkọ̀wé."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Sọ níbi tí ọdún wà ní àfojúsùn kí ẹ̀rọ oríṣì-owó kọ ìṣirò mẹ́rìndínlógún àkọ́kọ́ rẹ — àpapọ̀, ìpín, àtòjọ ìsanwó, àti àwọn ìwé iṣẹ́ lẹ́yìn nọ́mbà. Ìṣirò nìkan; a kì í fi sílẹ̀."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Èrè mímọ́ ọdún yìí títí di ìsinsìnyí ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Owó W-2, bí ó bá wà ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Àwọn ìsanwó tí a fojúsùn tí a ti ṣe ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Modulu oríṣì-owó {{state}} kò tíì kọ́ — ìṣirò rẹ yóò bo àpapọ̀ nìkan yóò sì sọ ní kedere. Kì í ṣe bí ẹni pé apá ìpínlẹ̀ ni $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Àtòjọ ìsanwó mẹ́rìndínlógún"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Ìsanwó ọdún ààbò"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Ẹ̀bùn yìí wá pẹ̀lú ẹnu ọ̀nà káàdì"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Gbogbo ènìyàn ń rí ìwẹ̀ fáìlì — káàdì rárá. Ìṣirò oríṣì-owó ní ìkọ̀wé wá pẹ̀lú opt-in káàdì: lọ sí ẹnu ọ̀nà káàdì ẹ̀bùn ṣí, pẹ̀lú ìdajì oṣù ìsanwó àkọ́kọ́ àti ìwọlé ìtọ́kasí láti ọjọ́ àkọ́kọ́. Kò sí owó ní àkókò àdánwò; fagilé kí ó tó parí a kì í gba owó rẹ."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Ìbéèrè kan ní ìgbà kan, ní èdè tí ó rọrùn — ìtọ́sọ́nà ń kún àtòjọ kan náà nígbà tí ń bá sọ̀rọ̀. Àwọn ìbéèrè oríṣì-owó tàbí òfin lẹ́yìn ètò lọ sí ènìyàn, kì í ṣe lójijì."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Pín línkì {{site}} rẹ. Ẹnikẹ́ni tí ó bá wọlé níbẹ̀ tí ó sì di oníbàrà tí ń sanwó ni ìtọ́kasí rẹ — ìwọ sì ń rí ìdá ọgọ́rùn-ún nínú ohun tí ó san gidi, títí di ọdún mẹ́ta."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Àwọn ìtọ́kasí ìsanwó mẹ́ta àkọ́kọ́ rẹ kò tíì mú owó wá — ṣùgbọ́n ẹ̀kẹta ń fún ọ ní oṣù ọ̀fẹ́. Nígbà tí ẹ̀kẹrin bá sanwó o yẹ, láti ọjọ́ náà ìwọ ń rí lórí gbogbo. Kọmíṣọ̀nù láti ọjọ́ yíyẹ; àwọn ìsanwó tẹ́lẹ̀ kò kà — kò sí ẹ̀yìn. Àwọn aago mẹ́rin àkọ́kọ́ bẹ̀rẹ̀ ní ọjọ́ yíyẹ; àwọn tókù ní ìsanwó àkọ́kọ́. Oṣù yíyẹ kà ní pípé."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Kò tíì — {{count}} nínú {{goal}} tí ń sanwó."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "A rí oṣù ọ̀fẹ́: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Ohun tí o ń rí ní ìtọ́kasí kọ̀ọ̀kan"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "nínú ohun tí wọ́n san"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "fún àwọn ìtọ́kasí tí a mú wá nígbà tí o ní {{threshold}} tàbí jù àwọn tí ń sanwó tí ń ṣiṣẹ́. Wọ́n pa ọdún kẹrin mọ́ láéláé, kódà bí nọ́mbà rẹ bá ṣubú; bí ó bá ṣubú ní ìsàlẹ̀ ààlà, o ní {{grace}} oṣù láti gòkè kí àwọn tuntun tó dúró."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Ìwọ ń rí owó tí a kó gidi nìkan — kì í ṣe lórí àwọn ìwé-owó tàbí ìlérí. Bí a bá dá ìsanwó padà tàbí yípadà, a ṣe àtúnṣe tàbí yí kọmíṣọ̀nù padà; bí a bá ti san fún ọ, ó padà bí àtúnṣe òdì ní ìsanwó tó ń bọ̀. Kọmíṣọ̀nù rẹ ń yè níwọ̀n ìgbà tí ìtọ́kasí bá ń sanwó: bí ó bá dúró ó dúró; bí ó bá padà tí aago ń lọ ó tẹ̀síwájú láti ibi tí ó dúró — aago kì í bẹ̀rẹ̀ lẹ́ẹ̀kansí."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Nísinsìnyí o ń rí {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Owó tí a rí di èyí tí a lè san {{days}} ọjọ́ lẹ́yìn ríra, ìsanwó sì wà lóṣooṣù."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Àwọn ọ̀nà ìsanwó kò tíì ṣí — ọ̀nà (gbéjáde bánkì tàbí Stripe) kò so nítorí náà a kò le rán lónìí. Owó tí o rí ń pọ̀ sí i ó sì di èyí tí a lè san gẹ́gẹ́ bí ètò lókè; nígbà tí ọ̀nà bá so, apá yìí yóò sọ ọ̀nà tí o lè yan."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "A rí {{earned}} · Èyí tí a lè san {{payable}} · A san {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Ìtọ́kasí ara-ẹni kò kà, ìsanwó kan kì í mú ìgbà méjì. Ìlòkulò tí a jẹ́rìí — pẹ̀lú àwọn àkọọ́lẹ̀ méjì fún ẹ̀tàn ètò — ń yọ ọ́ kúrò nínú ètò: oṣù mẹ́ta ní àkọ́kọ́, láéláé ní èkejì. Láti inú ètò nìkan — kì í ṣe láti inú àkọọ́lẹ̀ {{site}} rẹ."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Àwọn ẹ̀rí ìdánimọ̀ pẹpẹ"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Àwọn ẹ̀rí tí ọjà kọ̀ọ̀kan ń fi ròyìn ìṣe ìtọ́kasí rẹ̀ sí agbàlejò yìí. Kọ̀ọ̀kan ń sọ̀rọ̀ fún ọjà pípé, kì í ṣe ààyè kan."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Àwọn ẹ̀rí ìdánimọ̀ pẹpẹ jẹ́ ti olú ààyè."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Ṣẹ̀dá ẹ̀rí"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Pẹpẹ"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Àmì"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "bíi AI Office ìṣelọ́pọ́"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Ó parí ní (ọjọ́)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Ṣẹ̀dá ẹ̀rí"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Àwọn ẹ̀rí tó wà"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Kò tíì sí ẹ̀rí ìdánimọ̀ pẹpẹ."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID Oníbàrà"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "A ṣẹ̀dá"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Ó parí"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Ipò"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Ìlò ìkẹyìn"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Àwọn ìṣe"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Ń ṣiṣẹ́"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "A fagilé"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Ó kọjá"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Rárá"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "láti ọwọ́ {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Yí"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Fagilé"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Ṣé ká yí ẹ̀rí yìí? Iye àtijọ́ dúró lẹ́sẹ̀kẹsẹ̀, tuntun hàn lẹ́ẹ̀kan."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Ṣé ká fagilé ẹ̀rí yìí? Ọjà tí ń lò dúró sísopọ̀ lẹ́sẹ̀kẹsẹ̀. Kò lè yípadà."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Ẹ̀rí tuntun rẹ — dàkọ nísinsìnyí"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Ẹ̀rí tí a yí rẹ — dàkọ nísinsìnyí"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Ìgbà kan ṣoṣo tí ẹ̀rí pípé hàn. A pamọ́ ní hash kì í hàn mọ́ — dàkọ nísinsìnyí kí o sì pamọ́ sínú ètò ọjà."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Dàkọ"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "A dàkọ"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Ó parí"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "A ṣẹ̀dá ẹ̀rí"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "A yí ẹ̀rí"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "A fagilé ẹ̀rí"
     }
   }
 }
