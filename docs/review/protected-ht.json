@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Kontab / taks pwofesyonèl"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Reyajiste modpas ou"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Antre imèl kont ou epi n ap voye yon lyen nouvo modpas ba ou."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Imèl"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Voye yon lyen ban mwen"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Ap voye…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Tchèke bwat resepsyon ou"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Si gen yon kont pou imèl sa a, lyen an sou wout. Valab 1 èdtan."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Tounen nan koneksyon"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Antre adrès imèl ou"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Mete yon nouvo modpas"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Chwazi yon nouvo modpas pou kont ou."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Nouvo modpas"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Konfime nouvo modpas la"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 karaktè oswa plis."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Mete modpas la ajou"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Ap mete ajou…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Modpas yo pa matche."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Modpas la mande omwen 12 karaktè."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Modpas mete ajou"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Modpas ou chanje, lòt sesyon yo dekonekte. Konekte ak nouvo modpas la."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Kontinye nan koneksyon"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Lyen pa valab"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Lyen an pa valab, ekspire oswa deja itilize. Mande yon nouvo epi eseye ankò."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Mande yon nouvo lyen"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Ap verifye lyen an…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Suivi peman:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Aplikasyon an kalkile kenbe reyèl 2026 (Pub 15-T federal soti nan W-4 chak travayè, FICA ak plafon aplike, tab CA ak NY), swiv chak obligasyon taks ak delè li epi prepare fèy travay 941/940/W-2. Li pa peye salè travayè yo, li pa kolekte ni deklare taks — peye tèt ou soti nan lis obligasyon yo, montan ak dat yo kòrèk."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Obligasyon"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Otorite"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Delè"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Make jan peye"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Total akimile (dwe otorite yo)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Chak peman anrejistre mete obligasyon taks li yo isit la ak delè yo. Peye chak otorite tèt ou (EFTPS / EDD / pòtal eta) epi make liy la. Aplikasyon an pa janm deplase lajan."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Ranvèse peman an"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Peman ranvèse (ekriti konpansasyon anrejistre)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Kou total anplwayè"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Fèy travay (preparasyon sèlman — pa janm deklare isit la)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Pwofil taks travayè"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Eta travay"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Estati taks"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Depandan W-4 $/ane"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Lòt revni W-4 $/ane"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Dediksyon W-4 $/ane"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Kenbe anplis W-4 $/peryòd"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Plis pase yon travay (W-4 Etap 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 nan dosye"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Egzanpsyon eta"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Egzanpsyon dediksyon eta (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Depatman"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Jou peman"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "To SUTA: CA 3,4% ak NY 4,1% (estanda nouvo anplwayè) ladan; lòt eta yo mande to pa API, sinon montre NOT_IMPLEMENTED — pa janm zewo an kachèt."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Kenbe rès valè dosye a; vid yo ranpli soti nan lòt dosye a. Dosye fizyone a konsève (pa janm efase) epi ka defèt soti nan istwa fizyon."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Kle API, itilizasyon ak dokimantasyon pou API netwayaj done endepandan an — menm motè ak konsòl la, pa HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Kle API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Bay yon nouvo kle"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Kreye yon kle"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Poko gen kle API. Bay youn pi wo pou rele API a."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Èske anile kle sa a?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Apèl ak kle sa a kanpe touswit. Irevokab."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Anile kle a"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Kle anile"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Nouvo kle API ou"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kopye kounye a — kle konplè a montre fwa sa a sèlman pou sekirite ou epi pa janm anrejistre jan tèks klè."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Itilizasyon parèt isit la depi kle a fè premye apèl li."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Pa kle"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Voye kle ou ak chak apèl, jan antèt X-API-Key oswa jeton Bearer. Kle a wè sèlman dimansyon li — dimansyon an soti nan kle a, pa janm nan demann lan."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Kle API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Limit yo pa kle. Apèl limite reponn 429 ak antèt Retry-After, chak apèl — menm sa yo rejte — anrejistre nan fèy itilizasyon an."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Itilizasyon kle sa a, konte soti nan dosye mezi yo."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Konfigirasyon vitrin plan ak pri."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Kle manke, enkoni oswa anile."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Dimansyon an pa gen abònman DataClean aktif — ajou pou API a."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Kota liy mansyèl kle a fini."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Chaj la depase limit gwosè pa apèl."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Chaj la gate — voye rows oswa csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Konekte kle DataClean ou"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "API DataClean itilize pwòp kle li (kòmanse ak mdck_). Kole pa ou isit la pou pase fichye yo nan motè a: apèsi, netwayaj konplè telechajeab, eskan doublon ak koreksyon endividyèl — chak apèl mezire sou kle ou."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Pa sanble yon kle DataClean — kòmanse ak mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Kle a rete sèlman nan memwa paj sa a — pa janm anrejistre. Bezwen yon kle?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Valè ki pa lizib konsève, pa janm devine. Itilizasyon mezire pa kle, limit yo reponn ak 429 senp."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Pran yon kle"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Bay yon kle API nan konsòl la. Montre yon fwa, anrejistre hache, sèlman pou dimansyon ou."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Chak apèl mezire — apèl, liy, pa kle ak pwen final — nan paj Itilizasyon konsòl la."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Pri pwovizwa — pri final yo poko detèmine."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Apre {{price}} pou chak 1,000 liy anplis"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Pri mansyèl ki kouvri touledè mwatye. DataClean pare pou itilize jodi a."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Kes la nan mòd tès — anyen pa kenbe."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean fè pati Mind at Ease Solutions. Demo a pa anrejistre anyen; abònman yo faktire pa Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "API DataClean konplè pou dimansyon sa a — netwayaj, retire doublon ak nòmalizasyon, mezire pa kle, chak chanjman eksplike."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Bay lis ou yo yon ti maji"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Yon abònman ki debloke nan moman Stripe konfime peman ou — pa gen apèl enstalasyon, pa gen sal datant."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Chwazi yon plan"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Peman"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Pare"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Ap rele peman ou…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Kes sou entènèt la poko louvri"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean pare — sèlman kle peman dimansyon sa a poko vire. Anyen pa ka faktire ou isit la epi nou p ap fè semblan okontrè."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean deja louvri pou dimansyon sa a"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Abònman ou se {{status}}. Louvri konsòl la pou bay yon kle epi wè itilizasyon an."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Louvri konsòl DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Louvri estidyo"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ mwa"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Byento"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Disponib kounye a"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Siveyans, pwoteksyon ak koreksyon otomatik — an vant jou lansman."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Netwayaj, retire doublon ak nòmalizasyon pou chak lis dimansyon an jere."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "De pwoteksyon, yon pri — pakè a louvri ak Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / mwa ou ekonomize"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} separe"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Chwazi"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Kontinye nan peman"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Ap kòmanse yon kes sekirize…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Kes la pa kòmanse — eseye ankò."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Peman yo pase pa Stripe — kat ou pa janm touche sèvè nou yo"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Anile kilè ou vle — aksè jiska fen mwa peye a"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Lis ou yo rete pou ou — efase done yo kilè ou vle"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Mòd tès — pa gen kenbe reyèl"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Ou andedan — byenvini nan DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe konfime peman ou. Aksè dimansyon an louvri depi konfimasyon an rive — anjeneral nan segonn."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean aktif kounye a nan dimansyon sa a. Bay yon kle epi itilize li."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Ap konfime toujou ak Stripe — paj la verifye pou kont li, oswa rafrechi."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Rafrechi estati a"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Pa gen kou, pa gen rankin"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Kes la anile anvan peman. Plan ou isit la lè li pare."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Tounen nan plan yo"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Yon lòt pwoteksyon sou wout"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite rantre nan pakè ak Empire Digital Data Clean jou lansman — manm ekonomize {{amount}} pa mwa konpare ak acha separe."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Pran de kado gratis pou rantre — pou ou pou tout tan, pa bezwen plan. Netwaye yon vrè fichye epi jwenn premye estimasyon trimès ou alekri."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Di ki kote ou ye nan ane a epi motè taks la ap ekri premye estimasyon trimès ou — total, ventilasyon, orè peman ak fèy travay dèyè chif yo. Estimasyon sèlman; nou pa janm deklare anyen."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Benefis nèt ane sa a jiska kounye a ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Salè W-2, si genyen ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Peman estime deja fè ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Modil taks {{state}} poko bati — estimasyon ou ap kouvri sèlman taks federal epi ap di l klè. Li p ap janm pretann pati eta a se $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Orè peman trimès"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Peman anyèl pò sekirite"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Kado a vini ak kat"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Netwayaj fichye tout moun jwenn — kat la janm. Estimasyon taks alekri vini ak opt-in kat: ale nan kat la, kado a debloke, premye mwa peye mwatye ak aksè rekòmandasyon depi premye jou. Pa gen kou nan esè a; anile anvan li fini, pa janm faktire."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Yon kesyon alafwa, nan langaj senp — gid la ranpli menm lis verifikasyon an nan pale. Kesyon taks/lwa deyò enstalasyon ale nan yon moun, pa janm enprovize."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} pataje lyen ou. Yon kliyan ki soti la epi ki peye se rekòmandasyon ou — touche yon pousantaj sa li reyèlman peye a, jiska twazan."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Twa premye rekòmandasyon peye ou yo poko rapòte lajan — men twazyèm lan ba ou yon mwa gratis. Lè katriyèm peyè a peye, ou vin elijib, depi jou sa a ou fè kòb sou tout moun. Komisyon depi jou elijiblite; peman anvan yo pa konte — anyen bak. Revèy kat premye yo kòmanse jou elijiblite; pwochen yo nan premye peman yo. Mwa elijiblite konte antye."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Poko — {{count}} sou {{goal}} peyè."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Mwa gratis touche: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Sa ou touche pa rekòmandasyon"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "soti nan sa li peye"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "sèlman pou rekòmandasyon mennen pandan ou gen omwen {{threshold}} peyè aktif. Yo kenbe katriyèm ane a pou tout tan menm si konte a desann; si ou desann anba papòt la, ou gen {{grace}} mwa pou remonte anvan nouvo yo kanpe."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Ou touche sèlman lajan reyèlman kolekte — pa janm fakti oswa pwomès. Nan ranbousman/chargeback komisyon an korije oswa retounen; si yo te deja peye ou, li tounen jan ajisteman negatif nan pwochen peman ou. Komisyon ou viv pandan rekòmandasyon an peye: kanpe nan anilasyon; si li tounen pandan revèy la mache, li kontinye kote li te kanpe — revèy la pa janm rekòmanse."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Ou touche kounye a {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Touch vin peyab {{days}} jou apre, peman mansyèl."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Ray peman yo poko louvri — ray yo (transfè bankè oswa Stripe) pa konekte, se poutèt sa anyen pa voye jodi a. Touch ou akimile epi vin peyab dapre orè pi wo a; seksyon an ap nome metòd yo lè ray yo konekte."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Touche {{earned}} · Peyab {{payable}} · Peye {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Oto-rekòmandasyon pa konte, yon peman pa janm touche doub. Abi konfime — menm kont doublon pou twonpe pwogram nan — mete ou deyò pwogram nan: premye twa mwa, dezyèm pou tout tan. Sèlman nan pwogram nan — pa janm nan kont {{site}} ou."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Kredansyèl platfòm"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Kredansyèl pou chak pwodwi rapòte aktivite rekòmandasyon bay lame sa a. Chak pale pou tout pwodwi a, pa pou yon dimansyon."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Kredansyèl platfòm yo pou pwopriyetè dimansyon an."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Bay kredansyèl"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platfòm"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Etikèt"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "eg AI Office pwodiksyon"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Ekspire nan (jou)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Bay kredansyèl"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Kredansyèl ki egziste"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Poko gen kredansyèl platfòm."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID kliyan"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Kreye"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Ekspire"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Estati"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Dènye itilizasyon"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Operasyon"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktif"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Anile"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Ekspire"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Janm"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "pa {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Vire"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Anile"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Èske vire kredansyèl sa yo? Ansyen valè a kanpe touswit, nouvo a montre yon sèl fwa."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Èske anile kredansyèl sa yo? Pwodwi ki itilize yo kanpe senkronize touswit. Irevokab."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Nouvo kredansyèl ou yo — kopye kounye a"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Kredansyèl vire ou yo — kopye kounye a"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Sèl moman yo montre kredansyèl konplè yo. Anrejistre hache, pa janm montre ankò — kopye kounye a epi anrejistre yo nan paramèt pwodwi a."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopye"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Kopye"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Pare"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Kredansyèl bay"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Kredansyèl vire"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Kredansyèl anile"
     }
   }
 }

@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Pandan w ap pale ou ka di: pwochen · sote · bak · kanpe.",
+  "dictation.denied": "Mikwo bloke, se poutèt sa ekri. Pou itilize vwa, pèmèt mikwo nan paramèt navigatè a.",
+  "dictation.error": "Anrejistreman vokal kanpe. Eseye ankò oswa ekri.",
+  "dictation.fillByTalking": "Ranpli nan pale",
+  "dictation.langError": "Navigatè a pa tande nan lang sa a. Ranpli vokal kanpe — chanje lang paj la oswa kontinye ekri.",
+  "dictation.listening": "Ap koute… pale kounye a",
+  "dictation.privacy": "Navigatè ou (Apple oswa Google) konvèti vwa an tèks. Mind at Ease Solutions resevwa sèlman tèks ou anrejistre a.",
+  "dictation.stop": "Kanpe",
+  "dictation.tapToTalk": "Manyen pou pale",
+  "dictation.unsupported": "Navigatè sa a pa gen anrejistreman vokal. Ekri oswa itilize bouton mikwo klavye telefòn lan.",
+  "dictation.walkDone": "Pare — tchèke tout epi peze bouton pi ba a pou fini. Anyen pa voye.",
+  "dictation.walkPrompt": "{{label}} — pale kounye a oswa di “pwochen” pou sote.",
+  "dictation.walkStopped": "Ranpli vokal kanpe. Anyen pa voye — tchèke fòmilè a epi fini tèt ou ak bouton an.",
+  "dictation.browserNote": "Anrejistreman vokal soti nan navigatè a — mache nan Chrome ak Edge, ka varye nan Safari, pa genyen nan Firefox. Ekriti toujou mache.",
+  "dictation.browserNoteService": "Anrejistreman vokal mache nan Chrome, Edge ak Firefox, ka varye nan Safari. Ekriti toujou mache.",
+  "dictation.privacyService": "Vwa ou ale nan sèvis vokal nou (Cloudflare) epi konvèti an tèks. Sit sa a pa anrejistre sa ou di."
+}
