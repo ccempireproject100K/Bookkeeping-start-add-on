@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Ngesikhathi ukhuluma ungasho: okulandelayo · yeqa · buyela · misa.",
+  "dictation.denied": "Imakrofoni ivinjiwe, ngakho bhala. Ukusebenzisa izwi, vumela imakrofoni kuzilungiselelo zesiphequluli.",
+  "dictation.error": "Ukurekhoda kwezwi kumile. Zama futhi noma ubhale.",
+  "dictation.fillByTalking": "Gcwalisa ngokukhuluma",
+  "dictation.langError": "Isiphequluli asizwa ngalolu limi. Ukugcwalisa ngezwi kumile — shintsha ulimi lwekhasi noma uqhubeke nokubhala.",
+  "dictation.listening": "Kuyalalelwa… khuluma manje",
+  "dictation.privacy": "Isiphequluli sakho (Apple noma Google) siguqula izwi sibe umbiko. I-Mind at Ease Solutions ithola kuphela umbiko owugcine.",
+  "dictation.stop": "Misa",
+  "dictation.tapToTalk": "Thinta ukuze ukhulume",
+  "dictation.unsupported": "Lesi siphequluli asinawo ukurekhoda kwezwi. Bhala noma usebenzise inkinobho yemakrofoni kukhibhodi yocingo.",
+  "dictation.walkDone": "Kulungile — hlola konke bese ucindezela inkinobho engezansi ukuze uqedele. Akukho okuthunyelwe.",
+  "dictation.walkPrompt": "{{label}} — khuluma manje noma uthi “okulandelayo” ukuze weqe.",
+  "dictation.walkStopped": "Ukugcwalisa ngezwi kumile. Akukho okuthunyelwe — hlola ifomu bese uqedele wena ngenkinobho.",
+  "dictation.browserNote": "Ukurekhoda kwezwi kuvela kusiphequluli — kusebenza ku-Chrome ne-Edge, kungahluka ku-Safari, akukho ku-Firefox. Ukubhala kusebenza njalo.",
+  "dictation.browserNoteService": "Ukurekhoda kwezwi kusebenza ku-Chrome, Edge ne-Firefox, kungahluka ku-Safari. Ukubhala kusebenza njalo.",
+  "dictation.privacyService": "Izwi lakho liya ensebenzini yethu yezwi (Cloudflare) libe umbiko. Le sayithi ayirekhoda okushoyo."
+}

@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Umgcini mabhuku / Intela ochwepheshe"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Setha kabusha iphasiwedi"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Faka i-email ye-akhawunti yakho sizokuthumelela isixhumanisi sephasiwedi entsha."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "I-email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Ngithumelele isixhumanisi"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Kuyathunyelwa…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Hlola ibhokisi lakho lokungenayo"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Uma i-akhawunti ikhona yale email, isixhumanisi sisendleleni. Sisebenza ihora elingu-1."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Buyela ekungeneni"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Faka ikheli lakho le-email"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Setha iphasiwedi entsha"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Khetha iphasiwedi entsha ye-akhawunti yakho."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Iphasiwedi entsha"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Qinisekisa iphasiwedi entsha"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "Izinhlamvu ezingu-12 noma ngaphezulu."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Buyekeza iphasiwedi"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Kuyabuyekezwa…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Amaphasiwedi ayafani."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Iphasiwedi idinga okungenani izinhlamvu ezingu-12."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Iphasiwedi ibuyekeziwe"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Iphasiwedi yakho ishintshile, amanye amaseshini aphumile. Ngena ngephasiwedi entsha."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Qhubeka ekungeneni"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Isixhumanisi asivumelekile"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Isixhumanisi asivumelekile, siphelelwe yisikhathi noma sesishintshiwe. Cela esisha bese uzama futhi."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Cela isixhumanisi esisha"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Isixhumanisi siyahloleka…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Ukulandelela umholo:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Uhlelo lokusebenza lubala ukubanjwa kwangempela kwango-2026 (i-Pub 15-T yenhlangano evela ku-W-4 yomsebenzi ngamunye, i-FICA enamakhaphu asetshenzisiwe, amathebula e-CA ne-NY), lulandelela isibopho sentela ngasinye nesikhathi saso bese lulungisa amaphepha omsebenzi 941/940/W-2. Alukhokheli abasebenzi umholo, aluqoqi noma lufake intela — zikhokhele wena ohlwini lwezibopho, amanani nezinsuku zilungile."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Izibopho"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Igunya"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Umnqamulajuqu"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Maka njengokhokhiwe"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Sekuqoqiwe sekukonke (okwesikweletu kuziphathimandla)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Inkokhelo ngayinye erekhodiwe ibeka izibopho zayo zentela lapha nemnqamulajuqu yazo. Khokhela igunya ngalinye wena (EFTPS / EDD / portal yesifundazwe) bese umaka ulayini. Uhlelo alusoze lwahambisa imali."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Hlehlisa inkokhelo"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Inkokhelo ihlehlisiwe (ukufakwa kokulinganisa kurekhodiwe)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Izindleko eziphelele zomqashi"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Amaphepha omsebenzi (ukulungiselela kuphela — akuze kufakwe lapha)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Iphrofayela yentela yomsebenzi"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Isifundazwe somsebenzi"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Isimo sentela"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 abondliwayo $/unyaka"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 enye imali engenayo $/unyaka"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 izaphulelo $/unyaka"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 ukubanjwa okwengeziwe $/isikhathi"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Umsebenzi ongaphezulu kowodwa (W-4 Isinyathelo 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 efayeleni"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Izikhululo zesifundazwe"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Izikhululo zezaphulelo zesifundazwe (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Umnyango"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Usuku lokuhola"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Amanani e-SUTA: CA 3,4% ne-NY 4,1% (izinga elijwayelekile lomqashi omusha) ngaphakathi; ezinye izifundazwe zidinga inani nge-API, uma kungenjalo zibonisa NOT_IMPLEMENTED — akukho ziro buthule."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Igcina amanani asele erekhodi; izikhala ezingenalutho zigcwaliswa elinye irekhodi. Irekhodi elihlanganisiwe liyagcinwa (alisoze lasuswa) futhi lingahlehliswa emlandweni wokuhlanganisa."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Okhiye be-API, ukusetshenziswa namadokhumenti be-API ezimele yokuhlanza idatha — injini efanayo nekhonsoli, nge-HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Okhiye be-API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Khipha ukhiye omusha"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Yakha ukhiye"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Awukho okhiye be-API okwamanje. Khipha owodwa ngenhla ukuze ushayele i-API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Lo khiye kufanele ukhanselwe?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Amakholi nalo khiye ayama ngokushesha. Awunakubuyiselwa."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Khansela ukhiye"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Ukhiye ukhanseliwe"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Ukhiye wakho omusha we-API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kopisha manje — ukhiye ophelele ukhonjiswa lesi sikhathi kuphela ukuze uphephe futhi awusoze wagcinwa njengombiko ocacile."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Ukusetshenziswa kuvela lapha uma ukhiye enza ikholi yawo yokuqala."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Ngokhiye"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Thumela ukhiye wakho nekholi ngayinye, njengeheda ye-X-API-Key noma ithokheni ye-Bearer. Ukhiye ubona kuphela ububanzi bawo — ububanzi buvela kukhiye, aluqhamuki esicelweni."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Ukhiye we-API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Imikhawulo ingokokhiye. Ikholi elinganiselwe liphendula nge-429 eneheda ye-Retry-After, ikholi ngayinye — kufaka ezenqatshiwe — ibhalwa eshidini lokusetshenziswa."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Ukusetshenziswa kwalo khiye, kubalwe kumarekhodi wokukala."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Ukulungiselelwa kwefasitela yohlelo nentengo."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Ukhiye ulahlekile, awaziwa noma ukhanseliwe."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Ububanzi abunayo i-DataClean ebhalisiwe esebenzayo — thuthukisa nge-API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Isabelo semigqa sanyanga zonke sikhiye siphelile."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Umthwalo udlula umkhawulo wosayizi ngekholi."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Umthwalo wonakele — thumela rows noma csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Xhuma ukhiye wakho we-DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "I-DataClean API isebenzisa ukhiye wayo (iqala nge-mdck_). Namathisela owakho lapha ukuze uhambise amafayela ngenjini: ukubuka kuqala, ukuhlanza okuphelele okulandekayo, ukuskena amakhophi nokulungisa okukodwa — ikholi ngayinye ikalwa kukhiye wakho."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Awufani nokhiye we-DataClean — iqala nge-mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Ukhiye uhlala kuphela enkumbulweni yaleli khasi — awusoze wagcinwa. Udinga ukhiye?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Amanani angafundeki ayagcinwa, awasoze aqagelwa. Ukusetshenziswa kukalwa ngokhiye, imikhawulo iphendula ngama-429 alula."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Thola ukhiye"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Khipha ukhiye we-API kukhonsoli. Uboniswa kanye, ugcinwe nge-hash, owobubanzi bakho kuphela."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Ikholi ngayinye iyalwa — amakholi, imigqa, ngokhiye ne-endpoint — ekhasini Lokusetshenziswa lekhonsoli."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Amanani esikhashana — amanani okugcina awakanqunywa."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Ngemuva {{price}} ngemigqa eyengeziwe eyizi-1 000"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Inani lenyanga elimboza zombili izingxenye. I-DataClean isilungele ukusetshenziswa namuhla."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Ikheshi ikumodi yokuhlola — akukho okubanjwayo."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "I-DataClean iyingxenye ye-Mind at Ease Solutions. Idemo ayigcini lutho; ukubhalisa kukhokhiswa yi-Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "I-DataClean API ephelele yalobu bubanzi — ukuhlanza, ukususa amakhophi nokwenza kufane, kukalwa ngokhiye, ushintsho ngalunye luchaziwe."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Nikeza uhlu lwakho umlingo omncane"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Ukubhalisa okuvulwa ngomzuzu i-Stripe eqinisekisa inkokhelo yakho — azikho izingcingo zokusetha, alikho igumbi lokulinda."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Khetha uhlelo"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Inkokhelo"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Kulungile"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Kubiza inkokhelo yakho…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Ikheshi eku-inthanethi ayikavulwa"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "I-DataClean isilungele — ukhiye wokukhokha walobu bubanzi kuphela ongakajiki. Akukho okungakhokhiswa kuwe lapha futhi asisoze senze ngenye indlela."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "I-DataClean isivele ivulekele lobu bubanzi"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Ukubhalisa kwakho {{status}}. Vula ikhonsoli ukuze ukhiphe ukhiye ubone ukusetshenziswa."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Vula ikhonsoli ye-DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Vula istudiyo"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ ngenyanga"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Maduzane"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Kuyatholakala manje"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Ukuqapha, ukuvikela nokulungisa okuzenzakalelayo — kuyathengiswa ngosuku lokwethulwa."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Ukuhlanza, ukususa amakhophi nokwenza kufane ohlwini ngalunye ububanzi obuphathayo."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Izivikelo ezimbili, inani elilodwa — iphakethe ivulwa ne-Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / ngenyanga wonga"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} ngokwehlukana"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Okukhethiwe"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Qhubeka ekukhokheni"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Kuqala ikheshi ephephile…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Ikheshi ayiqalanga — zama futhi."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Izinkokhelo zidlula nge-Stripe — ikhadi lakho alisoze lithinte amaseva ethu"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Khansela noma nini — ukufinyelela kuze kuphele inyanga ekhokhelwe"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Uhlu lwakho luhlala olwakho — susa idatha noma nini"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Imodi yokuhlola — akukho kubanjwa kwangempela"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Ungaphakathi — wamukelekile ku-DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "I-Stripe iqinisekisile inkokhelo yakho. Ukufinyelela kobubanzi kuyavuleka uma isiqinisekiso sifika — ngokuvamile ngemizuzwana."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "I-DataClean isisebenza kulobu bubanzi manje. Khipha ukhiye bese uwusebenzisa."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Kusasiqinisekiswa ne-Stripe — ikhasi lizihlola lodwa futhi, noma uvuselele."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Vuselela isimo"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Azikho izindleko, akukho nzondo"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Ikheshi yakhanselwa ngaphambi kwenkokhelo. Uhlelo lwakho lukhona lapha uma selulungile."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Buyela ezinhlelweni"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Okunye ukuvikela kusendleleni"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "I-Empire Security Suite ijoyina iphakethe ne-Empire Digital Data Clean ngosuku lokwethulwa — amalungu onga {{amount}} ngenyanga uma kuqhathaniswa nokuthenga ngokwehlukana."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Thola izipho ezimbili zamahhala ukuze ujoyine — ezakho naphakade, aludingeki uhlelo. Hlanza ifayela elilodwa langempela bese uthola isilinganiso sakho sokuqala sekota, ngokubhala."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Sho ukuthi ukuphi onyakeni bese injini yentela ibhala isilinganiso sakho sokuqala sekota — amanani aphelele, ukuhlukaniswa, ishejuli yokukhokha namaphepha omsebenzi ngemuva kwezinombolo. Izilinganiso kuphela; asisoze sifake lutho."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Inzuzo esele kulo nyaka kuze kube manje ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Umholo we-W-2, uma ukhona ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Izinkokhelo ezilinganiselwe ezenziwe ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Imojuli yentela {{state}} ayikakhiwa — isilinganiso sakho sizomboza intela yenhlangano kuphela futhi sizosho ngokucacile. Ayisoze yathi ingxenye yesifundazwe ingu-$0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Ishejuli yokukhokha ngekota"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Inkokhelo yonyaka yechweba eliphephile"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Isipho siza nekhadi"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Ukuhlanza ifayela kutholwa yibo bonke — ikhadi neze. Isilinganiso sentela esibhaliwe siza ne-opt-in yekhadi: iya ekhadini, isipho siyavulwa, inyanga yokuqala ekhokhelwe uhhafu nokufinyelela kokudlulisela kusukela osukwini lokuqala. Azikho izindleko ekuhlolweni; khansela ngaphambi kokuphela, ayisoze yakhokhiswa."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Umbuzo owodwa ngesikhathi, ngolimi olulula — umhlahlandlela ugcwalisa uhlu olufanayo lokuhlola ngokukhuluma. Imibuzo yentela/yomthetho engaphandle kokusetha iya kumuntu, ayisoze yenziwa ngokuzenzela."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} yabelana ngesixhumanisi sakho. Ikhasimende elivela lapho likhokha ukudlulisela kwakho — zuza iphesenti lalokho okukhokhwe ngempela, kuze kube iminyaka emithathu."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Ukudlulisela kwakho kokuqala okuthathu okukhokhayo akuletheli mali — kodwa okwesithathu kunikeza inyanga yamahhala. Uma okhokhayo wesine ekhokha, uyafaneleka, kusukela lolo suku uzuza kubo bonke. Amakhomishini asukela osukwini lokufaneleka; izinkokhelo zangaphambili azibalwa — akukho lutho emuva. Amawashi amane okuqala aqala osukwini lokufaneleka; akamuva ekukhokheni kwawo kokuqala. Inyanga yokufaneleka ibalwa yonke."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Hhayi okwamanje — {{count}} kwa-{{goal}} abakhokhayo."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Inyanga yamahhala ezuziwe: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Uzuzani ngokudlulisela"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "kokukhokhwe"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "kokudlulisela okulethwe kuphela uma unokungenani abakhokhi abasebenzayo abangu-{{threshold}}. Agcina unyaka wesine naphakade noma isibalo sehla; uma uwela ngaphansi komkhawulo, unezinyanga {{grace}} zokukhuphuka ngaphambi kokuba okusha kume."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Uzuza kuphela emalini eqoqiwe ngempela — hhayi kuma-invoyisi noma ezithembiso. Ekubuyiselweni/chargeback ikhomishini iyalungiswa noma ibuyiselwe; uma usuqokhelwe, ibuyela njengokulungiswa okungekuhle enkokhelweni yakho elandelayo. Ikhomishini yakho iphila ngenkathi ukudlulisela kukhokha: iyama uma kukhanselwa; uma kubuya ngenkathi iwashi lisebenza, iyaqhubeka lapho kuma khona — iwashi alisoze liqale kabusha."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Uzuza manje {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Umholo uba okhokhekayo ezinsukwini {{days}} kamuva, izinkokhelo zanyanga zonke."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Amareyili enkokhelo awakavulwa — amareyili (ukudluliswa kwebhange noma i-Stripe) awaxhunyiwe, ngakho akukho okuthunyelwayo namuhla. Umholo wakho uyaqoqa futhi uba okhokhekayo ngokweshejuli engenhla; isigaba sizobiza izindlela lapho amareyili exhunyiwe."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Okuzuziwe {{earned}} · Okhokhekayo {{payable}} · Okukhokhiwe {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Ukuzidlulisela akubalwa, inkokhelo eyodwa ayisoze yazuza kabili. Ukusebenzisa kabi okuqinisekisiwe — kufaka ama-akhawunti ayimpinda ukukhohlisa uhlelo — kukukhipha ohlelweni: owokuqala izinyanga ezintathu, owesibili naphakade. Ohlelweni kuphela — alukho ku-akhawunti yakho {{site}}."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Izicucu zeplathifomu"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Izicucu ukuze umkhiqizo ngamunye ubike umsebenzi wokudlulisela kulo msingathi. Ngamunye ukhuluma ngomkhiqizo wonke, hhayi ububanzi obulodwa."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Izicucu zeplathifomu ngezikamnini wobubanzi."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Khipha izicucu"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Iplathifomu"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Ilebula"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "isb. AI Office ukukhiqiza"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(izinsuku) iyaphelelwa"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Khipha izicucu"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Izicucu ezikhona"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Azikho izicucu zeplathifomu."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "I-ID yekhasimende"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Kwakhiwe"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Iyaphelelwa"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Isimo"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Ukusetshenziswa kokugcina"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Imisebenzi"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Okusebenzayo"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Okukhanseliwe"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Okuphelelwe"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Neze"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "ka-{{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Zungezisa"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Khansela"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Lezi zicucu kufanele zijike? Inani elidala liyamisa ngokushesha, elisha liboniswa kanye kuphela."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Lezi zicucu kufanele zikhanselwe? Umkhiqizo ozisebenzisayo uyamisa ukuvumelanisa ngokushesha. Awunakubuyiselwa."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Izicucu zakho ezintsha — kopisha manje"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Izicucu zakho ezijikeleziwe — kopisha manje"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Isikhathi sodwa lapho izicucu eziphelele ziboniswa. Kugcinwe nge-hash, azisoze zaboniswa futhi — kopisha manje bese uzigcina kuzilungiselelo zomkhiqizo."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopisha"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Kukopishiwe"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Kulungile"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Izicucu zikhishiwe"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Izicucu zijikeleziwe"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Izicucu zikhanseliwe"
     }
   }
 }
