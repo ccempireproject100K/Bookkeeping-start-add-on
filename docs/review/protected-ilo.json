@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Kontador / Buis propesyonal"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "I-reset ti passwordmo"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Ikabil ti email ti accountmo ket padalan daka iti link ti baro a password."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Padalanak iti link"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Agipatulod…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Kitaem ti inboxmo"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "No adda account para iti dayta nga email, ti link ket agdaldalan. Balido 1 nga oras."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Agsubli iti sign in"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Ikabil ti adres ti emailmo"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Mangikabil iti baro a password"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Pumili iti baro a password para iti accountmo."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Baro a password"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Kumpirmaren ti baro a password"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 a karakter wenno ad-adu."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "I-update ti password"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Ag-update…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Dagiti password ket saan nga agpada."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Ti password ket kasapulan iti kababaan a 12 a karakter."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Na-update ti password"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Nabalbaliwan ti passwordmo, dagiti sabali a sesion ket naka-log out. Ag-sign in agraman ti baro a password."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Agtultuloy iti sign in"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Di-balido ti link"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Ti link ket di-balido, nag-expire wenno nausaren. Dumawat iti baro ken padasem manen."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Dumawat iti baro a link"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Maus-usig ti link…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Panagsurot ti payroll:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Ti app ket mangkarkulo kadagiti pudno a 2026 a pagpaway (pederal a Pub 15-T manipud iti W-4 ti tunggal trabahador, FICA agraman dagiti cap a naipakat, dagiti tabla ti CA ken NY), mangsurot iti tunggal obligasion ti buis agraman ti takdangna ken mangisagana kadagiti worksheet 941/940/W-2. Saan a mangbayad iti suweldo dagiti trabahador, saan a mangkolekta wenno mangipila iti buis — agbayadka iti bukodmo manipud iti listaan dagiti obligasion, husto dagiti kantidad ken petsa."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Dagiti obligasion"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Autoridad"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Takdang"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Markaan a kas nabayadan"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Dagup a naurnong (utanga kadagiti autoridad)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Ti tunggal nairekord a panagbayad ket mangikabil kadagiti obligasionna ti buis ditoy agraman dagiti takdangda. Bayadam ti tunggal autoridad iti bukodmo (EFTPS / EDD / portal ti estado) ken markaan ti linia. Ti app ket saan pulos a manggaraw iti kuarta."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Ibalikod ti panagbayad"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Naibalikod ti panagbayad (narekord a naikabil ti offset)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Dagup a gastos ti employer"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Dagiti worksheet (panagsagana laeng — saan pulos a mangipila ditoy)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Profile ti buis ti trabahador"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Estado ti trabaho"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Katungdanan ti buis"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 a dependent $/tawen"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 sabali a kita $/tawen"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 a deduksion $/tawen"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 nayon a pagpaway $/panawen"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Nasurok a maysa a trabaho (W-4 Addang 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 adda iti file"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Dagiti exemption ti estado"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Dagiti exemption ti deduksion ti estado (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Departamento"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Aldaw ti panagbayad"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Dagiti rate ti SUTA: CA 3.4% ken NY 4.1% (pagalagadan ti baro nga employer) iti uneg; dagiti sabali nga estado ket kasapulan ti rate babaen ti API, no saan ket mangipakita ti NOT_IMPLEMENTED — saan pulos a sitatalimted a sero."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Mangtaginayon kadagiti nabati a balor ti rekord; dagiti blanko ket mapunno manipud iti sabali a rekord. Ti na-merge a rekord ket maidulin (saan pulos a maikkat) ket mabalin a ma-undo manipud iti pakasaritaan ti merge."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Dagiti yawe ti API, panag-usar ken dokumentasion para iti naisalsalumina nga API ti panagdalos ti datos — kapada a makina ti konsola, babaen ti HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Dagiti yawe ti API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Mang-isyu iti baro a yawe"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Mangaramid iti yawe"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Awan pay a dagiti yawe ti API. Mang-isyu iti maysa dita ngato tapno tumawag iti API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Ikansela daytoy a yawe?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Dagiti awag agraman daytoy a yawe ket sumardeng a dagus. Saan a mabalikod."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Ikansela ti yawe"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Naikansela ti yawe"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Ti baromo a yawe ti API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kopiaen ita — ti sibubukel a yawe ket maipakita ditoy a gundaway laeng para iti kinatalgedmo ket saan pulos a maidulin a kas nalawag a teksto."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Ti panag-usar ket agparang ditoy iti bigat a ti yawe ket mangaramid iti umuna nga awagna."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Babaen ti yawe"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Ipatulod ti yawemo agraman ti tunggal awag, a kas header nga X-API-Key wenno Bearer token. Ti yawe ket makakita laeng iti bukodna a sakop — ti sakop ket naggapu iti yawe, saan pulos manipud iti dawaten."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Yawe ti API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Dagiti limit ket babaen ti yawe. Ti nalimitan nga awag ket sumungbat iti 429 agraman ti header a Retry-After, ti tunggal awag — nairaman dagiti nailaksid — ket mairekord iti sheet ti panag-usar."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Ti panag-usar daytoy a yawe, nabilang manipud kadagiti rekord ti panagrukod."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Konfigurasyon ti pasundayag ti plano ken presio."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Ti yawe ket napukaw, di-ammo wenno naikansela."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Ti sakop ket awan ti aktibo a suskrision ti DataClean — ag-upgrade para iti API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Naibus ti binulan a kuota ti linia ti yawe."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Ti karga ket nalabsan ti limit ti kadakkel kada awag."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Nadadael ti karga — ipatulod dagiti rows wenno csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Ikonektar ti yawemo a DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "Ti DataClean API ket agus-usar iti bukodna a yawe (mangrugi iti mdck_). Idikit ti kukuam ditoy tapno mapataray dagiti file babaen ti makina: preview, kumpleto a panagdalos a ma-download, scan ti duplicate ken aggigiddan a panangtarimaan — ti tunggal awag ket masukog iti yawemo."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Saan a kasla yawe ti DataClean — mangrugi iti mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Ti yawe ket mabati laeng iti lagip daytoy a panid — saan pulos a maidulin. Masapulmo ti yawe?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Dagiti saan a mabasa a balor ket maidulin, saan pulos a matantia. Ti panag-usar ket masukog babaen ti yawe, dagiti limit ket sumungbat iti nalaka a 429."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Mangala iti yawe"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Mang-isyu iti yawe ti API iti konsola. Maipakita iti maminsan, maidulin a na-hash, para laeng iti sakopmo."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Ti tunggal awag ket masukog — dagiti awag, linia, babaen ti yawe ken endpoint — iti panid ti Panag-usar ti konsola."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Temporaryo a dagiti presio — saan pay a natukod dagiti kanungpalan a presio."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Kalpasan {{price}} kada nayon a 1,000 a linia"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Binulan a presio a mangsakop kadagiti dua a gudua. Ti DataClean ket nakasagana nga usaren ita."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Ti checkout ket adda iti test mode — awan ti maiggem."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "Ti DataClean ket parte ti Mind at Ease Solutions. Ti demo ket awan ti idulinna; dagiti suskrision ket masingir ti Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Ti sibubukel a DataClean API para iti daytoy a sakop — panagdalos, panagikkat ti duplicate ken panag-normalize, masukog babaen ti yawe, ti tunggal sukatan ket naipalawag."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Ikkan iti bassit a salamangka dagiti listaanmo"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Ti suskrision a ma-unlock iti bigat a kumpirmaren ti Stripe ti panagbayadmo — awan a dagiti awag ti setup, awan a waiting room."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Pumili iti plano"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Panagbayad"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Nakaa"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Tinawtawagan ti panagbayadmo…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Ti online a checkout ket saan pay a nakalukat"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "Nakasagana ti DataClean — ti yawe laeng ti panagbayad daytoy a sakop ti saan pay a nabaliktad. Awan ti masingir kenka ditoy ket saankami a mangpakaaron-ingnon."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "Nakalukat ti DataClean para iti daytoy a sakop"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Ti suskrisionmo ket {{status}}. Luktam ti konsola tapno mang-isyu iti yawe ken makita ti panag-usar."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Luktam ti konsola ti DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Luktam ti studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ bulan"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Iti madam"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Mabalin ita"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Panagmonitor, panangsalaknib ken automatiko a panangtarimaan — mailako iti aldaw ti panaglusad."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Panagdalos, panagikkat ti duplicate ken panag-normalize para iti tunggal lista nga imatonan ti sakop."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Dua a salaknib, maysa a presio — ti pakete ket malukatan agraman ti Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / bulan ti magupitmo"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} a naisina"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Napili"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Agtultuloy iti panagbayad"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Mangrugi iti natalged a checkout…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Saan a nagrugi ti checkout — padasem manen."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Dagiti panagbayad ket mapan babaen ti Stripe — ti kardmo ket saan pulos a mangsagid kadagiti servermi"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Ikansela iti aniaman nga oras — access agingga iti ungto ti nabayadan a bulan"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Dagiti listaanmo ket agtalinaed a kukuam — ikkatem dagiti datos iti aniaman nga oras"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Test mode — awan ti pudno a panagiggem"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Addaka iti uneg — naragsak a panagsangbay iti DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Kinarumpirma ti Stripe ti panagbayadmo. Ti access ti sakop ket malukatan iti bigat a dumteng ti kumpirmasion — kadawyan iti kauneg dagiti segundo."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "Aktibo ti DataClean ditoy a sakop ita. Mang-isyu iti yawe ken usarem daytoy."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Agkumpkumpirma pay agraman ti Stripe — ti panid mismo ket mangusi manen, wenno i-refresh."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "I-refresh ti katungdanan"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Awan ti gastos, awan ti gurra"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Naikansela ti checkout sakbay ti panagbayad. Ti planomo ket adda ditoy no nakaa."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Agsubli kadagiti plano"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Sabali pay a salaknib iti dalan"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Ti Empire Security Suite ket makitipon iti pakete agraman ti Empire Digital Data Clean iti aldaw ti panaglusad — dagiti kameng ket makagupit iti {{amount}} kada bulan no maipada iti naisina a panaggatang."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Mangala iti dua a libre a sagot tapno makikaysa — kukuam iti agnanayon, awan ti masapul a plano. Dalusam ti maysa a pudno a file ken alaem ti umuna a kwarter a tantiam a nakasurat."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Ibagam no sadino ka iti tawen ket ti makina ti buis ket mangisurat iti umuna a kwarter a tantiam — dagiti dagup, panagbingbingay, iskedyul ti panagbayad ken dagiti worksheet iti likod dagiti numero. Dagiti tantia laeng; saankami pulos a mangipila iti aniaman."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Net a ganansia ita a tawen agingga ita ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 a suweldo, no adda ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Dagiti natantia a panagbayad a naaramiden ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Ti module ti buis ti {{state}} ket saan pay a naaramid — ti tantiamo ket mangsakop laeng iti pederal a buis ket ibagana daytoy a nalawag. Saan pulos nga ibagana a ti parte ti estado ket $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Iskedyul ti kwarter a panagbayad"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Tinawen a panagbayad ti natalged a pagkamangan"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Ti sagot ket umay agraman ti kard"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Ti panagdalos ti file ket magun-od ti amin — ti kard ket saan pulos. Ti nakasurat a tantia ti buis ket umay agraman ti opt-in ti kard: mapan iti kard, ma-unlock ti sagot, ti umuna a binayadan a bulan ket kagudua ken access ti referral manipud iti umuna nga aldaw. Awan ti gastos iti panagsubok; ikansela sakbay a malpas, saan pulos a masingir."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Maysa a saludsod iti maminsan, iti nalaka a lengguahe — ti giya ket punnoenna ti kapada a checklist babaen ti panagsao. Dagiti saludsod ti buis/linteg iti ruar ti setup ket mapan iti tao, saan pulos a ma-improvise."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} ibinglay ti linkmo. Ti kustomer a naggapu ditoy ket nagbayad ket ti referralmo — kumita iti porsiento ti pudno a binayadanna, agingga iti tallo a tawen."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Dagiti umuna a tallo a nagbayad a referralmo ket saan pay a mangyeg iti kuarta — ngem ti maikatlo ket mangted kenka iti libre a bulan. No ti maikapat a nagbayad ket agbayad, ma-eligibleka, manipud iti dayta nga aldaw kumitaka manipud iti amin. Dagiti komision manipud iti aldaw ti eligibility; dagiti napalabas a panagbayad ket saan a mabilang — awan ti paatras. Dagiti orasan dagiti umuna nga uppat ket mangrugi iti aldaw ti eligibility; dagiti naud-udi iti umuna a panagbayadda. Ti bulan ti eligibility ket mabilang a sibubukel."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Saan pay — {{count}} iti {{goal}} a nagbayad."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Libre a bulan a nagun-od: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Ti magungunam kada referral"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "manipud iti binayadanna"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "para laeng kadagiti referral a naiyeg bayat nga addaan iti kababaan a {{threshold}} nga aktibo a nagbayad. Uray no bumaba ti bilang itagikuada latta ti maikapat a tawen iti agnanayon; no bumaba ka iti nubaba ngem iti threshold, addaan iti {{grace}} a bulan a tumaas sakbay nga agsardeng dagiti baro."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Kumitaka laeng manipud iti pudno a naurnong a kuarta — saan pulos manipud kadagiti invoice wenno kari. Iti refund/chargeback ti komision ket matarimaan wenno maisubli; no nabayadan kan, maisubli daytoy a kas negatibo a panang-adjust iti sumaruno a panagbayadmo. Ti komisionmo ket agbiag bayat nga agbayad ti referral: sumardeng iti panagkansela; no agsubli bayat nga agtartaray ti orasan, ituloy daytoy no sadino ti nagsardenganna — ti orasan ket saan pulos a mangrugi manen."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Kumitaka ita iti {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Ti kita ket agbalin a mabayadan {{days}} nga aldaw kalpasan, binulan dagiti panagbayad."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Dagiti riles ti panagbayad ket saan pay a nakalukat — dagiti riles (bank transfer wenno Stripe) ket saan a nakakonekta, isu a awan ti maipatulod ita. Ti kitam ket maurnong ket agbalin a mabayadan segun iti iskedyul dita ngato; ti seksion ket manganagan kadagiti pamay-an no nakakonekta dagiti riles."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Nagun-od {{earned}} · Mabayadan {{payable}} · Nabayadan {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Ti bukod a referral ket saan a mabilang, ti maysa a panagbayad ket saan pulos a kumita iti mamindua. Ti nakumpirmaan a panagabuso — nairaman dagiti duplicate nga account tapno maallilaw ti programa — ket mangikkat kenka iti programa: umuna tallo a bulan, maikadua iti agnanayon. Manipud laeng iti programa — saan pulos manipud iti {{site}} accountmo."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Dagiti kredensial ti plataporma"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Dagiti kredensial tapno ti tunggal produkto ket mangireport iti aktibidad ti referral iti daytoy a host. Ti tunggal maysa ket agsao para iti sibubukel a produkto, saan para iti maysa a sakop."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Dagiti kredensial ti plataporma ket kukua ti akin-sakop."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Mang-isyu kadagiti kredensial"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Plataporma"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Etiketa"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "kas pagarigan AI Office produksion"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Ag-expire iti (dagiti aldaw)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Mang-isyu kadagiti kredensial"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Dagiti agdama a kredensial"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Awan pay a dagiti kredensial ti plataporma."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID ti kliyente"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Naar-aramid"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Ag-expire"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Katungdanan"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Naudi a panag-usar"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Dagiti operasyon"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktibo"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Naikansela"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Nag-expire"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Saan pulos"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "ni {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "I-rotate"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Ikansela"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "I-rotate dagitoy a kredensial? Ti daan a balor ket sumardeng a dagus, ti baro ket maipakita iti maminsan laeng."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Ikansela dagitoy a kredensial? Ti produkto nga agus-usar kadakuada ket sumardeng a dagus iti panag-sync. Saan a mabalikod."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Dagiti baromo a kredensial — kopiaen ita"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Dagiti na-rotate a kredensialmo — kopiaen ita"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Ti laeng a gundaway a maipakita dagiti sibubukel a kredensial. Maidulin a na-hash, saan pulos a maipakita manen — kopiaen ita ken idulin ida kadagiti setting ti produkto."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopiaen"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Nakopia"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Nakaa"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Na-isyu dagiti kredensial"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Na-rotate dagiti kredensial"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Naikansela dagiti kredensial"
     }
   }
 }

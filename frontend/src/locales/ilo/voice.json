@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Bayat ti panagsaom mabalinmo nga ibaga: sumaruno · laktawan · agsubli · isardeng.",
+  "dictation.denied": "Ti mikropono ket nababara, isu a mag-type. Tapno agusar iti timek, palubosam ti mikropono kadagiti setting ti browser.",
+  "dictation.error": "Simmardeng ti panagrekord ti timek. Padasem manen wenno mag-type.",
+  "dictation.fillByTalking": "Punnoen babaen ti panagsao",
+  "dictation.langError": "Ti browser ket saan a makangngeg ditoy a lengguahe. Simmardeng ti panagpunno ti timek — sukatam ti lengguahe ti panid wenno itultuloy ti panag-type.",
+  "dictation.listening": "Agdengdengngeg… agsao ita",
+  "dictation.privacy": "Ti browsermo (Apple wenno Google) ket mangpabalin ti timek iti teksto. Ti laeng a maawat ti Mind at Ease Solutions ket ti teksto nga indulinmo.",
+  "dictation.stop": "Isardeng",
+  "dictation.tapToTalk": "Agtapp tapno agsao",
+  "dictation.unsupported": "Daytoy a browser ket awan ti panagrekord ti timek. Mag-type wenno usarem ti butones ti mikropono ti keyboard ti telepono.",
+  "dictation.walkDone": "Nakaa — kitaem amin ken itulod ti butones dita baba tapno malpas. Awan ti naipatulod.",
+  "dictation.walkPrompt": "{{label}} — agsao ita wenno ibaga ti “sumaruno” tapno laktawan.",
+  "dictation.walkStopped": "Simmardeng ti panagpunno ti timek. Awan ti naipatulod — kitaem ti porma ken leppasem iti bukodmo agraman ti butones.",
+  "dictation.browserNote": "Ti panagrekord ti timek ket naggapu iti browser — agtartarabaho iti Chrome ken Edge, mabalin a agduma iti Safari, awan iti Firefox. Ti panag-type ket kanayon nga agtartarabaho.",
+  "dictation.browserNoteService": "Ti panagrekord ti timek ket agtartarabaho iti Chrome, Edge ken Firefox, mabalin a agduma iti Safari. Ti panag-type ket kanayon nga agtartarabaho.",
+  "dictation.privacyService": "Ti timekmo ket mapan iti serbisio ti timekmi (Cloudflare) ket mapagbalin a teksto. Daytoy a site ket saan a mangrekord iti ibagbagam."
+}
