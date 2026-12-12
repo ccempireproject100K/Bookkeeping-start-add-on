@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Mu gihe uvuga ushobora kuvuga: ikurikira · simba · subira · hagarika.",
+  "dictation.denied": "Mikoro yarahagaritswe, ni cyo wandika. Kugira ngo ukoreshe ijwi, emera mikoro mu itegurwa rya mushakisha.",
+  "dictation.error": "Gufata ijwi byahagaritswe. Gerageza nanone cyangwa wandike.",
+  "dictation.fillByTalking": "Uzuza uvuga",
+  "dictation.langError": "Mushakisha ntumva mururimi uru. Kuzuza n'ijwi byahagaritswe — hindura ururimi rw'urupapuro cyangwa ukomeze kwandika.",
+  "dictation.listening": "Biratega… vuga ubu",
+  "dictation.privacy": "Mushakisha wawe (Apple cyangwa Google) ahindura ijwi inyandiko. Mind at Ease Solutions yakira gusa inyandiko ubitse.",
+  "dictation.stop": "Hagarika",
+  "dictation.tapToTalk": "Kora uvuge",
+  "dictation.unsupported": "Uyu mushakisha nta gufata ijwi ufite. Andika cyangwa ukoreshe akabuto ka mikoro ko ku kibaho cya terefone.",
+  "dictation.walkDone": "Byiteguye — suzuma byose maze ukande akabuto ko hasi kugira ngo urangize. Nta cyoherejwe.",
+  "dictation.walkPrompt": "{{label}} — vuga ubu cyangwa uvuge “ikurikira” kugira ngo usimbe.",
+  "dictation.walkStopped": "Kuzuza n'ijwi byahagaritswe. Nta cyoherejwe — suzuma ifishi maze urangize ubwawe n'akabuto.",
+  "dictation.browserNote": "Gufata ijwi biva muri mushakisha — bikora muri Chrome na Edge, bishobora gutandukana muri Safari, ntibiri muri Firefox. Kwandika buri gihe birakora.",
+  "dictation.browserNoteService": "Gufata ijwi gikora muri Chrome, Edge na Firefox, gishobora gutandukana muri Safari. Kwandika buri gihe birakora.",
+  "dictation.privacyService": "Ijwi ryawe rija muri serivisi yacu y'amajwi (Cloudflare) maze rihinduka inyandiko. Uru rubuga ntirufata icyo uvuga."
+}

@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Umubaruramari / Umusoro kijuhudi"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Subiza ijambo ry'ibanga"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Andika imele ya konti yawe maze tukwoherereze umurongo w'ijambo ry'ibanga rishasha."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Imele"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Nyohereza umurongo"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Biratungana…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Reba agasanduku kawe"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Iyo konti ibayeho kuri iyo meile, umurongo uri mu nzira. Ufite agaciro isaha 1."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Subira kwinjira"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Andika aderesi ya imele yawe"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Shyiraho ijambo ry'ibanga rishasha"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Hitemo ijambo ry'ibanga rishasha rya konti yawe."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Ijambo ry'ibanga rishasha"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Emeza ijambo ry'ibanga rishasha"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "Inyuguti 12 cyangwa nyinshi."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Vugurura ijambo ry'ibanga"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Biratangana…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Amajambo y'ibanga ntihuye."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Ijambo ry'ibanga risaba inyuguti 12 nibura."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Ijambo ry'ibanga ryavuguruwe"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Ijambo ryawe ry'ibanga ryahindutse, ibindi bihe byavuye. Injira n'ijambo ry'ibanga rishasha."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Komeza winjire"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Umurongo si wo"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Umurongo si wo, warangiye cyangwa warakoreshejwe. Saba mushasha maze ugerageze nanone."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Saba umurongo mushasha"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Umurongo urasuzumwa…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Gukurikirana umushahara:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Porogaramu ibarura ibikuba by'ukuri bya 2026 (Pub 15-T ya federasiyo kuva kuri W-4 ya buri mukozi, FICA n'ingano zakoreshejwe, imbonerahamwe za CA na NY), igakurikirana buri nshingano y'umusoro hamwe n'igihe cayo maze igategura impapuro z'akazi 941/940/W-2. Ntihemba abakozi umushahara, ntikusanya cyangwa ngo itange imisoro — wishyure ubwawe unyuze ku rutonde rw'inshingano, amafaranga n'amatariki ni yo."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Inshingano"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Ubuyobozi"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Igihe"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Erekana nk'ishyuwe"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Byose byegeranijwe (umwenda w'ubuyobozi)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Buri kwishyura kwanditswe gushyira inshingano zako z'umusoro hano hamwe n'ibihe byazo. Wishyura buri buyobozi ubwawe (EFTPS / EDD / urubuga rwa leta) maze werekane umurongo. Porogaramu ntijya yimya amafaranga."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Subiza kwishyura"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Kwishyura kwasubijwe (inyandiko yo kunganya yanditswe)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Ikiguzi rusange cy'umukoresha"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Impapuro z'akazi (gutegura gusa — ntijya itangwa hano)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Umwirondoro w'umusoro w'umukozi"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Leta y'akazi"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Imimerere y'umusoro"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 abishingirwaho $/mwaka"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 andi matungo $/mwaka"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 ibikurwaho $/mwaka"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 ikinyurwa cy'inyongera $/gihe"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Akazi karenze kamwe (W-4 Intambwe 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 muri dosiye"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Ibisone bya leta"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Ibisone by'ibikurwaho bya leta (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Ishami"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Umunsi wo guhemba"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Ibipimo bya SUTA: CA 3,4% na NY 4,1% (igipimo c'umukoresha mushasha) imbere; izindi leta zisaba igipimo binyuze muri API, bitaba ibyo zerekana NOT_IMPLEMENTED — nta zero yihishe."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Bika agaciro gasigaye k'inyandiko; utuzamo tuzuzwa kuva mu yindi nyandiko. Inyandiko yahujwe irabitswe (ntijya isibwa) kandi ishobora gusubizwa iva mu mateka yo guhuza."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Ufunguo wa API, ikoreshwa n'inyandiko ku API yigenga yo gusukura amakuru — moteri imwe na konsole, binyuze muri HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Ufunguo wa API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Tanga urufunguzo rushasha"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Rema urufunguzo"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Nta funguo za API ziriho. Kugira ngo uhamagare API tanga rumwe hejuru."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Uru rufunguzo ruhagarikwe?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Amahamagara n'uru rufunguzo ahagarara ako kanya. Ntashobora gusubizwa."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Hagarika urufunguzo"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Urufunguzo rwarahagaritswe"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Urufunguzo rwawe rushasha rwa API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Koporora ubu — urufunguzo rwose rwerekana ubu gusa ku bw'umutekano wawe ntirubikwe nk'inyandiko isanzwe."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Ikoreshwa rigaragara hano urufunguzo rumaze guhamagara ubwa mbere."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Ku rufunguzo"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Ohereza urufunguzo rwawe hamwe n'ihamagara ryose, nk'umutwe wa X-API-Key cyangwa ikimenyetso cya Bearer. Urufunguzo rubona gusa urugero rwarwo — urugero ruva ku rufunguzo, ntiruva ku busabe."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Urufunguzo rwa API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Imipaka ni ku rufunguzo. Ihamagara rigenwe risubiza 429 n'umutwe wa Retry-After, ihamagara ryose — harimo izyahakanye — ryanditswe mu rupapuro rw'ikoreshwa."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Ikoreshwa ry'uru rufunguzo, ribazwe kuva mu nyandiko z'igipimo."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Itegurwa ry'imurikagurisha rya gahunda n'igiciro."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Urufunguzo rwabuze, rutazwi cyangwa rwahagaritswe."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Urugero nta fatabuguzi rikora rwa DataClean rufite — vugurura kuri API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Ingano y'imirongo ya buri kwezi y'urufunguzo yarangiye."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Umutwaro urenze umupaka w'ingano ku ihamagara."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Umutwaro warononekaye — ohereza rows cyangwa csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Huza urufunguzo rwawe rwa DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API ikoresha urufunguzo rwayo (rutangira na mdck_). Namika urwawe hano kugira ngo unyuze dosiye muri moteri: icyitegererezo, gusukura gusohoka gukurwamo, isaka ry'ibisa n'ibikosorwa bimwe — ihamagara ryose ripimwa ku rufunguzo rwawe."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Ntisa n'urufunguzo rwa DataClean — rutangira na mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Urufunguzo ruguma gusa mu mutwe w'uru rupapuro — ntirubikwa. Ukeneye urufunguzo?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Agaciro katasomeka karabitswe, ntikagereranijwe. Ikoreshwa ripimwa ku rufunguzo, imipaka isubiza 429 yoroshye."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Fata urufunguzo"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Tanga urufunguzo rwa API muri konsole. Rwerekana rimwe, rubitswe rwarahinduwe, ku rugero rwawe gusa."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Ihamagara ryose rirampimwa — amahamagara, imirongo, ku rufunguzo na titik situwasiyo — ku rupapuro rw'Ikoreshwa rwa konsole."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Ibiciro by'agateganyo — ibiciro bya nyuma ntibyagenwe."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Nyuma {{price}} kuri buri mirongo 1.000 y'inyongera"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Igiciro cya buri kwezi gikubiyemo impande zombi. DataClean yiteguye gukoreshwa uyu munsi."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Isanduku iri mu buryo bwo kugerageza — nta kintu gifashwe."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean ni igice cya Mind at Ease Solutions. Demo nta kintu ibika; ifatabuguzi ifatirwa na Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API yuzuye kuri uru rugero — gusukura, gukuraho ibisa no gusanzwe, bipimwa ku rufunguzo, buri hinduka ryasobanuwe."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Ha urutonde rwawe akaro k'ubumaji"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Ifatabuguzi rifungurwa mu kanya Stripe yemeje kwishyura kwawe — nta mahamagara yo gutegura, nta cyumba cyo gutegereza."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Hitemo gahunda"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Kwishyura"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Byiteguye"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Guhamagara kwishyura kwawe…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Isanduku yo kuri interineti ntirafungurwa"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean yiteguye — urufunguzo rwo kwishyura rw'uru rugero gusa nturahinduka. Nta kintu gishobora kukwishyuzwa hano kandi ntituziyerurutsa ukundi."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean yamaze gufungurwa kuri uru rugero"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Ifatabuguzi ryawe ni {{status}}. Fungura konsole kugira ngo utange urufunguzo urebe ikoreshwa."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Fungura konsole ya DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Fungura studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ kwezi"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Vuba"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Iraboneka ubu"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Gukurikirana, kurinda no gukosora mu buryo bwikora — bigurishwa umunsi wo kumurika."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Gusukura, gukuraho ibisa no gusanzwe kuri buri rutonde urugero ruyobora."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Kurinda kubiri, igiciro kimwe — ipaki ifungurana na Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / kwezi uzigama"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} ukwa yo"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Yahiswemo"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Komeza wishyure"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Gutangira isanduku itekanye…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Isanduku ntiyatangiye — gerageza nanone."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Kwishyura binyura muri Stripe — ikarita yawe ntijya ikora kuri serveur zacu"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Hagarika igihe ushaka — kwinjira kugeza ku mpera z'ukwezi kwishyuwe"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Urutonde rwawe ruguma urwawe — siba amakuru igihe ushaka"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Uburyo bwo kugerageza — nta gufatwa nya"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Uri imbere — witwa kuri DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe yemeje kwishyura kwawe. Kwinjira kw'urugero gufungurwa ako kanya icyemezo kigeze — kenshi mu masegonda."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean ubu irakora muri uru rugero. Tanga urufunguzo maze uyikoreshe."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Iracyemeza na Stripe — urupapuro ubwarwo rwongera rusuzuma, cyangwa vugurura."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Vugurura uko biri"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Nta kiguzi, nta mwino"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Isanduku yarahagaritswe mbere yo kwishyura. Gahunda yawe iri hano iyo iteguye."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Subira kuri gahunda"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Ubundi burinzi buri mu nzira"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite yinjira mu ipaki hamwe na Empire Digital Data Clean umunsi wo kumurika — abanyamuryango bazigama {{amount}} ku kwezi ugereranije no kugura ukwa yo."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Fata impano z'ubuntu ebyiri kugira ngo winjire — iyawe iteka, nta gahunda ikenewe. Sukura dosiye nya imwe maze ubone igereranya ryawe rya mbere rya gihembwe ryanditse."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Vuga aho uri mu mwaka maze moteri y'umusoro yandike igereranya ryawe rya mbere rya gihembwe — ibisumizi, igabanwa, gahunda yo kwishyura n'impapuro z'akazi inyuma y'imibare. Igereranya gusa; ntitujya dutanga ikintu."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Inyungu isigaye uyu mwaka kugeza ubu ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Umushahara wa W-2, niba uhari ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Kwishyura kwagereranijwe kwakozwe ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Modire y'umusoro ya {{state}} ntiraremwa — igereranya ryawe rizakubiyemo umusoro wa federasiyo gusa maze rivuge neza. Ntizigera ivuga ko igice cya leta ari $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Gahunda yo kwishyura buri gihembwe"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Kwishyura kwa buri mwaka kw'icyambu gitekanye"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Impano izana n'ikarita"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Gusukura dosiye bose babona — ikarita ntacyo. Igereranya ry'umusoro ryanditse rizana na opt-in y'ikarita: jya ku ikarita, impano irafungurwa, ukwezi kwa mbere kwishyuwe igice n'ukwinjira kw'ukujijura kuva umunsi wa mbere. Nta kiguzi mu kugerageza; hagarika mbere irangira, ntuzigera wishyuzwa."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Ikibazo kimwe icyarimwe, mu rurimi rworoshye — uyobora yuzuza urutonde rumwe rw'isuzuma avuga. Ibibazo vy'umusoro/amategeko hanze y'itegura bijya ku muntu, ntibijya bihimbwa."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} sangiza ihuza ryawe. Umukiriya ava hariya maze akishyura ni ukujijura kwawe — unguka ijanisha ry'ukuri kwishyuwe, kugeza imyaka itatu."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Ukujijura kwawe kutatu kwa mbere kwishyura ntikurazana amafaranga — ariko ugwa gatatu guha ukwezi kw'ubuntu. Iyo uwishyura wa kane yishyuye, uremerwa, kuva uwo munsi wunguka kuri bose. Komisi kuva umunsi wo kwemerwa; kwishyura kwa mbere ntikubarwa — nta na kimwe inyuma. Amasaha y'ane ya mbere atangira umunsi wo kwemerwa; aya nyuma mu kwishyura kwabo kwa mbere. Ukwezi ko kwemerwa kubarwa kwose."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Ntabwo — {{count}} muri {{goal}} bishyura."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Ukwezi kw'ubuntu kwabonetse: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Icyo wunguka ku kujijura"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "ku cyishyuwe"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "ku kujijura kuzanywe gusa iyo ufite nibura {{threshold}} bishyura bakora. Barinda umwaka wa kane iteka nubwo igiharuro kigabanuka; iyo uguye munsi y'urugero, ufite amezi {{grace}} yo kuzamuka mbere y'uko bishasha bihagarara."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Wunguka gusa ku mafaranga yakiriwe nya — ntaku nyemezabwishyu cyangwa amasezerano. Mu gusubiza/chargeback komisi irakosorwa cyangwa igasubizwa; iyo yaramaze kwishyurwa, isubira nk'igikosorwa kibi mu kwishyura kwawe gukurikira. Komisi yawe ibaho igihe ukujijura kwishyura: ihagarara iyo uhagaritswe; iyo igarutse isaha igikora, ikomeza aho yahagarariye — isaha ntijya itongera gutangira."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Ubu wunguka {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Inyungu ihinduka yishyurwa iminsi {{days}} nyuma, kwishyura buri kwezi."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Inzira zo kwishyura ntirafungurwa — inzira (kwimura banki cyangwa Stripe) ntizahujwe, ni cyo gituma nta kintu cyoherezwa uyu munsi. Inyungu yawe iregerekanwa maze ikahinduka yishyurwa ukurikije gahunda yo hejuru; igice kizavuga uburyo inzira nizihuzwa."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Byungutse {{earned}} · Bishyurwa {{payable}} · Byishyuwe {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Ukwijijura ntukubarwa, kwishyura kumwe ntikujya kunguka kabiri. Ikoreshwa nabi ryemejwe — harimo konti z'ibisa zo kubeshya porogaramu — rikura muri porogaramu: ubwa mbere amezi atatu, ubwa kabiri iteka. Kuva muri porogaramu gusa — ntikuva kuri konti yawe {{site}}."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Ibyemezo bya porogararamu"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Ibyemezo kugira ngo buri gicuruzwa gikorere urugendo rw'ukujijura kuri uyu mwakirizi. Buri kimwe kivugira igicuruzwa cyose, si urugero rumwe."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Ibyemezo bya porogararamu ni iby' nyen'urugero."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Tanga ibyemezo"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Porogararamu"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Ikirango"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "urugero AI Office umusaruro"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(iminsi) birangira"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Tanga ibyemezo"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Ibyemezo biriho"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Nta byemezo bya porogararamu biriho."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID y'umukiriya"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Cyaremwe"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Birangira"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Uko biri"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Ikoreshwa rya nyuma"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Ibikorwa"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Gikora"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Gwahagaritswe"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Byarangiye"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Nta na rimwe"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "na {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Zunguruka"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Hagarika"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Ibi byemezo bizunguruke? Agaciro ka kera gahagarara ako kanya, gishasha cyerekana rimwe gusa."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Ibi byemezo bihagarikwe? Igicuruzwa kibikoresha gihagarika guhuza ako kanya. Ntigishobora gusubizwa."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Ibyemezo byawe bishasha — koporora ubu"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Ibyemezo byawe bizungurutse — koporora ubu"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Igihe kimwe cyonyine ibyemezo byuzuye byerekana. Byabitswe byarahinduwe, ntibizongera kwerekana — koporora ubu maze ubibike mu itegurwa ry'igicuruzwa."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Koporora"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Byakoporowe"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Byiteguye"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Ibyemezo byatanzwe"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Ibyemezo byarazungurutse"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Ibyemezo byarahagaritswe"
     }
   }
 }
