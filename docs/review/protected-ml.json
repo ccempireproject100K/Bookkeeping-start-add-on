@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "അക്കൗണ്ടന്റ് / നികുതി പ്രോ"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "പാസ്‌വേഡ് പുനഃസജ്ജമാക്കുക"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "നിങ്ങളുടെ അക്കൗണ്ട് ഇമെയിൽ നൽകുക, പുതിയ പാസ്‌വേഡ് ലിങ്ക് അയയ്ക്കാം."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "ഇമെയിൽ"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "എനിക്ക് ലിങ്ക് അയയ്ക്കുക"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "അയയ്ക്കുന്നു…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "നിങ്ങളുടെ ഇൻബോക്സ് പരിശോധിക്കുക"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "ഈ ഇമെയിലിന് അക്കൗണ്ടുണ്ടെങ്കിൽ ലിങ്ക് വഴിയിലാണ്. 1 മണിക്കൂർ സാധുവാണ്."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "സൈൻ ഇന്നിലേക്ക് മടങ്ങുക"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "നിങ്ങളുടെ ഇമെയിൽ വിലാസം നൽകുക"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "പുതിയ പാസ്‌വേഡ് സജ്ജമാക്കുക"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "നിങ്ങളുടെ അക്കൗണ്ടിന് പുതിയ പാസ്‌വേഡ് തിരഞ്ഞെടുക്കുക."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "പുതിയ പാസ്‌വേഡ്"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "പുതിയ പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 അക്ഷരമോ കൂടുതലോ."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "പാസ്‌വേഡ് പുതുക്കുക"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "പുതുക്കുന്നു…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "പാസ്‌വേഡുകൾ യോജിക്കുന്നില്ല."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "പാസ്‌വേഡിന് കുറഞ്ഞത് 12 അക്ഷരം വേണം."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "പാസ്‌വേഡ് പുതുക്കി"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "നിങ്ങളുടെ പാസ്‌വേഡ് മാറി, മറ്റ് സെഷനുകൾ പുറത്തായി. പുതിയ പാസ്‌വേഡ് കൊണ്ട് സൈൻ ഇൻ ചെയ്യുക."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "സൈൻ ഇന്നിലേക്ക് തുടരുക"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "ലിങ്ക് അസാധുവാണ്"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "ലിങ്ക് അസാധുവാണ്, കാലഹരണപ്പെട്ടു അല്ലെങ്കിൽ ഉപയോഗിച്ചു. പുതിയത് ചോദിച്ച് വീണ്ടും ശ്രമിക്കുക."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "പുതിയ ലിങ്ക് ചോദിക്കുക"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "ലിങ്ക് പരിശോധിക്കുന്നു…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "പേറോൾ നിരീക്ഷണം:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "ആപ്പ് യഥാർത്ഥ 2026 പിടിത്തങ്ങൾ കണക്കാക്കുന്നു (ഓരോ ജീവനക്കാരന്റെ W-4-ൽ നിന്ന് ഫെഡറൽ Pub 15-T, പരിധികളോടെ FICA, CA, NY പട്ടികകൾ), ഓരോ നികുതി ബാധ്യതയും കാലാവധിയോടെ നിരീക്ഷിച്ച് 941/940/W-2 പ്രവർത്തന ഷീറ്റുകൾ തയ്യാറാക്കുന്നു. ജീവനക്കാർക്ക് ശമ്പളം നൽകുന്നില്ല, നികുതി പിരിക്കുന്നില്ല, ഫയൽ ചെയ്യുന്നില്ല — ബാധ്യതാ പട്ടികയിൽ നിന്ന് സ്വയം അടയ്ക്കുക, തുകകളും തീയതികളും ശരിയാണ്."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "ബാധ്യതകൾ"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "അതോറിറ്റി"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "കാലാവധി"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "അടച്ചതായി അടയാളപ്പെടുത്തുക"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "ആകെ ശേഖരിച്ചത് (അതോറിറ്റികൾക്ക് കടം)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "രേഖപ്പെടുത്തിയ ഓരോ പേയ്‌മെന്റും നികുതി ബാധ്യതകൾ കാലാവധികളോടെ ഇവിടെ വയ്ക്കുന്നു. ഓരോ അതോറിറ്റിക്കും സ്വയം അടയ്ക്കുക (EFTPS / EDD / സംസ്ഥാന പോർട്ടൽ), വരി അടയാളപ്പെടുത്തുക. ആപ്പ് ഒരിക്കലും പണം ചലിപ്പിക്കുന്നില്ല."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "പേയ്‌മെന്റ് തിരിച്ചെടുക്കുക"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "പേയ്‌മെന്റ് തിരിച്ചെടുത്തു (നികത്തൽ രേഖ രേഖപ്പെടുത്തി)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "ആകെ തൊഴിലുടമ ചെലവ്"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "പ്രവർത്തന ഷീറ്റുകൾ (തയ്യാറെടുപ്പ് മാത്രം — ഇവിടെ ഒരിക്കലും ഫയൽ ചെയ്യുന്നില്ല)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "ജീവനക്കാരന്റെ നികുതി പ്രൊഫൈൽ"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "ജോലി സംസ്ഥാനം"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "നികുതി നില"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 ആശ്രിതർ $/വർഷം"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 മറ്റ് വരുമാനം $/വർഷം"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 കിഴിവുകൾ $/വർഷം"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 അധിക പിടിത്തം $/കാലയളവ്"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "ഒന്നിലധികം ജോലി (W-4 ഘട്ടം 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 ഫയലിൽ"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "സംസ്ഥാന ഇളവുകൾ"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "സംസ്ഥാന കിഴിവ് ഇളവുകൾ (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "വകുപ്പ്"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "ശമ്പള ദിവസം"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA നിരക്കുകൾ: CA 3,4%, NY 4,1% (പുതിയ തൊഴിലുടമ മാനദണ്ഡം) ഉള്ളിൽ; മറ്റ് സംസ്ഥാനങ്ങൾ API വഴി നിരക്ക് ചോദിക്കുന്നു, അല്ലെങ്കിൽ NOT_IMPLEMENTED കാണിക്കുന്നു — ഒരിക്കലും നിശബ്ദ പൂജ്യമില്ല."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "രേഖയുടെ ബാക്കി മൂല്യങ്ങൾ നിലനിർത്തുന്നു; ഒഴിവുകൾ മറ്റ് രേഖയിൽ നിന്ന് നിറയ്ക്കുന്നു. ലയിപ്പിച്ച രേഖ സംരക്ഷിക്കുന്നു (ഒരിക്കലും നീക്കുന്നില്ല), ലയന ചരിത്രത്തിൽ നിന്ന് തിരിച്ചെടുക്കാം."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "സ്വതന്ത്ര ഡാറ്റാ ക്ലീനപ്പ് API-യ്ക്കുള്ള API കീകൾ, ഉപയോഗം, രേഖകൾ — കൺസോളിന് തുല്യമായ എഞ്ചിൻ, HTTP വഴി."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API കീകൾ"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "പുതിയ കീ നൽകുക"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "കീ സൃഷ്ടിക്കുക"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "ഇനിയും API കീകളില്ല. API വിളിക്കാൻ മുകളിൽ ഒരെണ്ണം നൽകുക."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "ഈ കീ റദ്ദാക്കണോ?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "ഈ കീയോടെയുള്ള വിളികൾ ഉടൻ നിൽക്കുന്നു. തിരിച്ചെടുക്കാനാവില്ല."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "കീ റദ്ദാക്കുക"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "കീ റദ്ദാക്കി"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "നിങ്ങളുടെ പുതിയ API കീ"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "ഇപ്പോൾ പകർത്തുക — മുഴുവൻ കീയും നിങ്ങളുടെ സുരക്ഷയ്ക്ക് ഈ തവണ മാത്രം കാണിക്കുന്നു, ഒരിക്കലും തുറന്ന വാചകമായി സംഭരിക്കുന്നില്ല."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "കീ ആദ്യ വിളി ചെയ്യുമ്പോൾ ഉപയോഗം ഇവിടെ കാണുന്നു."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "കീ അനുസരിച്ച്"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "ഓരോ വിളിയോടെയും നിങ്ങളുടെ കീ അയയ്ക്കുക, X-API-Key തലക്കെട്ടായോ Bearer ടോക്കണായോ. കീ സ്വന്തം പരിധി മാത്രം കാണുന്നു — പരിധി കീയിൽ നിന്ന് വരുന്നു, അഭ്യർത്ഥനയിൽ നിന്ന് ഒരിക്കലുമില്ല."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API കീ"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "പരിധികൾ കീ അനുസരിച്ചാണ്. പരിമിത വിളി Retry-After തലക്കെട്ടോടെ 429 മറുപടി നൽകുന്നു, ഓരോ വിളിയും — നിരസിച്ചവ ഉൾപ്പെടെ — ഉപയോഗ ഷീറ്റിൽ രേഖപ്പെടുത്തുന്നു."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "ഈ കീയുടെ ഉപയോഗം, അളവ് രേഖകളിൽ നിന്ന് എണ്ണിയത്."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "പ്ലാനിന്റെയും വിലയുടെയും പ്രദർശന ക്രമീകരണം."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "കീ നഷ്ടമായി, അജ്ഞാതം അല്ലെങ്കിൽ റദ്ദാക്കി."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "പരിധിക്ക് സജീവ DataClean സബ്‌സ്‌ക്രിപ്‌ഷനില്ല — API-യ്ക്ക് നവീകരിക്കുക."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "കീയുടെ മാസ വരി ക്വാട്ട തീർന്നു."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "ഭാരം വിളി വലുപ്പ പരിധി കവിയുന്നു."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "ഭാരം കേടായി — rows അല്ലെങ്കിൽ csv_text അയയ്ക്കുക."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "നിങ്ങളുടെ DataClean കീ ബന്ധിപ്പിക്കുക"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API സ്വന്തം കീ ഉപയോഗിക്കുന്നു (mdck_ തുടക്കം). ഫയലുകൾ എഞ്ചിനിലൂടെ കടത്താൻ നിങ്ങളുടേത് ഇവിടെ ഒട്ടിക്കുക: പ്രിവ്യൂ, ഡൗൺലോഡ് ചെയ്യാവുന്ന പൂർണ്ണ ക്ലീനപ്പ്, ഡ്യൂപ്ലിക്കേറ്റ് സ്കാൻ, ഒറ്റ തിരുത്തലുകൾ — ഓരോ വിളിയും നിങ്ങളുടെ കീയിൽ അളക്കുന്നു."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "DataClean കീപോലെ തോന്നുന്നില്ല — mdck_ തുടക്കം."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "കീ ഈ പേജിന്റെ ഓർമ്മയിൽ മാത്രം നിൽക്കുന്നു — ഒരിക്കലും സംഭരിക്കുന്നില്ല. കീ വേണോ?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "വായിക്കാനാവാത്ത മൂല്യങ്ങൾ സംരക്ഷിക്കുന്നു, ഒരിക്കലും ഊഹിക്കുന്നില്ല. ഉപയോഗം കീ അനുസരിച്ച് അളക്കുന്നു, പരിധികൾ ലളിതമായ 429-ൽ മറുപടി നൽകുന്നു."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "കീ എടുക്കുക"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "കൺസോളിൽ API കീ നൽകുക. ഒരിക്കൽ കാണിക്കുന്നു, ഹാഷ് ചെയ്ത് സംഭരിക്കുന്നു, നിങ്ങളുടെ പരിധിക്ക് മാത്രം."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "ഓരോ വിളിയും അളക്കുന്നു — വിളികൾ, വരികൾ, കീയും എൻഡ്‌പോയിന്റും അനുസരിച്ച് — കൺസോൾ ഉപയോഗ പേജിൽ."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "താൽക്കാലിക വിലകൾ — അന്തിമ വിലകൾ നിശ്ചയിച്ചിട്ടില്ല."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "പിന്നെ ഓരോ അധിക 1,000 വരികൾക്കും {{price}}"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "രണ്ട് പകുതികളും ഉൾക്കൊള്ളുന്ന മാസ വില. DataClean ഇന്ന് ഉപയോഗിക്കാൻ തയ്യാറാണ്."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "കാസ ടെസ്റ്റ് മോഡിൽ — ഒന്നും പിടിക്കുന്നില്ല."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean Mind at Ease Solutions-ന്റെ ഭാഗമാണ്. ഡെമോ ഒന്നും സംഭരിക്കുന്നില്ല; സബ്‌സ്‌ക്രിപ്‌ഷനുകൾ Stripe ബിൽ ചെയ്യുന്നു."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "ഈ പരിധിക്കുള്ള പൂർണ്ണ DataClean API — ക്ലീനപ്പ്, ഡ്യൂപ്ലിക്കേറ്റ് നീക്കം, സാധാരണവൽക്കരണം, കീ അനുസരിച്ച് അളന്ന്, ഓരോ മാറ്റവും വിശദീകരിച്ച്."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "നിങ്ങളുടെ പട്ടികകൾക്ക് അല്പം മാന്ത്രികം നൽകുക"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Stripe നിങ്ങളുടെ പേയ്‌മെന്റ് സ്ഥിരീകരിക്കുന്ന നിമിഷം അൺലോക്ക് ചെയ്യുന്ന സബ്‌സ്‌ക്രിപ്‌ഷൻ — സജ്ജീകരണ വിളികളില്ല, കാത്തിരിപ്പ് മുറിയില്ല."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "പ്ലാൻ തിരഞ്ഞെടുക്കുക"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "പേയ്‌മെന്റ്"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "തയ്യാർ"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "നിങ്ങളുടെ പേയ്‌മെന്റ് വിളിക്കുന്നു…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "ഓൺലൈൻ കാസ ഇനിയും തുറന്നിട്ടില്ല"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean തയ്യാറാണ് — ഈ പരിധിയുടെ പേയ്‌മെന്റ് കീ മാത്രം ഇനിയും തിരിഞ്ഞിട്ടില്ല. ഇവിടെ നിങ്ങളിൽ നിന്ന് ഒന്നും ബിൽ ചെയ്യാനാവില്ല, മറ്റൊന്ന് അഭിനയിക്കില്ല."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean ഈ പരിധിക്ക് ഇതിനകം തുറന്നു"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "നിങ്ങളുടെ സബ്‌സ്‌ക്രിപ്‌ഷൻ {{status}} ആണ്. കീ നൽകാനും ഉപയോഗം കാണാനും കൺസോൾ തുറക്കുക."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean കൺസോൾ തുറക്കുക"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "സ്റ്റുഡിയോ തുറക്കുക"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ മാസം"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "ഉടൻ"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "ഇപ്പോൾ ലഭ്യം"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "നിരീക്ഷണവും സംരക്ഷണവും യാന്ത്രിക തിരുത്തലുകളും — റിലീസ് ദിവസം വിൽപ്പനയിൽ."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "പരിധി കൈകാര്യം ചെയ്യുന്ന ഓരോ പട്ടികയ്ക്കും ക്ലീനപ്പ്, ഡ്യൂപ്ലിക്കേറ്റ് നീക്കം, സാധാരണവൽക്കരണം."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "രണ്ട് സംരക്ഷണങ്ങൾ, ഒരു വില — Empire Security Suite-ഓടെ പാക്കേജ് തുറക്കുന്നു."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / മാസം നിങ്ങൾ ലാഭിക്കുന്നു"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} വെവ്വേറെ"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "തിരഞ്ഞെടുത്തു"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "പേയ്‌മെന്റിലേക്ക് തുടരുക"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "സുരക്ഷിത കാസ തുടങ്ങുന്നു…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "കാസ തുടങ്ങിയില്ല — വീണ്ടും ശ്രമിക്കുക."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "പേയ്‌മെന്റുകൾ Stripe വഴി പോകുന്നു — നിങ്ങളുടെ കാർഡ് ഞങ്ങളുടെ സെർവറുകളിൽ ഒരിക്കലും തൊടുന്നില്ല"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "എപ്പോൾ വേണമെങ്കിലും റദ്ദാക്കുക — അടച്ച മാസാവസാനം വരെ പ്രവേശനം"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "നിങ്ങളുടെ പട്ടികകൾ നിങ്ങളുടേത് തുടരുന്നു — എപ്പോൾ വേണമെങ്കിലും ഡാറ്റ നീക്കുക"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "ടെസ്റ്റ് മോഡ് — യഥാർത്ഥ പിടിത്തമില്ല"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "അകത്താണ് — DataClean-ലേക്ക് സ്വാഗതം"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe നിങ്ങളുടെ പേയ്‌മെന്റ് സ്ഥിരീകരിച്ചു. സ്ഥിരീകരണം എത്തുമ്പോൾ പരിധി പ്രവേശനം തുറക്കുന്നു — സാധാരണ സെക്കൻഡുകൾക്കുള്ളിൽ."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean ഈ പരിധിയിൽ ഇപ്പോൾ സജീവമാണ്. കീ നൽകി ഉപയോഗിക്കുക."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Stripe-ഓടെ ഇനിയും സ്ഥിരീകരിക്കുന്നു — പേജ് സ്വയം വീണ്ടും പരിശോധിക്കുന്നു, അല്ലെങ്കിൽ പുതുക്കുക."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "നില പുതുക്കുക"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "ചെലവില്ല, പരിഭവമില്ല"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "പേയ്‌മെന്റിന് മുമ്പ് കാസ റദ്ദാക്കി. നിങ്ങളുടെ പ്ലാൻ തയ്യാറാകുമ്പോൾ ഇവിടെയുണ്ട്."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "പ്ലാനുകളിലേക്ക് മടങ്ങുക"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "വഴിയിൽ ഒരു സംരക്ഷണം കൂടി"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite റിലീസ് ദിവസം Empire Digital Data Clean-ഓടെ പാക്കേജിൽ ചേരുന്നു — അംഗങ്ങൾ വെവ്വേറെ വാങ്ങലിനെ അപേക്ഷിച്ച് മാസം {{amount}} ലാഭിക്കുന്നു."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "ചേരാൻ രണ്ട് സൗജന്യ സമ്മാനങ്ങൾ എടുക്കുക — എന്നേക്കും നിങ്ങളുടേത്, പ്ലാൻ വേണ്ട. ഒരു യഥാർത്ഥ ഫയൽ വൃത്തിയാക്കി ആദ്യ പാദ വിലയിരുത്തൽ എഴുത്തിൽ നേടുക."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "വർഷത്തിൽ എവിടെയാണെന്ന് പറയുക, നികുതി എഞ്ചിൻ ആദ്യ പാദ വിലയിരുത്തൽ എഴുതും — ആകെത്തുകകൾ, വിഭജനം, പേയ്‌മെന്റ് ഷെഡ്യൂൾ, സംഖ്യകൾക്ക് പിന്നിലെ പ്രവർത്തന ഷീറ്റുകൾ. വിലയിരുത്തലുകൾ മാത്രം; ഒന്നും ഒരിക്കലും ഫയൽ ചെയ്യുന്നില്ല."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "ഈ വർഷം ഇതുവരെ അറ്റാദായം ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 ശമ്പളം, ഉണ്ടെങ്കിൽ ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "മുമ്പ് ചെയ്ത കണക്കാക്കിയ പേയ്‌മെന്റുകൾ ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} നികുതി മൊഡ്യൂൾ ഇനിയും നിർമ്മിച്ചിട്ടില്ല — നിങ്ങളുടെ വിലയിരുത്തൽ ഫെഡറൽ നികുതി മാത്രം ഉൾക്കൊള്ളും, വ്യക്തമായി പറയും. സംസ്ഥാന ഭാഗം $0 ആണെന്ന് ഒരിക്കലും അവകാശപ്പെടില്ല."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "പാദ പേയ്‌മെന്റ് ഷെഡ്യൂൾ"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "സുരക്ഷിത തുറമുഖ വാർഷിക പേയ്‌മെന്റ്"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "സമ്മാനം കാർഡോടെ വരുന്നു"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "ഫയൽ ക്ലീനപ്പ് എല്ലാവർക്കും ലഭിക്കുന്നു — കാർഡ് ഒരിക്കലുമില്ല. എഴുതിയ നികുതി വിലയിരുത്തൽ കാർഡ് opt-in-ഓടെ വരുന്നു: കാർഡിലേക്ക് പോകുക, സമ്മാനം അൺലോക്ക്, ആദ്യ പണമടച്ച മാസം പകുതി, ആദ്യ ദിവസം മുതൽ ശുപാർശ പ്രവേശനം. പരീക്ഷണത്തിൽ ചെലവില്ല; അവസാനിക്കുന്നതിന് മുമ്പ് റദ്ദാക്കുക, ഒരിക്കലും ബിൽ ചെയ്യില്ല."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "ഒരിക്കൽ ഒരു ചോദ്യം, ലളിത ഭാഷയിൽ — ഗൈഡ് അതേ ചെക്ക്‌ലിസ്റ്റ് സംസാരിച്ച് നിറയ്ക്കുന്നു. സജ്ജീകരണത്തിന് പുറത്തെ നികുതി/നിയമ ചോദ്യങ്ങൾ മനുഷ്യനിലേക്ക് പോകുന്നു, ഒരിക്കലും ആശുവചനം പറയുന്നില്ല."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} നിങ്ങളുടെ ലിങ്ക് പങ്കിടുക. അവിടെ നിന്ന് വന്ന് അടയ്ക്കുന്ന ഉപഭോക്താവ് നിങ്ങളുടെ ശുപാർശയാണ് — യഥാർത്ഥത്തിൽ അടച്ചതിന്റെ ശതമാനം മൂന്ന് വർഷം വരെ നേടുക."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "ആദ്യ മൂന്ന് പണമടയ്ക്കുന്ന ശുപാർശകൾ ഇനിയും പണം കൊണ്ടുവരുന്നില്ല — പക്ഷേ മൂന്നാമത്തേത് സൗജന്യ മാസം നൽകുന്നു. നാലാമത്തെ അടയ്ക്കുന്നയാൾ അടയ്ക്കുമ്പോൾ യോഗ്യരാകുന്നു, അന്നുമുതൽ എല്ലാവരിൽ നിന്നും നേടുന്നു. യോഗ്യതാ ദിവസം മുതൽ കമ്മീഷനുകൾ; മുൻ പേയ്‌മെന്റുകൾ എണ്ണുന്നില്ല — പിന്നോട്ട് ഒന്നുമില്ല. ആദ്യ നാലിന്റെ ക്ലോക്കുകൾ യോഗ്യതാ ദിവസം തുടങ്ങുന്നു; പിന്നീടുള്ളവരുടേത് അവരുടെ ആദ്യ പേയ്‌മെന്റിൽ. യോഗ്യതാ മാസം മുഴുവനായി എണ്ണുന്നു."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "ഇനിയും അല്ല — {{goal}} അടയ്ക്കുന്നവരിൽ {{count}}."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "സൗജന്യ മാസം നേടി: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "ശുപാർശയ്ക്ക് എന്ത് നേടുന്നു"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "അടച്ചതിൽ നിന്ന്"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "കുറഞ്ഞത് {{threshold}} സജീവ അടയ്ക്കുന്നവരുള്ളപ്പോൾ കൊണ്ടുവന്ന ശുപാർശകൾക്ക് മാത്രം. എണ്ണം കുറഞ്ഞാലും നാലാം വർഷം എന്നേക്കും നിലനിർത്തുന്നു; പരിധിക്ക് താഴെ പോയാൽ പുതിയവ നിൽക്കുന്നതിന് മുമ്പ് കയറാൻ {{grace}} മാസമുണ്ട്."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "യഥാർത്ഥത്തിൽ ശേഖരിച്ച പണത്തിൽ നിന്ന് മാത്രം നേടുന്നു — ഇൻവോയ്‌സുകളിൽ നിന്നോ വാഗ്ദാനങ്ങളിൽ നിന്നോ ഒരിക്കലുമില്ല. മടക്കം/chargeback-ൽ കമ്മീഷൻ തിരുത്തുകയോ മടക്കുകയോ ചെയ്യുന്നു; നിങ്ങൾക്ക് നൽകിയിട്ടുണ്ടെങ്കിൽ അടുത്ത പേയ്‌മെന്റിൽ നെഗറ്റീവ് ക്രമീകരണമായി മടങ്ങുന്നു. ശുപാർശ അടയ്ക്കുന്നിടത്തോളം നിങ്ങളുടെ കമ്മീഷൻ ജീവിക്കുന്നു: റദ്ദാക്കുമ്പോൾ നിൽക്കുന്നു; ക്ലോക്ക് ഓടുമ്പോൾ തിരിച്ചുവന്നാൽ നിന്നിടത്ത് തുടരുന്നു — ക്ലോക്ക് ഒരിക്കലും പുനരാരംഭിക്കുന്നില്ല."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "ഇപ്പോൾ {{rate}} നേടുന്നു"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "വരുമാനം {{days}} ദിവസത്തിന് ശേഷം അടയ്ക്കാവുന്നതാകുന്നു, പേയ്‌മെന്റുകൾ മാസിക."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "പേയ്‌മെന്റ് റെയിലുകൾ ഇനിയും തുറന്നിട്ടില്ല — റെയിലുകൾ (ബാങ്ക് ട്രാൻസ്ഫർ അല്ലെങ്കിൽ Stripe) ബന്ധിപ്പിച്ചിട്ടില്ല, അതിനാൽ ഇന്ന് ഒന്നും അയയ്ക്കുന്നില്ല. നിങ്ങളുടെ വരുമാനം ശേഖരിച്ച് മുകളിലെ ഷെഡ്യൂൾ അനുസരിച്ച് അടയ്ക്കാവുന്നതാകുന്നു; റെയിലുകൾ ബന്ധിപ്പിക്കുമ്പോൾ വിഭാഗം രീതികൾ പേരിടും."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "നേടിയത് {{earned}} · അടയ്ക്കാവുന്നത് {{payable}} · അടച്ചത് {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "സ്വയം ശുപാർശ എണ്ണുന്നില്ല, ഒരു പേയ്‌മെന്റ് ഒരിക്കലും ഇരട്ടി നേടുന്നില്ല. സ്ഥിരീകരിച്ച ദുരുപയോഗം — പ്രോഗ്രാം വഞ്ചിക്കാൻ ഡ്യൂപ്ലിക്കേറ്റ് അക്കൗണ്ടുകൾ ഉൾപ്പെടെ — നിങ്ങളെ പ്രോഗ്രാമിൽ നിന്ന് നീക്കുന്നു: ആദ്യം മൂന്ന് മാസം, രണ്ടാമത് എന്നേക്കും. പ്രോഗ്രാമിൽ നിന്ന് മാത്രം — നിങ്ങളുടെ {{site}} അക്കൗണ്ടിൽ നിന്ന് ഒരിക്കലുമല്ല."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "പ്ലാറ്റ്‌ഫോം ക്രെഡൻഷ്യലുകൾ"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "ഓരോ ഉൽപ്പന്നവും ഈ ഹോസ്റ്റിനോട് ശുപാർശ പ്രവർത്തനം റിപ്പോർട്ട് ചെയ്യാനുള്ള ക്രെഡൻഷ്യലുകൾ. ഓരോന്നും മുഴുവൻ ഉൽപ്പന്നത്തിന് വേണ്ടി സംസാരിക്കുന്നു, ഒരു പരിധിക്കല്ല."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "പ്ലാറ്റ്‌ഫോം ക്രെഡൻഷ്യലുകൾ പരിധി ഉടമയുടേതാണ്."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "ക്രെഡൻഷ്യലുകൾ നൽകുക"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "പ്ലാറ്റ്‌ഫോം"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "ലേബൽ"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "ഉദാ. AI Office നിർമ്മാണം"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(ദിവസങ്ങളിൽ) കാലഹരണപ്പെടുന്നു"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "ക്രെഡൻഷ്യലുകൾ നൽകുക"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "നിലവിലുള്ള ക്രെഡൻഷ്യലുകൾ"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "ഇനിയും പ്ലാറ്റ്‌ഫോം ക്രെഡൻഷ്യലുകളില്ല."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ക്ലയന്റ് ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "സൃഷ്ടിച്ചു"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "കാലഹരണപ്പെടുന്നു"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "നില"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "അവസാന ഉപയോഗം"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "പ്രവർത്തനങ്ങൾ"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "സജീവം"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "റദ്ദാക്കിയത്"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "കാലഹരണപ്പെട്ടത്"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "ഒരിക്കലുമില്ല"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} മുഖേന"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "തിരിക്കുക"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "റദ്ദാക്കുക"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "ഈ ക്രെഡൻഷ്യലുകൾ തിരിക്കണോ? പഴയ മൂല്യം ഉടൻ നിൽക്കുന്നു, പുതിയത് ഒരിക്കൽ മാത്രം കാണിക്കുന്നു."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "ഈ ക്രെഡൻഷ്യലുകൾ റദ്ദാക്കണോ? അവ ഉപയോഗിക്കുന്ന ഉൽപ്പന്നം ഉടൻ സമന്വയം നിർത്തുന്നു. തിരിച്ചെടുക്കാനാവില്ല."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "നിങ്ങളുടെ പുതിയ ക്രെഡൻഷ്യലുകൾ — ഇപ്പോൾ പകർത്തുക"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "നിങ്ങളുടെ തിരിച്ച ക്രെഡൻഷ്യലുകൾ — ഇപ്പോൾ പകർത്തുക"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "മുഴുവൻ ക്രെഡൻഷ്യലുകളും കാണിക്കുന്ന ഒരേയൊരു നിമിഷം. ഹാഷ് ചെയ്ത് സംഭരിക്കുന്നു, പിന്നെ ഒരിക്കലും കാണിക്കുന്നില്ല — ഇപ്പോൾ പകർത്തി ഉൽപ്പന്ന ക്രമീകരണങ്ങളിൽ സംരക്ഷിക്കുക."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "പകർത്തുക"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "പകർത്തി"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "തയ്യാർ"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "ക്രെഡൻഷ്യലുകൾ നൽകി"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "ക്രെഡൻഷ്യലുകൾ തിരിച്ചു"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "ക്രെഡൻഷ്യലുകൾ റദ്ദാക്കി"
     }
   }
 }
