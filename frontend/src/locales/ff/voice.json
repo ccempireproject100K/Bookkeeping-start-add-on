@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Tuma a haalata a mbaaw wiide: garoowo · diw · artu · dartin.",
+  "dictation.denied": "Mikro nanngaa, ɗum waɗi windu. Ngam huutoraade daande, yamiro mikro e setting browser.",
+  "dictation.error": "Binndu daande dartii. Ƴeew kadi walla windu.",
+  "dictation.fillByTalking": "Heɓɓu e haalde",
+  "dictation.langError": "Browser nanataa e ndee ɗemngal. Hebbingol daande dartii — waylu ɗemngal hello walla jokku e binndu.",
+  "dictation.listening": "Ina heɗoo… haalu jooni",
+  "dictation.privacy": "Browser maaɗa (Apple walla Google) wayli daande e binndol. Mind at Ease Solutions heɓata tan binndol a danndii.",
+  "dictation.stop": "Dartin",
+  "dictation.tapToTalk": "Meemtu ngam haalde",
+  "dictation.unsupported": "Ndee browser alaa binndu daande. Windu walla huutoro butones mikro e keyboard telefoŋ.",
+  "dictation.walkDone": "Heddiiɗo — ƴeew fof e ɓil butones les ngam timminde. Hay huunde neldaaka.",
+  "dictation.walkPrompt": "{{label}} — haalu jooni walla wiɗu “garoowo” ngam diwde.",
+  "dictation.walkStopped": "Hebbingol daande dartii. Hay huunde neldaaka — ƴeew pormaa e timmin hoorem e butones.",
+  "dictation.browserNote": "Binndu daande ummorii e browser — golloto e Chrome e Edge, waawi seertude e Safari, alaa e Firefox. Binndu golloto sahaa fof.",
+  "dictation.browserNoteService": "Binndu daande golloto e Chrome, Edge e Firefox, waawi seertude e Safari. Binndu golloto sahaa fof.",
+  "dictation.privacyService": "Daande maaɗa njahata e serbis daande amen (Cloudflare) e waylee e binndol. Ndee site winndataako ko haalɗaa."
+}
