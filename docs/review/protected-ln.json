@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Mosangisi / Taksi profesionele"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Réinitialiser mot de passe"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Kota email ya compte na yo mpe tokotindela yo lien ya mot de passe ya sika."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Tindela ngai lien"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Ezali ko tinda…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Tala boîte de réception na yo"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Soki compte ezali mpo na email oyo, lien ezali na nzela. Valide 1 heure."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Zonga na connexion"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Kota adresse email na yo"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Tia mot de passe ya sika"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Pona mot de passe ya sika mpo na compte na yo."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Mot de passe ya sika"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Confirmer mot de passe ya sika"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 caractères to koleka."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Mettre à jour mot de passe"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Ezali ko mettre à jour…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Ba-mots de passe ekokani te."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Mot de passe esengaka au moins 12 caractères."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Mot de passe esili ko mettre à jour"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Mot de passe na yo ebongwani, ba-sessions mosusu ebimi. Kota na mot de passe ya sika."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Continuer na connexion"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Lien eza valide te"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Lien eza valide te, esili to esi esalemi. Senga ya sika mpe meka lisusu."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Senga lien ya sika"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Lien ezali ko vérifier…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Suivi ya paie:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "App ecalculaka ba-retenues ya solo ya 2026 (Pub 15-T fédéral wuta W-4 ya mosali nyonso, FICA na plafonds appliqués, ba-tableaux ya CA na NY), elandaka obligation fiscale nyonso na délai na yango mpe ebongisaka ba-feuilles de travail 941/940/W-2. Efutaka ba-salaires ya basali te, esangisaka to edeclaraka ba-impôts te — futa yo moko wuta na liste ya ba-obligations, ba-montants na ba-dates eza correctes."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Ba-obligations"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Autorité"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Délai"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Marquer lokola efutami"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Mobimba oyo esangani (niongo ya ba-autorités)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Futa nyonso oyo ekomami etie ba-obligations na yango ya fiscales awa elongo na ba-délais na yango. Futa autorité nyonso yo moko (EFTPS / EDD / portail ya état) mpe marquer ligne. App etambwisaka mbongo ata mokolo te."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Annuler futa"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Futa esili ko annuler (écriture ya compensation ekomami)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Coût total ya employeur"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Ba-feuilles de travail (préparation kaka — edeclaramaka te awa)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Profil fiscal ya mosali"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "État ya mosala"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Statut fiscal"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Ba-dépendants W-4 $/an"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Ba-revenus mosusu W-4 $/an"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Ba-déductions W-4 $/an"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Retenue ya surplus W-4 $/période"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Koleka mosala moko (W-4 Étape 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 na fichier"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Ba-exemptions ya état"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Ba-exemptions ya déduction ya état (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Département"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Mokolo ya paie"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Ba-taux SUTA: CA 3,4% na NY 4,1% (standard ya employeur ya sika) kati; ba-états mosusu esengaka taux na API, soki te elakisa NOT_IMPLEMENTED — zéro silencieux ata mokolo te."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Ebatelaka ba-valeurs oyo etikali ya enregistrement; ba-vides etondisami wuta na enregistrement mosusu. Enregistrement fusionné ebateli (ata mokolo te elongolami) mpe ekoki kozonga wuta na histoire ya ba-fusions."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Ba-clés API, utilisation na documentation mpo na API ya nettoyage ya données indépendante — moteur kaka na console, na HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Ba-clés API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Pesa clé ya sika"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Sala clé"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Nanute ba-clés API ezali te. Pesa moko likolo mpo na kobenga API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Annuler clé oyo?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Ba-appels na clé oyo esukaka mbala moko. Irréversible."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Annuler clé"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Clé esili ko annuler"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Clé na yo ya sika ya API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Copier sikoyo — clé mobimba elakisi mbala oyo kaka mpo na sécurité na yo mpe ata mokolo te ebatelami lokola texte clair."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Utilisation emonanaka awa wuta clé esali appel na yango ya liboso."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Na clé"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Tinda clé na yo na appel nyonso, lokola en-tête X-API-Key to jeton Bearer. Clé emonaka kaka dimension na yango — dimension ewutaka na clé, ata mokolo te wuta na demande."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Clé API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Ba-limites eza na clé. Appel limité ezo répondre 429 na en-tête Retry-After, appel nyonso — ata oyo eboyami — ekomami na feuille ya utilisation."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Utilisation ya clé oyo, etangami wuta na ba-enregistrements ya mesure."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Configuration ya vitrine ya ba-plans na ba-prix."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Clé eza te, eyebani te to esili ko annuler."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Dimension eza na abonnement DataClean actif te — mettre à jour mpo na API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Quota ya ba-lignes mensuel ya clé esili."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Charge eleki limite ya taille na appel."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Charge ebebi — tinda rows to csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Connecter clé na yo ya DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API esalelaka clé na yango moko (ebandi na mdck_). Coller ya yo awa mpo na kolekisa ba-fichiers na moteur: aperçu, nettoyage complet téléchargeable, scan ya ba-doubles na ba-corrections individuelles — appel nyonso emekami na clé na yo."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Emoni lokola clé ya DataClean te — ebandi na mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Clé etikali kaka na mémoire ya page oyo — ata mokolo te ebatelami. Posa clé?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Ba-valeurs oyo etangami te ebateli, ata mokolo te kokanisa. Utilisation emekami na clé, ba-limites ezo répondre na 429 simples."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Zwua clé"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Pesa clé API na console. Elakisi mbala moko, ebateli hachée, mpo na dimension na yo kaka."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Appel nyonso emekami — ba-appels, ba-lignes, na clé na endpoint — na page Utilisation ya console."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Ba-prix provisoires — ba-prix finaux nanu eza déterminés te."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Na sima {{price}} mpo na 1.000 ba-lignes ya surplus nyonso"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Prix mensuel oyo ezali ko couvrir ba-moitiés ebele. DataClean eza prêt ya kosalela lelo."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Caisse eza na mode test — eloko te ebatelami."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean eza partie ya Mind at Ease Solutions. Démo ebatelaka eloko te; ba-abonnements efacturé na Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API mobimba mpo na dimension oyo — nettoyage, kolongola ba-doubles na normalisation, emekami na clé, mbongwana nyonso expliqué."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Pesa ba-listes na yo magie moke"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Abonnement oyo efungwamaka na tango Stripe econfirmeraka paiement na yo — ba-appels ya installation te, salle d'attente te."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Pona plan"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Paiement"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Eza prêt"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Ezali kobenga paiement na yo…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Caisse en ligne nanu efungwami te"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean eza prêt — clé ya paiement ya dimension oyo kaka nanu ebaluki te. Eloko te ekoki kofacturer yo awa mpe tokosala semblant te."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean esi efungwami mpo na dimension oyo"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Abonnement na yo eza {{status}}. Fungola console mpo na kopesa clé mpe komona utilisation."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Fungola console DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Fungola studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ sanza"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Bientôt"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Eza disponible sikoyo"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Surveillance, protection na ba-corrections automatiques — na vente mokolo ya lancement."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Nettoyage, kolongola ba-doubles na normalisation mpo na liste nyonso oyo dimension ezo gérer."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Ba-protections mibale, prix moko — paquet efungwamaka na Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / sanza obombaka"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} ekabwani"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Eponami"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Continuer na paiement"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Ezali kobanda caisse sécurisée…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Caisse ebandi te — meka lisusu."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Ba-paiements eleka na Stripe — carte na yo etutaka ba-serveurs na biso ata mokolo te"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Annuler tango olingi — accès kino na suka ya sanza ofutaka"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Ba-listes na yo etikali ya yo — longola ba-données tango olingi"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Mode test — retenue ya solo ezali te"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Ozali kati — bienvenue na DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe econfirmeraki paiement na yo. Accès ya dimension efungwamaka wuta confirmation ekoki — mingi na secondes."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean eza actif sikoyo na dimension oyo. Pesa clé mpe salela yango."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Ezali ko confirmer nanu na Stripe — page emi-vérifieraka, to rafraîchir."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Rafraîchir statut"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Coût te, rancune te"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Caisse esili ko annuler liboso ya paiement. Plan na yo eza awa tango esili."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Zonga na ba-plans"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Protection mosusu na nzela"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite ekotaka na paquet elongo na Empire Digital Data Clean mokolo ya lancement — ba-membres ebombaka {{amount}} na sanza soki to comparer na achat séparé."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Zwua ba-cadeaux mibale ya ofele mpo na kokota — ya yo mpo na libela, plan esengeli te. Nettoyer fichier ya solo moko mpe zwua estimation na yo ya trimestre ya liboso na écrit."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Loba wapi ozali na mibu mpe moteur fiscal ekokoma estimation na yo ya trimestre ya liboso — ba-totaux, ventilation, horaire ya ba-paiements na ba-feuilles de travail sima ya ba-chiffres. Estimations kaka; todeclaraka eloko te."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Bénéfice net mibu oyo kino sikoyo ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Salaire W-2, soki ezali ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Ba-paiements estimés esi esalemi ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Module fiscal ya {{state}} nanu etongami te — estimation na yo ekocouvrir impôt fédéral kaka mpe ekoloba yango polele. Ekocoloba ata mokolo te que partie ya état eza $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Horaire ya ba-paiements trimestriels"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Paiement annuel ya port sûr"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Cadeau eyaka na carte"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Nettoyage ya ba-fichiers bato nyonso bazwaka — carte ata mokolo te. Estimation fiscale écrite eyaka na opt-in ya carte: kende na carte, cadeau edébloqué, sanza ya liboso ya kofuta ndambu na accès ya recommandation wuta mokolo ya liboso. Coût te na essai; annuler liboso esila, efacturé ata mokolo te."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Question moko na tango, na langage simple — guide etondisaka liste kaka ya vérification na koloba. Ba-questions fiscales/juridiques libanda ya installation eke kuna na moto, ata mokolo te improvisées."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} kabola lien na yo. Client oyo ewuti kuna mpe afutaka eza recommandation na yo — zwua pourcentage ya eloko afutaki solo, kino mibu misato."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Ba-recommandations na yo misato ya liboso oyo efutaka nanu ememaka mbongo te — kasi ya misato epesaka yo sanza ya ofele. Tango futi ya minei afuti, okomi éligible, wuta mokolo wana ozwaka wuta na bato nyonso. Commissions wuta mokolo ya éligibilité; ba-paiements ya liboso etangami te — eloko te sima. Ba-montes ya minei ya liboso ebandi mokolo ya éligibilité; ya nsima na futa na bango ya liboso. Sanza ya éligibilité etangami mobimba."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Nanute te — {{count}} kati na {{goal}} bafuti."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Sanza ya ofele ezwami: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Eloko nini ozwaka na recommandation"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "wuta na eloko afutaki"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "mpo na ba-recommandations ememami kaka tango ozali na au moins {{threshold}} bafuti actifs. Ebatelaka mibu ya minei mpo na libela ata compte ekiti; soki okiti na se ya seuil, ozali na {{grace}} basanza ya komata liboso ya sika etika."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Ozwaka kaka mbongo ya solo esangani — ata mokolo te ba-factures to ba-promesses. Na remboursement/chargeback commission ebongisami to ezongi; soki esi efutamaki yo, ezongaka lokola ajustement négatif na paiement na yo ya nsima. Commission na yo eza na bomoi tango recommandation efutaka: esukaka na annulation; soki ezongi tango montre ezali ko tambola, ekobaka wapi esukaki — montre ebandaka lisusu ata mokolo te."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Ozwaka sikoyo {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Gain ekomaka payable {{days}} mikolo na sima, ba-paiements mensuels."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Ba-rails ya paiement nanu efungwami te — ba-rails (virement bancaire to Stripe) eza connectés te, yango wana eloko te etindami lelo. Gain na yo esanganaka mpe ekomaka payable kolanda horaire ya likolo; section ekotanga ba-méthodes tango ba-rails ekoconnecter."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Ezwami {{earned}} · Payable {{payable}} · Efutami {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Auto-recommandation etangami te, paiement moko ata mokolo te ezwaka mbala mibale. Abus confirmé — ata ba-comptes doubles mpo na kokosa programme — ebimisaka yo na programme: ya liboso basanza misato, ya mibale mpo na libela. Wuta na programme kaka — ata mokolo te wuta na compte na yo {{site}}."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Ba-identifiants ya plateforme"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Ba-identifiants mpo na produit nyonso ko rapporter activité ya recommandation na host oyo. Moko na moko elobela produit mobimba, eza dimension moko te."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Ba-identifiants ya plateforme eza ya propriétaire ya dimension."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Pesa ba-identifiants"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Plateforme"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Étiquette"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "nd. AI Office production"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Eexpire na (mikolo)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Pesa ba-identifiants"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Ba-identifiants oyo ezali"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Nanute ba-identifiants ya plateforme ezali te."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID ya client"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Esalemi"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Eexpire"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Statut"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Utilisation ya suka"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Ba-opérations"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Actif"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Esili ko annuler"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Esili"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Ata mokolo te"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "na {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Pivoter"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Annuler"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Pivoter ba-identifiants oyo? Valeur ya kala esukaka mbala moko, ya sika elakisi mbala moko kaka."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Annuler ba-identifiants oyo? Produit oyo esalelaka yango esukisaka synchronisation mbala moko. Irréversible."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Ba-identifiants na yo ya sika — copier sikoyo"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Ba-identifiants na yo pivotés — copier sikoyo"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Tango moko kaka oyo ba-identifiants complets elakisi. Ebateli hachées, elakisi lisusu ata mokolo te — copier sikoyo mpe batela yango na ba-paramètres ya produit."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Copier"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Esili ko copier"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Eza prêt"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Ba-identifiants esili ko pesa"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Ba-identifiants esili ko pivoter"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Ba-identifiants esili ko annuler"
     }
   }
 }

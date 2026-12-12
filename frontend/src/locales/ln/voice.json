@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Tango ozali koloba okoki koloba: oyo elandi · sauter · zonga · sukisa.",
+  "dictation.denied": "Micro eza bloqué, yango wana koma. Mpo na kosalela voix, permettre micro na ba-paramètres ya navigateur.",
+  "dictation.error": "Enregistrement vocal esukaka. Meka lisusu to koma.",
+  "dictation.fillByTalking": "Tondisa na koloba",
+  "dictation.langError": "Navigateur eyokaka na langue oyo te. Remplissage vocal esukaka — bongola langue ya page to continuer kokoma.",
+  "dictation.listening": "Ezali koyoka… loba sikoyo",
+  "dictation.privacy": "Navigateur na yo (Apple to Google) ebongolaka voix na texte. Mind at Ease Solutions ezwaka kaka texte oyo obateli.",
+  "dictation.stop": "Sukisa",
+  "dictation.tapToTalk": "Toucher mpo na koloba",
+  "dictation.unsupported": "Navigateur oyo eza na enregistrement vocal te. Koma to salela bouton micro ya clavier ya téléphone.",
+  "dictation.walkDone": "Eza prêt — vérifier nyonso mpe finya bouton ya na se mpo na kosilisa. Eloko te etindami.",
+  "dictation.walkPrompt": "{{label}} — loba sikoyo to loba “oyo elandi” mpo na ko sauter.",
+  "dictation.walkStopped": "Remplissage vocal esukaka. Eloko te etindami — vérifier formulaire mpe silisa yo moko na bouton.",
+  "dictation.browserNote": "Enregistrement vocal ewutaka na navigateur — esalaka na Chrome na Edge, ekoki ko varier na Safari, ezali te na Firefox. Écriture esalaka ntango nyonso.",
+  "dictation.browserNoteService": "Enregistrement vocal esalaka na Chrome, Edge na Firefox, ekoki ko varier na Safari. Écriture esalaka ntango nyonso.",
+  "dictation.privacyService": "Voix na yo eke na service vocal na biso (Cloudflare) mpe ebongwani na texte. Site oyo ekomaka te eloko olobaka."
+}
