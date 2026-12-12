@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Könyvelő / Adó pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Jelszó visszaállítása"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Adja meg fiók e-mailjét, új jelszó linket küldünk."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "E-mail"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Küldjön linket"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Küldés…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Nézze meg bejövőjét"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Ha létezik fiók ehhez az e-mailhez, link úton van. Érvényes 1 óra."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Vissza a bejelentkezéshez"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Adja meg e-mail címét"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Új jelszó beállítása"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Válasszon új jelszót fiókjához."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Új jelszó"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Új jelszó megerősítése"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 karakter vagy több."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Jelszó frissítése"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Frissítés…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Jelszavak nem egyeznek."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Jelszó legalább 12 karaktert igényel."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Jelszó frissítve"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Jelszava megváltozott, más munkamenetek kijelentkeztek. Jelentkezzen be új jelszóval."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Tovább a bejelentkezéshez"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Link érvénytelen"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Link érvénytelen, lejárt vagy használt. Kérjen újat és próbálja újra."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Új link kérése"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Link ellenőrzése…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Bérkövetés:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Alkalmazás a valós 2026 levonást számolja (szövetségi Pub 15-T minden alkalmazott W-4-jéből, plafon alkalmazott FICA, CA és NY táblák), minden adókötelezettséget határidővel követ és 941/940/W-2 munkapapírokat készít. Nem fizet alkalmazottaknak, nem utal adót és nem vall be — kötelezettséglista alapján ön fizet, így összegek és dátumok stimmelnek."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Kötelezettségek"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Hatóság"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Határidő"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Befizetettként jelöl"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Összes felhalmozott (hatóságoknak tartozás)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Minden könyvelt futtatás ide teszi adókötelezettségeit határidőkkel. Fizessen minden hatóságnak maga (EFTPS / EDD / állami portál) és jelölje a sort. Alkalmazás soha nem mozgat pénzt."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Futtatás megfordítása"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Futtatás megfordítva (kompenzáló tétel könyvelve)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Teljes munkáltatói költség"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Munkapapírok (csak előkészítés — itt soha be nem vallva)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Alkalmazott adóprofilja"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Munkavégzés állama"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Adóállapot"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 eltartottak $/év"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 egyéb jövedelem $/év"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 levonások $/év"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 extra levonás $/időszak"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Több munka (W-4 2. lépés)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 aktában"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Állami mentességek"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Állami levonási mentességek (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Osztály"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Fizetési nap"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA kulcsok: CA 3,4% és NY 4,1% (új munkáltató alapértelmezett) beépítve; más államokhoz API-n át kell kulcs, különben NOT_IMPLEMENTED — soha néma nulla."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Megmaradó rekord tartja értékeit; üresek másik rekordból töltődnek. Egyesített rekord megmarad (soha nem törlődik) és visszavonható az egyesítési előzményekből."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API kulcsok, használat és dokumentumok az önálló adattisztító API-hoz — ugyanaz a motor mint a konzol, HTTP-n át."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API kulcsok"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Új kulcs kiadása"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Kulcs létrehozása"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Még nincs API kulcs. Adjon ki fent az API híváshoz."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Visszavonja ezt a kulcsot?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Kulccsal hívások azonnal leállnak. Nem vonható vissza."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Kulcs visszavonása"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Kulcs visszavonva"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Új API kulcsa"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Másolja most — biztonsága érdekében a teljes kulcs csak ezúttal látszik és soha nem tárolódik nyers szövegként."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Használat itt látszik, amint kulcs először hív."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Kulcsonként"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Küldje kulcsát minden hívásnál, X-API-Key fejlécként vagy Bearer tokenként. Kulcs csak saját területét látja — terület kulcsból jön, kérésből soha."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API kulcs"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Korlátok kulcsonként. Korlátozott hívás 429-cel válaszol Retry-After fejléccel, és minden hívás — elutasítottak is — Használat fülre íródik."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Kulcs használata, mérési rekordokból számolva."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Kirakat terv- és árkonfigurációja."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Kulcs hiányzik, ismeretlen vagy visszavonva."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Terület DataClean előfizetése nem aktív — újítsa meg API-hoz."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Kulcs havi sorkvótája elfogyott."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Teher meghaladja hívásonkénti méretkorlátot."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Teher sérült — küldjön rows vagy csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Csatlakoztassa DataClean kulcsát"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API saját kulcsát használja (mdck_ kezdetű). Illessze be sajátját ide fájlok motoron futtatásához: előnézet, letölthető teljes tisztítás, duplikátum vizsgálat és egyedi javítások — minden hívás kulcsára mérve."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Nem DataClean kulcsnak tűnik — mdck_ kezdetű."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Kulcs csak e lap memóriájában marad — soha nem tárolódik. Kell kulcs?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Olvashatatlan értékek megmaradnak, soha nem tippeltek. Használat kulcsonként mérve, korlátok sima 429-cel válaszolnak."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Kulcs kérése"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Adjon ki API kulcsot a konzolon. Egyszer látszik, hash-elve tárolva, csak területéé."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Minden hívás mérve — hívások, sorok, kulcsonként és végpontonként — konzol Használat oldalán."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Helyőrző árak — végleges árak nincsenek megállapítva."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Majd {{price}} minden további 1.000 sorért"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Egy havi ár fedi mindkét felet. DataClean ma használatra kész."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Pénztár teszt módban — nincs terhelés."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean a Mind at Ease Solutions része. Demó semmit sem tárol; előfizetések Stripe-on át számlázva."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Terület teljes DataClean API-ja — tisztítás, duplikátummentesítés és normalizálás, kulcsonként mérve, minden változás magyarázva."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Adjon listáinak kis varázst"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Egy előfizetés, bekapcsol amint Stripe megerősíti fizetését — nincs beállító hívás, nincs várószoba."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Terv kiválasztása"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Fizetés"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Kész"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Fizetése hívása…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Online pénztár még nincs bekapcsolva"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "Maga a DataClean kész — csak terület fizetési kapcsolója még nincs átkapcsolva. Semmi itt nem terhelheti meg, és nem is teszünk úgy."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean ezen a területen már be van kapcsolva"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Előfizetése {{status}}. Nyissa meg a konzolt kulcsok kiadásához és használat megtekintéséhez."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean konzol megnyitása"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Studio megnyitása"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ hónap"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Hamarosan"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Most elérhető"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Megfigyelés, védelem és automatikus helyreállítás — értékesítés a megjelenés napján."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Tisztítás, duplikátummentesítés és normalizálás minden lista amit terület futtat."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Két őr, egy ár — csomag Empire Security Suite-tel nyílik."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Megtakarít {{amount}} / hónap"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} külön"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Kiválasztva"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Tovább a fizetéshez"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Biztonságos pénztár indul…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Pénztár nem indult — próbálja újra."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Fizetések Stripe-on át mennek — kártyája soha nem érinti szervereinket"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Mondja le amikor akarja — hozzáférés a fizetett hónap végéig"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Listái az önéi maradnak — törölje adatait amikor akarja"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Teszt mód — nincs valódi terhelés"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Bent van — üdv a DataClean-ben"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe megerősítette fizetését. Terület hozzáférés bekapcsol amint megerősítés megérkezik — általában másodperceken belül."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean ezen a területen most aktív. Adjon ki kulcsot és használja."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Még erősít Stripe-pal — oldal magától újra ellenőriz, vagy nyomja frissítést."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Állapot frissítése"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Nincs díj, nincs harag"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Pénztár törölve fizetés előtt. Terve itt marad amikor készen áll."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Vissza a tervekhez"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Még egy őr úton"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite megjelenés napján csatlakozik Empire Digital Data Clean csomaghoz — tagok {{amount}}/hó megtakarítanak külön vásárláshoz képest."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Két ingyen ajándék csatlakozásért — örökre öné, terv nem kell. Tisztítson meg egy igazi fájlt, és kapja első negyedéves becslését írásban."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Mondja meg nagyjából hol áll az év és adó motor megírja első negyedéves becslését — összegek, bontás, fizetési ütemterv és számok mögötti munkapapírok. Csak becslések; soha nem vallunk be semmit."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Év nettó nyeresége eddig ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 bérek, ha van ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Megtett becsült fizetések ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} állami adómodulja még nincs megépítve — becslése csak szövetségi adót fed és világosan mondja. Soha nem tetteti hogy állami rész $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Negyedéves fizetési ütemterv"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Biztonságos menedék éves fizetés"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Ajándék kártyaajtóval jár"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Fájltisztítást mindenki kap — kártyát soha. Írásbeli adóbecslés kártya opt-in-nel jár: menjen kártyaajtóhoz és ajándék feloldódik, fél első fizetett hónappal és első naptól ajánlói hozzáféréssel. Próba alatt nincs díj; mondja le vége előtt és soha nem terheljük."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Egyszerre egy kérdés, egyszerű nyelven — útmutató ugyanazt az ellenőrzőlistát tölti beszélgetve. Beállításon túli adó/jogi kérdések emberhez kerülnek, soha rögtönözve."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Ossza meg {{site}} linkjét. Aki azon át jön és fizető ügyféllé válik az ön ajánlása — és százalékot kap minden ténylegesen fizetettből, három évig."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Első három fizető ajánlása még nem hoz pénzt — de harmadik ingyen hónapot ad. Negyedik fizetésekor jogosult lesz, és naptól mindenkin keres. Jutalékok jogosultság napjától; korábbi fizetések nem számítanak — nincs visszamenőleg. Első négy órája jogosultság napján indul; későbbiek első fizetésénél. Jogosultság hónapja teljesen számít."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Még nem — {{goal}} fizetőből {{count}}."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Ingyen hónap megszerezve: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Mit keres ajánlásonként"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "amit fizetnek"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "csak {{threshold}} vagy több aktív fizetővel hozott ajánlásokért. Negyedik évet örökre tartják, akkor is ha száma esik; ha küszöb alá esik, {{grace}} hónapja van felmászni mielőtt újak abbahagyják."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Csak ténylegesen beszedetten keres — soha számlákon vagy ígéreteken. Visszatérítésnél vagy chargebacknél jutalék igazítva/visszafordítva; ha már kifizették önnek, negatív kiigazításként jön vissza következő fizetésen. Jutaléka addig él amíg ajánlás fizet: törléskor leáll; ha órája járva tér vissza onnan folytatja ahol tartott — óra soha nem indul újra."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Most {{rate}} keres"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Kereset {{days}} nappal megszerzés után fizethetővé válik, fizetések havonta."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Fizetési sínek még nincsenek bekapcsolva — sínek (banki átutalás vagy Stripe) nincsenek csatlakoztatva így ma nem megy ki semmi. Keresete gyűlik és fenti ütemterv szerint fizethetővé válik; sínek csatlakoztatásakor rész megnevezi módszereket."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Megszerezve {{earned}} · Fizethető {{payable}} · Kifizetve {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Önajánlás nem számít, és egy fizetés soha nem keres kétszer. Igazolt visszaélés — játék célú duplikátumokkal együtt — kizárja programból: három hónap először, végleg másodszor. Csak programból — soha {{site}} fiókjából."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Platform hitelesítő adatok"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Hitelesítő adatok amelyekkel minden termék jelenti ajánlói tevékenységét e hosztnak. Mindegyik egész termékért beszél, nem egy területért."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Platform hitelesítő adatok a terület tulajdonosáé."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Hitelesítő adatok kiadása"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platform"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Címke"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "pl. AI Office gyártás"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(napon belül) lejár"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Hitelesítő adatok kiadása"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Létező hitelesítő adatok"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Még nincs platform hitelesítő adat."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "Ügyfél ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Létrehozva"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Lejár"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Állapot"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Utoljára használva"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Műveletek"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktív"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Visszavonva"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Lejárt"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Soha"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} által"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Forgat"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Visszavon"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Forgatja ezeket a hitelesítő adatokat? Régi érték azonnal leáll, új csak egyszer látszik."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Visszavonja ezeket a hitelesítő adatokat? Használó termék azonnal leállítja szinkront. Visszavonhatatlan."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Új hitelesítő adatai — másolja most"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Forgatott hitelesítő adatai — másolja most"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Egyetlen alkalom hogy teljes hitelesítő adatok látszanak. Hash-elve tárolva, soha nem látszanak újra — másolja most és mentse termékbeállításokba."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Másol"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Másolva"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Kész"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Hitelesítő adatok kiadva"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Hitelesítő adatok forgatva"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Hitelesítő adatok visszavonva"
     }
   }
 }

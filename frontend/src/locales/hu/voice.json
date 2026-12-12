@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Beszéd közben mondhatja: következő · kihagy · vissza · állj.",
+  "dictation.denied": "Mikrofon blokkolva, ezért írjon. Hanghoz engedélyezze mikrofont böngésző beállításokban.",
+  "dictation.error": "Hangbevitel leállt. Próbálja újra, vagy írjon.",
+  "dictation.fillByTalking": "Kitöltés beszéddel",
+  "dictation.langError": "Böngésző nem hall ezen a nyelven. Hangkitöltés leállt — váltson oldalnyelvet vagy folytassa írással.",
+  "dictation.listening": "Hallgatás… most beszéljen",
+  "dictation.privacy": "Böngészője (Apple vagy Google) hangot szöveggé alakít. Mind at Ease Solutions csak megtartott szöveget kap.",
+  "dictation.stop": "Állj",
+  "dictation.tapToTalk": "Beszédhez érintse meg",
+  "dictation.unsupported": "Hangbevitel nincs ebben a böngészőben. Írjon, vagy használja mikrofon billentyűt telefon billentyűzetén.",
+  "dictation.walkDone": "Kész — ellenőrizzen mindent és nyomja meg gombot alább befejezéshez. Semmi elküldve.",
+  "dictation.walkPrompt": "{{label}} — most beszéljen vagy mondja “következő” kihagyáshoz.",
+  "dictation.walkStopped": "Hangkitöltés leállt. Semmi elküldve — ellenőrizze űrlapot és fejezze be maga gombbal.",
+  "dictation.browserNote": "Hangbevitel böngészőből jön — működik Chrome és Edge-ben, Safari-ben eltérhet, Firefox-ban nincs. Írás mindig működik.",
+  "dictation.browserNoteService": "Hangbevitel működik Chrome, Edge és Firefox-ban, Safari-ben eltérhet. Írás mindig működik.",
+  "dictation.privacyService": "Hangja hangszolgáltatásunkhoz (Cloudflare) megy és szöveggé válik. Webhely nem rögzíti mondottakat."
+}
