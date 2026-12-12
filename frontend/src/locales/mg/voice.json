@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Raha miteny ianao dia afaka miteny hoe: manaraka · dingano · miverena · atsaharo.",
+  "dictation.denied": "Voasakana ny mikrô, ka soraty. Mba hampiasa feo, avelao ny mikrô ao amin'ny firafitry ny navigateur.",
+  "dictation.error": "Nijanona ny firaketana feo. Andramo indray na soraty.",
+  "dictation.fillByTalking": "Fenoy amin'ny firesahana",
+  "dictation.langError": "Tsy mandre amin'ity teny ity ny navigateur. Nijanona ny famenoana feo — ovay ny tenin'ny pejy na tohizo ny fanoratana.",
+  "dictation.listening": "Mihaino… mitenena izao",
+  "dictation.privacy": "Manova ny feo ho lahatsoratra ny navigateur-nao (Apple na Google). Ny lahatsoratra voatahirinao ihany no raisin'ny Mind at Ease Solutions.",
+  "dictation.stop": "Atsaharo",
+  "dictation.tapToTalk": "Tsindrio mba hiteny",
+  "dictation.unsupported": "Tsy manana firaketana feo ity navigateur ity. Soraty na ampiasao ny bokotra mikrô amin'ny fitendry finday.",
+  "dictation.walkDone": "Vonona — jereo ny rehetra ary tsindrio ny bokotra etsy ambany mba hamita. Tsy nalefa na inona na inona.",
+  "dictation.walkPrompt": "{{label}} — mitenena izao na miteny hoe “manaraka” mba handingana.",
+  "dictation.walkStopped": "Nijanona ny famenoana feo. Tsy nalefa na inona na inona — jereo ny taratasy ary vitay ny tenanao amin'ny bokotra.",
+  "dictation.browserNote": "Avy amin'ny navigateur ny firaketana feo — miasa amin'ny Chrome sy Edge, mety miova amin'ny Safari, tsy misy amin'ny Firefox. Miasa mandrakariva ny fanoratana.",
+  "dictation.browserNoteService": "Miasa amin'ny Chrome, Edge sy Firefox ny firaketana feo, mety miova amin'ny Safari. Miasa mandrakariva ny fanoratana.",
+  "dictation.privacyService": "Mankany amin'ny serivisy feonay (Cloudflare) ny feonao ary lasa lahatsoratra. Tsy mirakitra izay lazainao ity tranonkala ity."
+}

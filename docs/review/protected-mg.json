@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Mpitana boky / Hetra matihanina"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Avereno ny tenimiafinanao"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Ampidiro ny mailaka kaontinao fa handefasana rohy tenimiafina vaovao izahay."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Mailaka"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Alefaso rohy aho"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Mandefa…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Jereo ny boaty fandraisanao"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Raha misy kaonty ho an'io mailaka io, efa an-dalana ny rohy. Manan-kery 1 ora."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Miverena amin'ny fidirana"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Ampidiro ny adiresy mailakao"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Mametraha tenimiafina vaovao"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Misafidiana tenimiafina vaovao ho an'ny kaontinao."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Tenimiafina vaovao"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Hamafiso ny tenimiafina vaovao"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "Tarehina 12 na mihoatra."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Havaozy ny tenimiafina"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Manavao…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Tsy mitovy ny tenimiafina."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Mitaky tarehina 12 farafahakeliny ny tenimiafina."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Nohavaozina ny tenimiafina"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Niova ny tenimiafinao, nivoaka ny fotoam-pivoriana hafa. Midira amin'ny tenimiafina vaovao."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Tohizo amin'ny fidirana"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Tsy manan-kery ny rohy"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Tsy manan-kery, efa lany daty na efa nampiasaina ny rohy. Mangataha vaovao ary andramo indray."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Mangataha rohy vaovao"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Hamarinina ny rohy…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Fanaraha-maso karama:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Mikajy ny fitazonana tena 2026 ny app (federaly Pub 15-T avy amin'ny W-4-n'ny mpiasa tsirairay, FICA miaraka amin'ny fetra ampiharina, tabilao CA sy NY), manara-maso ny adidy hetra tsirairay miaraka amin'ny fe-potoana ary manomana taratasy fiasana 941/940/W-2. Tsy mandoa karaman'ny mpiasa, tsy manangona na mametraka hetra — mandoava tena avy amin'ny lisitry ny adidy, marina ny vola sy daty."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Adidy"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Fahefana"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Fe-potoana"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Mariho ho voaloa"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Fitambarany voaangona (trosa amin'ny fahefana)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Ny fandoavana voarakitra tsirairay dia mametraka ny adidiny hetra eto miaraka amin'ny fe-potoana. Aloavy tsirairay ny fahefana (EFTPS / EDD / vavahadin'ny fanjakana) ary mariho ny andry. Tsy mamindra vola mihitsy ny app."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Avereno ny fandoavana"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Naverina ny fandoavana (voarakitra ny fidirana manonitra)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Vidin'ny mpampiasa manontolo"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Taratasy fiasana (fanomanana ihany — tsy apetraka eto mihitsy)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Mombamomba hetra mpiasa"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Fanjakana iasana"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Sata hetra"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 miankina $/taona"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 fidiram-bola hafa $/taona"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 fanalana $/taona"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 fitazonana fanampiny $/fe-potoana"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Asa mihoatra ny iray (W-4 Dingana 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 ao amin'ny rakitra"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Fanamafisana fanjakana"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Fanamafisana fanalana fanjakana (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Sampana"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Andro karama"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Taham-bola SUTA: CA 3,4% sy NY 4,1% (fenitra mpampiasa vaovao) ao anatiny; ny fanjakana hafa dia mitaky taham-bola amin'ny API, raha tsy izany dia mampiseho NOT_IMPLEMENTED — tsy misy aotra mangina mihitsy."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Mitahiry ny soatoavina sisa amin'ny rakitsoratra; fenoina avy amin'ny rakitsoratra hafa ny banga. Voatahiry ny rakitsoratra nampifangaroina (tsy fafana mihitsy) ary azo averina avy amin'ny tantaran'ny fampifangaroana."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Lakile API, fampiasana ary taratasy ho an'ny API fanadiovana angona mahaleotena — motera mitovy amin'ny console, amin'ny HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Lakile API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Mamoaka lakile vaovao"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Mamorona lakile"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Mbola tsy misy lakile API. Mamoaka iray etsy ambony mba hiantsoana ny API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Hofoanana ve ity lakile ity?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Mijanona avy hatrany ny antso amin'ity lakile ity. Tsy azo averina."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Foano ny lakile"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Nofoanana ny lakile"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Ny lakile API vaovao"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Adikao izao — aseho ity indray mandeha ity ihany ny lakile feno ho fiarovana anao ary tsy voatahiry ho lahatsoratra mazava mihitsy."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Miseho eto ny fampiasana vantany vao miantso voalohany ny lakile."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Araka ny lakile"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Alefaso miaraka amin'ny antso tsirairay ny lakilenao, ho lohateny X-API-Key na marika Bearer. Ny lakile dia mahita ny sehatra misy azy ihany — avy amin'ny lakile ny sehatra, tsy avy amin'ny fangatahana mihitsy."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Lakile API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Araka ny lakile ny fetra. Mamaly 429 miaraka amin'ny lohateny Retry-After ny antso voafetra, ny antso tsirairay — anisan'izany ny nolavina — dia voarakitra ao amin'ny takelaka fampiasana."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Ny fampiasana ity lakile ity, isaina avy amin'ny rakitsoratra fandrefesana."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Fandrindrana fampirantiana drafitra sy vidiny."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Very, tsy fantatra na nofoanana ny lakile."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Tsy manana famandrihana DataClean mavitrika ny sehatra — havaozy ho an'ny API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Lany ny fetran'ny andry isam-bolana amin'ny lakile."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Mihoatra ny fetran'ny habe isaky ny antso ny entana."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Simba ny entana — alefaso ny rows na csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Ampifandraiso ny lakile DataClean-nao"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "Mampiasa ny lakiliny ny DataClean API (manomboka amin'ny mdck_). Apetaho eto ny anao mba hampandehanana rakitra amin'ny motera: topimaso, fanadiovana feno azo alaina, fitarafana dika mitovy ary fanamboarana tokana — refesina amin'ny lakilenao ny antso tsirairay."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Tsy mitovy amin'ny lakile DataClean — manomboka amin'ny mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Mijanona ao amin'ny fitadidian'ity pejy ity ihany ny lakile — tsy voatahiry mihitsy. Mila lakile?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Voatahiry ny soatoavina tsy vakina, tsy tombanana mihitsy. Refesina araka ny lakile ny fampiasana, mamaly 429 tsotra ny fetra."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Maka lakile"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Mamoaka lakile API ao amin'ny console. Aseho indray mandeha, voatahiry voahidy, ho an'ny sehatrao ihany."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Refesina ny antso tsirairay — antso, andry, araka ny lakile sy teboka farany — ao amin'ny pejy Fampiasana console."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Vidy vonjimaika — mbola tsy voafaritra ny vidy farany."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Aorian'izay {{price}} isaky ny andry 1 000 fanampiny"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Vidy isam-bolana mandrakotra ny antsasany roa. Vonona hampiasaina anio ny DataClean."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Ao amin'ny fomba fitsapana ny caisse — tsy misy voatazona."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "Anisan'ny Mind at Ease Solutions ny DataClean. Tsy mitahiry na inona na inona ny démo; faktioran'ny Stripe ny famandrihana."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Ny DataClean API feno ho an'ity sehatra ity — fanadiovana, fanesorana dika mitovy ary fanaovana ara-dalàna, refesina araka ny lakile, hazavaina ny fiovana tsirairay."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Omeo ody kely ny lisitrao"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Famandrihana mivoha amin'ny fotoana hanamafisan'ny Stripe ny fandoavanao — tsy misy antso fanamboarana, tsy misy efitrano fiandrasana."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Misafidiana drafitra"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Fandoavana"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Vonona"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Miantso ny fandoavanao…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Mbola tsy misokatra ny caisse an-tserasera"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "Vonona ny DataClean — ny lakile fandoavana ity sehatra ity ihany no mbola tsy nihodina. Tsy misy azo faktiorana anao eto ary tsy mody hafa izahay."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "Efa misokatra ho an'ity sehatra ity ny DataClean"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Ny famandrihanao dia {{status}}. Sokafy ny console mba hamoaka lakile sy hijery ny fampiasana."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Sokafy ny console DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Sokafy ny studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ volana"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Ho avy"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Misy izao"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Fanaraha-maso, fiarovana ary fanamboarana mandeha ho azy — amidy andro famoahana."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Fanadiovana, fanesorana dika mitovy ary fanaovana ara-dalàna ho an'ny lisitra tsirairay tantanan'ny sehatra."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Fiarovana roa, vidy iray — misokatra miaraka amin'ny Empire Security Suite ny fonosana."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / volana mitsitsy ianao"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} misaraka"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Voafidy"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Tohizo amin'ny fandoavana"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Manomboka caisse azo antoka…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Tsy nanomboka ny caisse — andramo indray."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Mandalo amin'ny Stripe ny fandoavana — tsy mikasika ny serveurs-nay mihitsy ny karatrao"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Atsaharo rehefa tianao — fidirana hatramin'ny faran'ny volana voaloa"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Mijanona anao ny lisitrao — fafao ny angona rehefa tianao"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Fomba fitsapana — tsy misy fitazonana tena"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Tao anatiny ianao — tongasoa eto amin'ny DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Nanamafy ny fandoavanao ny Stripe. Misokatra ny fidirana sehatra vantany vao tonga ny fanamafisana — matetika ao anatin'ny segondra."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "Mavitrika izao amin'ity sehatra ity ny DataClean. Mamoaka lakile ary ampiasao izany."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Mbola manamafy amin'ny Stripe — manamarina ho azy ny pejy, na havaozy."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Havaozy ny sata"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Tsy misy sarany, tsy misy lolompo"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Nofoanana ny caisse alohan'ny fandoavana. Eto ny drafitrao rehefa vonona."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Miverena amin'ny drafitra"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Fiarovana iray hafa eny an-dalana"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Miditra anaty fonosana miaraka amin'ny Empire Digital Data Clean andro famoahana ny Empire Security Suite — mitsitsy {{amount}} isam-bolana ny mpikambana raha oharina amin'ny fividianana misaraka."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Makà fanomezana maimaimpoana roa hiditra — anao mandrakizay, tsy mila drafitra. Diovy ny rakitra tena iray ary raiso an-tsoratra ny tombananao voalohany isan-telovolana."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Lazao hoe aiza amin'ny taona ianao ary hanoratra ny tombananao voalohany isan-telovolana ny motera hetra — fitambarany, fizarana, fandaharam-potoana fandoavana ary taratasy fiasana ao ambadik'ireo isa. Tombana ihany; tsy mametraka na inona na inona mihitsy izahay."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Tombony afa amin'ity taona ity hatreto ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Karama W-2, raha misy ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Fandoavana tombanana efa natao ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Mbola tsy vita ny môdely hetra {{state}} — handrakotra ny hetra federaly ihany ny tombanao ary hilaza izany mazava. Tsy hilaza mihitsy fa $0 ny anjara fanjakana."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Fandaharam-potoana fandoavana isan-telovolana"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Fandoavana isan-taona seranan-tsambo azo antoka"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Tonga miaraka amin'ny karatra ny fanomezana"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Azon'ny rehetra ny fanadiovana rakitra — tsy mihitsy ny karatra. Tonga miaraka amin'ny opt-in karatra ny tombana hetra an-tsoratra: mandehana any amin'ny karatra, mivoha ny fanomezana, antsasaky ny volana voalohany aloha ary fidirana referral hatramin'ny andro voalohany. Tsy misy sarany amin'ny fitsapana; atsaharo alohan'ny farany, tsy faktiorana mihitsy."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Fanontaniana iray isaky ny mandeha, amin'ny teny tsotra — mameno ny lisitra fanamarinana mitovy amin'ny firesahana ny mpitari-dalana. Mandeha any amin'olona ny fanontaniana hetra/lalàna ivelan'ny fanamboarana, tsy atao an-tsirambina mihitsy."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} zarao ny rohinao. Ny mpanjifa avy any ka mandoa vola dia ny referral-nao — mahazo isan-jaton'ny tena voaloa, hatramin'ny telo taona."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Mbola tsy mitondra vola ny referral mandoa telo voalohany — fa ny fahatelo manome volana maimaimpoana. Rehefa mandoa ny mandoa fahefatra, mahazo eligible ianao, hatramin'io andro io dia mahazo avy amin'ny rehetra. Vaomiera hatramin'ny andro eligibility; tsy isaina ny fandoavana teo aloha — tsy misy aoriana. Manomboka andro eligibility ny famantaranandron'ny efatra voalohany; ny aoriana amin'ny fandoavany voalohany. Isaina manontolo ny volana eligibility."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Mbola tsia — {{count}} amin'ny {{goal}} mandoa."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Volana maimaimpoana azo: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Izay azonao isaky ny referral"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "avy amin'ny voaloa"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "ho an'ny referral nentina raha manana {{threshold}} mandoa mavitrika farafahakeliny. Mitahiry ny taona fahefatra mandrakizay na dia mihena aza ny isa; raha latsaka ambanin'ny tokonana ianao, manana {{grace}} volana hiakarana alohan'ny hijanonan'ny vaovao."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Mahazo avy amin'ny vola tena voaangona ihany ianao — tsy avy amin'ny faktiora na teny fikasana mihitsy. Amin'ny famerenana/chargeback dia ahitsy na averina ny vaomiera; raha efa naloa anao, miverina ho fanitsiana ratsy amin'ny fandoavanao manaraka. Velona ny vaomieranao raha mandoa ny referral: mijanona amin'ny fanafoanana; raha miverina raha mandeha ny famantaranandro, mitohy eo nijanonana — tsy miverina mihitsy ny famantaranandro."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Mahazo {{rate}} ianao izao"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Lasa azo aloha {{days}} andro aoriana ny tombony, isam-bolana ny fandoavana."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Mbola tsy misokatra ny lalamby fandoavana — tsy mifandray ny lalamby (famindrana banky na Stripe), ka tsy misy alefa anio. Miangona ny tombonao ary lasa azo aloha araka ny fandaharam-potoana etsy ambony; hanonona ny fomba ny fizarana rehefa mifandray ny lalamby."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Azo {{earned}} · Azo aloha {{payable}} · Voaloa {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Tsy isaina ny referral tena, ny fandoavana iray dia tsy mahazo indroa mihitsy. Ny fanararaotana voamarina — anisan'izany ny kaonty dika mitovy hamitahana ny programa — manala anao amin'ny programa: voalohany telo volana, faharoa mandrakizay. Avy amin'ny programa ihany — tsy avy amin'ny kaontinao {{site}} mihitsy."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Fahazoan-dalana sehatra"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Fahazoan-dalana mba hitateran'ny vokatra tsirairay ny hetsika referral amin'ity host ity. Miteny ho an'ny vokatra manontolo ny tsirairay, fa tsy sehatra iray."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "An'ny tompon'ny sehatra ny fahazoan-dalana sehatra."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Mamoaka fahazoan-dalana"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Sehatra"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Marika"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "ohatra AI Office famokarana"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Lany (andro)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Mamoaka fahazoan-dalana"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Fahazoan-dalana misy"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Mbola tsy misy fahazoan-dalana sehatra."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID mpanjifa"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Noforonina"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Lany"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Sata"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Fampiasana farany"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Hetsika"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Mavitrika"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Nofoanana"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Lany"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Tsy mihitsy"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "avy amin'ny {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Ahodino"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Atsaharo"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Hodina ve ireto fahazoan-dalana ireto? Mijanona avy hatrany ny soatoavina taloha, aseho indray mandeha ihany ny vaovao."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Hofoanana ve ireto fahazoan-dalana ireto? Mijanona avy hatrany ny fampifanarahana ny vokatra mampiasa azy. Tsy azo averina."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Ny fahazoan-dalanao vaovao — adikao izao"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Ny fahazoan-dalanao nohodina — adikao izao"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Ny fotoana tokana aseho ny fahazoan-dalana feno. Voatahiry voahidy, tsy aseho intsony — adikao izao ary tahirizo ao amin'ny firafitry ny vokatra."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Adikao"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Voadika"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Vonona"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Namoaka ny fahazoan-dalana"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Nohodina ny fahazoan-dalana"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Nofoanana ny fahazoan-dalana"
     }
   }
 }
