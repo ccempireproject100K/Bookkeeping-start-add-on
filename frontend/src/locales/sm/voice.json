@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "A o tautala e mafai ona e fai atu: soso mai · misi · toe foi · taofi.",
+  "dictation.denied": "Ua poloka le masini faaleo, o lea tusi. E faaaoga le leo, faataga le masini faaleo i seti o le browser.",
+  "dictation.error": "Ua tu le pu'eina o le leo. Toe taumafai pe tusi.",
+  "dictation.fillByTalking": "Faatumu i le tautala",
+  "dictation.langError": "E le faalogo le browser i lenei gagana. Ua tu le faatumu o le leo — sui le gagana o le itulau pe faaauau ona tusi.",
+  "dictation.listening": "O loo faalogo… tautala nei",
+  "dictation.privacy": "O lau browser (Apple po Google) e liua le leo i tusitusiga. E na o tusitusiga e te teuina e maua e Mind at Ease Solutions.",
+  "dictation.stop": "Taofi",
+  "dictation.tapToTalk": "Pai e tautala",
+  "dictation.unsupported": "E leai se pu'eina o le leo o lenei browser. Tusi pe faaaoga le faamau masini faaleo o le keyboard telefoni.",
+  "dictation.walkDone": "Sauni — siaki uma ma oomi le faamau o i lalo e faaiu. E leai se mea na auina.",
+  "dictation.walkPrompt": "{{label}} — tautala nei pe fai atu “soso mai” e misi.",
+  "dictation.walkStopped": "Ua tu le faatumu o le leo. E leai se mea na auina — siaki le fomu ma faaiu lava oe i le faamau.",
+  "dictation.browserNote": "O le pu'eina o le leo e mai le browser — e galue i Chrome ma Edge, e ono eseese i Safari, e leai i Firefox. O le tusitusi e galue pea.",
+  "dictation.browserNoteService": "O le pu'eina o le leo e galue i Chrome, Edge ma Firefox, e ono eseese i Safari. O le tusitusi e galue pea.",
+  "dictation.privacyService": "O lou leo e alu i la matou auaunaga leo (Cloudflare) ma liliu i tusitusiga. E le pu'eina e lenei saite mea e te fai atu ai."
+}

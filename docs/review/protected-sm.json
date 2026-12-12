@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Tausitusi / Lafoga tomai"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Toe seti lau upu faataga"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Tusi lau imeli teugatupe ona matou auina atu ai se link upu faataga fou."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Imeli"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Auina mai se link ia te au"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "O loo auina…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Siaki lau pusameli"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Afai e iai se teugatupe mo lea imeli, o le link o loo alu. Aoga 1 itula."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Toe foi i le ulufale"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Tusi lau tuatusi imeli"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Seti se upu faataga fou"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Filifili se upu faataga fou mo lau teugatupe."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Upu faataga fou"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Faamaonia le upu faataga fou"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 mataitusi pe sili atu."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Faaopoopo le upu faataga"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "O loo faaopoopo…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "E le fetaui upu faataga."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "O le upu faataga e manaomia pe 12 mataitusi."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Ua faaopoopo le upu faataga"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Ua suia lau upu faataga, o isi sauniga ua o ese. Ulufale ma le upu faataga fou."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Faaauau i le ulufale"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "E le aoga le link"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "E le aoga le link, ua muta pe ua faaaoga. Talosaga se mea fou ma toe taumafai."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Talosaga se link fou"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "O loo siaki le link…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Sailiga totogi:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "E fuafua e le polokalama taofi moni 2026 (feterale Pub 15-T mai le W-4 a tagata faigaluega taitasi, FICA ma tapulaa faatino, laulau CA ma NY), sailia nofo lafoga taitasi ma lona taimi ma saunia pepa galuega 941/940/W-2. E le totogia tagata faigaluega, e le aoina pe failaina lafoga — e totogi e oe mai le lisi nofo, aofaiga ma aso e sao."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Nofo"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Pule"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Taimi"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Faailoga ua totogi"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Aofaiga aoina (aitalafu i pule)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "O totogi taitasi ua tusia e tuu ona nofo lafoga iinei ma o latou taimi. Totogi pule taitasi oe (EFTPS / EDD / faitotoa setete) ma faailoga le laina. E le minoi lava e le polokalama tupe."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Toe sui le totogi"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Ua toe sui le totogi (tusitusiga fetuutuunai ua tusia)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Aofaiga tau tagata faigaluega"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Pepa galuega (sauniuniga — e le failaina lava iinei)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Talaaga lafoga o tagata faigaluega"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Setete faigaluega"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Tulaga lafoga"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 faalagolago $/tausaga"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 isi tupe maua $/tausaga"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 toesega $/tausaga"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 taofi faaopoopo $/vaitaimi"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Sili ma le tasi galuega (W-4 Laasaga 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 i le faila"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Tuusaunoaga setete"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Tuusaunoaga toesega setete (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Matagaluega"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Aso totogi"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Fua SUTA: CA 3,4% ma NY 4,1% (tulaga tagata faigaluega fou) i totonu; nisi setete e manaomia fua mai API, a leai e faaali NOT_IMPLEMENTED — e leai lava se zero faalilolilo."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Taofi tau o totoe o le faamaumauga; o avanoa e faatumu mai le isi faamaumauga. O le faamaumauga ua tuufaatasia e taofia (e le aveesea lava) ma e mafai ona toe sui mai le talafaasolopito tuufaatasiga."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Ki API, faagaa ma pepa mo le API faamama faamatalaga tutoatasi — afi tutusa ma le console, i luga o HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Ki API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Tuu mai se ki fou"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Fai se ki"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "E leai ni ki API. Tuu mai se tasi i luga e valaau ai le API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Faaleaogaina lenei ki?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "O valaau ma lenei ki e tu vave. E le mafai ona toe sui."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Faaleaogaina le ki"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Ua faaleaogaina le ki"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Lau ki API fou"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kopi nei — o le ki atoa e faaali na o lenei taimi mo lou saogalemu ae le teuina lava e pei o tusitusiga manino."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "O le faagaa e aliali iinei i le taimi e faia ai e le ki lana valaau muamua."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "I le ki"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Auina mai lau ki ma valaau taitasi, e pei o ulutala X-API-Key po faailoga Bearer. O le ki e iloa na o lona lautele — o le lautele e mai le ki, e le mai le talosaga lava."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Ki API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "O tapulaa e i le ki. O le valaau faatapulaa e tali 429 ma ulutala Retry-After, o valaau taitasi — e aofia ai mea ua teena — e tusia i le pepa faagaa."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "O le faagaa o lenei ki, faitau mai faamaumauga fuaina."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Faatulagaga faaaliga fuafuaga ma tau."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Ua leiloa le ki, le iloa po faaleaogaina."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "E leai se lesitala DataClean toaga o le lautele — faaleleia mo le API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Ua uma le quota laina faalemasina o le ki."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "O le avega e sili atu i le tapulaa tele i le valaau."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Ua leaga le avega — auina mai rows po csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Fesootai lau ki DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "O le DataClean API e faaaoga lana ki (amata i le mdck_). Faapipii lau iinei e ave ai faila i le afi: muai vaai, faamamaina atoa e mafai ona laiga, sailiga kopi ma faasaoga taitasi — o valaau taitasi e fuaina i lau ki."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "E le pei o se ki DataClean — amata i le mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "O le ki e nofo na i le manatua o lenei itulau — e le teuina lava. E te manaomia se ki?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "O tau e le mafai ona faitau e taofia, e le mateia lava. O le faagaa e fuaina i le ki, o tapulaa e tali i le 429 faigofie."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Aumai se ki"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Tuu mai se ki API i le console. Faaali tasi, teu hashe, mo lou lautele."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "O valaau taitasi e fuaina — valaau, laina, i le ki ma endpoint — i le itulau Faagaa o le console."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Tau le tumau — tau mulimuli e lei filifilia."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Mulimuli {{price}} i le 1,000 laina faaopoopo taitasi"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Tau faalemasina e ufiufi afa uma. Ua sauni DataClean e faagaa nei."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "O le kese o loo i le faiga suega — e le taofia se mea."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "O DataClean o se vaega o Mind at Ease Solutions. E le teuina e le demo se mea; o lesitala e pili e Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API atoa mo lenei lautele — faamamaina, aveesea kopi ma faatulagaina, fuaina i le ki, o suiga taitasi faamatala."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Tu atu i au lisi sina togafiti"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Se lesitala e tatala i le taimi e faamaonia ai e Stripe lau totogi — leai ni valaau seti, leai se potu faatalitali."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Filifili fuafuaga"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Totogi"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Sauni"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "O loo valaau lau totogi…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "E lei tatalaina le kese initaneti"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "Ua sauni DataClean — na o le ki totogi o lenei lautele e lei liliu. E leai se mea e mafai ona pili ia te oe iinei matou te le faafoliga ese."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "Ua tatala DataClean mo lenei lautele"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "O lau lesitala {{status}}. Tatala le console e tuu mai se ki ma vaai le faagaa."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Tatala le console DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Tatala le studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ masina"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "E le o toe mamao"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Maua nei"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Mataitu, puipuiga ma faasaoga otometi — faatau i le aso faalauiloa."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Faamamaina, aveesea kopi ma faatulagaina mo lisi taitasi e pulea e le lautele."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Puipuiga e lua, tau tasi — o le afifi e tatala ma le Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / masina e te sefe"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} vavae"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Filifilia"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Faaauau i le totogi"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "O loo amata se kese saogalemu…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "E lei amata le kese — toe taumafai."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "O totogi e alu i le Stripe — e le pa'i lava lau kata i a matou server"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Faaleaogaina pe a e mana'o — avanoa e oo i le faaiuga o le masina totogi"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "O au lisi e tumau lau — tape faamatalaga pe a e mana'o"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Faiga suega — leai se taofi moni"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Ua e i totonu — talia mai i DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Na faamaonia e Stripe lau totogi. O le avanoa lautele e tatala i le taimi e taunuu ai le faamaoniga — e tele lava i sekone."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "Ua toaga DataClean i lenei lautele nei. Tuu mai se ki ma faagaa."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "O loo faamaonia pea ma Stripe — o le itulau e toe siaki lava, pe toe faafou."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Toe faafou tulaga"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Leai se tau, leai se ita"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Na faaleaogaina le kese a'o le'i totogi. O lau fuafuaga o iinei pe a sauni."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Toe foi i fuafuaga"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Sisi puipuiga i le ala"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "O le Empire Security Suite e auai i le afifi ma le Empire Digital Data Clean i le aso faalauiloa — e sefe e sui auai {{amount}} i le masina faatusa i le faatau vavae."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Aumai ni meaalofa maua fua e auai — lau e faavavau, e le manaomia se fuafuaga. Faamama se faila moni ma maua lau fua faatatau muamua kuata, tusitusiga."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Ta'u mai po o fea oe i le tausaga ona tusi lea e le afi lafoga lau fua faatatau muamua kuata — aofaiga, vaevaega, faasologa totogi ma pepa galuega i tua o numera. Na o fua faatatau; matou te le failaina lava se mea."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Tupe mama i lenei tausaga ( $)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Totogi W-2, pe afai ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Totogi fua faatatau ua faia ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "E lei faia le module lafoga {{state}} — o lau fua faatatau e na o lafoga feterale e ufiufi ma fai manino. E le fai lava o le vaega setete $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Faasologa totogi kuata"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Totogi faaletausaga uafu saogalemu"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "O le meaalofa e sau ma le kata"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "O le faamamaina o faila e maua e tagata uma — o le kata e leai lava. O le fua faatatau lafoga tusitusia e sau ma le opt-in kata: alu i le kata, ua tatala le meaalofa, o le masina totogi muamua o le afa ma avanoa fautuaga mai le aso muamua. Leai se tau i le suega; faaleaogaina a'o le'i uma, e le pili lava."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Tasi fesili i le taimi, i le gagana faigofie — o le taiala e faatumu le lisi siaki tutusa i le tautala. O fesili lafoga/tulafono i fafo o le seti e alu i le tagata, e le faafuaseia lava."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} faasoa lau link. O le tagata faatau e sau mai ai ma totogi o lau fautuaga — maua pasene o le mea na totogi moni, e oo i le tolu tausaga."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "O au fautuaga totogi muamua e tolu e lei aumai lava tupe — ae o le lona tolu e avatu se masina maua fua. A totogi e le totogi fa, e te agavaa, mai lea aso e te maua mai tagata uma. Komesina mai le aso agavaa; o totogi muamua e le faitaulia — leai se mea i tua. O uati o le fa muamua e amata i le aso agavaa; o mulimuli i o latou totogi muamua. O le masina agavaa e faitau atoa."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "E lei oo — {{count}} mai {{goal}} totogi."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Masina maua fua ua maua: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Le mea e te maua i le fautuaga"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "mai le mea na totogi"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "mo fautuaga na aumai a o iai ia te oe pe {{threshold}} totogi toaga. E taofia e i latou le tausaga fa e faavavau e ui lava ina pau le faitau; afai e te pau i lalo tapulaa, e ia te oe {{grace}} masina e ae ae lei tu o mea fou."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "E te maua na o tupe na aoina moni — e le mai pili po folafolaga lava. I le toe foi/chargeback o le komesina e faasa'o po toe foi; afai ua totogi ia te oe, e toe foi e pei o fetuunaiga le lelei i lau totogi e soso mai. O lau komesina e ola a o totogi le fautuaga: e tu pe a faaleaogaina; afai e toe foi a o alu le uati, e faaauau i le mea na tu ai — e le amata lava le uati."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Ua e maua nei {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "O le maua e mafai ona totogi {{days}} aso mulimuli ane, totogi faalemasina."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "E lei tatalaina ala totogi — o ala (fesiitaiga faletupe po Stripe) e lei fesootai, o lea e leai se mea e auina i le aso nei. O lau maua e aoina ma e mafai ona totogi e tusa ma le faasologa o i luga; o le vaega o le a faaigoa auala pe a fesootai ala."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Maua {{earned}} · Mafai ona totogi {{payable}} · Totogi {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "E le faitaulia le fautuaga ia te oe, e le maua faalua lava e se totogi tasi. O le faaaoga sese faamaonia — e aofia ai teugatupe kopi e faasese ai le polokalama — e aveese oe mai le polokalama: muamua tolu masina, lua e faavavau. Na mai le polokalama — e le mai lau teugatupe {{site}} lava."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Faamaoniga o le tulaga"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Faamaoniga ina ia lipotia e oloa taitasi gaoioiga fautuaga i lenei host. Taitasi e tautala mo le oloa atoa, e le mo se lautele."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "O faamaoniga o le tulaga e a le pule o le lautele."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Tuu mai faamaoniga"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Tulaga"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Faailoga"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "f.t. AI Office gaosiga"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(aso) e muta"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Tuu mai faamaoniga"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Faamaoniga oi ai"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "E leai ni faamaoniga o le tulaga."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID tagata faatau"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Faia"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "E muta"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Tulaga"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Faagaa mulimuli"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Gaoioiga"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Toaga"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Faaleaogaina"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Ua muta"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "E leai lava"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "mai {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Liliu"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Faaleaogaina"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Liliu nei faamaoniga? O le tau tuai e tu vave, o le mea fou e faaali tasi."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Faaleaogaina nei faamaoniga? O le oloa e faaaogaina e taofi vave le sync. E le mafai ona toe sui."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Lau faamaoniga fou — kopi nei"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Lau faamaoniga ua liliu — kopi nei"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Na o le taimi e faaali ai faamaoniga atoa. Teu hashe, e le toe faaali — kopi nei ma teu i seti oloa."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopi"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Ua kopi"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Sauni"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Ua tuu mai faamaoniga"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Ua liliu faamaoniga"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Ua faaleaogaina faamaoniga"
     }
   }
 }
