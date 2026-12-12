@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Kontabilist / Tatim pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Rivendosni fjalëkalimin"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Vendosni email-in e llogarisë tuaj dhe do t'ju dërgojmë një lidhje fjalëkalimi të ri."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email-i"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Më dërgoni një lidhje"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Po dërgohet…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Kontrolloni kutinë hyrëse"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Nëse ekziston një llogari për këtë email, lidhja është rrugës. E vlefshme 1 orë."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Kthehu te hyrja"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Vendosni adresën tuaj të email-it"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Vendosni një fjalëkalim të ri"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Zgjidhni një fjalëkalim të ri për llogarinë tuaj."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Fjalëkalimi i ri"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Konfirmoni fjalëkalimin e ri"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 karaktere ose më shumë."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Përditësoni fjalëkalimin"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Po përditësohet…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Fjalëkalimet nuk përputhen."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Fjalëkalimi kërkon të paktën 12 karaktere."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Fjalëkalimi u përditësua"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Fjalëkalimi juaj ndryshoi, sesionet e tjera dolën. Hyni me fjalëkalimin e ri."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Vazhdo te hyrja"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Lidhja është e pavlefshme"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Lidhja është e pavlefshme, ka skaduar ose është përdorur tashmë. Kërkoni një të re dhe provoni përsëri."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Kërko lidhje të re"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Lidhja po kontrollohet…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Ndjekja e pagave:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Aplikacioni llogarit mbajtjet reale 2026 (Pub 15-T federal nga W-4 e çdo punonjësi, FICA me tavane të zbatuara, tabelat CA dhe NY), ndjek çdo detyrim tatimor me afatin e vet dhe përgatit fletët e punës 941/940/W-2. Ai nuk u paguan paga punonjësve, nuk mbledh e as deklaron taksa — paguani vetë nga lista e detyrimeve, shumat dhe datat janë të sakta."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Detyrimet"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Autoriteti"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Afati"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Shëno si të paguar"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Gjithsej i grumbulluar (borxh autoriteteve)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Çdo pagesë e regjistruar vendos detyrimet e veta tatimore këtu me afatet e tyre. Paguani çdo autoritet vetë (EFTPS / EDD / portali i shtetit) dhe shënoni rreshtin. Aplikacioni nuk lëviz kurrë para."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Ktheje pagesën"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Pagesa u kthye (u regjistrua zëri kompensues)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Kosto totale e punëdhënësit"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Fletët e punës (vetëm përgatitje — këtu nuk deklarohet kurrë)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Profili tatimor i punonjësit"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Shteti i punës"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Statusi tatimor"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 vartësit $/vit"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 të ardhura të tjera $/vit"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 zbritjet $/vit"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 mbajtja shtesë $/periudhë"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Më shumë se një punë (W-4 Hapi 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 në dosje"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Përjashtimet e shtetit"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Përjashtimet e zbritjes së shtetit (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Departamenti"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Dita e pagës"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Normat SUTA: CA 3,4% dhe NY 4,1% (standardi i punëdhënësit të ri) brenda; shtetet e tjera kërkojnë normë përmes API, përndryshe tregojnë NOT_IMPLEMENTED — kurrë zero të heshtur."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Mban vlerat e mbetura të regjistrimit; boshllëqet plotësohen nga regjistrimi tjetër. Regjistrimi i shkrirë ruhet (nuk fshihet kurrë) dhe mund të zhbëhet nga historia e shkrirjeve."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Çelësat API, përdorimi dhe dokumentacioni për API-në e pavarur të pastrimit të të dhënave — i njëjti motor si konsola, përmes HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Çelësat API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Lësho çelës të ri"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Krijo çelës"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Ende s'ka çelësa API. Lëshoni njërin më sipër për të thirrur API-në."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Të anulohet ky çelës?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Thirrjet me këtë çelës ndalen menjëherë. I pakthyeshëm."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Anulo çelësin"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Çelësi u anulua"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Çelësi juaj i ri API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kopjojeni tani — çelësi i plotë shfaqet vetëm këtë herë për sigurinë tuaj dhe nuk ruhet kurrë si tekst i hapur."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Përdorimi shfaqet këtu sapo çelësi të bëjë thirrjen e parë."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Sipas çelësit"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Dërgoni çelësin tuaj me çdo thirrje, si krye X-API-Key ose token Bearer. Çelësi sheh vetëm fushën e vet — fusha vjen nga çelësi, kurrë nga kërkesa."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Çelësi API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Kufijtë janë sipas çelësit. Thirrja e kufizuar përgjigjet 429 me krye Retry-After, çdo thirrje — përfshirë të hedhurat poshtë — regjistrohet në fletën e përdorimit."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Përdorimi i këtij çelësi, i numëruar nga regjistrimet e matjes."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Konfigurimi i vitrinës së planeve dhe çmimeve."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Çelësi mungon, është i panjohur ose i anuluar."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Fusha s'ka abonim aktiv DataClean — përmirësoni për API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Kuota mujore e rreshtave të çelësit mbaroi."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Ngarkesa tejkalon kufirin e madhësisë për thirrje."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Ngarkesa është e dëmtuar — dërgoni rows ose csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Lidhni çelësin tuaj DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API përdor çelësin e vet (fillon me mdck_). Ngjitni tuajin këtu për të kaluar skedarët përmes motorit: pamje paraprake, pastrim i plotë i shkarkueshëm, skanim dublikatësh dhe rregullime vetjake — çdo thirrje matet kundrejt çelësit tuaj."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Nuk duket si çelës DataClean — fillon me mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Çelësi mbetet vetëm në kujtesën e kësaj faqeje — nuk ruhet kurrë. Ju duhet çelës?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Vlerat e palexueshme ruhen, nuk hamendësohen kurrë. Përdorimi matet sipas çelësit, kufijtë përgjigjen me 429 të thjeshta."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Merr çelës"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Lëshoni një çelës API në konsolë. Shfaqet një herë, ruhet i hash-uar, vetëm për fushën tuaj."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Çdo thirrje matet — thirrjet, rreshtat, sipas çelësit dhe pikës fundore — në faqen Përdorimi të konsolës."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Çmime të përkohshme — çmimet përfundimtare të papërcaktuara."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Pastaj {{price}} për çdo 1 000 rreshta shtesë"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Çmimi mujor që mbulon të dyja gjysmat. DataClean është gati për përdorim sot."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Arka është në modalitet testi — asgjë nuk mbahet."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean është pjesë e Mind at Ease Solutions. Demoja nuk ruan asgjë; abonimet faturohen nga Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API i plotë për këtë fushë — pastrim, heqje dublikatësh dhe normalizim, i matur sipas çelësit, çdo ndryshim i shpjeguar."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Jepuni listave tuaja pak magji"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Një abonim që zhbllokohet në çastin që Stripe konfirmon pagesën tuaj — pa thirrje konfigurimi, pa dhomë pritjeje."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Zgjidhni plan"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Pagesa"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Gati"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Po thërret pagesën tuaj…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Arka online ende nuk është hapur"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean është gati — vetëm çelësi i pagesës së kësaj fushe ende nuk është kthyer. Asgjë nuk mund t'ju faturohet këtu dhe nuk do të shtiremi ndryshe."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean është tashmë i hapur për këtë fushë"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Abonimi juaj është {{status}}. Hapni konsolën për të lëshuar çelës dhe për të parë përdorimin."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Hap konsolën DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Hap studion"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ muaj"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Së shpejti"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "I disponueshëm tani"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Monitorim, mbrojtje dhe rregullime automatike — në shitje ditën e lançimit."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Pastrim, heqje dublikatësh dhe normalizim për çdo listë që fusha menaxhon."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Dy mbrojtje, një çmim — paketa hapet me Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / muaj kurseni"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} veçmas"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "I zgjedhur"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Vazhdo te pagesa"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Po fillon arkë e sigurt…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Arka nuk filloi — provo përsëri."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Pagesat kalojnë përmes Stripe — karta juaj nuk prek kurrë serverët tanë"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Anuloni kur të doni — qasje deri në fund të muajit të paguar"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Listat tuaja mbeten tuajat — fshini të dhënat kur të doni"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Modaliteti i testit — pa mbajtje reale"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Jeni brenda — mirë se erdhët në DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe konfirmoi pagesën tuaj. Qasja e fushës hapet sapo të mbërrijë konfirmimi — zakonisht brenda sekondash."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean tani është aktiv në këtë fushë. Lëshoni çelës dhe përdoreni."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Ende po konfirmohet me Stripe — faqja kontrollon vetë përsëri, ose freskoni."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Fresko statusin"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Pa kosto, pa mëri"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Arka u anulua para pagesës. Plani juaj është këtu kur të jetë gati."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Kthehu te planet"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Edhe një mbrojtje rrugës"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite bashkohet në paketë me Empire Digital Data Clean ditën e lançimit — anëtarët kursejnë {{amount}} në muaj krahasuar me blerjen e veçantë."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Merrni dy dhurata falas për t'u bashkuar — tuajat përgjithmonë, plan nuk duhet. Pastroni një skedar real dhe merrni vlerësimin tuaj të parë tremujor me shkrim."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Thoni ku jeni në vit dhe motori tatimor do të shkruajë vlerësimin tuaj të parë tremujor — totalet, ndarjen, orarin e pagesave dhe fletët e punës pas shifrave. Vetëm vlerësime; ne nuk deklarojmë kurrë asgjë."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Fitimi neto sivjet deri tani ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Paga W-2, nëse ka ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Pagesat e vlerësuara të bëra tashmë ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Moduli tatimor {{state}} ende nuk është ndërtuar — vlerësimi juaj do të mbulojë vetëm taksën federale dhe do ta thotë qartë. Ai nuk do të pretendojë kurrë se pjesa e shtetit është $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Orari i pagesave tremujore"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Pagesa vjetore e portit të sigurt"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Dhurata vjen me kartë"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Pastrimin e skedarëve e marrin të gjithë — kartën kurrë. Vlerësimi tatimor me shkrim vjen me opt-in karte: shkoni te karta, dhurata zhbllokohet, muaji i parë i paguar përgjysmë dhe qasje rekomandimi nga dita e parë. Pa kosto në provë; anuloni para mbarimit, nuk faturohet kurrë."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Një pyetje në një kohë, në gjuhë të thjeshtë — udhëzuesi plotëson të njëjtën listë kontrolli duke folur. Pyetjet tatimore/ligjore jashtë konfigurimit shkojnë te njeriu, nuk improvozohen kurrë."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} ndani lidhjen tuaj. Një klient që vjen që andej dhe paguan është rekomandimi juaj — fitoni përqindje të asaj që u pagua vërtet, deri në tre vjet."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Tri rekomandimet tuaja të para paguese ende nuk sjellin para — por e treta ju jep një muaj falas. Kur paguesi i katërt paguan, bëheni të ligjshëm, nga ajo ditë fitoni nga të gjithë. Komisione nga dita e ligjshmërisë; pagesat e mëparshme nuk numërohen — asgjë prapa. Orët e katër të parave fillojnë ditën e ligjshmërisë; të mëvonshmet në pagesën e tyre të parë. Muaji i ligjshmërisë numërohet i plotë."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Ende jo — {{count}} nga {{goal}} pagues."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Muaj falas i fituar: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Çfarë fitoni për rekomandim"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "nga e paguara"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "vetëm për rekomandimet e sjella ndërkohë që keni të paktën {{threshold}} pagues aktivë. Ata mbajnë vitin e katërt përgjithmonë edhe nëse numri bie; nëse bini nën prag, keni {{grace}} muaj për t'u ngjitur para se të rejat të ndalen."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Fitoni vetëm nga paratë e mbledhura vërtet — kurrë nga faturat apo premtimet. Në rimbursim/chargeback komisioni korrigjohet ose kthehet; nëse ju është paguar tashmë, ai kthehet si rregullim negativ në pagesën tuaj të ardhshme. Komisioni juaj jeton përderisa rekomandimi paguan: ndalet në anulim; nëse kthehet ndërsa ora punon, vazhdon ku ndaloi — ora nuk rifillon kurrë."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Tani fitoni {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Fitimi bëhet i pagueshëm {{days}} ditë më vonë, pagesat mujore."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Binaret e pagesave ende nuk janë hapur — binarët (transferta bankare ose Stripe) nuk janë lidhur, prandaj sot nuk dërgohet asgjë. Fitimi juaj grumbullohet dhe bëhet i pagueshëm sipas orarit më sipër; seksioni do t'i emërojë metodat kur binarët të lidhen."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "I fituar {{earned}} · I pagueshëm {{payable}} · I paguar {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Vetë-rekomandimi nuk numërohet, një pagesë nuk fiton kurrë dyfish. Abuzimi i konfirmuar — përfshirë llogaritë dublikatë për të mashtruar programin — ju nxjerr nga programi: e para tre muaj, e dyta përgjithmonë. Vetëm nga programi — kurrë nga llogaria juaj {{site}}."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Kredencialet e platformës"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Kredenciale që secili produkt t'i raportojë aktivitetin e rekomandimeve këtij hosti. Secili flet për gjithë produktin, jo për një fushë."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Kredencialet e platformës i përkasin pronarit të fushës."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Lësho kredenciale"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platforma"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Etiketa"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "p.sh. AI Office prodhim"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(ditë) skadon"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Lësho kredenciale"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Kredencialet ekzistuese"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Ende s'ka kredenciale platforme."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID-ja e klientit"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "U krijua"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Skadon"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Statusi"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Përdorimi i fundit"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Operacionet"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktiv"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "I anuluar"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "I skaduar"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Kurrë"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "nga {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Rrotullo"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Anulo"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Të rrotullohen këto kredenciale? Vlera e vjetër ndalet menjëherë, e reja shfaqet vetëm një herë."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Të anulohen këto kredenciale? Produkti që i përdor ndalon sinkronizimin menjëherë. I pakthyeshëm."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Kredencialet tuaja të reja — kopjojini tani"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Kredencialet tuaja të rrotulluara — kopjojini tani"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Çasti i vetëm kur shfaqen kredencialet e plota. Ruhen të hash-uara, nuk shfaqen më kurrë — kopjojini tani dhe ruajini në cilësimet e produktit."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopjo"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "U kopjua"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Gati"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Kredencialet u lëshuan"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Kredencialet u rrotulluan"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Kredencialet u anuluan"
     }
   }
 }

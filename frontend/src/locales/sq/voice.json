@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Ndërsa flisni mund të thoni: tjetër · kalo · kthehu · ndalo.",
+  "dictation.denied": "Mikrofoni është i bllokuar, ndaj shkruani. Për të përdorur zërin, lejoni mikrofonin në cilësimet e shfletuesit.",
+  "dictation.error": "Regjistrimi zanor ndaloi. Provo përsëri ose shkruani.",
+  "dictation.fillByTalking": "Plotësoni duke folur",
+  "dictation.langError": "Shfletuesi nuk dëgjon në këtë gjuhë. Plotësimi zanor ndaloi — ndryshoni gjuhën e faqes ose vazhdoni të shkruani.",
+  "dictation.listening": "Po dëgjon… flisni tani",
+  "dictation.privacy": "Shfletuesi juaj (Apple ose Google) e kthen zërin në tekst. Mind at Ease Solutions merr vetëm tekstin që ruani.",
+  "dictation.stop": "Ndalo",
+  "dictation.tapToTalk": "Prekni për të folur",
+  "dictation.unsupported": "Ky shfletues s'ka regjistrim zanor. Shkruani ose përdorni butonin e mikrofonit të tastierës së telefonit.",
+  "dictation.walkDone": "Gati — kontrolloni gjithçka dhe shtypni butonin më poshtë për të përfunduar. Asgjë nuk u dërgua.",
+  "dictation.walkPrompt": "{{label}} — flisni tani ose thoni “tjetër” për të kaluar.",
+  "dictation.walkStopped": "Plotësimi zanor ndaloi. Asgjë nuk u dërgua — kontrolloni formularin dhe përfundoni vetë me buton.",
+  "dictation.browserNote": "Regjistrimi zanor vjen nga shfletuesi — funksionon në Chrome dhe Edge, mund të ndryshojë në Safari, mungon në Firefox. Shkrimi funksionon gjithmonë.",
+  "dictation.browserNoteService": "Regjistrimi zanor funksionon në Chrome, Edge dhe Firefox, mund të ndryshojë në Safari. Shkrimi funksionon gjithmonë.",
+  "dictation.privacyService": "Zëri juaj shkon te shërbimi ynë zanor (Cloudflare) dhe kthehet në tekst. Kjo faqe nuk regjistron atë që thoni."
+}
