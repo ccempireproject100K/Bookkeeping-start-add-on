@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Dok govorite, možete reći: dalje · preskoči · natrag · stop.",
+  "dictation.denied": "Mikrofon je blokiran, pa tipkajte. Za glas, dopustite mikrofon u postavkama preglednika.",
+  "dictation.error": "Glasovno tipkanje zaustavljeno. Pokušajte ponovno, ili tipkajte.",
+  "dictation.fillByTalking": "Ispunite govoreći",
+  "dictation.langError": "Preglednik ne čuje ovaj jezik. Glasovno popunjavanje zaustavljeno — promijenite jezik stranice ili nastavite tipkati.",
+  "dictation.listening": "Sluša… govorite sada",
+  "dictation.privacy": "Vaš preglednik (Apple ili Google) pretvara glas u tekst. Mind at Ease Solutions prima samo tekst koji zadržite.",
+  "dictation.stop": "Stop",
+  "dictation.tapToTalk": "Dodirnite za govor",
+  "dictation.unsupported": "Glasovnog tipkanja nema u ovom pregledniku. Tipkajte, ili koristite tipku mikrofona na tipkovnici telefona.",
+  "dictation.walkDone": "Gotovo — provjerite sve i dodirnite gumb dolje za kraj. Ništa nije poslano.",
+  "dictation.walkPrompt": "{{label}} — govorite sada ili recite „dalje” za preskakanje.",
+  "dictation.walkStopped": "Glasovno popunjavanje zaustavljeno. Ništa nije poslano — provjerite obrazac i sami završite gumbom.",
+  "dictation.browserNote": "Glasovno tipkanje je iz preglednika — radi u Chromeu i Edgeu, može se razlikovati u Safariju, nema ga u Firefoxu. Tipkanje uvijek radi.",
+  "dictation.browserNoteService": "Glasovno tipkanje radi u Chromeu, Edgeu i Firefoxu, može se razlikovati u Safariju. Tipkanje uvijek radi.",
+  "dictation.privacyService": "Vaš glas ide našoj glasovnoj usluzi (Cloudflare) i postaje tekst. Ova stranica ne snima ništa što kažete."
+}
