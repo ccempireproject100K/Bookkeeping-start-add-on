@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Ბუღალტერი / Გადასახადი პრო"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "პაროლის აღდგენა"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "შეიყვანეთ თქვენი ანგარიშის ელფოსტა და ჩვენ ახალი პაროლის ბმულს გამოგიგზავნით."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "ელფოსტა"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "ბმულის გამოგზავნა"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "იგზავნება…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "შეამოწმეთ თქვენი შემომავალი"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "თუ ამ ელფოსტაზე ანგარიშია, ბმული გზაშია. ვალიდურია 1 საათი."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "შესვლაზე დაბრუნება"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "შეიყვანეთ თქვენი ელფოსტის მისამართი"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "ახალი პაროლის დაყენება"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "აირჩიეთ ახალი პაროლი თქვენი ანგარიშისთვის."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "ახალი პაროლი"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "ახალი პაროლის დადასტურება"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 სიმბოლო ან მეტი."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "პაროლის განახლება"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "მიმდინარეობს განახლება…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "პაროლები არ ემთხვევა."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "პაროლი მინიმუმ 12 სიმბოლოს მოითხოვს."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "პაროლი განახლდა"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "თქვენი პაროლი შეიცვალა, სხვა სესიები გამოვიდა. შედით ახალი პაროლით."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "შესვლის გაგრძელება"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "ბმული არასწორია"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "ბმული არასწორია, ვადაგასულია ან უკვე გამოყენებულია. მოითხოვეთ ახალი და სცადეთ ხელახლა."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "ახალი ბმულის მოთხოვნა"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "ბმული მოწმდება…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "ხელფასების თვალყურის დევნება."
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "აპლიკაცია ითვლის რეალურ 2026 წლის დაკავებებს (თითოეული თანამშრომლის W-4-იდან ფედერალური Pub 15-T, ჭერებით FICA, CA და NY ცხრილები), ადევნებს თვალს თითოეულ საგადასახადო ვალდებულებას მისი ვადით და ამზადებს 941/940/W-2 სამუშაო ფურცლებს. ის თანამშრომლებს ხელფასს არ უხდის, გადასახადს არ აგროვებს და არ აცხადებს — იხადეთ თავად ვალდებულებების სიიდან, თანხები და თარიღები სწორია."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "ვალდებულებები"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "ორგანო"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "ვადა"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "მონიშნეთ როგორც გადახდილი"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "სულ დაგროვილი (ორგანოების მიმართ დავალიანება)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "თითოეული ჩაწერილი გადახდა თავის საგადასახადო ვალდებულებებს აქ დებს თავიანთი ვადებით. გადაუხადეთ თითოეულ ორგანოს თავად (EFTPS / EDD / შტატის პორტალი) და მონიშნეთ სტრიქონი. აპლიკაცია ფულს არასდროს მოძრაობს."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "გადახდის უკან დაბრუნება"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "გადახდა უკან დაბრუნდა (ჩაიწერა გამათანაბრებელი ჩანაწერი)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "დამსაქმებლის ჯამური ხარჯი"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "სამუშაო ფურცლები (მხოლოდ მომზადება — აქ არასდროს ცხადდება)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "თანამშრომლის საგადასახადო პროფილი"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "სამუშაო შტატი"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "საგადასახადო სტატუსი"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 დამოკიდებულები $/წელი"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 სხვა შემოსავალი $/წელი"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 გამოქვითვები $/წელი"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 დამატებითი დაკავება $/პერიოდი"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "ერთზე მეტი სამუშაო (W-4 ნაბიჯი 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 ფაილში"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "შტატის შეღავათები"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "შტატის გამოქვითვის შეღავათები (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "დეპარტამენტი"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "ხელფასის დღე"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA განაკვეთები․ CA 3,4% და NY 4,1% (ახალი დამსაქმებლის სტანდარტი) შიგნით; სხვა შტატები განაკვეთს API-ით ითხოვს, წინააღმდეგ შემთხვევაში NOT_IMPLEMENTED-ს აჩვენებს — არასდროს ჩუმი ნული."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "ინარჩუნებს ჩანაწერის დარჩენილ მნიშვნელობებს; ცარიელი ადგილები მეორე ჩანაწერიდან ივსება. შერწყმული ჩანაწერი ინახება (არასდროს იშლება) და შერწყმების ისტორიიდან შეიძლება გაუქმდეს."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API გასაღებები, გამოყენება და დოკუმენტაცია დამოუკიდებელი მონაცემთა დასუფთავების API-სთვის — იგივე ძრავა, რაც კონსოლი, HTTP-ით."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API გასაღებები"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "ახალი გასაღების გამოშვება"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "გასაღების შექმნა"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "API გასაღებები ჯერ არ არის. API-ის გამოსაძახებლად გამოუშვით ერთი ზემოთ."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "გაუქმდეს ეს გასაღები?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "ამ გასაღებით ზარები მაშინვე ჩერდება. შეუქცევადია."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "გასაღების გაუქმება"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "გასაღები გაუქმდა"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "თქვენი ახალი API გასაღები"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "დააკოპირეთ ახლა — სრული გასაღები მხოლოდ ამჯერად ჩანს თქვენი უსაფრთხოებისთვის და არასდროს ინახება ღია ტექსტად."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "გამოყენება აქ ჩნდება, როგორც კი გასაღები პირველ ზარს განახორციელებს."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "გასაღების მიხედვით"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "გაუგზავნეთ თქვენი გასაღები თითოეულ ზართან, როგორც X-API-Key სათაური ან Bearer ტოკენი. გასაღები მხოლოდ თავის არეალს ხედავს — არეალი გასაღებიდან მოდის, არასდროს მოთხოვნიდან."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API გასაღები"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "ლიმიტები გასაღების მიხედვითაა. შეზღუდული ზარი 429-ით პასუხობს Retry-After სათაურით, თითოეული ზარი — უარყოფილების ჩათვლით — გამოყენების ფურცელში იწერება."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "ამ გასაღების გამოყენება, დათვლილი გაზომვის ჩანაწერებიდან."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "გეგმებისა და ფასების ვიტრინის კონფიგურაცია."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "გასაღები აკლია, უცნობია ან გაუქმებულია."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "არეალს აქტიური DataClean გამოწერა არ აქვს — განაახლეთ API-სთვის."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "გასაღების ყოველთვიური სტრიქონების კვოტა ამოწურულია."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "ტვირთი ზარის ზომის ლიმიტს აჭარბებს."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "ტვირთი დაზიანებულია — გაგზავნეთ rows ან csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "თქვენი DataClean გასაღების დაკავშირება"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API თავის გასაღებს იყენებს (იწყება mdck_-ით). ჩასვით თქვენი აქ ფაილების ძრავში გასატარებლად․ წინასწარი ნახვა, ჩამოსატვირთი სრული დასუფთავება, დუბლიკატების სკანირება და ერთეული შესწორებები — თითოეული ზარი თქვენს გასაღებზე იზომება."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "DataClean გასაღებს არ ჰგავს — იწყება mdck_-ით."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "გასაღები მხოლოდ ამ გვერდის მეხსიერებაში რჩება — არასდროს ინახება. გასაღები გჭირდებათ?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "წაუკითხავი მნიშვნელობები ინახება, არასდროს გამოიცნობა. გამოყენება გასაღებით იზომება, ლიმიტები მარტივი 429-ით პასუხობს."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "გასაღების აღება"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "გამოუშვით API გასაღები კონსოლში. ჩანს ერთხელ, ინახება ჰეშირებული, მხოლოდ თქვენი არეალისთვის."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "თითოეული ზარი იზომება — ზარები, სტრიქონები, გასაღებისა და ბოლო წერტილის მიხედვით — კონსოლის გამოყენების გვერდზე."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "დროებითი ფასები — საბოლოო ფასები განსაზღვრული არ არის."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "შემდეგ {{price}} თითო დამატებით 1,000 სტრიქონზე"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "ყოველთვიური ფასი, რომელიც ორივე ნახევარს ფარავს. DataClean დღეს გამოსაყენებლად მზადაა."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "სალარო ტესტის რეჟიმშია — არაფერი იჭრება."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean Mind at Ease Solutions-ის ნაწილია. დემო არაფერს ინახავს; გამოწერები Stripe-ით იფარება."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "სრული DataClean API ამ არეალისთვის — დასუფთავება, დუბლიკატების მოცილება და ნორმალიზაცია, გაზომილი გასაღებით, თითოეული ცვლილება ახსნილი."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "მიეცით თქვენს სიებს ცოტა მაგია"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "გამოწერა, რომელიც იხსნება იმ წამს, როცა Stripe თქვენს გადახდას დაადასტურებს — მორგების ზარების გარეშე, მოსაცდელი ოთახის გარეშე."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "გეგმის არჩევა"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "გადახდა"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "მზად"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "თქვენს გადახდას იძახებს…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "ონლაინ სალარო ჯერ გახსნილი არ არის"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean მზადაა — მხოლოდ ამ არეალის გადახდის გასაღები ჯერ შებრუნებული არ არის. აქ თქვენგან ვერაფერი დაიჭრება და ჩვენ სხვას არ ვიზამთ."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean უკვე ღიაა ამ არეალისთვის"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "თქვენი გამოწერა არის {{status}}. გახსენით კონსოლი გასაღების გამოსაშვებად და გამოყენების სანახავად."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean კონსოლის გახსნა"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "სტუდიის გახსნა"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ თვე"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "მალე"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "ხელმისაწვდომია ახლა"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "მონიტორინგი, დაცვა და ავტომატური შესწორებები — გაყიდვაში გამოშვების დღეს."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "დასუფთავება, დუბლიკატების მოცილება და ნორმალიზაცია თითოეული სიისთვის, რომელსაც არეალი მართავს."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "ორი დაცვა, ერთი ფასი — პაკეტი Empire Security Suite-ით იხსნება."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / თვეში ზოგავთ"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} ცალკე"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "არჩეული"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "გადახდაზე გაგრძელება"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "უსაფრთხო სალარო იწყება…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "სალარო არ დაიწყო — სცადეთ ხელახლა."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "გადახდები Stripe-ით მიდის — თქვენი ბარათი ჩვენს სერვერებს არასდროს ეხება"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "გააუქმეთ როცა გინდათ — წვდომა გადახდილი თვის ბოლომდე"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "თქვენი სიები თქვენიანად რჩება — წაშალეთ მონაცემები როცა გინდათ"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "ტესტის რეჟიმი — რეალური დაკავება არ არის"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "შიგნით ხართ — კეთილი იყოს თქვენი მობრძანება DataClean-ში"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe-მა თქვენი გადახდა დაადასტურა. არეალის წვდომა იხსნება, როგორც კი დადასტურება ჩამოვა — ჩვეულებრივ წამებში."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean ახლა აქტიურია ამ არეალში. გამოუშვით გასაღები და გამოიყენეთ იგი."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "ჯერ დასტურდება Stripe-თან — გვერდი თავად ხელახლა ამოწმებს, ან განაახლეთ."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "სტატუსის განახლება"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "ხარჯი არ არის, წყენა არ არის"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "სალარო გადახდამდე გაუქმდა. თქვენი გეგმა აქ არის, როცა მზად იქნება."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "გეგმებზე დაბრუნება"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "გზაში კიდევ ერთი დაცვა"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite პაკეტში უერთდება Empire Digital Data Clean-ს გამოშვების დღეს — წევრები ზოგავენ {{amount}}-ს თვეში ცალკე ყიდვასთან შედარებით."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "აიღეთ ორი უფასო საჩუქარი გასაწევრებლად — თქვენია სამუდამოდ, გეგმა საჭირო არ არის. გაწმინდეთ ერთი ნამდვილი ფაილი და მიიღეთ პირველი კვარტალური შეფასება წერილობით."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "თქვით, სად ხართ წელიწადში, და საგადასახადო ძრავა დაწერს თქვენს პირველ კვარტალურ შეფასებას — ჯამები, განაწილება, გადახდების განრიგი და სამუშაო ფურცლები ციფრების უკან. მხოლოდ შეფასებები; ჩვენ არასდროს არაფერს ვაცხადებთ."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "წმინდა მოგება წელს დღემდე ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 ხელფასი, თუ არის ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "უკვე გაკეთებული სავარაუდო გადახდები ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} საგადასახადო მოდული ჯერ აგებული არ არის — თქვენი შეფასება მხოლოდ ფედერალურ გადასახადს დაფარავს და ამას ნათლად იტყვის. ის არასდროს იტყვის, რომ შტატის ნაწილი $0-ია."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "კვარტალური გადახდების განრიგი"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "უსაფრთხო ნავსადგურის წლიური გადახდა"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "საჩუქარი ბარათით მოდის"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "ფაილების დასუფთავებას ყველა იღებს — ბარათს არასდროს. წერილობითი საგადასახადო შეფასება ბარათის opt-in-ით მოდის․ გადადით ბარათზე, საჩუქარი იხსნება, პირველი ფასიანი თვე ნახევარი და რეფერალური წვდომა პირველი დღიდან. ცდაში ხარჯი არ არის; გააუქმეთ დასრულებამდე, არასდროს დაიჭრება."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "ერთი კითხვა ერთდროულად, მარტივი ენით — მეგზური იმავე საკონტროლო სიას ლაპარაკით ავსებს. მორგების გარეთ საგადასახადო/სამართლებრივი კითხვები ადამიანთან მიდის, არასდროს იმპროვიზდება."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} გააზიარეთ თქვენი ბმული. კლიენტი, რომელიც იქიდან მოდის და იხდის, თქვენი რეფერალია — გამოიმუშავეთ რეალურად გადახდილის პროცენტი, სამ წლამდე."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "თქვენი პირველი სამი გადამხდელი რეფერალი ჯერ ფულს არ მოაქვს — მაგრამ მესამე უფასო თვეს გაძლევთ. როცა მეოთხე გადამხდელი გადაიხდის, უფლებამოსილი ხდებით, იმ დღიდან ყველასგან გამოიმუშავებთ. საკომისიოები უფლებამოსილების დღიდან; წინა გადახდები არ ითვლება — არაფერი უკან. პირველი ოთხის საათები უფლებამოსილების დღეს იწყება; შემდგომებისა — მათ პირველ გადახდაზე. უფლებამოსილების თვე მთლიანად ითვლება."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "ჯერ არა — {{count}} {{goal}} გადამხდელიდან."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "უფასო თვე გამომუშავდა․ {{start}}–{{end}} ({{plan}})։"
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "რას გამოიმუშავებთ რეფერალზე"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "გადახდილიდან"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "მხოლოდ იმ რეფერალებისთვის, რომლებიც მოყვანილია, როცა მინიმუმ {{threshold}} აქტიური გადამხდელი გყავთ. ისინი მეოთხე წელს სამუდამოდ ინარჩუნებენ, თუნდაც რაოდენობა დაეცეს; თუ ზღურბლზე ქვემოთ ჩამოხვალთ, გაქვთ {{grace}} თვე ასასვლელად, სანამ ახლები გაჩერდებიან."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "თქვენ გამოიმუშავებთ მხოლოდ რეალურად შეგროვებული ფულიდან — არასდროს ანგარიშ-ფაქტურებიდან ან დაპირებებიდან. დაბრუნების/chargeback-ისას საკომისიო სწორდება ან ბრუნდება; თუ უკვე გადაგიხადეს, ის თქვენს შემდეგ გადახდაში უარყოფითი კორექტირებით ბრუნდება. თქვენი საკომისიო ცოცხლობს, სანამ რეფერალი იხდის․ ჩერდება გაუქმებისას; თუ დაბრუნდა, სანამ საათი მუშაობს, გრძელდება იქიდან, სადაც გაჩერდა — საათი არასდროს იწყება ხელახლა."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "თქვენ ახლა გამოიმუშავებთ {{rate}}-ს"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "მოგება გადასახდელი ხდება {{days}} დღის შემდეგ, გადახდები ყოველთვიურია."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "გადახდის რელსები ჯერ გახსნილი არ არის — რელსები (საბანკო გადარიცხვა ან Stripe) დაკავშირებული არ არის, ამიტომ დღეს არაფერი იგზავნება. თქვენი მოგება გროვდება და გადასახდელი ხდება ზემოთ განრიგით; განყოფილება მეთოდებს დაასახელებს, როცა რელსები დაკავშირდება."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "გამომუშავებული {{earned}} · გადასახდელი {{payable}} · გადახდილი {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "თვითრეფერალი არ ითვლება, ერთი გადახდა არასდროს გამოიმუშავებს ორმაგად. დადასტურებული ბოროტად გამოყენება — პროგრამის მოსატყუებლად დუბლიკატი ანგარიშების ჩათვლით — გიშორებთ პროგრამიდან․ პირველი სამი თვე, მეორე სამუდამოდ. მხოლოდ პროგრამიდან — არასდროს თქვენი {{site}} ანგარიშიდან."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "პლატფორმის კრედენშალები"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "კრედენშალები, რომ თითოეული პროდუქტი ამ ჰოსტს რეფერალურ აქტივობას ატყობინებდეს. თითოეული მთელ პროდუქტზე ლაპარაკობს და არა ერთ არეალზე."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "პლატფორმის კრედენშალები არეალის მფლობელს ეკუთვნის."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "კრედენშალების გამოშვება"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "პლატფორმა"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "ნიშანი"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "მაგ. AI Office წარმოება"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "ვადა იწურება (დღეებში)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "კრედენშალების გამოშვება"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "არსებული კრედენშალები"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "პლატფორმის კრედენშალები ჯერ არ არის."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "კლიენტის ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "შექმნილი"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "ვადა იწურება"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "სტატუსი"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "ბოლო გამოყენება"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "ოპერაციები"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "აქტიური"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "გაუქმებული"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "ვადაგასული"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "არასდროს"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}}-ის მიერ"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "შემობრუნება"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "გაუქმება"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "შემობრუნდეს ეს კრედენშალები? ძველი მნიშვნელობა მაშინვე ჩერდება, ახალი მხოლოდ ერთხელ ჩანს."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "გაუქმდეს ეს კრედენშალები? პროდუქტი, რომელიც მათ იყენებს, სინქრონიზაციას მაშინვე აჩერებს. შეუქცევადია."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "თქვენი ახალი კრედენშალები — დააკოპირეთ ახლა"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "თქვენი შემობრუნებული კრედენშალები — დააკოპირეთ ახლა"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "ერთადერთი მომენტი, როცა სრული კრედენშალები ჩანს. ინახება ჰეშირებული, აღარასდროს ჩანს — დააკოპირეთ ახლა და შეინახეთ პროდუქტის პარამეტრებში."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "კოპირება"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "კოპირებულია"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "მზად"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "კრედენშალები გამოშვებულია"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "კრედენშალები შემობრუნებულია"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "კრედენშალები გაუქმებულია"
     }
   }
 }
