@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Računovodja / Davek pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Ponastavi geslo"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Vnesite e-pošto računa, poslali bomo povezavo do novega gesla."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "E-pošta"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Pošlji mi povezavo"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Pošiljanje…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Preverite nabiralnik"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Če za to e-pošto obstaja račun, povezava je na poti. Velja 1 uro."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Nazaj na prijavo"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Vnesite svoj e-poštni naslov"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Nastavi novo geslo"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Izberite novo geslo za račun."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Novo geslo"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Potrdi novo geslo"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 znakov ali več."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Posodobi geslo"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Posodabljanje…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Gesli se ne ujemata."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Geslo potrebuje vsaj 12 znakov."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Geslo posodobljeno"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Geslo spremenjeno, druge seje odjavljene. Prijavite se z novim geslom."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Nadaljuj na prijavo"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Povezava ne velja"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Povezava ne velja, je potekla ali je bila že uporabljena. Zaprosite novo in poskusite znova."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Zaprosi novo povezavo"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Preverjanje povezave…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Sledenje plač:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Aplikacija izračuna pravi odbitek 2026 (zvezni Pub 15-T iz W-4 vsakega zaposlenega, FICA z uporabljenim stropom, tablice CA in NY), sledi vsaki davčni obveznosti z rokom in pripravi delovne papirje 941/940/W-2. Ne plačuje zaposlenih, ne vplačuje davkov in ne vlaga — plačujete sami po seznamu obveznosti, zato zneski in datumi držijo."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Obveznosti"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Organ"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Rok"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Označi kot plačano"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Skupaj nabrano (dolg organom)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Vsak knjižen zagon sem položi svoje davčne obveznosti z roki. Plačajte vsak organ sami (EFTPS / EDD / portal države) in označite vrstico. Aplikacija nikoli ne premika denarja."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Obrni zagon"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Zagon obrnjen (kompenzacijski vpis knjižen)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Skupni strošek delodajalca"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Delovni papirji (samo priprava — tukaj se nikoli ne vlagajo)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Davčni profil zaposlenega"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Delovna država"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Davčni status"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 vzdrževani $/leto"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 drugi dohodek $/leto"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 odbitki $/leto"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 dodatni odbitek $/obdobje"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Več služb (W-4 2. korak)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 v spisu"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Državne olajšave"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Državne olajšave odbitkov (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Oddelek"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Dan plačila"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Stopnje SUTA: CA 3,4 % in NY 4,1 % (standard novega delodajalca) vgrajene; druge države potrebujejo stopnjo prek API-ja, sicer prikažejo NOT_IMPLEMENTED — nikoli tiha ničla."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Preživeli zapis obdrži svoje vrednosti; praznine se napolnijo iz drugega zapisa. Združen zapis se ohrani (nikoli se ne izbriše) in se lahko vrne iz zgodovine združevanj."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Ključi API, uporaba in dokumenti za samostojni API čiščenja podatkov — isti motor kot konzola, prek HTTP-ja."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Ključi API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Izdaj nov ključ"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Ustvari ključ"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Še ni ključev API. Izdajte zgoraj za klicanje API-ja."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Preklicati ta ključ?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Klici s tem ključem se takoj ustavijo. Nepovratno."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Prekliči ključ"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Ključ preklican"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Vaš nov ključ API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Kopirajte zdaj — za vašo varnost se cel ključ pokaže samo tokrat in se nikoli ne shrani kot golo besedilo."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Uporaba se pokaže tukaj, takoj ko ključ opravi prvi klic."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Po ključu"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Pošljite ključ pri vsakem klicu, kot glavo X-API-Key ali žeton Bearer. Ključ vidi samo svoj prostor — prostor prihaja iz ključa, nikoli iz zahteve."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Ključ API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Omejitve veljajo po ključu. Omejen klic odgovori 429 z glavo Retry-After, vsak klic — vključno z zavrnjenimi — pa se zabeleži na zavihku Uporaba."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Uporaba tega ključa, izmerjena iz zapisov merjenja."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Konfiguracija načrta in cen izložbe."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Ključ manjka, neznan ali preklican."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Naročnina DataClean prostora ni aktivna — obnovite za uporabo API-ja."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Mesečna kvota vrstic ključa porabljena."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Tovor presega omejitev velikosti na klic."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Tovor poškodovan — pošljite rows ali csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Povežite svoj ključ DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API uporablja svoj ključ (začne se z mdck_). Prilepite svojega sem, da poženete datoteke skozi motor: predogled, popolno čiščenje za prenos, skeniranje dvojnikov in posamezni popravki — vsak klic merjen na vaš ključ."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Ni videti kot ključ DataClean — začne se z mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Ključ ostane samo v pomnilniku tega zavihka — nikoli se ne shrani. Potrebujete ključ?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Neberljive vrednosti se ohranijo, nikoli ne ugibajo. Uporaba se meri po ključu, omejitve odgovarjajo z enostavnimi 429."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Pridobi ključ"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Izdajte ključ API v konzoli. Pokaže se enkrat, shrani zgoščeno, samo vašega prostora."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Vsak klic se meri — klici, vrstice, po ključu in končni točki — na strani Uporaba konzole."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Začasne cene — končne cene niso določene."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Nato {{price}} za vsakih 1.000 dodatnih vrstic"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Ena mesečna cena pokriva obe polovici. DataClean pripravljen za uporabo danes."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Blagajna v testnem načinu — nič se ne zaračuna."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean je del Mind at Ease Solutions. Demo ne shrani ničesar; naročnine se zaračunajo prek Stripea."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Popolni DataClean API za ta prostor — čiščenje, odstranjevanje dvojnikov in normalizacija, merjeno po ključu, vsaka sprememba razložena."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Dajte svojim seznamom malo magije"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Ena naročnina, vklopljena v trenutku, ko Stripe potrdi vaše plačilo — brez klicev za nastavitev, brez čakalnice."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Izberite načrt"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Plačilo"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Končano"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Kliče vašo blagajno…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Spletna blagajna še ni vklopljena"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "Sam DataClean je pripravljen — samo stikalo plačila tega prostora še ni vklopljeno. Nič tukaj vam ne more zaračunati, in se ne bomo pretvarjali."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean je že vklopljen za ta prostor"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Naročnina je {{status}}. Odprite konzolo za izdajo ključev in ogled uporabe."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Odprite konzolo DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Odprite Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ mesec"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Kmalu"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Na voljo zdaj"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Nadzor, zaščita in samodejno odpravljanje — v prodaji na dan lansiranja."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Čiščenje, odstranjevanje dvojnikov in normalizacija vsakega seznama, ki ga prostor poganja."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Dva varuha, ena cena — paket se odpre z Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Prihranite {{amount}} / mesec"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} ločeno"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Izbrano"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Nadaljuj na plačilo"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Zagon varne blagajne…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Blagajna se ni zagnala — poskusite znova."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Plačila tečejo prek Stripea — vaša kartica nikoli ne dotakne naših strežnikov"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Prekličite, kadar želite — dostop do konca plačanega meseca"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Vaši seznami ostanejo vaši — izbrišite podatke, kadar želite"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Testni način — brez dejanske bremenitve"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Notri ste — dobrodošli v DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe je potrdil vaše plačilo. Dostop prostora se vklopi, ko prispe potrditev — običajno v sekundah."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean aktiven v tem prostoru prav zdaj. Izdajte ključ in uporabite."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Še potrjuje s Stripeom — stran sama ponovno preveri, ali tapnite osveži."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Osveži stanje"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Brez stroškov, brez zamere"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Blagajna preklicana pred plačilom. Vaš načrt ostane tukaj, ko boste pripravljeni."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Nazaj na načrte"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Še en varuh na poti"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite se pridruži paketu z Empire Digital Data Clean na dan lansiranja — člani prihranijo {{amount}}/mes. glede na ločen nakup."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Dve brezplačni darili za pridružitev — vaši za vedno, brez načrta. Počistite eno pravo datoteko in vzemite svojo prvo četrtletno oceno pisno."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Povejte grobo, kje je leto, in davčni motor napiše vašo prvo četrtletno oceno — vsote, razčlenitev, urnik plačil in delovni papirji za številkami. Samo ocene; nikoli ničesar ne vlagamo."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Čisti dobiček leta doslej ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Plače W-2, če ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Opravljena predvidena plačila ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}}:davčni modul še ni zgrajen — vaša ocena bo pokrila samo zvezni davek in bo to jasno povedala. Nikoli se ne bo pretvarjala, da je državni del $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Četrtletni urnik plačil"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Letno plačilo safe-harbor"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Darilo pride z vrati kartice"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Čiščenje datoteke dobijo vsi — kartice nikoli. Pisna davčna ocena pride z opt-in kartice: pojdite na vrata kartice in darilo se odklene, s polovico prvega plačanega meseca in dostopom do priporočil od prvega dneva. Brez bremenitve v preskusu; prekličite pred koncem in nikoli vam ne bo zaračunano."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Eno vprašanje hkrati, v preprostem jeziku — vodnik izpolni isti kontrolni seznam med pogovorom z vami. Davčna ali pravna vprašanja izven nastavitve gredo človeku, nikoli improvizirano."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Delite svojo {{site}} povezavo. Kdor vstopi prek nje in postane plačljiva stranka, je vaše priporočilo — in zaslužite odstotek vsega, kar dejansko plača, do tri leta."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Vaša prva tri plačljiva priporočila še ne prinašajo denarja — toda tretje vam da brezplačen mesec. Ko četrto plačljivo plača, se kvalificirate in od tega dne zaslužite na vseh. Provizije tečejo od dneva kvalifikacije; prejšnja plačila se ne štejejo — nič retroaktivno. Ure prvih štirih se začnejo na dan kvalifikacije; poznejših ob prvem plačilu. Mesec kvalifikacije se šteje v celoti."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Še ne — {{count}} od {{goal}} plačljivih."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Zaslužen brezplačen mesec: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Kaj zaslužite na priporočilo"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "od tega, kar plačajo"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "samo za priporočila, privedena medtem ko imate {{threshold}} ali več aktivnih plačljivih. Četrto leto držijo za vedno, tudi če vaše število pade; če pade pod prag, imate {{grace}} mesece, da se povzpnete, preden nova nehajo."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Zaslužite samo na resnično zbranem denarju — nikoli na računih ali obljubah. Ob vračilu ali zavrnitvi provizija se prilagodi ali obrne; če vam je bila že izplačana, se vrne kot negativna prilagoditev v naslednjem izplačilu. Vaša provizija živi, dokler priporočilo plačuje: ob prekinitvi se ustavi; vrne li se z uro, ki teče, nadaljuje, kjer je ura prišla — ura se nikoli ne zažene znova."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Trenutno zaslužite {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Zaslužek postane izplačljiv {{days}} dni po zaslužku, izplačila mesečna."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Tirnice izplačil še niso vklopljene — tirnice (bančno nakazilo ali Stripe) niso povezane, zato se danes nič ne pošlje. Vaš zaslužek raste in postaja izplačljiv po zgornjem urniku; ko se tirnice povežejo, bo oddelek imenoval metode."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Zasluženo {{earned}} · Izplačljivo {{payable}} · Izplačano {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Samopriporočilo se ne šteje, eno plačilo pa nikoli ne zasluži dvakrat. Potrjena zloraba — vključno z dvojnimi računi za igranje programa — vas odstrani iz programa: tri mesece prvič, trajno drugič. Samo iz programa — nikoli iz vašega {{site}} računa."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Poverilnice platforme"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Poverilnice, s katerimi vsak izdelek poroča gostitelju svojo dejavnost priporočil. Vsaka govori za cel izdelek, ne en prostor."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Poverilnice platforme so v lasti lastnika prostora."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Izdaj poverilnice"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platforma"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Oznaka"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "npr. AI Office produkcija"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Poteče čez (dni)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Izdaj poverilnice"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Obstoječe poverilnice"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Še ni poverilnic platforme."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID stranke"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Ustvarjeno"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Poteče"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Stanje"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Zadnja uporaba"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Dejanja"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktivno"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Preklicano"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Poteklo"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Nikoli"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "od {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Zavrti"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Prekliči"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Zavrteti te poverilnice? Stara vrednost se takoj ustavi, nova se pokaže enkrat."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Preklicati te poverilnice? Izdelek, ki uporablja, takoj preneha sinhronizirati. Nepovratno."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Vaše nove poverilnice — kopirajte zdaj"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Vaše zavrtete poverilnice — kopirajte zdaj"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Edinič, ko se pokažejo polne poverilnice. Shranjene zgoščeno, nikoli več prikazane — kopirajte zdaj in shranite v nastavitve izdelka."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopiraj"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Kopirano"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Končano"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Poverilnice izdane"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Poverilnice zavrtete"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Poverilnice preklicane"
     }
   }
 }
