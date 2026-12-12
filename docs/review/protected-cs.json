@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Účetní / Daň pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Resetovat heslo"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Zadejte e-mail účtu, pošleme odkaz na nové heslo."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "E-mail"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Poslat mi odkaz"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Odesílá se…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Zkontrolujte schránku"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Pokud pro ten e-mail existuje účet, odkaz je na cestě. Platí 1 hodinu."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Zpět k přihlášení"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Zadejte svou e-mailovou adresu"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Nastavit nové heslo"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Vyberte nové heslo k účtu."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Nové heslo"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Potvrdit nové heslo"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 znaků a více."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Aktualizovat heslo"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Aktualizuje se…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Hesla se neshodují."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Heslo vyžaduje aspoň 12 znaků."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Heslo aktualizováno"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Heslo změněno, ostatní relace odhlášeny. Přihlaste se novým heslem."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Pokračovat k přihlášení"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Odkaz je neplatný"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Odkaz je neplatný, vypršel nebo už byl použit. Požádejte o nový a zkuste znovu."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Požádat o nový odkaz"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Kontrola odkazu…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Sledování mezd:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Aplikace počítá skutečné srážení 2026 (federální Pub 15-T z W-4 každého zaměstnance, FICA s uplatněným stropem, tabulky CA a NY), sleduje každý daňový závazek s termínem a připraví pracovní papíry 941/940/W-2. Neplatí zaměstnancům, neodvádí daně a nepodává — odvádíte sami dle seznamu závazků, takže částky a data sedí."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Závazky"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Úřad"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Termín"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Označit jako uhrazeno"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Celkem naběhlo (dluženo úřadům)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Každý zaúčtovaný běh sem přičte své daňové závazky s termíny. Plaťte každému úřadu sami (EFTPS / EDD / portál státu) a označte řádek. Aplikace nikdy nehýbe penězi."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Obrátit běh"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Běh obrácen (zaúčtován kompenzační zápis)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Celkové náklady zaměstnavatele"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Pracovní papíry (jen příprava — zde se nikdy nepodává)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Daňový profil zaměstnance"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Pracovní stát"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Daňový status"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 vyživovaní $/rok"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 ostatní příjem $/rok"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 slevy $/rok"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 extra srážka $/období"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Více prací (W-4 krok 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 v souboru"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Státní úlevy"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Státní úlevy slev (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Oddělení"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Výplatní den"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Sazby SUTA: CA 3,4 % a NY 4,1 % (standard nového zaměstnavatele) vestavěny; ostatní státy potřebují sazbu přes API, jinak ukazují NOT_IMPLEMENTED — nikdy tichá nula."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Přeživší záznam si drží své hodnoty; prázdná se doplní z druhého záznamu. Sloučený záznam se uchová (nikdy nemazán) a lze vrátit z historie sloučení."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API klíče, využití a dokumenty k samostatnému API čištění dat — stejný engine jako konzole, přes HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API klíče"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Vystavit nový klíč"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Vytvořit klíč"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Zatím žádné API klíče. Vystavte výše pro volání API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Odvolat tento klíč?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Volání s tímto klíčem okamžitě zastaví. Nelze vrátit."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Odvolat klíč"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Klíč odvolán"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Váš nový API klíč"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Zkopírujte hned — pro vaši bezpečnost se plný klíč ukáže jen tentokrát a nikdy se neukládá prostým textem."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Využití se tu objeví, jakmile klíč provede první volání."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Dle klíče"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Posílejte klíč při každém volání, jako hlavičku X-API-Key či Bearer token. Klíč vidí jen svůj prostor — prostor pochází z klíče, nikdy z požadavku."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API klíč"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Limity platí dle klíče. Omezené volání odpoví 429 s hlavičkou Retry-After a každé volání — včetně odmítnutých — se zapíše na kartu Využití."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Využití tohoto klíče, spočítané ze záznamů měření."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Konfigurace plánu a cen výlohy."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Klíč chybí, neznámý či odvolaný."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Předplatné DataClean prostoru není aktivní — obnovte pro použití API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Měsíční kvóta řádků klíče vyčerpána."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Náklad překračuje limit velikosti na volání."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Náklad poškozen — pošlete rows či csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Připojte svůj DataClean klíč"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API používá vlastní klíč (začíná mdck_). Vložte sem svůj pro běh souborů enginem: náhled, plné čištění ke stažení, sken duplicit a jednotlivé opravy — každé volání měřeno na váš klíč."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Nevypadá jako DataClean klíč — začíná mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Klíč zůstává jen v paměti této karty — nikdy se neukládá. Potřebujete klíč?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Nečitelné hodnoty se uchovají, nikdy nehádají. Využití se měří dle klíče, limity odpovídají prostými 429."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Získat klíč"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Vystavte API klíč v konzoli. Ukáže se jednou, uloží se hašovaně, jen vašeho prostoru."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Každé volání se měří — volání, řádky, dle klíče a endpointu — na stránce Využití konzole."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Zástupné ceny — finální ceny nestanoveny."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Pak {{price}} za každých 1 000 řádků navíc"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Jedna měsíční cena kryje obě poloviny. DataClean připraven k použití dnes."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Pokladna v testovacím režimu — nic se neúčtuje."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean je součástí Mind at Ease Solutions. Demo nic neukládá; předplatná se účtují přes Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Plné DataClean API tohoto prostoru — čištění, dedupe a normalizace, měřeno dle klíče, každá změna vysvětlena."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Dejte seznamům trochu magie"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Jedno předplatné, zapnuté ve chvíli, kdy Stripe potvrdí vaši platbu — žádné nastavovací hovory, žádná čekárna."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Vybrat plán"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Platba"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Hotovo"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Volá vaši pokladnu…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Online pokladna zatím nezapnuta"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "Samotný DataClean je připraven — jen platební přepínač tohoto prostoru ještě nebyl přepnut. Nic tu po vás nemůže chtít peníze a nebudeme předstírat."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean je pro tento prostor už zapnut"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Předplatné je {{status}}. Otevřete konzoli pro vystavení klíčů a zobrazení využití."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Otevřít konzoli DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Otevřít Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ měsíc"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Brzy"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "K dispozici nyní"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Sledování, ochrana a automatická náprava — v prodeji dnem spuštění."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Čištění, dedupe a normalizace každého seznamu, který prostor provozuje."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Dva strážci, jedna cena — balíček se otevře s Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Ušetříte {{amount}} / měsíc"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} zvlášť"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Vybráno"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Pokračovat k platbě"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Spouští se bezpečná pokladna…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Pokladna se nespustila — zkuste znovu."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Platby běží přes Stripe — vaše karta se nikdy nedotkne našich serverů"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Zrušte kdy chcete — přístup do konce placeného měsíce"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Vaše seznamy zůstávají vaše — smažte data, kdy chcete"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Testovací režim — žádný skutečný poplatek"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Jste uvnitř — vítejte v DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe potvrdil vaši platbu. Přístup prostoru se zapne, jakmile dorazí potvrzení — obvykle v sekundách."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean aktivní v tomto prostoru právě teď. Vystavte klíč a používejte."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Stále potvrzujeme se Stripe — stránka se sama znovu zkontroluje, nebo stiskněte obnovit."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Obnovit stav"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Bez poplatku, bez zášti"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Pokladna zrušena před platbou. Váš plán tu zůstane, až budete připraveni."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Zpět na plány"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Další strážce na cestě"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite vstoupí do balíčku s Empire Digital Data Clean dnem spuštění — členové ušetří {{amount}}/měs. oproti samostatnému nákupu."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Dva dárky zdarma za vstup — navždy vaše, bez plánu. Vyčistěte jeden skutečný soubor a získejte svůj první čtvrtletní odhad písemně."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Řekněte zhruba, kde rok stojí, a daňový engine napíše váš první čtvrtletní odhad — součty, rozpis, platební harmonogram a pracovní papíry za čísly. Jen odhady; nikdy nic nepodáváme."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Čistý zisk roku dosud ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Mzdy W-2, pokud ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Provedené odhadované platby ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Daňový modul {{state}} ještě není postaven — váš odhad pokryje jen federální daň a řekne to jasně. Nikdy nebude předstírat, že státní část je $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Čtvrtletní platební harmonogram"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Roční platba safe-harbor"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Dárek přichází s dveřmi karty"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Čištění souboru dostanou všichni — kartu nikdy. Písemný daňový odhad přichází s opt-in karty: jděte ke dveřím karty a dárek se odemkne, s půlkou prvního placeného měsíce a přístupem k doporučením od prvního dne. V testu žádný poplatek; zrušte před koncem a nikdy neplatíte."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Jedna otázka najednou, prostým jazykem — průvodce vyplní stejný checklist mluvením. Daňové či právní otázky mimo nastavení jdou člověku, nikdy improvizovaně."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Sdílejte svůj {{site}} odkaz. Kdo přes něj přijde a stane se platícím zákazníkem, je vaše doporučení — a vyděláváte podíl ze všeho, co skutečně zaplatí, až tři roky."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Vaše první tři platící doporučení zatím nevydělávají peníze — ale třetí vám dá měsíc zdarma. Když zaplatí čtvrté platící, kvalifikujete se a od toho dne vyděláváte na všech. Provize platí ode dne kvalifikace; dřívější platby se nepočítají — nic zpětně. Hodiny prvních čtyř startují dnem kvalifikace; dalších první platbou. Měsíc kvalifikace se počítá celý."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Zatím ne — {{count}} z {{goal}} platících."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Získán měsíc zdarma: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Co vyděláte na doporučení"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "z toho, co platí"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "jen za doporučení přivedená, když máte {{threshold}} či více aktivních platících. Čtvrtý rok si drží navždy, i když vaše číslo klesne; klesne-li pod práh, máte {{grace}} měsíců vyšplhat, než nová přestanou vydělávat."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Vyděláváte jen na skutečně vybraném — nikdy na fakturách či slibech. Při vrácení či chargebacku se provize upraví či otočí; byla-li vám už vyplacena, vrátí se jako záporná úprava v příští platbě. Vaše provize žije, dokud doporučení platí: při zrušení stojí; vrátí-li se s běžícími hodinami, pokračuje odkud dosáhly — hodiny se nikdy nerestartují."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Právě vyděláváte {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Výdělek se stává splatným {{days}} dní po vydělání, platby měsíčně."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Výplatní koleje zatím nezapnuty — koleje (bankovní převod či Stripe) nepřipojeny, takže dnes se nic neposílá. Váš výdělek roste a stává se splatným dle harmonogramu výše; po připojení kolejí sekce pojmenuje metody."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Vyděláno {{earned}} · Splatné {{payable}} · Vyplaceno {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Sebedoporučení se nepočítá a jedna platba nikdy nevydělá dvakrát. Potvrzené zneužití — včetně duplicit pro obejití programu — vás vyřadí z programu: tři měsíce poprvé, natrvalo podruhé. Jen z programu — nikdy z vašeho {{site}} účtu."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Přihlašovací údaje platformy"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Údaje, jimiž každý produkt hlásí hostiteli svou aktivitu doporučení. Každý mluví za celý produkt, ne jeden prostor."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Přihlašovací údaje platformy patří vlastníkovi prostoru."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Vystavit údaje"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Platforma"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Štítek"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "např. AI Office produkce"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Vyprší za (dní)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Vystavit údaje"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Stávající údaje"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Zatím žádné údaje platformy."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID klienta"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Vytvořeno"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Vyprší"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Stav"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Naposledy použito"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Akce"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Aktivní"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Odvoláno"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Vypršelo"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Nikdy"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "od {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Rotovat"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Odvolat"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Rotovat tyto údaje? Stará hodnota okamžitě stopne, nová se ukáže jednou."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Odvolat tyto údaje? Používající produkt okamžitě zastaví synchronizaci. Nevratné."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Vaše nové údaje — zkopírujte hned"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Vaše rotované údaje — zkopírujte hned"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Jediný okamžik, kdy se plné údaje ukážou. Uloženy hašovaně, už se neukážou — zkopírujte hned a uložte do nastavení produktu."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Kopírovat"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Zkopírováno"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Hotovo"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Údaje vystaveny"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Údaje rotovány"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Údaje odvolány"
     }
   }
 }

@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Za mluvení můžete říct: dál · přeskočit · zpět · stop.",
+  "dictation.denied": "Mikrofon je blokován, tak pište. Pro hlas povolte mikrofon v nastavení prohlížeče.",
+  "dictation.error": "Hlasové psaní zastaveno. Zkuste znovu, nebo pište.",
+  "dictation.fillByTalking": "Vyplnit mluvením",
+  "dictation.langError": "Prohlížeč neumí v tomto jazyce poslouchat. Hlasové vyplňování zastaveno — změňte jazyk stránky nebo pokračujte psaním.",
+  "dictation.listening": "Poslouchá… mluvte teď",
+  "dictation.privacy": "Váš prohlížeč (Apple či Google) mění hlas na text. Mind at Ease Solutions dostane jen text, který si necháte.",
+  "dictation.stop": "Stop",
+  "dictation.tapToTalk": "Klepněte pro mluvení",
+  "dictation.unsupported": "Hlasové psaní v tomto prohlížeči není. Pište, nebo použijte klávesu mikrofonu na klávesnici telefonu.",
+  "dictation.walkDone": "Hotovo — zkontrolujte vše a klepněte níže pro dokončení. Nic nebylo odesláno.",
+  "dictation.walkPrompt": "{{label}} — mluvte teď, nebo řekněte „dál“ pro přeskočení.",
+  "dictation.walkStopped": "Hlasové vyplňování zastaveno. Nic neodesláno — zkontrolujte formulář a dokončete sami tlačítkem.",
+  "dictation.browserNote": "Hlasové psaní je z prohlížeče — funguje v Chrome a Edge, v Safari se může lišit, ve Firefoxu není. Psaní funguje vždy.",
+  "dictation.browserNoteService": "Hlasové psaní funguje v Chrome, Edge a Firefoxu, v Safari se může lišit. Psaní funguje vždy.",
+  "dictation.privacyService": "Váš hlas jde do naší hlasové služby (Cloudflare) a změní se v text. Tento web nic řečeného nenahrává."
+}
