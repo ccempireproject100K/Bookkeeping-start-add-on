@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Λογιστής / Φόρος pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Επαναφορά κωδικού"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Βάλε το email λογαριασμού, θα στείλουμε σύνδεσμο νέου κωδικού."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "Email"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Στείλε μου σύνδεσμο"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Αποστέλλεται…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Έλεγξε τα εισερχόμενα"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "Αν υπάρχει λογαριασμός γι' αυτό το email, ο σύνδεσμος έρχεται. Ισχύει 1 ώρα."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Πίσω στη σύνδεση"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Βάλε τη διεύθυνση email σου"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Όρισε νέο κωδικό"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Διάλεξε νέο κωδικό για το λογαριασμό."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Νέος κωδικός"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Επιβεβαίωσε νέο κωδικό"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 χαρακτήρες ή περισσότεροι."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Ενημέρωση κωδικού"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Ενημερώνεται…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Οι κωδικοί δεν ταιριάζουν."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Ο κωδικός θέλει τουλάχιστον 12 χαρακτήρες."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Ο κωδικός ενημερώθηκε"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Ο κωδικός άλλαξε, άλλες συνεδρίες αποσυνδέθηκαν. Συνδέσου με το νέο κωδικό."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Συνέχεια στη σύνδεση"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Ο σύνδεσμος δεν ισχύει"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Ο σύνδεσμος δεν ισχύει, έληξε ή χρησιμοποιήθηκε. Ζήτα νέο και προσπάθησε ξανά."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Ζήτα νέο σύνδεσμο"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Έλεγχος συνδέσμου…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Παρακολούθηση μισθοδοσίας:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "Η εφαρμογή υπολογίζει την πραγματική παρακράτηση 2026 (ομοσπονδιακό Pub 15-T από το W-4 κάθε εργαζόμενου, FICA με εφαρμοζόμενο πλαφόν, πίνακες CA και NY), παρακολουθεί κάθε φορολογική υποχρέωση με λήξη και ετοιμάζει φύλλα εργασίας 941/940/W-2. Δεν πληρώνει εργαζόμενους, δεν καταθέτει φόρους, δεν υποβάλλει — πληρώνεις εσύ από τη λίστα υποχρεώσεων, οπότε ποσά και ημερομηνίες σωστά."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Υποχρεώσεις"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Αρχή"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Λήξη"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Σήμανση ως πληρωμένο"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Σύνολο δεδουλευμένο (οφειλόμενο σε αρχές)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Κάθε καταχωρημένη εκτέλεση βάζει εδώ τις φορολογικές υποχρεώσεις με λήξεις. Πλήρωσε κάθε αρχή μόνος σου (EFTPS / EDD / πύλη πολιτείας) και σημάδεψε τη γραμμή. Η εφαρμογή δεν κινεί ποτέ χρήματα."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Αντιστροφή εκτέλεσης"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Η εκτέλεση αντιστράφηκε (καταχωρήθηκε συμψηφιστική εγγραφή)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Συνολικό κόστος εργοδότη"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Φύλλα εργασίας (μόνο προετοιμασία — δεν υποβάλλονται εδώ)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Φορολογικό προφίλ εργαζόμενου"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "Πολιτεία εργασίας"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Φορολογική κατάσταση"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Εξαρτώμενα W-4 $/έτος"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Άλλο εισόδημα W-4 $/έτος"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Εκπτώσεις W-4 $/έτος"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Επιπλέον παρακράτηση W-4 $/περίοδο"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Πολλαπλές δουλειές (W-4 Βήμα 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 στο αρχείο"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Απαλλαγές πολιτείας"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Απαλλαγές έκπτωσης πολιτείας (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Τμήμα"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Ημερομηνία πληρωμής"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Συντελεστές SUTA: CA 3,4% και NY 4,1% (προεπιλογή νέου εργοδότη) ενσωματωμένοι· άλλες πολιτείες θέλουν συντελεστή μέσω API αλλιώς δείχνουν NOT_IMPLEMENTED — ποτέ σιωπηλό μηδέν."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Η επιζώσα εγγραφή κρατά τις τιμές της· τα κενά γεμίζουν από την άλλη εγγραφή. Η συγχωνευμένη εγγραφή κρατιέται (ποτέ δεν διαγράφεται) και μπορεί να αναιρεθεί από το ιστορικό συγχωνεύσεων."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Κλειδιά API, χρήση και έγγραφα για το αυτόνομο API καθαρισμού δεδομένων — ίδια μηχανή με την κονσόλα, μέσω HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Κλειδιά API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Έκδοση νέου κλειδιού"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Δημιουργία κλειδιού"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Κανένα κλειδί API ακόμα. Έκδωσε παραπάνω για κλήση του API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Ανάκληση αυτού του κλειδιού;"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Οι κλήσεις με αυτό το κλειδί σταματούν αμέσως. Δεν αναιρείται."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Ανάκληση κλειδιού"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Το κλειδί ανακλήθηκε"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Το νέο σου κλειδί API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Αντέγραψέ το τώρα — για την ασφάλειά σου, το πλήρες κλειδί φαίνεται μόνο αυτή τη φορά και δεν αποθηκεύεται ποτέ σε απλό κείμενο."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "Η χρήση φαίνεται εδώ μόλις το κλειδί κάνει την πρώτη κλήση."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Ανά κλειδί"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Στείλε το κλειδί σου σε κάθε κλήση, ως κεφαλίδα X-API-Key ή ως διακριτικό Bearer. Το κλειδί βλέπει μόνο το χώρο του — ο χώρος έρχεται από το κλειδί, ποτέ από το αίτημα."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Κλειδί API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Τα όρια είναι ανά κλειδί. Περιορισμένη κλήση απαντά 429 με κεφαλίδα Retry-After, και κάθε κλήση — συμπεριλαμβανομένων απορριφθεισών — καταγράφεται στην καρτέλα Χρήση."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "Η χρήση αυτού του κλειδιού, μετρημένη από εγγραφές μέτρησης."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Διαμόρφωση προγράμματος και τιμών βιτρίνας."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Το κλειδί λείπει, άγνωστο ή ανακλημένο."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "Η συνδρομή DataClean του χώρου δεν είναι ενεργή — ανανέωσε για χρήση του API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Η μηνιαία ποσόστωση γραμμών του κλειδιού εξαντλήθηκε."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "Το φορτίο υπερβαίνει το όριο μεγέθους ανά κλήση."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Το φορτίο είναι κατεστραμμένο — στείλε rows ή csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Σύνδεσε το κλειδί DataClean σου"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "Το DataClean API χρησιμοποιεί δικό του κλειδί (αρχίζει με mdck_). Επικόλλησε το δικό σου εδώ για να περάσεις αρχεία από τη μηχανή: προεπισκόπηση, πλήρης καθαρισμός για λήψη, σάρωση διπλοτύπων και μεμονωμένες διορθώσεις — κάθε κλήση μετριέται στο κλειδί σου."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Δε μοιάζει με κλειδί DataClean — αρχίζει με mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "Το κλειδί μένει μόνο στη μνήμη αυτής της καρτέλας — δεν αποθηκεύεται ποτέ. Θέλεις κλειδί;"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Μη αναγνώσιμες τιμές διατηρούνται, ποτέ δεν μαντεύονται. Η χρήση μετριέται ανά κλειδί, τα όρια απαντούν με απλά 429."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Πάρε κλειδί"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Έκδωσε κλειδί API στην κονσόλα. Φαίνεται μία φορά, αποθηκεύεται κατακερματισμένο, μόνο του χώρου σου."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Κάθε κλήση μετριέται — κλήσεις, γραμμές, ανά κλειδί και endpoint — στη σελίδα Χρήση της κονσόλας."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Προσωρινές τιμές — οι τελικές τιμές δεν έχουν οριστεί."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Μετά {{price}} ανά 1.000 επιπλέον γραμμές"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Μία μηνιαία τιμή που καλύπτει και τα δύο μισά. Το DataClean έτοιμο για χρήση σήμερα."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "Το ταμείο σε δοκιμαστική λειτουργία — τίποτα δεν χρεώνεται."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "Το DataClean είναι μέρος του Mind at Ease Solutions. Το demo δεν αποθηκεύει τίποτα· οι συνδρομές τιμολογούνται μέσω Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "Το πλήρες DataClean API αυτού του χώρου — καθαρισμός, αποδιπλασιασμός και κανονικοποίηση, μετρημένο ανά κλειδί, κάθε αλλαγή εξηγημένη."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Δώσε στις λίστες σου λίγη μαγεία"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Μία συνδρομή, ενεργή τη στιγμή που το Stripe επιβεβαιώνει την πληρωμή σου — χωρίς κλήσεις εγκατάστασης, χωρίς αίθουσα αναμονής."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Διάλεξε πρόγραμμα"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Πληρωμή"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Έγινε"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Καλεί το ταμείο σου…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "Το online ταμείο δεν είναι ενεργό ακόμα"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "Το ίδιο το DataClean είναι έτοιμο — μόνο ο διακόπτης πληρωμής αυτού του χώρου δεν έχει γυρίσει ακόμα. Τίποτα εδώ δεν μπορεί να σε χρεώσει, και δεν θα προσποιηθούμε."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "Το DataClean είναι ήδη ενεργό γι' αυτό το χώρο"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Η συνδρομή σου είναι {{status}}. Άνοιξε την κονσόλα για έκδοση κλειδιών και προβολή χρήσης."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Άνοιξε την κονσόλα DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Άνοιξε το Studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ μήνα"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Σύντομα"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Διαθέσιμο τώρα"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Παρακολούθηση, προστασία και αυτοματοποιημένη αποκατάσταση — προς πώληση την ημέρα κυκλοφορίας."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Καθαρισμός, αποδιπλασιασμός και κανονικοποίηση κάθε λίστας που τρέχει ο χώρος."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Δύο φύλακες, μία τιμή — το πακέτο ανοίγει με το Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Εξοικονομείς {{amount}} / μήνα"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} χωριστά"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Επιλεγμένο"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Συνέχεια στην πληρωμή"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Εκκίνηση ασφαλούς ταμείου…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "Το ταμείο δεν ξεκίνησε — προσπάθησε ξανά."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Οι πληρωμές τρέχουν μέσω Stripe — η κάρτα σου δεν αγγίζει ποτέ τους διακομιστές μας"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Ακύρωσε όποτε θέλεις — πρόσβαση έως το τέλος του πληρωμένου μήνα"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Οι λίστες σου παραμένουν δικές σου — διέγραψε τα δεδομένα σου όποτε θέλεις"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Λειτουργία δοκιμής — καμία πραγματική χρέωση"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Είσαι μέσα — καλώς ήρθες στο DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Το Stripe επιβεβαίωσε την πληρωμή σου. Η πρόσβαση χώρου ενεργοποιείται μόλις φτάσει η επιβεβαίωση — συνήθως σε δευτερόλεπτα."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "Το DataClean ενεργό σε αυτό το χώρο αυτή τη στιγμή. Έκδωσε κλειδί και χρησιμοποίησέ το."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Ακόμα επιβεβαιώνει με το Stripe — η σελίδα ελέγχει μόνη της ξανά, ή πάτα ανανέωση."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Ανανέωση κατάστασης"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Χωρίς χρέωση, χωρίς κακία"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "Το ταμείο ακυρώθηκε πριν την πληρωμή. Το πρόγραμμά σου μένει εδώ όταν είσαι έτοιμος."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Πίσω στα προγράμματα"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Ένας ακόμα φύλακας έρχεται"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Το Empire Security Suite μπαίνει στο πακέτο με το Empire Digital Data Clean την ημέρα κυκλοφορίας — τα μέλη εξοικονομούν {{amount}}/μήνα έναντι ξεχωριστής αγοράς."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Δύο δωρεάν δώρα για τη συμμετοχή — δικά σου για πάντα, χωρίς πρόγραμμα. Καθάρισε ένα πραγματικό αρχείο και πάρε την πρώτη τριμηνιαία εκτίμησή σου γραπτώς."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Πες χοντρικά πού βρίσκεται η χρονιά και η φορολογική μηχανή γράφει την πρώτη τριμηνιαία εκτίμησή σου — σύνολα, ανάλυση, πρόγραμμα πληρωμών και τα φύλλα εργασίας πίσω από τους αριθμούς. Μόνο εκτιμήσεις· δεν υποβάλλουμε ποτέ τίποτα."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Καθαρό κέρδος έτους ως τώρα ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Μισθοί W-2, αν υπάρχουν ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Πραγματοποιηθείσες εκτιμώμενες πληρωμές ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Η φορολογική μονάδα {{state}} δεν έχει χτιστεί ακόμα — η εκτίμησή σου θα καλύπτει μόνο ομοσπονδιακό φόρο και θα το λέει καθαρά. Δεν θα προσποιηθεί ποτέ ότι το μέρος της πολιτείας είναι $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Τριμηνιαίο πρόγραμμα πληρωμών"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Ετήσια πληρωμή safe-harbor"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Το δώρο έρχεται με την πόρτα κάρτας"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Τον καθαρισμό αρχείου τον παίρνουν όλοι — ποτέ κάρτα. Η γραπτή φορολογική εκτίμηση έρχεται με το opt-in κάρτας: πήγαινε στην πόρτα κάρτας και το δώρο ξεκλειδώνει, με μισό πρώτο πληρωμένο μήνα και πρόσβαση σύστασης από την πρώτη ημέρα. Χωρίς χρέωση στη δοκιμή· ακύρωσε πριν το τέλος και δεν χρεώνεσαι ποτέ."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Μία ερώτηση τη φορά, με απλή γλώσσα — ο οδηγός συμπληρώνει την ίδια λίστα μιλώντας. Φορολογικές ή νομικές ερωτήσεις πέρα από τη ρύθμιση σημαίνονται σε άνθρωπο, ποτέ αυτοσχέδια."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Μοιράσου το σύνδεσμο {{site}} σου. Όποιος μπαίνει από εκεί και γίνεται πληρωμένος πελάτης είναι σύστασή σου — και κερδίζεις ποσοστό από ό,τι πραγματικά πληρώνει, έως τρία χρόνια."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Οι τρεις πρώτες πληρωμένες συστάσεις σου δεν βγάζουν ακόμα χρήματα — αλλά η τρίτη σου δίνει ένα δωρεάν μήνα. Όταν πληρώσει η τέταρτη πληρωμένη πληροίς τις προϋποθέσεις, και από εκείνη την ημέρα κερδίζεις από όλες. Οι προμήθειες ισχύουν από την ημέρα επιλεξιμότητας· οι προηγούμενες πληρωμές δεν μετρούν — καμία αναδρομικότητα. Τα ρολόγια των πρώτων τεσσάρων ξεκινούν την ημέρα επιλεξιμότητας· των επόμενων στην πρώτη πληρωμή. Ο μήνας επιλεξιμότητας μετρά ολόκληρος."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Όχι ακόμα — {{count}} από {{goal}} πληρωμένους."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Κερδήθηκε δωρεάν μήνας: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Τι κερδίζεις ανά σύσταση"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "από όσα πληρώνουν"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "μόνο για συστάσεις που φέρθηκαν ενώ έχεις {{threshold}} ή περισσότερους ενεργούς πληρωμένους. Κρατούν το τέταρτο έτος για πάντα, ακόμα κι αν ο αριθμός σου πέσει· αν πέσει κάτω από το όριο, έχεις {{grace}} μήνες να ανέβεις πριν οι νέες σταματήσουν να αποδίδουν."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Κερδίζεις μόνο από χρήματα που πραγματικά εισπράχθηκαν — ποτέ από τιμολόγια ή υποσχέσεις. Σε επιστροφή ή αντιλογισμό χρέωσης η προμήθεια προσαρμόζεται ή αντιστρέφεται· αν είχε ήδη πληρωθεί σε σένα, επιστρέφει ως αρνητική προσαρμογή στην επόμενη πληρωμή. Η προμήθειά σου ζει όσο η σύσταση πληρώνει: αν ακυρώσει σταματά· αν επιστρέψει με το ρολόι να τρέχει συνεχίζει από εκεί που έφτασε — το ρολόι δεν ξαναρχίζει ποτέ."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Κερδίζεις τώρα {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Τα κέρδη γίνονται πληρωτέα {{days}} ημέρες μετά την απόκτηση, οι πληρωμές μηνιαίες."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Οι ράγες πληρωμής δεν είναι ακόμα ενεργές — οι ράγες (τραπεζικό έμβασμα ή Stripe) δεν συνδέθηκαν οπότε σήμερα δεν στέλνεται τίποτα. Τα κέρδη σου συσσωρεύονται και γίνονται πληρωτέα κατά το παραπάνω πρόγραμμα· μόλις συνδεθούν οι ράγες, η ενότητα θα ονομάζει τις μεθόδους."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Κερδήθηκαν {{earned}} · Πληρωτέα {{payable}} · Πληρώθηκαν {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "Η αυτοσύσταση δεν μετρά, και μία πληρωμή δεν αποδίδει ποτέ διπλά. Επιβεβαιωμένη κατάχρηση — συμπεριλαμβανομένων διπλών λογαριασμών για παιχνίδι του προγράμματος — σε βγάζει από το πρόγραμμα: τρεις μήνες την πρώτη φορά, μόνιμα τη δεύτερη. Μόνο από το πρόγραμμα — ποτέ από το λογαριασμό {{site}} σου."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Διαπιστευτήρια πλατφόρμας"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Διαπιστευτήρια με τα οποία κάθε προϊόν αναφέρει τη δραστηριότητα σύστασής του σε αυτόν τον οικοδεσπότη. Καθένα μιλά για ολόκληρο προϊόν, όχι ένα χώρο."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Τα διαπιστευτήρια πλατφόρμας ανήκουν στον ιδιοκτήτη χώρου."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Έκδοση διαπιστευτηρίων"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Πλατφόρμα"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Ετικέτα"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "π.χ. AI Office παραγωγή"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Λήγει σε (ημέρες)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Έκδοση διαπιστευτηρίων"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Υπάρχοντα διαπιστευτήρια"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Κανένα διαπιστευτήριο πλατφόρμας ακόμα."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID Πελάτη"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Δημιουργήθηκε"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Λήγει"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Κατάσταση"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Τελευταία χρήση"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Ενέργειες"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Ενεργό"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Ανακλήθηκε"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Έληξε"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Ποτέ"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "από {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Περιστροφή"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Ανάκληση"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Περιστροφή αυτών των διαπιστευτηρίων; Η παλιά τιμή σταματά αμέσως, η νέα φαίνεται μία φορά."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Ανάκληση αυτών των διαπιστευτηρίων; Το προϊόν που χρησιμοποιεί σταματά το συγχρονισμό αμέσως. Μη αναστρέψιμο."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Τα νέα σου διαπιστευτήρια — αντέγραψέ τα τώρα"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Τα περιστραμμένα διαπιστευτήριά σου — αντέγραψέ τα τώρα"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Η μοναδική φορά που φαίνονται πλήρη διαπιστευτήρια. Αποθηκευμένα κατακερματισμένα, δεν φαίνονται ξανά — αντέγραψέ τα τώρα και φύλαξέ τα στις ρυθμίσεις προϊόντος."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Αντιγραφή"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Αντιγράφηκε"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Έγινε"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Τα διαπιστευτήρια εκδόθηκαν"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Τα διαπιστευτήρια περιστράφηκαν"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Τα διαπιστευτήρια ανακλήθηκαν"
     }
   }
 }
