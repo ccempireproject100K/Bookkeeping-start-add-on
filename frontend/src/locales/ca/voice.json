@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "Mentre parleu podeu dir: següent · omet · enrere · atura.",
+  "dictation.denied": "El micròfon està bloquejat, per això escriviu. Per utilitzar la veu, permeteu el micròfon als paràmetres del navegador.",
+  "dictation.error": "L'enregistrament de veu s'ha aturat. Torneu-ho a provar o escriviu.",
+  "dictation.fillByTalking": "Ompliu parlant",
+  "dictation.langError": "El navegador no escolta en aquest idioma. L'ompliment de veu s'ha aturat — canvieu l'idioma de la pàgina o continueu escrivint.",
+  "dictation.listening": "Escoltant… parleu ara",
+  "dictation.privacy": "El vostre navegador (Apple o Google) converteix la veu en text. Mind at Ease Solutions només rep el text que deseu.",
+  "dictation.stop": "Atura",
+  "dictation.tapToTalk": "Toqueu per parlar",
+  "dictation.unsupported": "Aquest navegador no té enregistrament de veu. Escriviu o utilitzeu el botó de micròfon del teclat del telèfon.",
+  "dictation.walkDone": "Llest — comproveu-ho tot i premeu el botó següent per acabar. No s'ha enviat res.",
+  "dictation.walkPrompt": "{{label}} — parleu ara o digueu «següent» per ometre.",
+  "dictation.walkStopped": "L'ompliment de veu s'ha aturat. No s'ha enviat res — comproveu el formulari i acabeu vosaltres amb el botó.",
+  "dictation.browserNote": "L'enregistrament de veu ve del navegador — funciona a Chrome i Edge, pot variar a Safari, no hi és a Firefox. L'escriptura sempre funciona.",
+  "dictation.browserNoteService": "L'enregistrament de veu funciona a Chrome, Edge i Firefox, pot variar a Safari. L'escriptura sempre funciona.",
+  "dictation.privacyService": "La vostra veu va al nostre servei de veu (Cloudflare) i es converteix en text. Aquest lloc no registra el que dieu."
+}
