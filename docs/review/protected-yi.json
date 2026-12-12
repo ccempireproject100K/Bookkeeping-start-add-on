@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "בוכהאַלטער / שטײַער pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "שטעלט צוריק אײַער פּאַראָל"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "גיט אַרײַן אײַער חשבון אימעל און מיר וועלן שיקן נײַעם פּאַראָל לינק."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "אימעל"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "שיקט מיר אַ לינק"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "שיקט…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "קוקט אײַער בריוון-קאַסטן"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "אויב ס'איזאָ חשבון פֿאַר דער אימעל, לינק איז אונטערוועגנס. גילטיק 1 שעה."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "צוריק צום אַרײַנלאָג"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "גיט אַרײַן אײַער אימעל אַדרעס"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "שטעלט אַ נײַעם פּאַראָל"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "קלייַבט אַ נײַעם פּאַראָל פֿאַר אײַער חשבון."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "נײַער פּאַראָל"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "באַשטעטיקט נײַעם פּאַראָל"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 אותיות אָדער מער."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "דערנײַערט פּאַראָל"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "דערנײַערט…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "פּאַראָלן שטימען נישט."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "פּאַראָל פֿאָדערט מינדסטנס 12 אותיות."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "פּאַראָל דערנײַערט"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "אײַער פּאַראָל געענדערט, אַנדערע סעסיעס אַרויס. לאָגט אַרײַן מיט נײַעם פּאַראָל."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "ווײַטער צום אַרײַנלאָג"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "לינק אונגילטיק"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "לינק אונגילטיק, אויסגעלאָפֿן אָדער שוין גענוצט. בעט נײַעם און פּרוּווט נאָכאַמאָל."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "בעט נײַעם לינק"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "לינק ווערט געפּרוּווט…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "געצאָלט נאָכפֿאָלג:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "אַפּ רעכנט עכטע 2026 אָפּהאַלטונגען (פֿעדעראַל Pub 15-T פֿון יעדעס אַרבעטערס W-4, FICA מיט אָנגעווענדטע דעכער, CA און NY טאַבעלעס), פֿאָלגט יעדע שטײַער פֿאַרפֿליכטונג מיט צײַט און גרייט 941/940/W-2 אַרבעט בלעטער. באַצאָלט נישט אַרבעטערס געצאָלט, זאַמלט נישט און דערקלערט נישט שטײַערן — באַצאָלט אַליין פֿון פֿאַרפֿליכטונג ליסטע, סומעס און דאַטעס ריכטיק."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "פֿאַרפֿליכטונגען"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "אָרגאַן"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "צײַט"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "צייכנט ווי באַצאָלט"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "גאַנץ געזאַמלט (שולדיק אָרגאַנען)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "יעדע רעגיסטרירטע צאָלונג לייגט שטײַער פֿאַרפֿליכטונגען אַהער מיט צײַטן. באַצאָלט יעדן אָרגאַן אַליין (EFTPS / EDD / שטאַט פּאָרטאַל) און צייכנט שורה. אַפּ רירט קיינמאָל געלט נישט."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "מאַכט צאָלונג צוריק"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "צאָלונג צוריקגעמאַכט (אויסגלײַך רעקאָרד רעגיסטרירט)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "גאַנצע באַשעפֿטיקער קאָסט"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "אַרבעט בלעטער (נאָר צוגרייטונג — דאָ קיינמאָל נישט דערקלערט)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "אַרבעטער שטײַער פּראָפֿיל"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "אַרבעט שטאַט"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "שטײַער סטאַטוס"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 אָפּהענגיקע $/יאָר"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 אַנדערע איינקונפֿט $/יאָר"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 אָפּצוגן $/יאָר"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 עקסטרע אָפּהאַלט $/פּעריאָדע"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "מער ווי איין אַרבעט (W-4 שריט 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 אין טעקע"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "שטאַט אויסנאַמען"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "שטאַט אָפּצוג אויסנאַמען (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "אָפּטיילונג"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "צאָל טאָג"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA ראַטעס: CA 3,4% און NY 4,1% (נײַער באַשעפֿטיקער סטאַנדאַרט) אינעווייניק; אַנדערע שטאַטן פֿאָדערן ראַטע דורך API, אַנדערש ווײַזט NOT_IMPLEMENTED — קיינמאָל שטילע נול."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "האַלט רעקאָרדס איבעריקע ווערטן; ליידיקייטן פֿילט פֿון אַנדערן רעקאָרד. צונויפֿגעגאָסענער רעקאָרד געהאַלטן (קיינמאָל נישט געמעקט) און קען צוריקגעמאַכט ווערן פֿון צונויפֿגיסונג געשיכטע."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "API שליסלען, באַנוץ און דאָקומענטן פֿאַר זעלבשטענדיקע דאַטן רייניקונג API — זעלביקער מאָטאָר ווי קאָנסאָלע, דורך HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API שליסלען"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "גיט אַרויס נײַעם שליסל"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "שאַפֿט שליסל"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "נאָך קיין API שליסלען. צו רופֿן API גיט אַרויס איינס אויבן."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "דער שליסל אָפּזאָגן?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "רופֿן מיט דעם שליסל שטעלן זיך אָפּ גלײַך. אומקערלעך."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "זאָגט אָפּ שליסל"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "שליסל אָפּגעזאָגט"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "אײַער נײַער API שליסל"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "קאָפּירט איצט — פֿולער שליסל געוויזן נאָר דאָס מאָל פֿאַר אײַער זיכערהייט און קיינמאָל נישט געהאַלטן ווי אָפֿענער טעקסט."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "באַנוץ באַווײַזט דאָ אַז שליסל מאַכט ערשטן רוף."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "לויט שליסל"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "שיקט אײַער שליסל מיט יעדן רוף, ווי X-API-Key קעפּל אָדער Bearer טאָקען. שליסל זעט נאָר אײַגענעם קרייַז — קרייַז קומט פֿון שליסל, קיינמאָל נישט פֿון בעט."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API שליסל"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "גרענעצן זענען לויט שליסל. באַגרענעצטער רוף ענטפֿערט 429 מיט Retry-After קעפּל, יעדער רוף — אַרײַנגערעכנט אָפּגעוואָרפֿענע — רעגיסטרירט אין באַנוץ בלאַט."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "באַנוץ פֿון דעם שליסל, געציילט פֿון מעסטונג רעקאָרדס."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "פּלאַן און פּרײַז אויסשטעלונג קאָנפֿיגוראַציע."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "שליסל פֿעלט, אומבאַקאַנט אָדער אָפּגעזאָגט."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "קרייַז האָט נישטאָ אַקטיוון DataClean אַבאָנעמענט — דערהייבט פֿאַר API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "שליסלס מאָנאַטיקע שורה קוואָטע אויס."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "לאַסט איבערשטײַגט רוף גרייס גרענעץ."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "לאַסט צעבראָכן — שיקט rows אָדער csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "פֿאַרבינדט אײַער DataClean שליסל"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API נוצט אײַגענעם שליסל (הייבט אָן מיט mdck_). פּאַסט אײַערס אַהער צו פֿירן טעקעס דורך מאָטאָר: פֿאָרויסבליק, אַראָפּלאָדירלעכע פֿולע רייניקונג, דופּליקאַט סקאַן און איינצל פֿאַרריכטונגען — יעדער רוף געמאָסטן אויף אײַער שליסל."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "נישט ווי DataClean שליסל — הייבט אָן מיט mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "שליסל בלײַבט נאָר אין זכּרון פֿון דעם בלאַט — קיינמאָל נישט געהאַלטן. דאַרפֿט שליסל?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "אומנלעזלעכע ווערטן געהאַלטן, קיינמאָל נישט געשאַצט. באַנוץ געמאָסטן לויט שליסל, גרענעצן ענטפֿערן מיט פּשוטע 429."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "נעמט שליסל"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "גיט אַרויס API שליסל אין קאָנסאָלע. געוויזן איין מאָל, געהאַלטן כּהעשט, נאָר פֿאַר אײַער קרייַז."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "יעדער רוף געמאָסטן — רופֿן, שורות, לויט שליסל און ענדפּוינט — אין קאָנסאָלע באַנוץ בלאַט."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "צײַטווײַליקע פּרײַזן — ענדגילטיקע פּרײַזן נישט באַשטימט."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "שפּעטער {{price}} פֿאַר יעדע עקסטרע 1,000 שורות"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "מאָנאַטיקער פּרײַז וואָס דעקט ביידע העלפֿטן. DataClean גרייט פֿאַר באַנוץ הײַנט."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "קאַסע אין טעסט מאָדע — גאָרנישט געהאַלטן."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean טייל פֿון Mind at Ease Solutions. דעמאָ האַלט גאָרנישט; אַבאָנעמענטן Stripe רעכנט."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "פֿולע DataClean API פֿאַר דעם קרייַז — רייניקונג, דופּליקאַט אַראָפּנעם און נאָרמאַליזאַציע, געמאָסטן לויט שליסל, יעדע ענדערונג דערקלערט."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "גיט אײַערע ליסטעס ביסל מאַגיע"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "אַבאָנעמענט וואָס אַנלאַקט אין מאָמענט Stripe באַשטעטיקט אײַער צאָלונג — קיין שטעלונג רופֿן, קיין וואַרט צימער."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "קלייַבט פּלאַן"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "צאָלונג"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "גרייט"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "רופֿט אײַער צאָלונג…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "אָנליין קאַסע נאָך נישט אָפֿן"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean גרייט — נאָר צאָלונג שליסל פֿון דעם קרייַז נאָך נישט געדרייט. גאָרנישט קען אײַך דאָ געבילט ווערן און מיר וועלן נישט פֿאַרשטעלן אַנדערש."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean שוין אָפֿן פֿאַר דעם קרייַז"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "אײַער אַבאָנעמענט {{status}}. עפֿנט קאָנסאָלע צו געבן שליסל און זען באַנוץ."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "עפֿנט DataClean קאָנסאָלע"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "עפֿנט סטודיאָ"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ חודש"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "באַלד"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "פֿאַראַן איצט"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "שטענדיקע מאָניטאָרינג, שוץ און אויטאָמאַטישע פֿאַרריכטונגען פֿאַר אײַערע זײַטן."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "רייניקונג, דופּליקאַט אַראָפּנעם און נאָרמאַליזאַציע פֿאַר יעדער ליסטע וואָס קרייַז פֿאַרוואַלט."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "צוויי שוץ, איין פּרײַז — פּאַקעט עפֿנט מיט Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "איר שפּאָרט {{amount}} / חודש"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "באַזונדער {{parts}}"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "געקלייַבט"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "ווײַטער צום צאָלונג"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "הייבט אָן זיכערע קאַסע…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "קאַסע נישט אָנגעהויבן — פּרוּווט נאָכאַמאָל."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "צאָלונגען גייען דורך Stripe — אײַער קאַרטל רירט קיינמאָל אונדזערע סערווערס נישט"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "זאָגט אָפּ ווען איר ווילט — צוטריט ביז ענדע באַצאָלטן חודש"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "אײַערע ליסטעס בלײַבן אײַערס — מעקט דאַטן ווען איר ווילט"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "טעסט מאָדע — קיין עכטע האַלטונג"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "איר זענט אינעווייניק — ברוכים הבאים צו DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe באַשטעטיקט אײַער צאָלונג. קרייַז צוטריט עפֿנט זיך אַז באַשטעטיקונג קומט — געוויינלעך אין סעקונדעס."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean איצט אַקטיוו אין דעם קרייַז. גיט אַרויס שליסל און נוצט עס."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "נאָך באַשטעטיקט מיט Stripe — בלאַט פּרוּווט אַליין נאָכאַמאָל, אָדער פֿרישט."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "פֿרישט סטאַטוס"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "קיין קאָסט, קיין בייז"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "קאַסע אָפּגעזאָגט פֿאַר צאָלונג. אײַער פּלאַן דאָ ווען גרייט."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "צוריק צו פּלענער"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "נאָך אַ שוץ אונטערוועגנס"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite קומט אין פּאַקעט מיט Empire Digital Data Clean אין אַרויסקום טאָג — מיטגלידער שפּאָרן {{amount}} אַ חודש קעגן באַזונדערן קויף."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "נעמט צוויי פֿרײַע מתּנות צו בײַטרעטן — אײַערס אויף אייביק, קיין פּלאַן נויטיק. רייניקט איין עכטע טעקע און באַקומט ערשטע פֿערטל אָפּשאַצונג שריפֿטלעך."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "זאָגט וווּ איר זענט אין יאָר און שטײַער מאָטאָר שרײַבט ערשטע פֿערטל אָפּשאַצונג — סכומען, פֿאַרשפּרייטונג, צאָלונג פּלאַן און אַרבעט בלעטער הינטער ציפֿערן. נאָר אָפּשאַצונגען; מיר דערקלערן קיינמאָל גאָרנישט."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "ריין נוץ דאָס יאָר ביז איצט ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 געהאַלט, אויב פֿאַראַן ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "שוין געמאַכטע געשאַצטע צאָלונגען ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} שטײַער מאָדול נאָך נישט געבויט — אײַער אָפּשאַצונג דעקט נאָר פֿעדעראַל שטײַער און זאָגט קלאָר. קיינמאָל נישט טענהט שטאַט טייל $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "פֿערטל צאָלונג פּלאַן"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "זיכערע האַפֿן יערלעכע צאָלונג"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "מתּנה קומט מיט קאַרטל"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "טעקע רייניקונג אַלע באַקומען — קאַרטל קיינמאָל. שריפֿטלעכע שטײַער אָפּשאַצונג קומט מיט קאַרטל opt-in: גייט צום קאַרטל, מתּנה אַנלאַקט, ערשטער באַצאָלטער חודש האַלב און רעקאָמענדאַציע צוטריט פֿון ערשטן טאָג. קיין קאָסט אין פּראָבע; זאָגט אָפּ פֿאַר ענדע, קיינמאָל נישט געבילט."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "איין פֿראַגע אויף אַ מאָל, אין פּשוטער שפּראַך — פֿירער פֿילט זעלביקן טשעקליסט דורך רעדן. שטײַער/געזעץ פֿראַגן אויסער שטעלונג גייען צו מענטש, קיינמאָל נישט אימפּראָוויזירט."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} טיילט אײַער לינק. קונה וואָס קומט פֿון דאָרט און באַצאָלט איז אײַער רעקאָמענדאַציע — פֿאַרדינט פּראָצענט פֿון עכט באַצאָלט, ביז דרײַ יאָר."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "ערשטע דרײַ באַצאָלנדיקע רעקאָמענדאַציעס ברענגען נאָך קיין געלט — אָבער דריטע גיט פֿרײַען חודש. ווען פֿערטער באַצאָלער באַצאָלט, ווערט איר בארעכטיקט, פֿון דעם טאָג פֿאַרדינט פֿון אַלעמען. קאָמיסיעס פֿון בארעכטיקונג טאָג; פֿריערדיקע צאָלונגען נישט געציילט — גאָרנישט צוריק. ערשטע פֿירס זייגערס הייבן אָן בארעכטיקונג טאָג; שפּעטערדיקע בײַ ערשטער צאָלונג. בארעכטיקונג חודש געציילט פֿול."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "נאָך נישט — {{count}} פֿון {{goal}} באַצאָלער."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "פֿרײַער חודש פֿאַרדינט: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "וואָס איר פֿאַרדינט פּער רעקאָמענדאַציע"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "פֿון באַצאָלטן"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "נאָר פֿאַר רעקאָמענדאַציעס געבראַכט ווען מינדסטנס {{threshold}} אַקטיווע באַצאָלער. האַלטן פֿערט יאָר אויף אייביק אפֿילו צייל פֿאַלט; פֿאַלט אונטער שוועל, האָט {{grace}} חדשים אויפֿצושטײַגן פֿאַר נײַע שטעלן זיך."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "פֿאַרדינט נאָר פֿון עכט געזאַמלט געלט — קיינמאָל נישט פֿון רעכענונגען אָדער הבטחות. בײַ צוריקקער/chargeback קאָמיסיע פֿאַרריכט אָדער צוריק; אויב שוין באַצאָלט, קומט צוריק ווי נעגאַטיוו אַדזשאַסטמענט אין נעקסטער צאָלונג. אײַער קאָמיסיע לעבט ווי לאַנג רעקאָמענדאַציע באַצאָלט: שטעלט זיך אָפּ בײַ אָפּזאָג; קומט צוריק ווען זייגער לויפֿט, ממשיך וווּ שטעלט זיך אָפּ — זייגער הייבט קיינמאָל נישט פֿון נײַעם אָן."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "איר פֿאַרדינט איצט {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "פֿאַרדינסט ווערט באַצאָלבאַר {{days}} טעג שפּעטער, צאָלונגען מאָנאַטלעך."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "צאָלונג רעלסן נאָך נישט אָפֿן — רעלסן (באַנק טראַנספֿער אָדער Stripe) נישט פֿאַרבונדן, דערפֿאַר הייַנט גאָרנישט געשיקט. אײַער פֿאַרדינסט זאַמלט זיך און ווערט באַצאָלבאַר לויט פּלאַן אויבן; אָפּטיילונג נענט מעטאָדן ווען רעלסן פֿאַרבינדן."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "פֿאַרדינט {{earned}} · באַצאָלבאַר {{payable}} · באַצאָלט {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "זעלבסט-רעקאָמענדאַציע נישט געציילט, איין צאָלונג פֿאַרדינט קיינמאָל נישט דאָפּלט. באַשטעטיקטע מיסברויך — אַרײַנגערעכנט דופּליקאַט חשבונות צו נאַרן פּראָגראַם — אַרויס פֿון פּראָגראַם: ערשט דרײַ חדשים, צווייט אויף אייביק. נאָר פֿון פּראָגראַם — קיינמאָל נישט פֿון אײַער {{site}} חשבון."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "פּלאַטפֿאָרם קרעדענשאַלז"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "קרעדענשאַלז כּדי יעדעס פּראָדוקט באַריכט רעקאָמענדאַציע טעטיקייט צו דעם באַלעבאָס. יעדעס רעדט פֿאַר גאַנץ פּראָדוקט, נישט פֿאַר איין קרייַז."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "פּלאַטפֿאָרם קרעדענשאַלז געהערן קרײַז באַזיצער."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "גיט אַרויס קרעדענשאַלז"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "פּלאַטפֿאָרם"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "עטיקעט"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "מ.ל. AI Office פּראָדוקציע"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(טעג) לויפֿט אויס"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "גיט אַרויס קרעדענשאַלז"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "עקזיסטירנדיקע קרעדענשאַלז"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "נאָך קיין פּלאַטפֿאָרם קרעדענשאַלז."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "קליענט ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "געשאַפֿן"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "לויפֿט אויס"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "סטאַטוס"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "לעצטע באַנוץ"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "אָפּעראַציעס"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "אַקטיוו"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "אָפּגעזאָגט"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "אויסגעלאָפֿן"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "קיינמאָל"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "פֿון {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "דרייט"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "זאָגט אָפּ"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "דרייען די קרעדענשאַלז? אַלטע ווערט שטעלט זיך אָפּ גלײַך, נײַע געוויזן נאָר איין מאָל."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "אָפּזאָגן די קרעדענשאַלז? פּראָדוקט וואָס נוצט זיי שטעלט סינק אָפּ גלײַך. אומקערלעך."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "אײַערע נײַע קרעדענשאַלז — קאָפּירט איצט"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "אײַערע געדרייטע קרעדענשאַלז — קאָפּירט איצט"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "איינציקער מאָמענט ווען פֿולע קרעדענשאַלז געוויזן. געהאַלטן כּהעשט, קיינמאָל נישט ווידער געוויזן — קאָפּירט איצט און האַלט אין פּראָדוקט שטעלונגען."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "קאָפּירט"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "קאָפּירט"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "גרייט"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "קרעדענשאַלז אַרויסגעגעבן"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "קרעדענשאַלז געדרייט"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "קרעדענשאַלז אָפּגעזאָגט"
     }
   }
 }
