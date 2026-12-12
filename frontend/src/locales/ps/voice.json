@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "کله چې خبرې کوئ ویلی شئ: راتلونکی · پرېږدئ · بېرته · ودرَوئ.",
+  "dictation.denied": "مایکروفون بند ده، نو ولیکئ. د غږ کارولو لپاره په براوزر برابرولو کې مایکروفون ته اجازه ورکړئ.",
+  "dictation.error": "د غږ ثبت ودرېد. بیا هڅه وکړئ یا ولیکئ.",
+  "dictation.fillByTalking": "په خبرو ډک کړئ",
+  "dictation.langError": "براوزر په دې ژبه نه اوري. د غږ ډکول ودرېد — د پاڼې ژبه بدله کړئ یا لیکلو ته دوام ورکړئ.",
+  "dictation.listening": "اوري… اوس خبرې وکړئ",
+  "dictation.privacy": "ستاسو براوزر (Apple یا Google) غږ متن ته اړوي. Mind at Ease Solutions یوازې هغه متن اخلي چې ساتئ یې.",
+  "dictation.stop": "ودرَوئ",
+  "dictation.tapToTalk": "د خبرو لپاره لمس کړئ",
+  "dictation.unsupported": "دا براوزر د غږ ثبت نه لري. ولیکئ یا د ټیلیفون کیبورډ د مایکروفون تڼۍ وکاروئ.",
+  "dictation.walkDone": "چمتو — ټول وګورئ او د پای ته رسولو لپاره لاندې تڼۍ کېکاږئ. هېڅ شی ونه لېږل شو.",
+  "dictation.walkPrompt": "{{label}} — اوس خبرې وکړئ یا د پرېښودو لپاره “راتلونکی” ووایئ.",
+  "dictation.walkStopped": "د غږ ډکول ودرېد. هېڅ شی ونه لېږل شو — فورمه وګورئ او په خپله تڼۍ سره پای ته ورسوئ.",
+  "dictation.browserNote": "د غږ ثبت له براوزر څخه ده — په Chrome او Edge کې کار کوي، په Safari کې توپیر کولای شي، په Firefox کې نشته. لیکل تل کار کوي.",
+  "dictation.browserNoteService": "د غږ ثبت په Chrome، Edge او Firefox کې کار کوي، په Safari کې توپیر کولای شي. لیکل تل کار کوي.",
+  "dictation.privacyService": "ستاسو غږ زموږ غږ خدمت (Cloudflare) ته ځي او متن کېږي. دا سایټ هغه څه نه ثبتوي چې وایئ یې."
+}

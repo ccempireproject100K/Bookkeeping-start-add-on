@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "محاسب / مالیه مسلکي"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "خپل پاسورډ بیا جوړ کړئ"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "خپل د حساب برېښنالیک ولیکئ، نوی پاسورډ لینک به درولېږو."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "برېښنالیک"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "ما ته لینک راولېږئ"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "لېږل کېږي…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "خپل راتلونکی وګورئ"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "که د دې برېښنالیک لپاره حساب وي، لینک په لاره ده. ۱ ساعت اعتبار لري."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "ننوتلو ته بېرته لاړ شئ"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "خپل د برېښنالیک پته ولیکئ"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "نوی پاسورډ وټاکئ"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "خپل حساب لپاره نوی پاسورډ وټاکئ."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "نوی پاسورډ"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "نوی پاسورډ تایید کړئ"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "۱۲ توري یا زیات."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "پاسورډ تازه کړئ"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "تازه کېږي…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "پاسورډونه سمون نه خوري."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "پاسورډ لږ تر لږه ۱۲ توري غواړي."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "پاسورډ تازه شو"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "ستاسو پاسورډ بدل شو، نورې ناستې ووتلې. په نوي پاسورډ ننوځئ."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "ننوتلو ته دوام ورکړئ"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "لینک ناسم ده"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "لینک ناسم، موده تېره یا له مخکې کارول شوی ده. نوی وغواړئ او بیا هڅه وکړئ."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "نوی لینک وغواړئ"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "لینک کتل کېږي…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "د معاش تعقیب:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "اپ د ۲۰۲۶ رښتیني نیول حسابوي (فدرالي Pub 15-T د هر کارکوونکي له W-4 څخه، FICA له پلي شویو چتونو سره، د CA او NY جدولونه)، هر مالیه مکلفیت خپل وخت سره تعقیبوي او 941/940/W-2 کار پاڼې چمتو کوي. کارکوونکو ته معاش نه ورکوي، مالیه نه راټولوي او نه یې اظهاروي — د مکلفیتونو له لست څخه په خپله ورکړئ، پیسې او نېټې سمې دي."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "مکلفیتونه"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "اداره"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "وخت"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "د تادیه شوي په توګه په نښه کړئ"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "ټول راټول شوی (ادارو ته پور)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "هر ثبت شوی تادیه خپل مالیه مکلفیتونه خپل وختونو سره دلته ږدي. هرې ادارې ته په خپله ورکړئ (EFTPS / EDD / ایالتي پورټل) او کرښه په نښه کړئ. اپ هېڅکله پیسې نه خوځوي."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "تادیه بېرته واخلئ"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "تادیه بېرته واخیستل شوه (د جبران داخله ثبت شوه)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "د ګمارونکي ټول لګښت"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "د کار پاڼې (یوازې چمتو کول — دلته هېڅکله نه اظهارېږي)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "د کارکوونکي مالیه پروفایل"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "د کار ایالت"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "د مالیې حالت"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 تر پالنې لاندې $/کال"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 بل عاید $/کال"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 کسرونه $/کال"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 اضافي نیول $/موده"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "له یو څخه زیات کار (W-4 ګام ۲)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 په فایل کې"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "ایالتي معافیتونه"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "ایالتي کسر معافیتونه (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "څانګه"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "د معاش ورځ"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA نرخونه: CA 3,4% او NY 4,1% (د نوي ګمارونکي معیار) دننه؛ نور ایالتونه د API له لارې نرخ غواړي، که نه NOT_IMPLEMENTED ښيي — هېڅکله چوپه صفر."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "د ریکارډ پاتې ارزښتونه ساتي؛ تشې د بل ریکارډ څخه ډکېږي. یوځای شوی ریکارډ ساتل کېږي (هېڅکله نه ړنګېږي) او د یوځای کولو له تاریخ څخه بېرته اخیستلای شي."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "د خپلواک ډاټا پاکولو API لپاره API کیلۍ، کارونه او اسناد — همغه موتور لکه کنسول، د HTTP له لارې."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "د API کیلۍ"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "نوې کیلي صادره کړئ"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "کیلي جوړه کړئ"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "تر اوسه API کیلۍ نشته. د API غږولو لپاره یوه پورته صادره کړئ."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "دا کیلي لغوه شي؟"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "له دې کیلي سره زنګونه سمدستي درېږي. بېرته نه ګرځي."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "کیلي لغوه کړئ"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "کیلي لغوه شوه"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "ستاسو نوې API کیلي"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "اوس یې کاپي کړئ — بشپړه کیلي یوازې دا ځل ستاسو د خوندیتوب لپاره ښودل کېږي او هېڅکله د پرانیستي متن په توګه نه ساتل کېږي."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "کارونه دلته ښکاري کله چې کیلي خپل لومړی زنګ وکړي."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "د کیلي له مخې"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "خپله کیلي له هر زنګ سره ولېږئ، د X-API-Key سرلیک یا Bearer ټوکن په توګه. کیلي یوازې خپله ساحه ویني — ساحه له کیلي څخه راځي، هېڅکله له غوښتنې څخه نه."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API کیلي"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "محدودیتونه د کیلي له مخې دي. محدود شوی زنګ 429 د Retry-After سرلیک سره ځواب ورکوي، هر زنګ — رد شوي په ګډون — د کارونې په پاڼه کې ثبتېږي."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "د دې کیلي کارونه، د اندازه کولو له ریکارډونو شمېرل شوې."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "د پلان او بیې نندارې برابرول."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "کیلي ورکه، ناپېژندل شوې یا لغوه شوې ده."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "ساحه فعال DataClean ګډون نه لري — د API لپاره نوی کړئ."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "د کیلي میاشتنۍ کرښې کوټه پای ته ورسېده."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "بار د یو زنګ د کچې له حده اوړي."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "بار خراب ده — rows یا csv_text ولېږئ."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "خپله DataClean کیلي ونښلوئ"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API خپله کیلي کاروي (په mdck_ پیلېږي). خپله دلته ولګوئ چې فایلونه له موتور څخه تېر کړئ: مخکتنه، د ښکته کولو وړ بشپړ پاکول، د نقل سکین او یوازې سمونونه — هر زنګ ستاسو په کیلي اندازه کېږي."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "د DataClean کیلي په څېر نه ښکاري — په mdck_ پیلېږي."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "کیلي یوازې د دې پاڼې په حافظه کې پاتې کېږي — هېڅکله نه ساتل کېږي. کیلي پکار ده؟"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "نالوستل کېدونکي ارزښتونه ساتل کېږي، هېڅکله نه اټکلېږي. کارونه د کیلي له مخې اندازه کېږي، محدودیتونه په ساده 429 ځواب ورکوي."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "کیلي واخلئ"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "په کنسول کې API کیلي صادره کړئ. یو ځل ښودل کېږي، هېش شوې ساتل کېږي، یوازې ستاسو ساحې لپاره."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "هر زنګ اندازه کېږي — زنګونه، کرښې، د کیلي او پای ټکي له مخې — د کنسول د کارونې په پاڼه کې."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "لنډمهالي بیې — وروستۍ بیې نه دي ټاکل شوې."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "وروسته {{price}} هرې اضافي ۱٬۰۰۰ کرښې ته"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "میاشتنۍ بیه چې دواړه نیمې پوښي. DataClean نن د کارولو لپاره چمتو ده."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "کاسه د ازموینې په حالت کې ده — هېڅ شی نه نیول کېږي."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean د Mind at Ease Solutions برخه ده. ننداره هېڅ شی نه ساتي؛ ګډونونه Stripe بل کوي."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "د دې ساحې لپاره بشپړ DataClean API — پاکول، د نقلونو لېرې کول او نورمال کول، د کیلي له مخې اندازه شوی، هر بدلون تشریح شوی."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "خپلو لستونو ته لږ جادو ورکړئ"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "ګډون چې هغه شېبه پرانیستل کېږي کله چې Stripe ستاسو تادیه تایید کړي — د برابرولو زنګونه نشته، د انتظار خونه نشته."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "پلان وټاکئ"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "تادیه"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "چمتو"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "ستاسو تادیه غږوي…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "آنلاین کاسه تر اوسه نه ده پرانیستل شوې"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean چمتو ده — یوازې د دې ساحې د تادیې کیلي تر اوسه نه ده اړول شوې. دلته له تاسو څخه هېڅ شی نه شي بل کېدای او بل څه به ونه ښیو."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean د دې ساحې لپاره له مخکې پرانیستی ده"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "ستاسو ګډون {{status}} ده. کیلي صادرولو او کارونه کتلو لپاره کنسول پرانیستئ."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean کنسول پرانیستئ"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "سټوډیو پرانیستئ"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ میاشت"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "ژر"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "اوس شته"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "څارنه، ساتنه او اتومات سمونونه — د پرانیستلو په ورځ پلور کې."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "پاکول، د نقلونو لېرې کول او نورمال کول هر لست لپاره چې ساحه یې چلوي."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "دوه ساتنې، یوه بیه — بسته له Empire Security Suite سره پرانیستل کېږي."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / میاشت سپموئ"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} جلا"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "ټاکل شوی"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "تادیې ته دوام ورکړئ"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "خوندي کاسه پیلېږي…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "کاسه پیل نه شوه — بیا هڅه وکړئ."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "تادیې د Stripe له لارې ځي — ستاسو کارت زموږ سرورونو ته هېڅکله لاس نه ورکوي"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "کله چې وغواړئ لغوه کړئ — د تادیه شوې میاشت تر پایه لاسرسی"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "ستاسو لستونه ستاسو پاتې کېږي — ډاټا کله چې وغواړئ ړنګه کړئ"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "د ازموینې حالت — رښتینې نیول نشته"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "دننه یاست — DataClean ته ښه راغلاست"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ستاسو تادیه تایید کړه. د ساحې لاسرسی پرانیستل کېږي کله چې تایید راشي — معمولا په ثانیو کې."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean اوس په دې ساحه کې فعال ده. کیلي صادره کړئ او وکاروئ یې."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "تر اوسه له Stripe سره تاییدېږي — پاڼه په خپله بیا کتنه کوي، یا تازه کړئ."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "حالت تازه کړئ"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "لګښت نشته، خفګان نشته"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "کاسه له تادیې مخکې لغوه شوه. ستاسو پلان دلته ده کله چې چمتو وي."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "پلانونو ته بېرته لاړ شئ"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "په لاره کې بله ساتنه"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite د پرانیستلو په ورځ له Empire Digital Data Clean سره په بسته کې یوځای کېږي — غړي د جلا پېرلو په پرتله میاشت {{amount}} سپموي."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "د یوځای کېدو لپاره دوه وړیا ډالۍ واخلئ — ستاسو تر پایه، پلان نه غواړي. یو رښتینی فایل پاک کړئ او خپل لومړی ربع اټکل لیکلی واخلئ."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "ووایئ چې په کال کې چېرته یاست او مالیه موتور به ستاسو لومړی ربع اټکل ولیکي — ټولټالونه، وېش، د تادیې مهالوېش او د شمېرو شاته کار پاڼې. یوازې اټکلونه؛ موږ هېڅ شی هېڅکله نه اظهاروو."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "سږ کال تر اوسه خالصه ګټه ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 معاش، که وي ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "مخکې شوې اټکلي تادیې ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "د {{state}} مالیه ماډل تر اوسه نه ده جوړ شوی — ستاسو اټکل به یوازې فدرالي مالیه پوښي او روښانه به یې وايي. هېڅکله به ادعا ونه کړي چې ایالتي برخه $0 ده."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "د ربع تادیې مهالوېش"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "د خوندي بندر کلنۍ تادیه"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "ډالۍ له کارت سره راځي"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "د فایل پاکول ټول اخلي — کارت هېڅکله. لیکلی مالیه اټکل د کارت opt-in سره راځي: کارت ته لاړ شئ، ډالۍ پرانیستل کېږي، لومړۍ تادیه شوې میاشت نیمه او د معرفي لاسرسی له لومړۍ ورځې. په ازموینه کې لګښت نشته؛ له پایه مخکې لغوه کړئ، هېڅکله نه بل کېږي."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "په یو وخت کې یوه پوښتنه، په ساده ژبه — لارښود همغه چک لست په خبرو ډکوي. د برابرولو بهر مالیه/قانون پوښتنې انسان ته ځي، هېڅکله په خپله نه جوړېږي."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} خپل لینک شریک کړئ. پیرودونکی چې له هغه ځایه راځي او تادیه کوي ستاسو معرفي ده — په رښتیا تادیه شوې سلنه، تر درو کلونو وګټئ."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "ستاسو لومړۍ درې تادیه کوونکې معرفي تر اوسه پیسې نه راوړي — خو درېیمه وړیا میاشت درکوي. کله چې څلورم تادیه کوونکی تادیه وکړي، وړ کېږئ، له هغه ورځې له ټولو ګټئ. کمېشنونه له وړتیا ورځې؛ مخکې تادیې نه شمېرل کېږي — شاته هېڅ شی. د لومړیو څلورو ګړۍ د وړتیا په ورځ پیلېږي؛ وروستۍ په خپله لومړۍ تادیه کې. د وړتیا میاشت بشپړه شمېرل کېږي."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "تر اوسه نه — له {{goal}} تادیه کوونکو څخه {{count}}."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "وړیا میاشت وګټل شوه: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "په معرفي کې څه ګټئ"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "له تادیه شوې څخه"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "یوازې هغو معرفي لپاره چې راوړل شوې کله چې لږ تر لږه {{threshold}} فعال تادیه کوونکي لرئ. څلورم کال تر پایه ساتي که شمېر راولوېږي هم؛ که له حده ښکته شوئ، {{grace}} میاشتې د پورته کېدو لرئ مخکې چې نوي ودرېږي."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "یوازې له رښتیا راټولو شوو پیسو ګټئ — هېڅکله له بیلونو یا ژمنو څخه نه. په بېرته ورکړه/chargeback کې کمېشن سمېږي یا بېرته ورکول کېږي؛ که تاسو ته تادیه شوې وي، ستاسو په راتلونکې تادیه کې د منفي سمون په توګه بېرته راګرځي. ستاسو کمېشن ژوندی وي تر څو چې معرفي تادیه کوي: په لغوه کولو کې درېږي؛ که بېرته راشي کله چې ګړۍ چلېږي، له هغه ځایه دوام کوي چې ودرېده — ګړۍ هېڅکله له سره نه پیلېږي."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "اوس {{rate}} ګټئ"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "ګټه {{days}} ورځې وروسته تادیه کېدای شي، تادیې میاشتنۍ."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "د تادیې پټلۍ تر اوسه نه دي پرانیستل شوې — پټلۍ (بانکي لېږد یا Stripe) نه دي نښلول شوې، نو نن هېڅ شی نه لېږل کېږي. ستاسو ګټه راټولېږي او د پورته مهالوېش له مخې تادیه کېدای شي؛ برخه به لارې ونوموي کله چې پټلۍ ونښلول شي."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "ګټل شوې {{earned}} · تادیه کېدای شي {{payable}} · تادیه شوې {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "ځان معرفي نه شمېرل کېږي، یوه تادیه هېڅکله دوه چنده نه ګټي. تایید شوی ناوړه کارول — د پروګرام غولولو لپاره نقل حسابونه په ګډون — له پروګرام څخه مو باسي: لومړی درې میاشتې، دویم تر پایه. یوازې له پروګرام څخه — هېڅکله ستاسو له {{site}} حساب څخه نه."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "د پلیټفارم اعتبارنامې"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "اعتبارنامې چې هر محصول دې کوربه ته د معرفي فعالیت راپور ورکړي. هر یو د ټول محصول لپاره خبرې کوي، نه د یوې ساحې لپاره."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "د پلیټفارم اعتبارنامې د ساحې د مالک دي."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "اعتبارنامې صادره کړئ"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "پلیټفارم"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "لیبل"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "بېلګه AI Office تولید"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(ورځې) پای ته رسېږي"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "اعتبارنامې صادره کړئ"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "شته اعتبارنامې"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "تر اوسه د پلیټفارم اعتبارنامې نشته."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "د پیرودونکي ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "جوړه شوه"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "پای ته رسېږي"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "حالت"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "وروستی کارونه"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "عملیات"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "فعال"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "لغوه شوې"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "موده تېره شوې"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "هېڅکله"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "له {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "وګرځوئ"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "لغوه کړئ"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "دا اعتبارنامې وګرځول شي؟ زوړ ارزښت سمدستي درېږي، نوی یوازې یو ځل ښودل کېږي."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "دا اعتبارنامې لغوه شي؟ محصول چې یې کاروي سمدستي همغږي دروي. بېرته نه ګرځي."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "ستاسو نوې اعتبارنامې — اوس یې کاپي کړئ"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "ستاسو ګرځېدلې اعتبارنامې — اوس یې کاپي کړئ"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "یوازې شېبه چې بشپړې اعتبارنامې ښودل کېږي. هېش شوې ساتل کېږي، بیا هېڅکله نه ښودل کېږي — اوس یې کاپي کړئ او د محصول په برابرولو کې یې وساتئ."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "کاپي کړئ"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "کاپي شو"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "چمتو"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "اعتبارنامې صادرې شوې"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "اعتبارنامې وګرځېدلې"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "اعتبارنامې لغوه شوې"
     }
   }
 }
