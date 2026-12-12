@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "ගණකාධිකාරී / බද්ද වෘත්තීය"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "මුරපදය යළි සකසන්න"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "ඔබේ ගිණුම් විද්‍යුත් තැපෑල ඇතුළු කරන්න, අලුත් මුරපද සබැඳියක් එවන්නම්."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "විද්‍යුත් තැපෑල"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "මට සබැඳියක් එවන්න"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "යවනවා…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "ඔබේ එන ලිපි බලන්න"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "මේ විද්‍යුත් තැපෑලට ගිණුමක් තියෙනවා නම් සබැඳිය මාර්ගයේ. පැය 1ක් වලංගුයි."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "ඇතුළු වීමට ආපසු"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "ඔබේ විද්‍යුත් තැපෑල ඇතුළු කරන්න"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "අලුත් මුරපදයක් තබන්න"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "ඔබේ ගිණුමට අලුත් මුරපදයක් තෝරන්න."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "අලුත් මුරපදය"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "අලුත් මුරපදය තහවුරු කරන්න"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "අකුරු 12ක් හෝ වැඩි."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "මුරපදය යාවත්කාලීන කරන්න"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "යාවත්කාලීන වෙනවා…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "මුරපද ගැලපෙන්නේ නැහැ."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "මුරපදයට අවම අකුරු 12ක් ඕන."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "මුරපදය යාවත්කාලීන කළා"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "ඔබේ මුරපදය වෙනස් වුණා, අනික් සැසි ඉවත් වුණා. අලුත් මුරපදයෙන් ඇතුළු වෙන්න."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "ඇතුළු වීමට ඉදිරියට"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "සබැඳිය අවලංගුයි"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "සබැඳිය අවලංගුයි, කල් ඉකුත් වෙලා හෝ දැනටමත් පාවිච්චි කරලා. අලුත් එකක් ඉල්ලලා ආයෙ උත්සාහ කරන්න."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "අලුත් සබැඳියක් ඉල්ලන්න"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "සබැඳිය පරීක්ෂා වෙනවා…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "වැටුප් නිරීක්ෂණය:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "ඇප් එක 2026 සැබෑ අඩු කිරීම් ගණන් කරනවා (සෑම සේවකයාගේ W-4 එකෙන් ෆෙඩරල් Pub 15-T, සීමා සහිත FICA, CA හා NY වගු), හැම බදු වගකීමක්ම කල් පිරීමත් එක්ක නිරීක්ෂණය කර 941/940/W-2 වැඩ පත්‍රිකා සූදානම් කරනවා. සේවකයන්ට පඩි ගෙවන්නේ නැහැ, බදු එකතු කරන්නේ හෝ ප්‍රකාශ කරන්නේ නැහැ — වගකීම් ලැයිස්තුවෙන් තනියම ගෙවන්න, ගණන් හා දින නිවැරදියි."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "වගකීම්"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "අධිකාරිය"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "කල් පිරීම"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "ගෙවූ ලෙස සලකුණු කරන්න"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "එකතු කළ මුළු (අධිකාරිවලට ණය)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "සටහන් කළ හැම ගෙවීමක්ම බදු වගකීම් කල් පිරීම් සමඟ මෙතන තබනවා. හැම අධිකාරියටම තනියම ගෙවන්න (EFTPS / EDD / ප්‍රාන්ත ද්වාරය), පේළිය සලකුණු කරන්න. ඇප් එක කවදාවත් සල්ලි හලන්නේ නැහැ."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "ගෙවීම ආපසු ගන්න"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "ගෙවීම ආපසු ගත්තා (හිලව් සටහන සටහන් කළා)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "මුළු සේවායෝජක වියදම"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "වැඩ පත්‍රිකා (සූදානම විතරයි — මෙතන කවදාවත් ප්‍රකාශ කරන්නේ නැහැ)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "සේවක බදු පැතිකඩ"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "රැකියා ප්‍රාන්තය"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "බදු තත්ත්වය"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-2 යැපෙන්නන් $/අවුරුද්ද"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-2 අමතර ආදායම $/අවුරුද්ද"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-2 අඩු කිරීම් $/අවුරුද්ද"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-2 අමතර රඳවා ගැනීම $/කාලය"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "එකකට වඩා රැකියා (W-4 පියවර 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 ෆයිල් එකේ"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "ප්‍රාන්ත නිදහස් කිරීම්"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "ප්‍රාන්ත අඩු කිරීමේ නිදහස් කිරීම් (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "දෙපාර්තමේන්තුව"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "පඩි දිනය"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA අනුපාත: CA 3,4% හා NY 4,1% (අලුත් සේවායෝජක ප්‍රමිතිය) ඇතුළේ; අනික් ප්‍රාන්ත API හරහා අනුපාත ඉල්ලනවා, නැත්නම් NOT_IMPLEMENTED පෙන්වනවා — කවදාවත් නිහඬ බිංදුවක් නැහැ."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "වාර්තාවේ ඉතිරි අගයන් තියාගන්නවා; හිස්තැන් අනික් වාර්තාවෙන් පුරවනවා. ඒකාබද්ධ කළ වාර්තාව සුරකිනවා (කවදාවත් මකන්නේ නැහැ), ඒකාබද්ධ ඉතිහාසයෙන් ආපසු ගන්න පුළුවන්."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "ස්වාධීන දත්ත පිරිසිදු කිරීමේ API සඳහා API යතුරු, භාවිතය හා ලේඛන — කොන්සෝලයට සමාන එන්ජිම, HTTP හරහා."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "API යතුරු"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "අලුත් යතුරක් නිකුත් කරන්න"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "යතුරක් හදන්න"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "තවම API යතුරු නැහැ. API අමතන්න උඩින් එකක් නිකුත් කරන්න."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "මේ යතුර අවලංගු කරනවද?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "මේ යතුරෙන් ඇමතුම් වහාම නවතිනවා. ආපසු හැරවිය නොහැකියි."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "යතුර අවලංගු කරන්න"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "යතුර අවලංගු කළා"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "ඔබේ අලුත් API යතුර"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "දැන් පිටපත් කරන්න — සම්පූර්ණ යතුර ඔබේ ආරක්ෂාවට මේ වතාවේ විතරයි පෙන්වන්නේ කවදාවත් විවෘත පෙළ ලෙස සුරකින්නේ නැහැ."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "යතුර පළමු ඇමතුම ගත්තම භාවිතය මෙතන පේනවා."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "යතුර අනුව"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "හැම ඇමතුමක් සමඟම ඔබේ යතුර යවන්න, X-API-Key ශීර්ෂයක් හෝ Bearer ටෝකනයක් ලෙස. යතුර තමන්ගේ විෂය පථය විතරයි දකින්නේ — විෂය පථය යතුරෙන් එනවා, ඉල්ලීමෙන් කවදාවත් නැහැ."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "API යතුර"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "සීමා යතුර අනුව. සීමිත ඇමතුම Retry-After ශීර්ෂයක් සමඟ 429 පිළිතුරු දෙනවා, හැම ඇමතුමක්ම — ප්‍රතික්ෂේප කළ ඒවත් ඇතුළුව — භාවිත පත්‍රිකාවේ සටහන් වෙනවා."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "මේ යතුරේ භාවිතය, මිනුම් වාර්තාවලින් ගැන්නුවා."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "සැලසුම් හා මිල ප්‍රදර්ශන වින්‍යාසය."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "යතුර නැතිවෙලා, නොදන්නා හෝ අවලංගු කළ."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "විෂය පථයට සක්‍රීය DataClean දායකත්වයක් නැහැ — API සඳහා නවීකරණය කරන්න."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "යතුරේ මාසික පේළි කෝටාව ඉවරයි."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "බර ඇමතුම් ප්‍රමාණ සීමාව ඉක්මවනවා."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "බර කැඩිලා — rows හෝ csv_text යවන්න."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "ඔබේ DataClean යතුර සම්බන්ධ කරන්න"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API තමන්ගේ යතුර පාවිච්චි කරනවා (mdck_ න් පටන් ගන්නවා). ෆයිල් එන්ජිම හරහා යවන්න ඔබේ එක මෙතන අලවන්න: පෙරදසුන, බාගත හැකි සම්පූර්ණ පිරිසිදු කිරීම, අනුපිටපත් ස්කෑන් හා තනි නිවැරදි කිරීම් — හැම ඇමතුමක්ම ඔබේ යතුරේ මනිනවා."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "DataClean යතුරක් වගේ පේන්නේ නැහැ — mdck_ න් පටන් ගන්නවා."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "යතුර මේ පිටුවේ මතකයේ විතරයි තියෙන්නේ — කවදාවත් සුරකින්නේ නැහැ. යතුරක් ඕනද?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "කියවන්න බැරි අගයන් සුරකිනවා, කවදාවත් අනුමාන කරන්නේ නැහැ. භාවිතය යතුර අනුව මනිනවා, සීමා සරල 429 න් පිළිතුරු දෙනවා."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "යතුරක් ගන්න"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "කොන්සෝලයේ API යතුරක් නිකුත් කරන්න. වරක් පෙන්වනවා, හැෂ් කර සුරකිනවා, ඔබේ විෂය පථයට විතරයි."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "හැම ඇමතුමක්ම මනිනවා — ඇමතුම්, පේළි, යතුර හා අන්ත ලක්ෂ්‍යය අනුව — කොන්සෝල භාවිත පිටුවේ."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "තාවකාලික මිල — අවසන් මිල තීරණය කරලා නැහැ."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "පස්සේ හැම අමතර 1,000 පේළියකටම {{price}}"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "දෙපැත්තම ආවරණය කරන මාසික මිල. DataClean අද පාවිච්චියට සූදානම්."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "කැසිය පරීක්ෂණ ආකාරයේ — කිසිවක් අල්ලාගන්නේ නැහැ."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean Mind at Ease Solutions හි කොටසක්. ඩෙමෝව කිසිවක් සුරකින්නේ නැහැ; දායකත්ව Stripe බිල් කරනවා."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "මේ විෂය පථයට සම්පූර්ණ DataClean API — පිරිසිදු කිරීම, අනුපිටපත් ඉවත් කිරීම හා සාමාන්‍යකරණය, යතුර අනුව මැන, හැම වෙනසක්ම පැහැදිලි කරලා."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "ඔබේ ලැයිස්තුවලට පොඩි මායාවක් දෙන්න"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Stripe ඔබේ ගෙවීම තහවුරු කරන මොහොතේ අගුළු ඇරෙන දායකත්වයක් — සැකසුම් ඇමතුම් නැහැ, බලා ඉන්න කාමරයක් නැහැ."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "සැලැස්මක් තෝරන්න"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "ගෙවීම"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "සූදානම්"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "ඔබේ ගෙවීම අමතනවා…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "මාර්ගගත කැසිය තවම ඇරිලා නැහැ"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean සූදානම් — මේ විෂය පථයේ ගෙවීම් යතුර විතරයි තවම හැරිලා නැත්තේ. මෙතන ඔබට කිසිවක් බිල් කරන්න බැහැ වෙන දෙයක් රඟපාන්නේ නැහැ."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean මේ විෂය පථයට දැනටමත් ඇරිලා"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "ඔබේ දායකත්වය {{status}}. යතුරක් නිකුත් කර භාවිතය බලන්න කොන්සෝලය අරින්න."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "DataClean කොන්සෝලය අරින්න"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "ස්ටුඩියෝව අරින්න"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ මාසය"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "ඉක්මනින්"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "දැන් තියෙනවා"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "නිරීක්ෂණය, ආරක්ෂාව හා ස්වයංක්‍රීය නිවැරදි කිරීම් — නිකුත් දිනයේ විකිණීමට."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "විෂය පථය කළමනාකරණය කරන හැම ලැයිස්තුවටම පිරිසිදු කිරීම, අනුපිටපත් ඉවත් කිරීම හා සාමාන්‍යකරණය."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "ආරක්ෂා දෙකක්, මිල එකක් — Empire Security Suite සමඟ පැකේජය ඇරෙනවා."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / මාසය ඔබ ඉතිරි කරනවා"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} වෙන්ව"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "තෝරන ලද"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "ගෙවීමට ඉදිරියට"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "ආරක්ෂිත කැසියක් පටන් ගන්නවා…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "කැසිය පටන් ගත්තේ නැහැ — ආයෙ උත්සාහ කරන්න."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "ගෙවීම් Stripe හරහා යනවා — ඔබේ කාඩ්පත අපේ සේවාදායක ස්පර්ශ කරන්නේ කවදාවත් නැහැ"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "කැමති වෙලාවක අවලංගු කරන්න — ගෙවූ මාසය අවසන් වනතුරු ප්‍රවේශය"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "ඔබේ ලැයිස්තු ඔබේම තියෙනවා — කැමති වෙලාවක දත්ත මකන්න"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "පරීක්ෂණ ආකාරය — සැබෑ අල්ලා ගැනීමක් නැහැ"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "ඇතුළේ — DataClean ට සාදරයෙන් පිළිගනිමු"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ඔබේ ගෙවීම තහවුරු කළා. තහවුරුව ආවම විෂය පථ ප්‍රවේශය ඇරෙනවා — සාමාන්‍යයෙන් තත්පර ඇතුළේ."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean මේ විෂය පථයේ දැන් සක්‍රීයයි. යතුරක් නිකුත් කර පාවිච්චි කරන්න."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "තවම Stripe සමඟ තහවුරු කරනවා — පිටුව තනියම ආයෙ පරීක්ෂා කරනවා, නැත්නම් නැවුම් කරන්න."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "තත්ත්වය නැවුම් කරන්න"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "වියදමක් නැහැ, තරහක් නැහැ"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "ගෙවීමට කලින් කැසිය අවලංගු කළා. ඔබේ සැලැස්ම සූදානම් වුණාම මෙතන තියෙනවා."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "සැලසුම්වලට ආපසු"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "පාරේ තව ආරක්ෂාවක්"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite නිකුත් දිනයේ Empire Digital Data Clean සමඟ පැකේජයට එකතු වෙනවා — සාමාජිකයන් වෙන්ව මිලදී ගැනීමට සාපේක්ෂව මාසයට {{amount}} ඉතිරි කරනවා."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "එකතු වෙන්න නොමිලේ තෑගි දෙකක් ගන්න — සදාකල් ඔබේ, සැලැස්මක් ඕන නැහැ. නියම ෆයිල් එකක් පිරිසිදු කර මුල් කාර්තු ඇස්තමේන්තුව ලිඛිතව ගන්න."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "අවුරුද්දේ කොතනද ඉන්නේ කියන්න බදු එන්ජිම මුල් කාර්තු ඇස්තමේන්තුව ලියනවා — එකතුව, බෙදීම, ගෙවීම් කාලසටහන හා සංඛ්‍යා පිටුපස වැඩ පත්‍රිකා. ඇස්තමේන්තු විතරයි; කවදාවත් කිසිවක් ප්‍රකාශ කරන්නේ නැහැ."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "මේ අවුරුද්දේ මෙතෙක් ශුද්ධ ලාභය ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "W-2 වැටුප, තියෙනවා නම් ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "කලින් කළ ඇස්තමේන්තු ගෙවීම් ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "{{state}} බදු මොඩියුලය තවම හැදිලා නැහැ — ඔබේ ඇස්තමේන්තුව ෆෙඩරල් බද්ද විතරයි ආවරණය කරන්නේ පැහැදිලිව කියනවා. ප්‍රාන්ත කොටස $0 කියලා කවදාවත් කියන්නේ නැහැ."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "කාර්තු ගෙවීම් කාලසටහන"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "ආරක්ෂිත වරාය වාර්ෂික ගෙවීම"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "තෑග්ග කාඩ්පතත් එක්ක එනවා"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "ෆයිල් පිරිසිදු කිරීම හැමෝටම ලැබෙනවා — කාඩ්පත කවදාවත් නැහැ. ලිඛිත බදු ඇස්තමේන්තුව කාඩ්පත් opt-in එක්ක එනවා: කාඩ්පතට යන්න, තෑග්ග අගුළු ඇරෙනවා, මුල් ගෙවූ මාසය බාගය හා මුල් දවසේ ඉඳන් නිර්දේශ ප්‍රවේශය. අත්හදා බැලීමේ වියදමක් නැහැ; ඉවර වීමට කලින් අවලංගු කරන්න, කවදාවත් බිල් වෙන්නේ නැහැ."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "වරකට ප්‍රශ්නයක්, සරල භාෂාවෙන් — මඟපෙන්වන්නා එකම පිරික්සුම් ලැයිස්තුව කතා කර පුරවනවා. සැකසුමෙන් පිටත බදු/නීති ප්‍රශ්න මිනිහෙකුට යනවා, කවදාවත් ක්ෂණිකව නිර්මාණය කරන්නේ නැහැ."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} ඔබේ සබැඳිය බෙදාගන්න. එතනින් ඇවිත් ගෙවන ගනුදෙනුකරු ඔබේ නිර්දේශය — නියමට ගෙවූ ප්‍රතිශතය අවුරුදු තුනක් දක්වා උපයන්න."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "මුල් ගෙවන නිර්දේශ තුන තවම සල්ලි ගේන්නේ නැහැ — නමුත් තුන්වෙනියා නොමිලේ මාසයක් දෙනවා. හතරවෙනි ගෙවන්නා ගෙව්වම සුදුසුකම් ලබනවා, එදා ඉඳන් හැමෝගෙන්ම උපයනවා. සුදුසුකම් දිනයේ ඉඳන් කොමිස්; කලින් ගෙවීම් ගණන් ගන්නේ නැහැ — ආපස්සට කිසිවක් නැහැ. මුල් හතරේ ඔරලෝසු සුදුසුකම් දිනයේ පටන් ගන්නවා; පසු ඒවගේ මුල් ගෙවීමේදී. සුදුසුකම් මාසය සම්පූර්ණයෙන් ගණන් කරනවා."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "තවම නැහැ — ගෙවන්නන් {{goal}} න් {{count}}."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "නොමිලේ මාසය උපයා ගත්තා: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "නිර්දේශයට මොනවද උපයන්නේ"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "ගෙවූ දෙයින්"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "අවම {{threshold}} සක්‍රීය ගෙවන්නන් ඉන්නකොට ගෙනා නිර්දේශවලට විතරයි. ගණන අඩු වුණත් හතරවෙනි අවුරුද්ද සදාකල් තියාගන්නවා; සීමාවට අඩුවෙන් වැටුණොත් අලුත් ඒවා නවත්වීමට කලින් නැගිටින්න {{grace}} මාස තියෙනවා."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "නියමට එකතු කළ සල්ලිවලින් විතරයි උපයන්නේ — ඉන්වොයිස්වලින් හෝ පොරොන්දුවලින් කවදාවත් නැහැ. ආපසු/chargeback දී කොමිසම නිවැරදි කරනවා හෝ ආපසු දෙනවා; ඔබට ගෙවලා තියෙනවා නම් ඊළඟ ගෙවීමේ සෘණ ගැලපීමක් ලෙස ආපසු එනවා. නිර්දේශය ගෙවන තාක් ඔබේ කොමිසම ජීවත් වෙනවා: අවලංගු කිරීමේදී නවතිනවා; ඔරලෝසුව දුවද්දී ආපසු ආවොත් නැවතුණු තැනින් ඉදිරියට යනවා — ඔරලෝසුව කවදාවත් ආපසු පටන් ගන්නේ නැහැ."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "දැන් {{rate}} උපයනවා"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "ඉපයීම දින {{days}} කට පස්සේ ගෙවිය හැකි වෙනවා, ගෙවීම් මාසික."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "ගෙවීම් රේල් තවම ඇරිලා නැහැ — රේල් (බැංකු මාරුව හෝ Stripe) සම්බන්ධ කරලා නැහැ, ඒ නිසා අද කිසිවක් යවන්නේ නැහැ. ඔබේ ඉපයීම එකතු වෙලා උඩ කාලසටහන අනුව ගෙවිය හැකි වෙනවා; රේල් සම්බන්ධ කළාම අංශය ක්‍රම නම් කරනවා."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "උපයා ගත් {{earned}} · ගෙවිය හැකි {{payable}} · ගෙවූ {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "ස්වයං නිර්දේශය ගණන් ගන්නේ නැහැ, එක ගෙවීමක් කවදාවත් දෙගුණයක් උපයන්නේ නැහැ. තහවුරු කළ අනිසි භාවිතය — වැඩසටහන රවටන්න අනුපිටපත් ගිණුම් ඇතුළුව — ඔබව වැඩසටහනෙන් ඉවත් කරනවා: පළමුව මාස තුනක්, දෙවෙනි සදාකල්. වැඩසටහනෙන් විතරයි — ඔබේ {{site}} ගිණුමෙන් කවදාවත් නොවේ."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "වේදිකා අක්තපත්‍ර"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "හැම නිෂ්පාදනයක්ම මේ සත්කාරකයාට නිර්දේශ ක්‍රියාකාරකම් වාර්තා කරන අක්තපත්‍ර. හැම එකක්ම මුළු නිෂ්පාදනයට කතා කරනවා, එක විෂය පථයකට නොවේ."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "වේදිකා අක්තපත්‍ර විෂය පථ හිමිකරුගේ."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "අක්තපත්‍ර නිකුත් කරන්න"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "වේදිකාව"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "ලේබලය"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "උදා. AI Office නිෂ්පාදනය"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(දිනවලින්) කල් ඉකුත් වෙනවා"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "අක්තපත්‍ර නිකුත් කරන්න"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "පවතින අක්තපත්‍ර"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "තවම වේදිකා අක්තපත්‍ර නැහැ."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "සේවාදායක ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "හැදුණා"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "කල් ඉකුත් වෙනවා"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "තත්ත්වය"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "අවසාන භාවිතය"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "මෙහෙයුම්"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "සක්‍රීයයි"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "අවලංගු කළ"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "කල් ඉකුත් වූ"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "කවදාවත් නැහැ"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} මඟින්"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "කරකවන්න"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "අවලංගු කරන්න"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "මේ අක්තපත්‍ර කරකවනවද? පරණ අගය වහාම නවතිනවා, අලුත් එක වරක් විතරයි පෙන්වන්නේ."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "මේ අක්තපත්‍ර අවලංගු කරනවද? ඒවා පාවිච්චි කරන නිෂ්පාදනය වහාම සමමුහුර්ත කිරීම නවත්වනවා. ආපසු හැරවිය නොහැකියි."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "ඔබේ අලුත් අක්තපත්‍ර — දැන් පිටපත් කරන්න"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "ඔබේ කරකැවූ අක්තපත්‍ර — දැන් පිටපත් කරන්න"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "සම්පූර්ණ අක්තපත්‍ර පෙන්වන එකම මොහොත. හැෂ් කර සුරකිනවා, ආයෙ කවදාවත් පෙන්වන්නේ නැහැ — දැන් පිටපත් කර නිෂ්පාදන සැකසුම්වල සුරකින්න."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "පිටපත් කරන්න"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "පිටපත් කළා"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "සූදානම්"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "අක්තපත්‍ර නිකුත් කළා"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "අක්තපත්‍ර කරකැව්වා"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "අක්තපත්‍ර අවලංගු කළා"
     }
   }
 }
