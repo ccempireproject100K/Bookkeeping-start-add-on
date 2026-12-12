@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "ເວລາເວົ້າທ່ານເວົ້າໄດ້: ຖັດໄປ · ຂ້າມ · ກັບ · ຢຸດ.",
+  "dictation.denied": "ໄມໂຄຣໂຟນຕິດ ດັ່ງນັ້ນຂຽນ. ເພື່ອໃຊ້ສຽງ ອະນຸຍາດໄມໂຄຣໂຟນໃນຕັ້ງຄ່າ browser.",
+  "dictation.error": "ບັນທຶກສຽງຢຸດ. ລອງໃໝ່ຫຼືຂຽນ.",
+  "dictation.fillByTalking": "ຕື່ມໂດຍເວົ້າ",
+  "dictation.langError": "browser ບໍ່ໄດ້ຍິນພາສານີ້. ຕື່ມສຽງຢຸດ — ປ່ຽນພາສາໜ້າຫຼືສືບຕໍ່ຂຽນ.",
+  "dictation.listening": "ກຳລັງຟັງ… ເວົ້າດຽວນີ້",
+  "dictation.privacy": "browser ທ່ານ (Apple ຫຼື Google) ປ່ຽນສຽງເປັນຂໍ້ຄວາມ. Mind at Ease Solutions ຮັບພຽງຂໍ້ຄວາມທ່ານຮັກສາ.",
+  "dictation.stop": "ຢຸດ",
+  "dictation.tapToTalk": "ແຕະເພື່ອເວົ້າ",
+  "dictation.unsupported": "browser ນີ້ບໍ່ມີບັນທຶກສຽງ. ຂຽນຫຼືໃຊ້ປຸ່ມໄມໂຄຣໂຟນແປ້ນພິມໂທລະສັບ.",
+  "dictation.walkDone": "ພ້ອມ — ກວດທັງໝົດແລະກົດປຸ່ມຂ້າງລຸ່ມເພື່ອສຳເລັດ. ບໍ່ມີສົ່ງ.",
+  "dictation.walkPrompt": "{{label}} — ເວົ້າດຽວນີ້ຫຼືເວົ້າ “ຖັດໄປ” ເພື່ອຂ້າມ.",
+  "dictation.walkStopped": "ຕື່ມສຽງຢຸດ. ບໍ່ມີສົ່ງ — ກວດແບບຟອມແລະສຳເລັດເອງດ້ວຍປຸ່ມ.",
+  "dictation.browserNote": "ບັນທຶກສຽງຈາກ browser — ເຮັດວຽກໃນ Chrome ແລະ Edge ອາດຕ່າງໃນ Safari ບໍ່ມີໃນ Firefox. ຂຽນເຮັດວຽກສະເໝີ.",
+  "dictation.browserNoteService": "ບັນທຶກສຽງເຮັດວຽກໃນ Chrome Edge ແລະ Firefox ອາດຕ່າງໃນ Safari. ຂຽນເຮັດວຽກສະເໝີ.",
+  "dictation.privacyService": "ສຽງທ່ານໄປບໍລິການສຽງພວກເຮົາ (Cloudflare) ແລະກາຍເປັນຂໍ້ຄວາມ. ເວັບນີ້ບໍ່ບັນທຶກສິ່ງທ່ານເວົ້າ."
+}

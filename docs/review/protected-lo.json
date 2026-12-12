@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "ນັກບັນຊີ / ພາສີ pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "ຕັ້ງລະຫັດຜ່ານໃໝ່"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "ປ້ອນອີເມວບັນຊີທ່ານ ພວກເຮົາຈະສົ່ງລິງລະຫັດຜ່ານໃໝ່."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "ອີເມວ"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "ສົ່ງລິງໃຫ້ຂ້ອຍ"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "ກຳລັງສົ່ງ…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "ກວດກ່ອງຮັບທ່ານ"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "ຖ້າມີບັນຊີສຳລັບອີເມວນີ້ ລິງກຳລັງມາ. ໃຊ້ໄດ້ 1 ຊົ່ວໂມງ."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "ກັບຄືນເຂົ້າສູ່ລະບົບ"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "ປ້ອນທີ່ຢູ່ອີເມວທ່ານ"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "ຕັ້ງລະຫັດຜ່ານໃໝ່"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "ເລືອກລະຫັດຜ່ານໃໝ່ສຳລັບບັນຊີທ່ານ."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "ລະຫັດຜ່ານໃໝ່"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "ຢືນຢັນລະຫັດຜ່ານໃໝ່"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 ໂຕອັກສອນຫຼືຫຼາຍກວ່າ."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "ປັບປຸງລະຫັດຜ່ານ"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "ກຳລັງປັບປຸງ…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "ລະຫັດຜ່ານບໍ່ກົງກັນ."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "ລະຫັດຜ່ານຕ້ອງການຢ່າງໜ້ອຍ 12 ໂຕອັກສອນ."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "ລະຫັດຜ່ານປັບປຸງແລ້ວ"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "ລະຫັດຜ່ານທ່ານປ່ຽນ ວົງຈອນອື່ນອອກ. ເຂົ້າສູ່ລະບົບດ້ວຍລະຫັດຜ່ານໃໝ່."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "ສືບຕໍ່ເຂົ້າສູ່ລະບົບ"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "ລິງບໍ່ຖືກຕ້ອງ"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "ລິງບໍ່ຖືກຕ້ອງ ໝົດອາຍຸຫຼືໃຊ້ແລ້ວ. ຂໍໃໝ່ແລະລອງໃໝ່."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "ຂໍລິງໃໝ່"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "ລິງກຳລັງກວດ…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "ຕິດຕາມເງິນເດືອນ:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "ແອັບຄຳນວນຫັກຈິງ 2026 (ສະຫະພັນ Pub 15-T ຈາກ W-4 ພະນັກງານແຕ່ລະຄົນ FICA ກັບເພດານນຳໃຊ້ ຕາຕະລາງ CA ແລະ NY) ຕິດຕາມພັນທະພາສີແຕ່ລະອັນກັບກຳນົດມັນ ແລະ ກະກຽມເອກະສານເຮັດວຽກ 941/940/W-2. ບໍ່ຈ່າຍເງິນເດືອນພະນັກງານ ບໍ່ເກັບແລະບໍ່ຍື່ນພາສີ — ຈ່າຍເອງຈາກລາຍການພັນທະ ຈຳນວນແລະວັນທີຖືກຕ້ອງ."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "ພັນທະ"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "ອົງການ"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "ກຳນົດ"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "ໝາຍເປັນຈ່າຍ"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "ລວມສະສົມ (ຕິດໜີ້ອົງການ)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "ການຈ່າຍທີ່ບັນທຶກແຕ່ລະຄັ້ງວາງພັນທະພາສີມັນທີ່ນີ້ກັບກຳນົດມັນ. ຈ່າຍອົງການແຕ່ລະອັນເອງ (EFTPS / EDD / ປະຕູລັດ) ແລະ ໝາຍແຖວ. ແອັບບໍ່ເຄີຍຍ້າຍເງິນ."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "ຖອນການຈ່າຍຄືນ"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "ການຈ່າຍຖອນຄືນ (ບັນທຶກຊົດເຊີຍບັນທຶກ)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "ຄ່າໃຊ້ຈ່າຍນາຍຈ້າງລວມ"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "ເອກະສານເຮັດວຽກ (ກະກຽມເທົ່ານັ້ນ — ບໍ່ຍື່ນທີ່ນີ້)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "ໂປຣໄຟລ໌ພາສີພະນັກງານ"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "ລັດເຮັດວຽກ"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "ສະຖານະພາສີ"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "ຜູ້ອາໄສ W-4 $/ປີ"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "ລາຍຮັບອື່ນ W-4 $/ປີ"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "ຫັກລົບ W-4 $/ປີ"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "ຫັກເພີ່ມ W-4 $/ໄລຍະ"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "ວຽກຫຼາຍກວ່າໜຶ່ງ (W-4 ຂັ້ນ 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 ໃນໄຟລ໌"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "ຍົກເວັ້ນລັດ"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "ຍົກເວັ້ນຫັກລົບລັດ (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "ພະແນກ"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "ມື້ຈ່າຍ"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "ອັດຕາ SUTA: CA 3,4% ແລະ NY 4,1% (ມາດຕະຖານນາຍຈ້າງໃໝ່) ໃນ; ລັດອື່ນຕ້ອງການອັດຕາຜ່ານ API ບໍ່ດັ່ງນັ້ນສະແດງ NOT_IMPLEMENTED — ບໍ່ມີສູນເຊື່ອງ."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "ຮັກສາຄ່າບັນທຶກທີ່ເຫຼືອ; ຊ່ອງຫວ່າງຕື່ມຈາກບັນທຶກອື່ນ. ບັນທຶກລວມຮັກສາ (ບໍ່ລຶບ) ແລະ ກັບຄືນໄດ້ຈາກປະຫວັດລວມ."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "ກະແຈ API ການໃຊ້ແລະເອກະສານສຳລັບ API ທຳຄວາມສະອາດຂໍ້ມູນເອກະລາດ — ເຄື່ອງດຽວກັບຄອນໂຊນ ຜ່ານ HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "ກະແຈ API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "ອອກກະແຈໃໝ່"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "ສ້າງກະແຈ"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "ຍັງບໍ່ມີກະແຈ API. ອອກອັນໜຶ່ງຂ້າງເທິງເພື່ອເອີ້ນ API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "ລຶບກະແຈນີ້?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "ການໂທກັບກະແຈນີ້ຢຸດທັນທີ. ກັບຄືນບໍ່ໄດ້."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "ລຶບກະແຈ"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "ກະແຈລຶບແລ້ວ"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "ກະແຈ API ໃໝ່ທ່ານ"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "ຄັດລອກດຽວນີ້ — ກະແຈເຕັມສະແດງພຽງຄັ້ງນີ້ເພື່ອຄວາມປອດໄພທ່ານ ແລະ ບໍ່ຮັກສາເປັນຂໍ້ຄວາມແຈ້ງ."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "ການໃຊ້ປະກົດທີ່ນີ້ເມື່ອກະແຈໂທຄັ້ງທຳອິດມັນ."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "ຕາມກະແຈ"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "ສົ່ງກະແຈທ່ານກັບທຸກໂທ ເປັນຫົວ X-API-Key ຫຼື Bearer token. ກະແຈເຫັນພຽງຂອບເຂດມັນ — ຂອບເຂດຈາກກະແຈ ບໍ່ຈາກຄຳຂອ."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "ກະແຈ API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "ຂີດຈຳກັດຕາມກະແຈ. ໂທຈຳກັດຕອບ 429 ກັບຫົວ Retry-After ທຸກໂທ — ລວມປະຕິເສດ — ບັນທຶກໃນແຜ່ນການໃຊ້."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "ໃຊ້ກະແຈນີ້ ນັບຈາກບັນທຶກວັດ."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "ຕັ້ງຄ່າສະແດງແຜນແລະລາຄາ."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "ກະແຈຫາຍ ບໍ່ຮູ້ຫຼືລຶບ."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "ຂອບເຂດບໍ່ມີສະໝັກ DataClean ໃຊ້ງານ — ປັບໃໝ່ສຳລັບ API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "ໂຄວຕາແຖວປະຈຳເດືອນກະແຈໝົດ."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "ພາລະເກີນຂີດຈຳກັດຂະໜາດຕໍ່ໂທ."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "ພາລະເສຍ — ສົ່ງ rows ຫຼື csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "ເຊື່ອມກະແຈ DataClean ທ່ານ"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API ໃຊ້ກະແຈມັນ (ເລີ່ມ mdck_). ວາງຂອງທ່ານທີ່ນີ້ເພື່ອແລ່ນໄຟລ໌ຜ່ານເຄື່ອງ: ເບິ່ງຕົວຢ່າງ ທຳຄວາມສະອາດເຕັມດາວໂຫຼດໄດ້ ສະແກນຊ້ຳກັນແລະແກ້ດ່ຽວ — ທຸກໂທວັດເທິງກະແຈທ່ານ."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "ບໍ່ຄືກະແຈ DataClean — ເລີ່ມ mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "ກະແຈຢູ່ພຽງຄວາມຈຳໜ້ານີ້ — ບໍ່ຮັກສາ. ຕ້ອງການກະແຈ?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "ຄ່າອ່ານບໍ່ໄດ້ຮັກສາ ບໍ່ຄາດເດົາ. ໃຊ້ວັດຕາມກະແຈ ຂີດຈຳກັດຕອບ 429 ງ່າຍ."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "ເອົາກະແຈ"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "ອອກກະແຈ API ໃນຄອນໂຊນ. ສະແດງຄັ້ງດຽວ ຮັກສາ hash ພຽງຂອບເຂດທ່ານ."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "ທຸກໂທວັດ — ໂທ ແຖວ ຕາມກະແຈແລະຈຸດສິ້ນສຸດ — ໃນໜ້າໃຊ້ຄອນໂຊນ."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "ລາຄາຊົ່ວຄາວ — ລາຄາສຸດທ້າຍບໍ່ກຳນົດ."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "ຫຼັງ {{price}} ຕໍ່ 1,000 ແຖວເພີ່ມ"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "ລາຄາປະຈຳເດືອນຄຸມທັງສອງເຄິ່ງ. DataClean ພ້ອມໃຊ້ມື້ນີ້."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "ກາສາໂໝດທົດສອບ — ບໍ່ມີຖື."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean ສ່ວນ Mind at Ease Solutions. ສາທິດບໍ່ຮັກສາຫຍັງ; ສະໝັກຄິດໂດຍ Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API ເຕັມສຳລັບຂອບເຂດນີ້ — ທຳຄວາມສະອາດ ລຶບຊ້ຳກັນແລະປົກກະຕິ ວັດຕາມກະແຈ ທຸກການປ່ຽນແປງອະທິບາຍ."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "ໃຫ້ລາຍການທ່ານເວດມົນເລັກນ້ອຍ"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "ສະໝັກປົດລັອກເມື່ອ Stripe ຢືນຢັນຈ່າຍທ່ານ — ບໍ່ມີໂທຕັ້ງ ບໍ່ມີຫ້ອງລໍຖ້າ."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "ເລືອກແຜນ"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "ຈ່າຍ"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "ພ້ອມ"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "ກຳລັງເອີ້ນຈ່າຍທ່ານ…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "ກາສາອອນລາຍຍັງບໍ່ເປີດ"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean ພ້ອມ — ພຽງກະແຈຈ່າຍຂອບເຂດນີ້ຍັງບໍ່ຫັນ. ບໍ່ມີຄິດທ່ານທີ່ນີ້ແລະບໍ່ແປງອື່ນ."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean ເປີດແລ້ວສຳລັບຂອບເຂດນີ້"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "ສະໝັກທ່ານ {{status}}. ເປີດຄອນໂຊນເພື່ອອອກກະແຈແລະເບິ່ງໃຊ້."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "ເປີດຄອນໂຊນ DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "ເປີດສະຕູດິໂອ"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ ເດືອນ"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "ໄວໆນີ້"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "ມີດຽວນີ້"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "ຕິດຕາມ ປົກປ້ອງແລະແກ້ອັດຕະໂນມັດ — ຂາຍວັນອອກ."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "ທຳຄວາມສະອາດ ລຶບຊ້ຳກັນແລະປົກກະຕິສຳລັບທຸກລາຍການຂອບເຂດຈັດການ."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "ປົກປ້ອງສອງ ລາຄາໜຶ່ງ — ຊຸດລວມກັບ Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / ເດືອນທ່ານປະຢັດ"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} ແຍກ"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "ເລືອກ"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "ສືບຕໍ່ຈ່າຍ"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "ເລີ່ມກາສາປອດໄພ…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "ກາສາບໍ່ເລີ່ມ — ລອງໃໝ່."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "ຈ່າຍຜ່ານ Stripe — ບັດທ່ານບໍ່ແຕະເຊີບເວີພວກເຮົາ"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "ຍົກເລິກເມື່ອຕ້ອງການ — ເຂົ້າເຖິງທ້າຍເດືອນຈ່າຍ"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "ລາຍການທ່ານຍັງຂອງທ່ານ — ລຶບຂໍ້ມູນເມື່ອຕ້ອງການ"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "ໂໝດທົດສອບ — ບໍ່ມີຖືຈິງ"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "ທ່ານຢູ່ຂ້າງໃນ — ຍິນດີຕ້ອນຮັບ DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe ຢືນຢັນຈ່າຍທ່ານ. ເຂົ້າຂອບເຂດເປີດເມື່ອຢືນຢັນມາ — ປົກກະຕິວິນາທີ."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean ໃຊ້ງານດຽວນີ້ໃນຂອບເຂດນີ້. ອອກກະແຈແລະໃຊ້ມັນ."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "ຍັງຢືນຢັນກັບ Stripe — ໜ້າເອງກວດຄືນ ຫຼືໂຫຼດໃໝ່."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "ໂຫຼດສະຖານະໃໝ່"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "ບໍ່ມີຄ່າ ບໍ່ມີຄຽດ"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "ກາສາຍົກເລິກກ່ອນຈ່າຍ. ແຜນທ່ານຢູ່ທີ່ນີ້ເມື່ອພ້ອມ."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "ກັບຄືນແຜນ"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "ປົກປ້ອງອື່ນອີກຕາມທາງ"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite ເຂົ້າຊຸດກັບ Empire Digital Data Clean ວັນອອກ — ສະມາຊິກປະຢັດ {{amount}} ຕໍ່ເດືອນທຽບຊື້ແຍກ."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "ເອົາຂອງຂວັນຟຣີສອງເພື່ອເຂົ້າຮ່ວມ — ຂອງທ່ານຕະຫຼອດໄປ ບໍ່ຕ້ອງແຜນ. ທຳຄວາມສະອາດໄຟລ໌ຈິງໜຶ່ງແລະໄດ້ຄາດຄະເນໄຕມາດທຳອິດທ່ານເປັນລາຍລັກອັກສອນ."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "ບອກຢູ່ໃສໃນປີແລະເຄື່ອງພາສີຈະຂຽນຄາດຄະເນໄຕມາດທຳອິດທ່ານ — ລວມ ແບ່ງ ຕາຕະລາງຈ່າຍແລະເອກະສານເຮັດວຽກຫຼັງຕົວເລກ. ຄາດຄະເນເທົ່ານັ້ນ; ພວກເຮົາບໍ່ຍື່ນຫຍັງ."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "ກຳໄລສຸດທິປີນີ້ຮອດດຽວນີ້ ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "ເງິນເດືອນ W-2 ຖ້າມີ ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "ຈ່າຍຄາດຄະເນເຮັດແລ້ວ ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "ໂມດູນພາສີ {{state}} ຍັງບໍ່ສ້າງ — ຄາດຄະເນທ່ານຄຸມພຽງພາສີສະຫະພັນແລະເວົ້າຊັດ. ບໍ່ອ້າງສ່ວນລັດ $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "ຕາຕະລາງຈ່າຍໄຕມາດ"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "ຈ່າຍປະຈຳປີບ່ອນປອດໄພ"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "ຂອງຂວັນມາກັບບັດ"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "ທຳຄວາມສະອາດໄຟລ໌ທຸກຄົນໄດ້ — ບັດບໍ່ເຄີຍ. ຄາດຄະເນພາສີລາຍລັກອັກສອນມາກັບ opt-in ບັດ: ໄປບັດ ຂອງຂວັນປົດລັອກ ເດືອນຈ່າຍທຳອິດຄຶ່ງແລະເຂົ້າແນະນຳຈາກມື້ທຳອິດ. ບໍ່ມີຄ່າທົດລອງ; ຍົກເລິກກ່ອນຈົບ ບໍ່ຄິດ."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "ຄຳຖາມໜຶ່ງຕໍ່ຄັ້ງ ໃນພາສາງ່າຍ — ຄູ່ມືຕື່ມບັນຊີກວດດຽວກັນໂດຍເວົ້າ. ຄຳຖາມພາສີ/ກົດໝາຍນອກຕັ້ງຫາຄົນ ບໍ່ສ້າງດ່ວນ."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} ແບ່ງປັນລິງທ່ານ. ລູກຄ້າມາຈາກບ່ອນນັ້ນແລະຈ່າຍແມ່ນການແນະນຳທ່ານ — ຫາເປີເຊັນຈິງຈ່າຍ ເຖິງສາມປີ."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "ແນະນຳຈ່າຍສາມທຳອິດທ່ານຍັງບໍ່ນຳເງິນ — ແຕ່ທີສາມໃຫ້ເດືອນຟຣີ. ເມື່ອຈ່າຍທີສີ່ຈ່າຍ ທ່ານມີສິດ ຈາກມື້ນັ້ນຫາຈາກທຸກຄົນ. ຄ່ານາຍໜ້າຈາກມື້ມີສິດ; ຈ່າຍກ່ອນບໍ່ນັບ — ບໍ່ມີຫຼັງ. ໂມງສີ່ທຳອິດເລີ່ມມື້ມີສິດ; ຫຼັງຢູ່ຈ່າຍທຳອິດມັນ. ເດືອນມີສິດນັບເຕັມ."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "ຍັງບໍ່ — {{count}} ໃນ {{goal}} ຈ່າຍ."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "ເດືອນຟຣີໄດ້: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "ຫຍັງທ່ານຫາໃນແນະນຳ"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "ຈາກຈ່າຍ"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "ສຳລັບແນະນຳນຳເມື່ອມີຢ່າງໜ້ອຍ {{threshold}} ຈ່າຍໃຊ້ງານ. ຮັກສາປີທີສີ່ຕະຫຼອດໄປທັງໆຈຳນວນຕົກ; ຖ້າຕົກຕ່ຳກວ່າເກນ ມີ {{grace}} ເດືອນຂຶ້ນກ່ອນໃໝ່ຢຸດ."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "ທ່ານຫາພຽງເງິນເກັບຈິງ — ບໍ່ຈາກໃບບິນຫຼືສັນຍາ. ຄືນເງິນ/chargeback ຄ່ານາຍໜ້າແກ້ຫຼືຄືນ; ຖ້າຈ່າຍທ່ານແລ້ວ ຄືນເປັນປັບລົບໃນຈ່າຍຖັດໄປທ່ານ. ຄ່ານາຍໜ້າທ່ານຢູ່ເມື່ອແນະນຳຈ່າຍ: ຢຸດເມື່ອຍົກເລິກ; ຖ້າກັບເມື່ອໂມງແລ່ນ ສືບບ່ອນຢຸດ — ໂມງບໍ່ເລີ່ມໃໝ່."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "ທ່ານຫາດຽວນີ້ {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "ລາຍໄດ້ກາຍຈ່າຍໄດ້ {{days}} ມື້ຫຼັງ ຈ່າຍປະຈຳເດືອນ."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "ເສັ້ນທາງຈ່າຍຍັງບໍ່ເປີດ — ເສັ້ນທາງ (ໂອນທະນາຄານຫຼື Stripe) ບໍ່ເຊື່ອມ ດັ່ງນັ້ນບໍ່ສົ່ງມື້ນີ້. ລາຍໄດ້ທ່ານສະສົມແລະກາຍຈ່າຍໄດ້ຕາມຕາຕະລາງຂ້າງເທິງ; ພາກຈະຕັ້ງຊື່ວິທີເມື່ອເສັ້ນທາງເຊື່ອມ."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "ຫາໄດ້ {{earned}} · ຈ່າຍໄດ້ {{payable}} · ຈ່າຍ {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "ແນະນຳຕົນເອງບໍ່ນັບ ຈ່າຍໜຶ່ງບໍ່ຫາສອງເທົ່າ. ລ່ວງລະເມີດຢືນຢັນ — ລວມບັນຊີຊ້ຳເພື່ອຫຼອກໂປຣແກຣມ — ເອົາທ່ານຈາກໂປຣແກຣມ: ທຳອິດສາມເດືອນ ທີສອງຕະຫຼອດໄປ. ຈາກໂປຣແກຣມເທົ່ານັ້ນ — ບໍ່ຈາກບັນຊີ {{site}} ທ່ານ."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "ຂໍ້ມູນປະຈຳຕົວແພລດຟອມ"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "ຂໍ້ມູນປະຈຳຕົວເພື່ອຜະລິດຕະພັນແຕ່ລະອັນລາຍງານກິດຈະກຳແນະນຳຫາໂຮສນີ້. ແຕ່ລະອັນເວົ້າສຳລັບຜະລິດຕະພັນທັງໝົດ ບໍ່ຂອບເຂດໜຶ່ງ."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "ຂໍ້ມູນປະຈຳຕົວແພລດຟອມຂອງຂອງເຈົ້າຂອບເຂດ."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "ອອກຂໍ້ມູນປະຈຳຕົວ"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "ແພລດຟອມ"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "ປ້າຍ"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "ຕົວຢ່າງ AI Office ການຜະລິດ"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "ໝົດ (ມື້)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "ອອກຂໍ້ມູນປະຈຳຕົວ"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "ຂໍ້ມູນປະຈຳຕົວມີ"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "ຍັງບໍ່ມີຂໍ້ມູນປະຈຳຕົວແພລດຟອມ."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID ລູກຄ້າ"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "ສ້າງ"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "ໝົດ"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "ສະຖານະ"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "ໃຊ້ຫຼ້າສຸດ"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "ດຳເນີນການ"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "ໃຊ້ງານ"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "ຍົກເລີກ"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "ໝົດ"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "ບໍ່ເຄີຍ"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "ໂດຍ {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "ໝຸນ"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "ຍົກເລີກ"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "ໝຸນຂໍ້ມູນປະຈຳຕົວນີ້? ຄ່າເກົ່າຢຸດທັນທີ ໃໝ່ສະແດງຄັ້ງດຽວ."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "ຍົກເລີກຂໍ້ມູນປະຈຳຕົວນີ້? ຜະລິດຕະພັນໃຊ້ມັນຢຸດ sync ທັນທີ. ກັບຄືນບໍ່ໄດ້."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "ຂໍ້ມູນປະຈຳຕົວໃໝ່ທ່ານ — ຄັດລອກດຽວນີ້"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "ຂໍ້ມູນປະຈຳຕົວໝຸນທ່ານ — ຄັດລອກດຽວນີ້"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "ເວລາດຽວສະແດງຂໍ້ມູນປະຈຳຕົວເຕັມ. ຮັກສາ hash ບໍ່ສະແດງຄືນ — ຄັດລອກດຽວນີ້ແລະຮັກສາໃນຕັ້ງຄ່າຜະລິດຕະພັນ."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "ຄັດລອກ"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "ຄັດລອກແລ້ວ"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "ພ້ອມ"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "ຂໍ້ມູນປະຈຳຕົວອອກ"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "ຂໍ້ມູນປະຈຳຕົວໝຸນ"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "ຂໍ້ມູນປະຈຳຕົວລຶບ"
     }
   }
 }
