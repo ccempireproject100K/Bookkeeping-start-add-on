@@ -1,0 +1,18 @@
+{
+  "dictation.commandsHint": "ពេលនិយាយអ្នកអាចនិយាយ: បន្ទាប់ · រំលង · ថយ · ឈប់។",
+  "dictation.denied": "មីក្រូហ្វូនជាប់ ដូច្នេះសរសេរ។ ដើម្បីប្រើសំឡេង អនុញ្ញាតមីក្រូហ្វូនក្នុងការកំណត់ browser។",
+  "dictation.error": "ថតសំឡេងឈប់។ សាកល្បងម្តងទៀតឬសរសេរ។",
+  "dictation.fillByTalking": "បំពេញដោយនិយាយ",
+  "dictation.langError": "browser មិនឮភាសានេះ។ បំពេញសំឡេងឈប់ — ប្តូរភាសាទំព័រឬបន្តសរសេរ។",
+  "dictation.listening": "កំពុងស្តាប់… និយាយឥឡូវ",
+  "dictation.privacy": "browser អ្នក (Apple ឬ Google) ប្តូរសំឡេងជាអត្ថបទ។ Mind at Ease Solutions ទទួលតែអត្ថបទអ្នករក្សា។",
+  "dictation.stop": "ឈប់",
+  "dictation.tapToTalk": "ប៉ះដើម្បីនិយាយ",
+  "dictation.unsupported": "browser នេះគ្មានថតសំឡេង។ សរសេរឬប្រើប៊ូតុងមីក្រូហ្វូនក្តារចុចទូរស័ព្ទ។",
+  "dictation.walkDone": "រួចរាល់ — ពិនិត្យទាំងអស់និងចុចប៊ូតុងខាងក្រោមដើម្បីបញ្ចប់។ គ្មានផ្ញើ។",
+  "dictation.walkPrompt": "{{label}} — និយាយឥឡូវឬនិយាយ “បន្ទាប់” ដើម្បីរំលង។",
+  "dictation.walkStopped": "បំពេញសំឡេងឈប់។ គ្មានផ្ញើ — ពិនិត្យទម្រង់និងបញ្ចប់ខ្លួនឯងជាមួយប៊ូតុង។",
+  "dictation.browserNote": "ថតសំឡេងពី browser — ដំណើរការក្នុង Chrome និង Edge អាចខុសក្នុង Safari គ្មានក្នុង Firefox។ សរសេរតែងដំណើរការ។",
+  "dictation.browserNoteService": "ថតសំឡេងដំណើរការក្នុង Chrome Edge និង Firefox អាចខុសក្នុង Safari។ សរសេរតែងដំណើរការ។",
+  "dictation.privacyService": "សំឡេងអ្នកទៅសេវាសំឡេងយើង (Cloudflare) និងក្លាយជាអត្ថបទ។ គេហទំព័រនេះមិនថតអ្វីអ្នកនិយាយ។"
+}

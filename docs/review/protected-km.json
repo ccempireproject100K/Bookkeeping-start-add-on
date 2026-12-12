@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "គណនេយ្យករ / ពន្ធ pro"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "កំណត់ពាក្យសម្ងាត់ឡើងវិញ"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "បញ្ចូលអ៊ីមែលគណនីអ្នក យើងនឹងផ្ញើតំណពាក្យសម្ងាត់ថ្មី។"
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "អ៊ីមែល"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "ផ្ញើតំណឱ្យខ្ញុំ"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "កំពុងផ្ញើ…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "ពិនិត្យប្រអប់ទទួលអ្នក"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "បើមានគណនីសម្រាប់អ៊ីមែលនេះ តំណកំពុងមក។ មានសុពលភាព ១ ម៉ោង។"
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "ត្រឡប់ទៅចូល"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "បញ្ចូលអាសយដ្ឋានអ៊ីមែលអ្នក"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "កំណត់ពាក្យសម្ងាត់ថ្មី"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "ជ្រើសពាក្យសម្ងាត់ថ្មីសម្រាប់គណនីអ្នក។"
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "ពាក្យសម្ងាត់ថ្មី"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "បញ្ជាក់ពាក្យសម្ងាត់ថ្មី"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "១២ តួអក្សរឬច្រើន។"
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "ធ្វើបច្ចុប្បន្នភាពពាក្យសម្ងាត់"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "កំពុងធ្វើបច្ចុប្បន្នភាព…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "ពាក្យសម្ងាត់មិនត្រូវគ្នា។"
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "ពាក្យសម្ងាត់ត្រូវការយ៉ាងតិច ១២ តួអក្សរ។"
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "ពាក្យសម្ងាត់ធ្វើបច្ចុប្បន្នភាពហើយ"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "ពាក្យសម្ងាត់អ្នកផ្លាស់ប្តូរ វគ្គផ្សេងចេញ។ ចូលជាមួយពាក្យសម្ងាត់ថ្មី។"
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "បន្តទៅចូល"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "តំណមិនត្រឹមត្រូវ"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "តំណមិនត្រឹមត្រូវ ផុតកំណត់ឬប្រើរួច។ សុំថ្មីនិងសាកល្បងម្តងទៀត។"
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "សុំតំណថ្មី"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "តំណកំពុងត្រួតពិនិត្យ…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "តាមដានប្រាក់ខែ:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "កម្មវិធីគណនាកាត់ទុកពិត ២០២៦ (សហព័ន្ធ Pub 15-T ពី W-4 បុគ្គលិកម្នាក់ៗ FICA ជាមួយពិដានអនុវត្ត តារាង CA និង NY) តាមដានកាតព្វកិច្ចពន្ធម្នាក់ៗជាមួយពេលកំណត់វានិងរៀបចំសន្លឹកការងារ 941/940/W-2។ មិនបង់ប្រាក់ខែបុគ្គលិក មិនប្រមូលនិងមិនដាក់ពន្ធ — បង់ខ្លួនឯងពីបញ្ជីកាតព្វកិច្ច ចំនួននិងកាលបរិច្ឆេទត្រឹមត្រូវ។"
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "កាតព្វកិច្ច"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "អាជ្ញាធរ"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "ពេលកំណត់"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "សម្គាល់ជាបង់"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "សរុបប្រមូល (ជំពាក់អាជ្ញាធរ)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "រាល់ការបង់កត់ដាក់កាតព្វកិច្ចពន្ធវានៅទីនេះជាមួយពេលកំណត់វា។ បង់អាជ្ញាធរម្នាក់ៗខ្លួនឯង (EFTPS / EDD / វិបផតថលរដ្ឋ) និងសម្គាល់ជួរ។ កម្មវិធីមិនរើលុយឡើយ។"
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "ត្រឡប់ការបង់វិញ"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "ការបង់ត្រឡប់ (កំណត់ត្រាទូទាត់កត់)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "ថ្លៃនិយោជកសរុប"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "សន្លឹកការងារ (រៀបចំតែប៉ុណ្ណោះ — មិនដាក់នៅទីនេះឡើយ)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "ប្រវត្តិរូបពន្ធបុគ្គលិក"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "រដ្ឋការងារ"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "ស្ថានភាពពន្ធ"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "អ្នកពឹង W-4 $/ឆ្នាំ"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "ចំណូលផ្សេង W-4 $/ឆ្នាំ"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "កាត់ W-4 $/ឆ្នាំ"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "កាត់បន្ថែម W-4 $/រយៈពេល"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "ការងារច្រើនជាងមួយ (W-4 ជំហាន 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 ក្នុងឯកសារ"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "លើកលែងរដ្ឋ"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "លើកលែងកាត់រដ្ឋ (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "នាយកដ្ឋាន"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "ថ្ងៃបង់ប្រាក់"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "អត្រា SUTA: CA 3,4% និង NY 4,1% (ស្តង់ដារនិយោជកថ្មី) ក្នុង; រដ្ឋផ្សេងត្រូវការអត្រាតាម API បើមិនដូច្នោះបង្ហាញ NOT_IMPLEMENTED — មិនសូន្យស្ងាត់ឡើយ។"
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "រក្សាតម្លៃកំណត់ត្រាសល់; ចន្លោះទទេបំពេញពីកំណត់ត្រាផ្សេង។ កំណត់ត្រារួមបញ្ចូលរក្សា (មិនលុបឡើយ) និងអាចត្រឡប់ពីប្រវត្តិរួមបញ្ចូល។"
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "សោ API ការប្រើប្រាស់និងឯកសារយោងសម្រាប់ API សម្អាតទិន្នន័យឯករាជ្យ — ម៉ាស៊ីនដូចកុងសូល តាម HTTP។"
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "សោ API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "ចេញសោថ្មី"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "បង្កើតសោ"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "មិនទាន់មានសោ API។ ចេញមួយខាងលើដើម្បីហៅ API។"
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "លុបសោនេះ?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "ការហៅជាមួយសោនេះឈប់ភ្លាម។ ត្រឡប់មិនបាន។"
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "លុបសោ"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "សោលុបហើយ"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "សោ API ថ្មីអ្នក"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "ចម្លងឥឡូវ — សោពេញបង្ហាញតែពេលនេះសម្រាប់សុវត្ថិភាពអ្នកនិងមិនរក្សាជាអត្ថបទច្បាស់ឡើយ។"
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "ប្រើប្រាស់លេចទីនេះពេលសោធ្វើការហៅដំបូងវា។"
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "តាមសោ"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "ផ្ញើសោអ្នកជាមួយរាល់ការហៅ ជាបឋមកថា X-API-Key ឬ Bearer token។ សោឃើញតែវិសាលភាពវា — វិសាលភាពពីសោ មិនពីសំណើឡើយ។"
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "សោ API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "ដែនកំណត់តាមសោ។ ការហៅកម្រិតឆ្លើយ 429 ជាមួយបឋមកថា Retry-After រាល់ការហៅ — រួមបដិសេធ — កត់ក្នុងសន្លឹកប្រើប្រាស់។"
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "ប្រើប្រាស់សោនេះ រាប់ពីកំណត់ត្រាវាស់។"
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "កំណត់រចនាសម្ព័ន្ធបង្ហាញផែននិងតម្លៃ។"
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "សោបាត់ មិនស្គាល់ឬលុប។"
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "វិសាលភាពគ្មានជាវ DataClean សកម្ម — ធ្វើឱ្យថ្មីសម្រាប់ API។"
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "កូតាជួរប្រចាំខែសោអស់។"
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "បន្ទុកលើសដែនកំណត់ទំហំក្នុងហៅ។"
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "បន្ទុកខូច — ផ្ញើ rows ឬ csv_text។"
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "ភ្ជាប់សោ DataClean អ្នក"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "DataClean API ប្រើសោវា (ចាប់ mdck_)។ បិទភ្ជាប់របស់អ្នកទីនេះដើម្បីដំណើរការឯកសារតាមម៉ាស៊ីន: មើលជាមុន សម្អាតពេញទាញយកបាន ស្កេនស្ទួននិងកែតែមួយ — រាល់ការហៅវាស់លើសោអ្នក។"
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "មិនដូចសោ DataClean — ចាប់ mdck_។"
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "សោនៅតែក្នុងអង្គចងចាំទំព័រនេះ — មិនរក្សាទុកឡើយ។ ត្រូវការសោ?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "តម្លៃអានមិនបានរក្សា មិនដែលទាយ។ ប្រើប្រាស់វាស់តាមសោ ដែនកំណត់ឆ្លើយ 429 សាមញ្ញ។"
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "យកសោ"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "ចេញសោ API ក្នុងកុងសូល។ បង្ហាញម្តង រក្សា hash សម្រាប់វិសាលភាពអ្នកតែប៉ុណ្ណោះ។"
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "រាល់ការហៅវាស់ — ការហៅ ជួរ តាមសោនិងចំណុចបញ្ចប់ — ក្នុងទំព័រប្រើប្រាស់កុងសូល។"
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "តម្លៃបណ្តោះអាសន្ន — តម្លៃចុងក្រោយមិនកំណត់។"
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "ក្រោយ {{price}} ក្នុង ១,០០០ ជួរបន្ថែម"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "តម្លៃប្រចាំខែគ្របទាំងពាក់កណ្តាល។ DataClean រួចរាល់ប្រើថ្ងៃនេះ។"
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "កាសាបើកបរមុខងារសាកល្បង — គ្មានកាន់។"
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean ផ្នែក Mind at Ease Solutions។ សាកល្បងមិនរក្សាអ្វី; ជាវគិតដោយ Stripe។"
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "DataClean API ពេញសម្រាប់វិសាលភាពនេះ — សម្អាត ដកស្ទួននិងធម្មតា វាស់តាមសោ រាល់ការផ្លាស់ប្តូរពន្យល់។"
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "ផ្តល់បញ្ជីអ្នកវេទមន្តតិច"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "ជាវដោះសោពេល Stripe បញ្ជាក់ការបង់អ្នក — គ្មានការហៅរៀបចំ គ្មានបន្ទប់រង់ចាំ។"
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "ជ្រើសផែន"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "បង់ប្រាក់"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "រួចរាល់"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "កំពុងហៅការបង់អ្នក…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "កាសាអនឡាញមិនទាន់បើក"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean រួចរាល់ — តែសោបង់វិសាលភាពនេះមិនទាន់បង្វិល។ គ្មានគិតអ្នកទីនេះនិងមិនសម្ដែងផ្សេង។"
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean បើករួចសម្រាប់វិសាលភាពនេះ"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "ជាវអ្នក {{status}}។ បើកកុងសូលដើម្បីចេញសោនិងមើលប្រើប្រាស់។"
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "បើកកុងសូល DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "បើកស្ទូឌីយោ"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ ខែ"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "ឆាប់ៗ"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "មានឥឡូវ"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "តាមដាន ការពារនិងកែស្វ័យប្រវត្តិ — លក់ថ្ងៃចេញ។"
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "សម្អាត ដកស្ទួននិងធម្មតាសម្រាប់រាល់បញ្ជីវិសាលភាពគ្រប់គ្រង។"
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "ការពារពីរ តម្លៃមួយ — កញ្ចប់បើកជាមួយ Empire Security Suite។"
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "{{amount}} / ខែអ្នកសន្សំ"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} ដាច់"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "ជ្រើស"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "បន្តទៅបង់"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "ចាប់ផ្តើមកាសាមានសុវត្ថិភាព…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "កាសាមិនចាប់ផ្តើម — សាកល្បងម្តងទៀត។"
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "បង់តាម Stripe — កាតអ្នកមិនប៉ះម៉ាស៊ីនមេយើងឡើយ"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "លុបពេលចង់ — ចូលដល់ចុងខែបង់"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "បញ្ជីអ្នកនៅរបស់អ្នក — លុបទិន្នន័យពេលចង់"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "មុខងារសាកល្បង — គ្មានកាន់ពិត"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "អ្នកនៅខាងក្នុង — ស្វាគមន៍ DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe បញ្ជាក់ការបង់អ្នក។ ចូលវិសាលភាពបើកពេលបញ្ជាក់មក — ជាធម្មតាវិនាទី។"
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean សកម្មឥឡូវក្នុងវិសាលភាពនេះ។ ចេញសោនិងប្រើវា។"
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "នៅបញ្ជាក់ជាមួយ Stripe — ទំព័រខ្លួនត្រួតពិនិត្យម្តងទៀត ឬផ្ទុកឡើងវិញ។"
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "ផ្ទុកស្ថានភាពឡើងវិញ"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "គ្មានថ្លៃ គ្មានកំហឹង"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "កាសាលុបមុនបង់។ ផែនអ្នកនៅទីនេះពេលរួចរាល់។"
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "ត្រឡប់ទៅផែន"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "ការពារផ្សេងទៀតតាមផ្លូវ"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite ចូលកញ្ចប់ជាមួយ Empire Digital Data Clean ថ្ងៃចេញ — សមាជិកសន្សំ {{amount}} ក្នុងខែធៀបទិញដាច់។"
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "យកអំណោយឥតគិតថ្លៃពីរដើម្បីចូល — របស់អ្នកជារៀងរហូត មិនត្រូវផែន។ សម្អាតឯកសារពិតមួយនិងទទួលប៉ាន់ស្មានត្រីមាសដំបូងអ្នកជាលាយលក្ខណ៍អក្សរ។"
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "ប្រាប់កន្លែងអ្នកក្នុងឆ្នាំនិងម៉ាស៊ីនពន្ធនឹងសរសេរប៉ាន់ស្មានត្រីមាសដំបូងអ្នក — សរុប បែងចែក កាលវិភាគបង់និងសន្លឹកការងារពីក្រោយលេខ។ ប៉ាន់ស្មានតែប៉ុណ្ណោះ; យើងមិនដាក់អ្វីឡើយ។"
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "ប្រាក់ចំណេញសុទ្ធឆ្នាំនេះដល់ឥឡូវ ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "ប្រាក់ខែ W-2 បើមាន ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "ការបង់ប៉ាន់ស្មានធ្វើរួច ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "ម៉ូឌុលពន្ធ {{state}} មិនទាន់សាង — ប៉ាន់ស្មានអ្នកគ្របតែពន្ធសហព័ន្ធនិងនិយាយច្បាស់។ មិនអះអាងផ្នែករដ្ឋ $0 ឡើយ។"
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "កាលវិភាគបង់ត្រីមាស"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "បង់ប្រចាំឆ្នាំកំពង់ផែសុវត្ថិភាព"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "អំណោយមកជាមួយកាត"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "សម្អាតឯកសារគ្រប់គ្នាទទួល — កាតមិនឡើយ។ ប៉ាន់ស្មានពន្ធលាយលក្ខណ៍អក្សរមកជាមួយ opt-in កាត: ទៅកាត អំណោយដោះសោ ខែបង់ដំបូងពាក់កណ្តាលនិងចូលណែនាំពីថ្ងៃដំបូង។ គ្មានថ្លៃសាកល្បង; លុបមុនចប់ មិនគិតឡើយ។"
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "សំណួរមួយពេល ក្នុងភាសាសាមញ្ញ — មគ្គុទ្ទេសក៍បំពេញបញ្ជីត្រួតពិនិត្យដូចគ្នាដោយនិយាយ។ សំណួរពន្ធ/ច្បាប់ក្រៅរៀបចំទៅមនុស្ស មិនដែលបង្កើតភ្លាមៗឡើយ។"
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} ចែករំលែកតំណអ្នក។ អតិថិជនមកពីទីនោះនិងបង់ជាការណែនាំអ្នក — រកភាគរយពិតបង់ ដល់បីឆ្នាំ។"
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "ណែនាំបង់បីដំបូងអ្នកមិនទាន់នាំលុយ — តែទីបីផ្តល់ខែឥតគិតថ្លៃ។ ពេលបង់ទីបួនបង់ អ្នកមានសិទ្ធិ ពីថ្ងៃនោះរកពីគ្រប់គ្នា។ កម្រៃពីថ្ងៃមានសិទ្ធិ; បង់មុនមិនរាប់ — គ្មានក្រោយ។ នាឡិកាបួនដំបូងចាប់ថ្ងៃមានសិទ្ធិ; ក្រោយនៅបង់ដំបូងវា។ ខែមានសិទ្ធិរាប់ពេញ។"
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "មិនទាន់ — {{count}} ក្នុង {{goal}} បង់។"
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "ខែឥតគិតថ្លៃរកបាន: {{start}}–{{end}} ({{plan}})។"
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "អ្វីអ្នករកក្នុងណែនាំ"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "ពីបង់"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "សម្រាប់ណែនាំនាំពេលមានយ៉ាងតិច {{threshold}} បង់សកម្ម។ រក្សាឆ្នាំទីបួនជារៀងរហូតទោះចំនួនធ្លាក់; បើធ្លាក់ក្រោមកម្រិត មាន {{grace}} ខែឡើងមុនថ្មីឈប់។"
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "អ្នករកតែពីលុយប្រមូលពិត — មិនពីវិក្កយបត្រឬសន្យាឡើយ។ សង/chargeback កម្រៃកែឬត្រឡប់; បើបង់អ្នករួច ត្រឡប់ជាការកែអវិជ្ជមានក្នុងបង់បន្ទាប់អ្នក។ កម្រៃអ្នករស់ពេលណែនាំបង់: ឈប់ពេលលុប; បើត្រឡប់ពេលនាឡិកាដើរ បន្តកន្លែងឈប់ — នាឡិកាមិនចាប់ផ្តើមវិញឡើយ។"
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "អ្នករកឥឡូវ {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "ចំណូលក្លាយបង់បាន {{days}} ថ្ងៃក្រោយ បង់ប្រចាំខែ។"
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "ផ្លូវបង់មិនទាន់បើក — ផ្លូវ (ផ្ទេរធនាគារឬ Stripe) មិនភ្ជាប់ ដូច្នេះគ្មានផ្ញើថ្ងៃនេះ។ ចំណូលអ្នកប្រមូលនិងក្លាយបង់បានតាមកាលវិភាគខាងលើ; ផ្នែកនឹងដាក់ឈ្មោះវិធីពេលផ្លូវភ្ជាប់។"
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "រកបាន {{earned}} · បង់បាន {{payable}} · បង់ {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "ណែនាំខ្លួនមិនរាប់ បង់មួយមិនរកទ្វេឡើយ។ បំពានបញ្ជាក់ — រួមគណនីស្ទួនដើម្បីបោកកម្មវិធី — ដកអ្នកពីកម្មវិធី: ដំបូងបីខែ ទីពីរជារៀងរហូត។ ពីកម្មវិធីតែប៉ុណ្ណោះ — មិនពីគណនី {{site}} អ្នកឡើយ។"
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "លិខិតសម្គាល់វេទិកា"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "លិខិតសម្គាល់ដើម្បីផលិតផលម្នាក់ៗរាយការណ៍សកម្មភាពណែនាំទៅ host នេះ។ ម្នាក់ៗនិយាយសម្រាប់ផលិតផលទាំងមូល មិនវិសាលភាពមួយ។"
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "លិខិតសម្គាល់វេទិកាជារបស់ម្ចាស់វិសាលភាព។"
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "ចេញលិខិតសម្គាល់"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "វេទិកា"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "ស្លាក"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "ឧ. AI Office ផលិតកម្ម"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "ផុត (ថ្ងៃ)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "ចេញលិខិតសម្គាល់"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "លិខិតសម្គាល់មាន"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "មិនទាន់មានលិខិតសម្គាល់វេទិកា។"
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID អតិថិជន"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "បង្កើត"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "ផុត"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "ស្ថានភាព"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "ប្រើចុងក្រោយ"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "ប្រតិបត្តិការ"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "សកម្ម"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "លុប"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "ផុត"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "មិនដែល"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "ដោយ {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "បង្វិល"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "លុប"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "បង្វិលលិខិតសម្គាល់នេះ? តម្លៃចាស់ឈប់ភ្លាម ថ្មីបង្ហាញម្តង។"
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "លុបលិខិតសម្គាល់នេះ? ផលិតផលប្រើវាឈប់ sync ភ្លាម។ ត្រឡប់មិនបាន។"
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "លិខិតសម្គាល់ថ្មីអ្នក — ចម្លងឥឡូវ"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "លិខិតសម្គាល់បង្វិលអ្នក — ចម្លងឥឡូវ"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "ពេលតែមួយបង្ហាញលិខិតសម្គាល់ពេញ។ រក្សា hash មិនបង្ហាញម្តងទៀត — ចម្លងឥឡូវនិងរក្សាក្នុងការកំណត់ផលិតផល។"
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "ចម្លង"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "ចម្លងហើយ"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "រួចរាល់"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "លិខិតសម្គាល់ចេញ"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "លិខិតសម្គាល់បង្វិល"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "លិខិតសម្គាល់លុប"
     }
   }
 }
