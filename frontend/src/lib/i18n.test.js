@@ -1,17 +1,22 @@
 // Sticky language toggle — behavior pins for lib/i18n + LanguageSwitcher.
 //
-// The owner's ruling (2026-10-26): the same four-language toggle on every
-// page, and once a visitor picks a language it STAYS picked — across
-// pages and return visits — until they pick a different one. These tests
-// pin the mechanism behind that ruling:
+// The owner's ruling (2026-10-26): the same toggle on every page, and once
+// a visitor picks a language it STAYS picked — across pages and return
+// visits — until they pick a different one. These tests pin the mechanism
+// behind that ruling:
 //
 //   precedence: stored explicit choice > browser language > English
 //   persistence: one localStorage key ("app-language"), written by
 //                setLanguage — the only path the switcher uses
-//   normalization: regional codes (es-MX, fr-CA, zh-TW) resolve to the
-//                exact supported code so the toggle never mis-displays
+//   normalization: regional codes (es-MX, fr-CA, de-DE, bho-IN) resolve to
+//                the exact supported code so the toggle never mis-displays
+//
+// The registry now covers the 91-locale Groundwork set (plus zh-CN) across
+// all three namespaces (translation, voice, pip); zh and zh-CN coexist.
 
 const KEY = "app-language";
+
+const EXPECTED_CODES = ["am","ar","az","bg","bho","bn","bs","ca","ceb","cs","da","de","el","en","es","et","fa","ff","fi","fr","gu","ha","he","hi","hr","ht","hu","hy","id","ig","ilo","it","ja","jv","ka","kk","km","kn","ko","ku","ln","lo","lt","lv","mg","mk","ml","mr","ms","my","ne","nl","no","om","pa","pl","prs","ps","pt","qu","rn","ro","ru","rw","si","sk","sl","sm","so","sq","sr","sv","sw","ta","te","th","ti","tl","tr","tw","uk","ur","uz","vi","wo","yi","yo","yue","zh","zh-CN","zu"];
 
 const setNavigator = (language, languages) => {
   Object.defineProperty(window, "navigator", {
@@ -55,13 +60,37 @@ describe("language detection precedence (first visit vs return visit)", () => {
     expect(loadI18nModule().default.language).toBe("fr");
   });
 
-  it("falls back to English for an unsupported browser language", () => {
+  it("maps regional variants onto their exact supported code", () => {
     setNavigator("de-DE", ["de-DE"]);
+    expect(loadI18nModule().default.language).toBe("de");
+    window.localStorage.clear();
+    setNavigator("bho-IN", ["bho-IN"]);
+    expect(loadI18nModule().default.language).toBe("bho");
+  });
+
+  it("passes 3-letter codes through untouched", () => {
+    for (const code of ["bho", "ceb", "ilo", "prs", "yue"]) {
+      window.localStorage.clear();
+      setNavigator(code, [code]);
+      expect(loadI18nModule().default.language).toBe(code);
+    }
+  });
+
+  it("keeps zh and zh-CN distinct and working", () => {
+    setNavigator("zh", ["zh"]);
+    expect(loadI18nModule().default.language).toBe("zh");
+    window.localStorage.clear();
+    setNavigator("zh-CN", ["zh-CN"]);
+    expect(loadI18nModule().default.language).toBe("zh-CN");
+  });
+
+  it("falls back to English for an unsupported browser language", () => {
+    setNavigator("xx-YY", ["xx-YY"]);
     expect(loadI18nModule().default.language).toBe("en");
   });
 
   it("skips an unsupported first browser language for a supported second one", () => {
-    setNavigator("de-DE", ["de-DE", "es-ES"]);
+    setNavigator("xx-YY", ["xx-YY", "es-ES"]);
     expect(loadI18nModule().default.language).toBe("es");
   });
 
@@ -90,6 +119,15 @@ describe("setLanguage — the pick sticks", () => {
     // The orphaned key an earlier switcher wrote must stay untouched:
     // nothing reads it, and writing it again would resurrect the split.
     expect(window.localStorage.getItem("i18nextLng")).toBeNull();
+  });
+
+  it("accepts 3-letter codes and zh-CN through setLanguage", () => {
+    const mod = loadI18nModule();
+    mod.setLanguage("yue");
+    expect(mod.default.language).toBe("yue");
+    expect(window.localStorage.getItem(KEY)).toBe("yue");
+    mod.setLanguage("zh-CN");
+    expect(loadI18nModule().default.language).toBe("zh-CN");
   });
 
   it("the pick survives a fresh visit (module reload)", () => {
@@ -153,15 +191,18 @@ describe("Hindi and Arabic", () => {
     expect(loadI18nModule().default.language).toBe("ar");
   });
 
-  it("Arabic turns the page right to left; switching back restores left to right", () => {
+  it("all seven RTL languages flip the page; others stay left to right", () => {
     setNavigator("en-US", ["en-US"]);
     const mod = loadI18nModule();
-    mod.setLanguage("ar");
-    expect(document.documentElement.dir).toBe("rtl");
-    expect(document.documentElement.lang).toBe("ar");
-    mod.setLanguage("hi");
-    expect(document.documentElement.dir).toBe("ltr");
-    expect(document.documentElement.lang).toBe("hi");
+    for (const code of ["ar", "ur", "fa", "he", "ps", "prs", "yi"]) {
+      mod.setLanguage(code);
+      expect(document.documentElement.dir).toBe("rtl");
+      expect(document.documentElement.lang).toBe(code);
+    }
+    for (const code of ["en", "de", "bho", "yue", "zh", "zh-CN"]) {
+      mod.setLanguage(code);
+      expect(document.documentElement.dir).toBe("ltr");
+    }
     mod.setLanguage("en");
     expect(document.documentElement.dir).toBe("ltr");
   });
@@ -179,8 +220,32 @@ describe("Hindi and Arabic", () => {
 
   it("both appear in the switcher, named in their own language", () => {
     const mod = loadI18nModule();
-    expect(mod.SUPPORTED_LANGUAGES.map((l) => l.code)).toEqual(["en", "es", "fr", "zh-CN", "hi", "ar"]);
     expect(mod.SUPPORTED_LANGUAGES.find((l) => l.code === "hi").label).toBe("हिन्दी");
     expect(mod.SUPPORTED_LANGUAGES.find((l) => l.code === "ar").label).toBe("العربية");
+  });
+});
+
+describe("91-locale registry", () => {
+  it("registers every Groundwork code plus zh-CN", () => {
+    const mod = loadI18nModule();
+    expect(mod.SUPPORTED_LANGUAGES.map((l) => l.code)).toEqual(EXPECTED_CODES);
+  });
+
+  it("keeps zh and zh-CN as distinct entries", () => {
+    const mod = loadI18nModule();
+    const codes = mod.SUPPORTED_LANGUAGES.map((l) => l.code);
+    expect(codes).toContain("zh");
+    expect(codes).toContain("zh-CN");
+    expect(mod.SUPPORTED_LANGUAGES.find((l) => l.code === "zh-CN").label).toBe("简体中文");
+  });
+
+  it("names 3-letter codes in their own language", () => {
+    const mod = loadI18nModule();
+    const byCode = Object.fromEntries(mod.SUPPORTED_LANGUAGES.map((l) => [l.code, l.label]));
+    expect(byCode.bho).toBe("भोजपुरी");
+    expect(byCode.ceb).toBe("Cebuano");
+    expect(byCode.ilo).toBe("Ilokano");
+    expect(byCode.prs).toBe("دری");
+    expect(byCode.yue).toBe("粵語");
   });
 });
