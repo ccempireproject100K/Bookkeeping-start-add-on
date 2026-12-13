@@ -769,6 +769,402 @@
     "guide.subtitle": {
       "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
       "draft": "سؤال واحد في كل مرة، بلغة بسيطة — يملأ المرشد قائمة الإعداد نفسها أثناء حديثنا. تُوسم الأسئلة الضريبية أو القانونية خارج الإعداد لمراجع بشري، ولا تُرتجل أبدًا."
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "أعد تعيين كلمة المرور"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "أدخل البريد الإلكتروني لحسابك وسنرسل لك رابطًا لتعيين كلمة مرور جديدة."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "البريد الإلكتروني"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "أرسل لي رابطًا"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "جارٍ الإرسال…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "تحقق من صندوق الوارد"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "إذا كان هناك حساب لهذا البريد، فالرابط في الطريق. صالح لمدة ساعة."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "عودة إلى تسجيل الدخول"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "أدخل عنوان بريدك الإلكتروني"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "عيّن كلمة مرور جديدة"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "اختر كلمة مرور جديدة لحسابك."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "كلمة المرور الجديدة"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "تأكيد كلمة المرور الجديدة"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 حرفًا أو أكثر."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "تحديث كلمة المرور"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "جارٍ التحديث…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "كلمتا المرور غير متطابقتين."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "تتطلب كلمة المرور 12 حرفًا على الأقل."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "تم تحديث كلمة المرور"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "تم تغيير كلمة مرورك وتسجيل خروج الجلسات الأخرى. سجل الدخول بكلمة المرور الجديدة."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "المتابعة إلى تسجيل الدخول"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "الرابط غير صالح"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "الرابط غير صالح أو منتهي أو مستخدم من قبل. اطلب رابطًا جديدًا وحاول مجددًا."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "طلب رابط جديد"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "جارٍ التحقق من الرابط…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "تتبع الرواتب:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "يحسب هذا التطبيق الاستقطاعات الفعلية لعام 2026 (الفيدرالية Pub 15-T من نموذج W-4 لكل موظف، وFICA مع تطبيق الحدود، وجداول كاليفورنيا ونيويورك)، ويتتبع كل التزام ضريبي مع تاريخ استحقاقه، ويُعد أوراق العمل 941/940/W-2. لا يدفع رواتب الموظفين ولا يحصّل الضرائب ولا يقدّم الإقرارات — ادفع بنفسك من قائمة الالتزامات، فالمبالغ والتواريخ صحيحة."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "الالتزامات"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "الجهة"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "تاريخ الاستحقاق"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "وضع علامة مدفوع"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "الإجمالي المتراكم (مستحق للجهات)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "كل عملية دفع مسجلة تضع التزاماتها الضريبية هنا مع تواريخها. ادفع لكل جهة بنفسك (EFTPS / EDD / بوابة الولاية) ثم ضع علامة على السطر. التطبيق لا يحرّك الأموال أبدًا."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "عكس التشغيل"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "تم عكس التشغيل (قُيدت قيد معاكس)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "إجمالي تكلفة صاحب العمل"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "أوراق العمل (للإعداد فقط — لا يُقدَّم هنا أبدًا)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "الملف الضريبي للموظف"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "ولاية العمل"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "الحالة الضريبية"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "معالو W-4 بالدولار/السنة"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "دخل آخر في W-4 بالدولار/السنة"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "استقطاعات W-4 بالدولار/السنة"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "استقطاع إضافي في W-4 بالدولار/الفترة"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "أكثر من وظيفة (الخطوة 2 من W-4)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "نموذج W-4 محفوظ"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "إعفاءات الولاية"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "إعفاءات استقطاعات الولاية (كاليفورنيا)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "القسم"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "يوم الدفع"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "معدلات SUTA: كاليفورنيا 3.4% ونيويورك 4.1% (معيار صاحب العمل الجديد) مدمجة؛ الولايات الأخرى تتطلب المعدل عبر API وإلا تعرض NOT_IMPLEMENTED — ولا يكون الصفر صامتًا أبدًا."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "شارك رابط {{site}} الخاص بك. عندما ينضم شخص من خلاله ويصبح عميلًا يدفع، فهو إحالتك — وتربح نسبة مما يدفعه فعلًا، لمدة تصل إلى ثلاث سنوات."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "إحالاتك الثلاث الأولى الدافعة لا تدر نقودًا بعد — لكن الثالثة تمنحك شهرًا مجانيًا. لحظة دفع الإحالة الرابعة الدافعة تصبح مؤهلًا، ومن ذلك اليوم تكسب من الجميع. تبدأ العمولات من يوم الأهلية؛ والمدفوعات السابقة لا تُحتسب — لا شيء بأثر رجعي. تبدأ ساعات إحالاتك الأربع الأولى يوم الأهلية؛ وساعة كل إحالة لاحقة تبدأ عند أول دفعة لها. ويُحتسب شهر الأهلية كاملًا."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "لست مؤهلًا بعد — {{count}} من {{goal}} دافعين."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "شهر مجاني مكتسب: {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "ما تكسبه عن كل إحالة"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "مما يدفعه"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "فقط للإحالات التي تجلبها بينما لديك {{threshold}} دافعين نشطين على الأقل. تحتفظ تلك الإحالات بالسنة الرابعة للأبد حتى لو انخفض العدد؛ وإذا نزلت تحت الحد فلديك {{grace}} أشهر للصعود قبل أن تتوقف الإحالات الجديدة."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "تكسب فقط من الأموال المحصلة فعلًا — أبدًا من الفواتير أو الوعود. عند الاسترداد أو رد المدفوعة تُعدَّل العمولة أو تُسترد؛ وإذا دُفعت لك من قبل تعود كتسوية سالبة في دفعتك التالية. تعيش عمولتك ما دامت الإحالة تدفع: تتوقف عند الإلغاء؛ وإذا عادت بينما الساعة تعمل تستمر من حيث توقفت — الساعة لا تبدأ من جديد أبدًا."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "تكسب حاليًا {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "تصبح الأرباح قابلة للدفع بعد {{days}} أيام، والمدفوعات شهرية."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "قضبان الدفع لم تُفتح بعد — القضبان (التحويل البنكي أو Stripe) غير موصولة، لذا لا يُرسل شيء اليوم. تتراكم أرباحك وتصبح قابلة للدفع حسب الجدول أعلاه؛ وعند توصيل القضبان سيسمي القسم الطرق."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "المكتسب {{earned}} · القابل للدفع {{payable}} · المدفوع {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "الإحالة الذاتية لا تُحتسب، والدفعة الواحدة لا تكسب مرتين أبدًا. إساءة الاستخدام المؤكدة — بما فيها الحسابات المكررة للتحايل على البرنامج — تُخرجك من البرنامج: ثلاثة أشهر أول مرة، وبشكل دائم في الثانية. من البرنامج فقط — وليس من حساب {{site}} الخاص بك أبدًا."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "بيانات اعتماد المنصة"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "بيانات اعتماد تتيح لكل منتج الإبلاغ عن نشاط الإحالة إلى هذا المضيف. كل واحدة تتحدث عن المنتج كله، لا عن مساحة عمل واحدة."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "بيانات اعتماد المنصة مملوكة لمالك مساحة العمل."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "إصدار بيانات اعتماد"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "المنصة"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "التسمية"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "مثال: إنتاج AI Office"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "تنتهي خلال (أيام)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "إصدار بيانات اعتماد"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "بيانات الاعتماد الحالية"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "لا توجد بيانات اعتماد للمنصة بعد."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "معرّف العميل"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "أُنشئ"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "ينتهي"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "الحالة"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "آخر استخدام"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "الإجراءات"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "نشط"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "مُلغى"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "منتهي"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "أبدًا"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "بواسطة {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "تدوير"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "إلغاء"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "تدوير بيانات الاعتماد هذه؟ تتوقف القيمة القديمة فورًا، والجديدة تُعرض مرة واحدة فقط."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "إلغاء بيانات الاعتماد هذه؟ المنتج الذي يستخدمها يوقف المزامنة فورًا. لا رجعة فيه."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "بيانات الاعتماد الجديدة — انسخها الآن"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "بيانات الاعتماد المدوَّرة — انسخها الآن"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "هذه هي المرة الوحيدة التي تُعرض فيها بيانات الاعتماد الكاملة. تُحفظ مجزأة ولا تُعرض مجددًا أبدًا — انسخها الآن واحفظها في إعدادات المنتج."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "نسخ"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "تم النسخ"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "تم"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "تم إصدار بيانات الاعتماد"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "تم تدوير بيانات الاعتماد"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "تم إلغاء بيانات الاعتماد"
     }
   }
 }

@@ -421,6 +421,750 @@
     "teamInvites.accountantTaxPro": {
       "en": "Accountant / Tax pro",
       "draft": "Expert-comptable / fiscaliste"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "Réinitialisez votre mot de passe"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "Saisissez l'e-mail de votre compte et nous vous enverrons un lien pour définir un nouveau mot de passe."
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "E-mail"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "Envoyez-moi un lien"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "Envoi…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "Vérifiez votre boîte de réception"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "S'il existe un compte pour cet e-mail, le lien est en route. Valide 1 heure."
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "Retour à la connexion"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "Saisissez votre adresse e-mail"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "Définissez un nouveau mot de passe"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "Choisissez un nouveau mot de passe pour votre compte."
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "Nouveau mot de passe"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "Confirmez le nouveau mot de passe"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 caractères ou plus."
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "Mettre à jour le mot de passe"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "Mise à jour…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "Les mots de passe ne correspondent pas."
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "Le mot de passe exige au moins 12 caractères."
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "Mot de passe mis à jour"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "Votre mot de passe a changé, les autres sessions sont déconnectées. Connectez-vous avec le nouveau mot de passe."
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "Continuer vers la connexion"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "Lien non valide"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "Le lien est non valide, expiré ou déjà utilisé. Demandez-en un nouveau et réessayez."
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "Demander un nouveau lien"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "Vérification du lien…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "Suivi de la paie :"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "L'appli calcule les vraies retenues 2026 (Pub 15-T fédéral depuis le W-4 de chaque employé, FICA avec plafonds appliqués, barèmes CA et NY), suit chaque obligation fiscale avec son échéance et prépare les feuilles 941/940/W-2. Elle ne paie pas les employés, ne collecte ni ne déclare d'impôts — payez vous-même depuis la liste des obligations, montants et dates corrects."
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "Obligations"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "Organisme"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "Échéance"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "Marquer comme payé"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "Total accumulé (dû aux organismes)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "Chaque paie enregistrée pose ici ses obligations fiscales avec leurs échéances. Payez chaque organisme vous-même (EFTPS / EDD / portail d'État) puis marquez la ligne. L'appli ne déplace jamais d'argent."
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "Contrepasser la paie"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "Paie contrepassée (écriture de compensation enregistrée)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "Coût total employeur"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "Feuilles de travail (préparation seulement — jamais déclaré ici)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "Profil fiscal de l'employé"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "État de travail"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "Statut fiscal"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "Personnes à charge W-4 $/an"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "Autres revenus W-4 $/an"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "Déductions W-4 $/an"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "Retenue supplémentaire W-4 $/période"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "Plusieurs emplois (W-4 étape 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 au dossier"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "Exonérations d'État"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "Exonérations de déduction d'État (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "Service"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "Jour de paie"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "Taux SUTA : CA 3,4 % et NY 4,1 % (standard nouvel employeur) inclus ; les autres États exigent un taux via l'API, sinon affichent NOT_IMPLEMENTED — jamais zéro silencieux."
+    },
+    "cleanupConsole.mergeBody": {
+      "en": "The surviving record keeps its own values; blanks are filled from the other record. The merged record is kept (never deleted) and this merge can be undone from Merge history.",
+      "draft": "Garde les autres valeurs de la fiche ; les vides sont remplis depuis l'autre fiche. La fiche fusionnée est conservée (jamais supprimée) et peut être annulée depuis l'historique des fusions."
+    },
+    "datacleanApi.subtitle": {
+      "en": "API keys, usage and docs for the standalone data-cleaning API — the same engine as the Cleanup Console, served over HTTP.",
+      "draft": "Clés API, utilisation et documentation pour l'API autonome de nettoyage de données — même moteur que la console, via HTTP."
+    },
+    "datacleanApi.tabKeys": {
+      "en": "API keys",
+      "draft": "Clés API"
+    },
+    "datacleanApi.createTitle": {
+      "en": "Issue a new key",
+      "draft": "Émettre une nouvelle clé"
+    },
+    "datacleanApi.createKey": {
+      "en": "Create key",
+      "draft": "Créer une clé"
+    },
+    "datacleanApi.noKeys": {
+      "en": "No API keys yet. Issue one above to start calling the API.",
+      "draft": "Pas encore de clés API. Émettez-en une ci-dessus pour appeler l'API."
+    },
+    "datacleanApi.revokeTitle": {
+      "en": "Revoke this key?",
+      "draft": "Révoquer cette clé ?"
+    },
+    "datacleanApi.revokeBody": {
+      "en": "Calls with this key will stop working immediately. This cannot be undone.",
+      "draft": "Les appels avec cette clé s'arrêtent aussitôt. Irréversible."
+    },
+    "datacleanApi.revokeConfirm": {
+      "en": "Revoke key",
+      "draft": "Révoquer la clé"
+    },
+    "datacleanApi.revokedToast": {
+      "en": "Key revoked",
+      "draft": "Clé révoquée"
+    },
+    "datacleanApi.keyCreatedTitle": {
+      "en": "Your new API key",
+      "draft": "Votre nouvelle clé API"
+    },
+    "datacleanApi.keyCreatedBody": {
+      "en": "Copy it now — for your security, the full key is shown only this once and is never stored in plain text.",
+      "draft": "Copiez maintenant — la clé complète n'est montrée que cette fois pour votre sécurité et n'est jamais stockée en clair."
+    },
+    "datacleanApi.noUsageHint": {
+      "en": "Usage appears here as soon as a key makes its first call.",
+      "draft": "L'utilisation apparaît ici dès que la clé fait son premier appel."
+    },
+    "datacleanApi.byKey": {
+      "en": "By key",
+      "draft": "Par clé"
+    },
+    "datacleanApi.docsAuthBody": {
+      "en": "Send your key on every call, either as the X-API-Key header or as a Bearer token. A key only ever sees its own workspace — the workspace comes from the key, never from the request.",
+      "draft": "Envoyez votre clé à chaque appel, en en-tête X-API-Key ou jeton Bearer. La clé ne voit que sa portée — la portée vient de la clé, jamais de la requête."
+    },
+    "datacleanApi.docsAuthKey": {
+      "en": "API key",
+      "draft": "Clé API"
+    },
+    "datacleanApi.docsLimitsBody": {
+      "en": "Limits are per key. A limited call answers 429 with a Retry-After header, and every call — including refused ones — is recorded on the Usage tab.",
+      "draft": "Les limites sont par clé. L'appel limité répond 429 avec en-tête Retry-After, chaque appel — y compris refusés — est consigné sur la feuille d'utilisation."
+    },
+    "datacleanApi.docsUsage": {
+      "en": "This key's own usage, counted from the metering records.",
+      "draft": "L'utilisation de cette clé, comptée depuis les enregistrements de mesure."
+    },
+    "datacleanApi.docsPricing": {
+      "en": "Plan and pricing configuration for the storefront.",
+      "draft": "Configuration de vitrine des plans et prix."
+    },
+    "datacleanApi.errInvalidKey": {
+      "en": "The key is missing, unknown, or revoked.",
+      "draft": "Clé manquante, inconnue ou révoquée."
+    },
+    "datacleanApi.errSubscriptionInactive": {
+      "en": "The workspace's DataClean subscription is not active — renew it to use the API.",
+      "draft": "La portée n'a pas d'abonnement DataClean actif — mettez à niveau pour l'API."
+    },
+    "datacleanApi.errQuota": {
+      "en": "The key's monthly row quota is used up.",
+      "draft": "Le quota mensuel de lignes de la clé est épuisé."
+    },
+    "datacleanApi.errTooLarge": {
+      "en": "The payload exceeds the per-call size cap.",
+      "draft": "La charge dépasse la limite de taille par appel."
+    },
+    "datacleanApi.errInvalidPayload": {
+      "en": "The payload is malformed — send rows or csv_text.",
+      "draft": "Charge corrompue — envoyez rows ou csv_text."
+    },
+    "datacleanStudio.connectTitle": {
+      "en": "Connect your DataClean key",
+      "draft": "Connectez votre clé DataClean"
+    },
+    "datacleanStudio.connectBody": {
+      "en": "The DataClean API uses its own key (it starts with mdck_). Paste yours here to run your files through the engine: a preview, a full clean you can download, a duplicate scan, and single-value fixes — every call metered to your key.",
+      "draft": "L'API DataClean utilise sa propre clé (commence par mdck_). Collez la vôtre ici pour passer des fichiers dans le moteur : aperçu, nettoyage complet téléchargeable, scan de doublons et corrections uniques — chaque appel mesuré sur votre clé."
+    },
+    "datacleanStudio.invalidKey": {
+      "en": "That doesn't look like a DataClean key — it starts with mdck_.",
+      "draft": "Ne ressemble pas à une clé DataClean — commence par mdck_."
+    },
+    "datacleanStudio.keyMemoryNote": {
+      "en": "The key is kept in this tab's memory only — it is never saved. Need a key?",
+      "draft": "La clé reste seulement en mémoire de cette page — jamais stockée. Besoin d'une clé ?"
+    },
+    "datacleanLanding.f4Body": {
+      "en": "Unparseable values are preserved, never guessed. Usage is metered per key, and limits answer with plain 429s.",
+      "draft": "Les valeurs illisibles sont conservées, jamais devinées. L'utilisation est mesurée par clé, les limites répondent par des 429 simples."
+    },
+    "datacleanLanding.s1Title": {
+      "en": "Get a key",
+      "draft": "Obtenez une clé"
+    },
+    "datacleanLanding.s1Body": {
+      "en": "Issue an API key in the console. It is shown once, stored hashed, and scoped to your workspace only.",
+      "draft": "Émettez une clé API dans la console. Montrée une fois, stockée hachée, pour votre portée uniquement."
+    },
+    "datacleanLanding.s3Body": {
+      "en": "Every call is metered — calls, rows, per key and per endpoint — on the console's Usage page.",
+      "draft": "Chaque appel est mesuré — appels, lignes, par clé et endpoint — sur la page Utilisation de la console."
+    },
+    "datacleanLanding.placeholderNote": {
+      "en": "Placeholder pricing — final prices are not set yet.",
+      "draft": "Prix provisoires — prix finaux non fixés."
+    },
+    "datacleanLanding.overage": {
+      "en": "Then {{price}} per 1,000 extra rows",
+      "draft": "Ensuite {{price}} par tranche de 1 000 lignes"
+    },
+    "datacleanLanding.bundleBody": {
+      "en": "One monthly price covering both halves. DataClean is ready to use today.",
+      "draft": "Prix mensuel couvrant les deux moitiés. DataClean est prêt à l'emploi aujourd'hui."
+    },
+    "datacleanLanding.testModeNote": {
+      "en": "Checkout is in test mode — nothing is charged.",
+      "draft": "La caisse est en mode test — rien n'est retenu."
+    },
+    "datacleanLanding.footer": {
+      "en": "DataClean is part of Mind at Ease Solutions. The demo persists nothing; subscriptions are billed through Stripe.",
+      "draft": "DataClean fait partie de Mind at Ease Solutions. La démo ne stocke rien ; les abonnements sont facturés par Stripe."
+    },
+    "datacleanLanding.productDatacleanBody": {
+      "en": "The full DataClean API for this workspace — cleanup, dedupe and normalization, metered per key, every change explained.",
+      "draft": "L'API DataClean complète pour cette portée — nettoyage, déduplication et normalisation, mesurée par clé, chaque changement expliqué."
+    },
+    "datacleanCheckout.title": {
+      "en": "Give your lists a little magic",
+      "draft": "Donnez un peu de magie à vos listes"
+    },
+    "datacleanCheckout.subtitle": {
+      "en": "One subscription, switched on the moment Stripe confirms your payment — no setup calls, no waiting room.",
+      "draft": "Un abonnement qui se débloque dès que Stripe confirme votre paiement — sans appels d'installation, sans salle d'attente."
+    },
+    "datacleanCheckout.stepPlan": {
+      "en": "Choose your plan",
+      "draft": "Choisissez un plan"
+    },
+    "datacleanCheckout.stepPay": {
+      "en": "Payment",
+      "draft": "Paiement"
+    },
+    "datacleanCheckout.stepDone": {
+      "en": "Done",
+      "draft": "Terminé"
+    },
+    "datacleanCheckout.loading": {
+      "en": "Summoning your checkout…",
+      "draft": "Appel de votre paiement…"
+    },
+    "datacleanCheckout.notConfiguredTitle": {
+      "en": "Online checkout isn't switched on yet",
+      "draft": "La caisse en ligne n'est pas encore ouverte"
+    },
+    "datacleanCheckout.notConfiguredBody": {
+      "en": "DataClean itself is ready — the payment switch just hasn't been flipped for this workspace yet. Nothing here can charge you, and we won't pretend otherwise.",
+      "draft": "DataClean est prêt — seule la clé de paiement de cette portée n'est pas encore tournée. Rien ne peut vous être facturé ici et nous ne ferons pas semblant."
+    },
+    "datacleanCheckout.activeTitle": {
+      "en": "DataClean is already on for this workspace",
+      "draft": "DataClean est déjà ouvert pour cette portée"
+    },
+    "datacleanCheckout.activeBody": {
+      "en": "Your subscription is {{status}}. Head to the console to issue keys and watch your usage.",
+      "draft": "Votre abonnement est {{status}}. Ouvrez la console pour émettre une clé et voir l'utilisation."
+    },
+    "datacleanCheckout.openConsole": {
+      "en": "Open the DataClean console",
+      "draft": "Ouvrez la console DataClean"
+    },
+    "datacleanCheckout.openStudio": {
+      "en": "Open the Studio",
+      "draft": "Ouvrir le studio"
+    },
+    "datacleanCheckout.perMonth": {
+      "en": "/ month",
+      "draft": "/ mois"
+    },
+    "datacleanCheckout.comingSoon": {
+      "en": "Coming soon",
+      "draft": "Bientôt"
+    },
+    "datacleanCheckout.availableNow": {
+      "en": "Available now",
+      "draft": "Disponible"
+    },
+    "datacleanCheckout.securityBlurb": {
+      "en": "Monitoring, protection and automated remediation — on sale the day it ships.",
+      "draft": "Surveillance, protection et corrections automatiques — en vente le jour du lancement."
+    },
+    "datacleanCheckout.datacleanBlurb": {
+      "en": "Cleanup, dedupe and normalization for every list this workspace runs.",
+      "draft": "Nettoyage, déduplication et normalisation pour chaque liste gérée par la portée."
+    },
+    "datacleanCheckout.bundleBlurb": {
+      "en": "Both guardians, one price — the bundle opens when Empire Security Suite ships.",
+      "draft": "Deux protections, un prix — le paquet s'ouvre avec Empire Security Suite."
+    },
+    "datacleanCheckout.bundleSave": {
+      "en": "Save {{amount}} / month",
+      "draft": "Vous économisez {{amount}} / mois"
+    },
+    "datacleanCheckout.bundleParts": {
+      "en": "{{parts}} separately",
+      "draft": "{{parts}} séparément"
+    },
+    "datacleanCheckout.selected": {
+      "en": "Selected",
+      "draft": "Sélectionné"
+    },
+    "datacleanCheckout.payNow": {
+      "en": "Continue to payment",
+      "draft": "Continuer vers le paiement"
+    },
+    "datacleanCheckout.starting": {
+      "en": "Starting secure checkout…",
+      "draft": "Démarrage d'une caisse sécurisée…"
+    },
+    "datacleanCheckout.payError": {
+      "en": "Checkout couldn't start — please try again.",
+      "draft": "La caisse n'a pas démarré — réessayez."
+    },
+    "datacleanCheckout.trustStripe": {
+      "en": "Payments run on Stripe — your card never touches our servers",
+      "draft": "Les paiements passent par Stripe — votre carte ne touche jamais nos serveurs"
+    },
+    "datacleanCheckout.trustCancel": {
+      "en": "Cancel anytime — access runs to the end of the paid month",
+      "draft": "Annulez quand vous voulez — accès jusqu'à la fin du mois payé"
+    },
+    "datacleanCheckout.trustData": {
+      "en": "Your lists stay yours — delete your data whenever you like",
+      "draft": "Vos listes restent à vous — supprimez les données quand vous voulez"
+    },
+    "datacleanCheckout.testMode": {
+      "en": "Test mode — no real charge",
+      "draft": "Mode test — aucune retenue réelle"
+    },
+    "datacleanCheckout.successTitle": {
+      "en": "You're in — welcome to DataClean",
+      "draft": "Vous êtes dedans — bienvenue dans DataClean"
+    },
+    "datacleanCheckout.successBody": {
+      "en": "Stripe confirmed your payment. Your workspace's access switches on as soon as the confirmation lands — usually a few seconds.",
+      "draft": "Stripe a confirmé votre paiement. L'accès à la portée s'ouvre dès l'arrivée de la confirmation — en général en quelques secondes."
+    },
+    "datacleanCheckout.successActive": {
+      "en": "DataClean is active on this workspace right now. Issue a key and put it to work.",
+      "draft": "DataClean est actif dans cette portée. Émettez une clé et utilisez-la."
+    },
+    "datacleanCheckout.successWaiting": {
+      "en": "Still confirming with Stripe — this page checks again on its own, or tap refresh.",
+      "draft": "Confirmation encore en cours avec Stripe — la page revérifie seule, ou actualisez."
+    },
+    "datacleanCheckout.refresh": {
+      "en": "Refresh status",
+      "draft": "Actualiser le statut"
+    },
+    "datacleanCheckout.cancelledTitle": {
+      "en": "No charge, no hard feelings",
+      "draft": "Sans frais, sans rancune"
+    },
+    "datacleanCheckout.cancelledBody": {
+      "en": "Checkout was cancelled before any payment. Your plan is still here whenever you're ready.",
+      "draft": "La caisse a été annulée avant paiement. Votre plan est ici quand il est prêt."
+    },
+    "datacleanCheckout.backToPlans": {
+      "en": "Back to the plans",
+      "draft": "Retour aux plans"
+    },
+    "datacleanCheckout.bundleTeaserTitle": {
+      "en": "One more guardian is on its way",
+      "draft": "Encore une protection en route"
+    },
+    "datacleanCheckout.bundleTeaserBody": {
+      "en": "Empire Security Suite joins Empire Digital Data Clean in the bundle the day it ships — bundle members save {{amount}} a month against buying both separately.",
+      "draft": "Empire Security Suite rejoint le paquet avec Empire Digital Data Clean le jour du lancement — les membres économisent {{amount}} par mois par rapport à l'achat séparé."
+    },
+    "welcomeGift.subtitle": {
+      "en": "Two free gifts for joining — yours to keep, no plan required. Clean one real file, and get your first quarterly tax estimate in writing.",
+      "draft": "Deux cadeaux gratuits pour rejoindre — à vous pour toujours, aucun plan requis. Nettoyez un vrai fichier et recevez votre première estimation trimestrielle par écrit."
+    },
+    "welcomeGift.estimateBody": {
+      "en": "Tell us roughly where the year stands and the tax engine writes your first quarterly estimate — totals, breakdown, payment schedule, and the workpapers behind the numbers. Estimates only; we never file anything.",
+      "draft": "Dites où vous en êtes dans l'année et le moteur fiscal écrira votre première estimation trimestrielle — totaux, ventilation, calendrier des paiements et feuilles de travail derrière les chiffres. Estimations seulement ; nous ne déclarons jamais rien."
+    },
+    "welcomeGift.netProfit": {
+      "en": "Net profit so far this year ($)",
+      "draft": "Bénéfice net cette année à ce jour ($)"
+    },
+    "welcomeGift.w2Wages": {
+      "en": "W-2 wages, if any ($)",
+      "draft": "Salaire W-2, le cas échéant ($)"
+    },
+    "welcomeGift.paymentsMade": {
+      "en": "Estimated payments already made ($)",
+      "draft": "Paiements estimés déjà effectués ($)"
+    },
+    "welcomeGift.stubHint": {
+      "en": "{{state}}'s state tax module is not built yet — your estimate will cover federal tax only and will say so plainly. It will never pretend the state part is $0.",
+      "draft": "Le module fiscal {{state}} n'est pas encore construit — votre estimation ne couvrira que l'impôt fédéral et le dira clairement. Elle n'affirmera jamais que la part d'État vaut $0."
+    },
+    "welcomeGift.schedule": {
+      "en": "Quarterly payment schedule",
+      "draft": "Calendrier des paiements trimestriels"
+    },
+    "welcomeGift.safeHarbor": {
+      "en": "Safe-harbor annual payment",
+      "draft": "Paiement annuel du port sûr"
+    },
+    "welcomeGift.estimateLockedTitle": {
+      "en": "This gift comes with the card trial door",
+      "draft": "Ce cadeau vient avec la porte carte"
+    },
+    "welcomeGift.estimateLockedBody": {
+      "en": "Everyone gets the file clean — no card, ever. The tax estimate in writing rides the card opt-in: switch to the card trial door and this gift unlocks, along with half off your first paid month and referral access from day one. No charge during the trial; cancel before it ends and you're never charged.",
+      "draft": "Tout le monde reçoit le nettoyage de fichiers — jamais la carte. L'estimation fiscale écrite vient avec l'opt-in carte : passez à la porte carte et ce cadeau se débloque, avec la moitié sur votre premier mois payé et l'accès recommandation dès le premier jour. Sans frais pendant l'essai ; annulez avant la fin et vous n'êtes jamais facturé."
+    },
+    "guide.subtitle": {
+      "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
+      "draft": "Une question à la fois, en langage simple — le guide remplit la même liste de contrôle en parlant. Les questions fiscales/juridiques hors installation vont à un humain, jamais improvisées."
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "Partagez votre lien {{site}}. Quand quelqu'un s'inscrit par lui et devient client payant, c'est votre recommandation — et vous gagnez un pourcentage de tout ce qu'il paie vraiment, jusqu'à trois ans."
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "Vos trois premières recommandations payantes ne rapportent pas encore — mais la troisième vous offre un mois gratuit. Dès que votre quatrième recommandation payante paie, vous êtes qualifié, et depuis ce jour vous gagnez sur tous. Les commissions partent du jour de qualification ; les paiements antérieurs ne comptent pas — rien de rétroactif. Les horloges de vos quatre premières démarrent le jour de qualification ; chaque horloge suivante démarre à son premier paiement. Le mois de qualification compte en entier."
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "Pas encore qualifié — {{count}} sur {{goal}} payants."
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "Mois gratuit gagné : {{start}}–{{end}} ({{plan}})."
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "Ce que vous gagnez par recommandation"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "de ce qu'il paie"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "seulement pour les recommandations apportées pendant que vous avez au moins {{threshold}} payants actifs. Ces recommandations gardent leur quatrième année pour toujours même si le compte baisse ; s'il passe sous le seuil, vous avez {{grace}} mois pour remonter avant que les nouvelles s'arrêtent."
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "Vous ne gagnez que sur l'argent vraiment encaissé — jamais sur factures ou promesses. En cas de remboursement/chargeback, la commission est ajustée ou reprise ; si elle vous a déjà été versée, elle revient en ajustement négatif sur votre prochain versement. Votre commission ne vit que tant que la recommandation paie : elle s'arrête en cas d'annulation ; si elle revient pendant que l'horloge tourne, elle reprend où elle s'était arrêtée — l'horloge ne redémarre jamais."
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "Vous gagnez actuellement {{rate}}"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "Les gains deviennent payables {{days}} jours après, versements mensuels."
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "Les rails de paiement ne sont pas encore ouverts — ni virement bancaire ni Stripe connectés, donc rien ne part aujourd'hui. Vos gains s'accumulent et deviennent payables selon le calendrier ci-dessus ; une fois les rails connectés, cette section nommera les méthodes."
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "Gagné {{earned}} · Payable {{payable}} · Payé {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "L'auto-recommandation ne compte pas, et un paiement ne gagne jamais deux fois. L'abus confirmé — y compris les comptes dupliqués pour truquer le programme — vous sort du programme : trois mois la première fois, définitivement la seconde. Du programme seulement — jamais de votre compte {{site}}."
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "Identifiants de plateforme"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "Des identifiants pour que chaque produit rapporte son activité de recommandation à cet hôte. Chacun parle pour le produit entier, pas pour une portée."
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "Les identifiants de plateforme appartiennent au propriétaire de la portée."
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "Émettre des identifiants"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "Plateforme"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "Libellé"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "p. ex. production AI Office"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "Expire dans (jours)"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "Émettre des identifiants"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "Identifiants existants"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "Pas encore d'identifiants de plateforme."
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ID client"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "Créé"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "Expire"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "Statut"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "Dernière utilisation"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "Actions"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "Actif"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "Révoqué"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "Expiré"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "Jamais"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "par {{email}}"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "Pivoter"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "Révoquer"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "Pivoter ces identifiants ? L'ancienne valeur s'arrête aussitôt, la nouvelle n'est montrée qu'une fois."
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "Révoquer ces identifiants ? Le produit qui les utilise arrête la synchro aussitôt. Irréversible."
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "Vos nouveaux identifiants — copiez maintenant"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "Vos identifiants pivotés — copiez maintenant"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "Le seul moment où les identifiants complets sont montrés. Stockés hachés, plus jamais montrés — copiez maintenant et gardez-les dans les réglages du produit."
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "Copier"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "Copié"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "Terminé"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "Identifiants émis"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "Identifiants pivotés"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "Identifiants révoqués"
     }
   }
 }

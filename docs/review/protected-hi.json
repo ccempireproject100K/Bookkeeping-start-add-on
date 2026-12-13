@@ -769,6 +769,402 @@
     "guide.subtitle": {
       "en": "One question at a time, in plain language — the guide fills in the same setup checklist as we talk. Tax or legal questions beyond setup get flagged for a human, never improvised.",
       "draft": "एक बार में एक सवाल, सरल भाषा में — गाइड बातचीत के साथ वही सेटअप चेकलिस्ट भरता है। सेटअप से आगे के कर या कानूनी सवाल मानव हेतु चिह्नित होते हैं, कभी मनगढ़ंत नहीं।"
+    },
+    "passwordreset.title": {
+      "en": "Reset your password",
+      "draft": "अपना पासवर्ड रीसेट करें"
+    },
+    "passwordreset.subtitle": {
+      "en": "Enter your account email and we'll send you a link to set a new password.",
+      "draft": "अपने खाते का ईमेल डालें, नया पासवर्ड लिंक भेजेंगे।"
+    },
+    "passwordreset.email": {
+      "en": "Email",
+      "draft": "ईमेल"
+    },
+    "passwordreset.sendLink": {
+      "en": "Email me a reset link",
+      "draft": "मुझे लिंक भेजें"
+    },
+    "passwordreset.sending": {
+      "en": "Sending…",
+      "draft": "भेजा जा रहा है…"
+    },
+    "passwordreset.checkInboxTitle": {
+      "en": "Check your inbox",
+      "draft": "अपना इनबॉक्स देखें"
+    },
+    "passwordreset.checkInboxBody": {
+      "en": "If an account exists for that email, a reset link is on its way. The link expires in 1 hour.",
+      "draft": "इस ईमेल के लिए खाता है तो लिंक रास्ते में है। 1 घंटा मान्य।"
+    },
+    "passwordreset.backToSignIn": {
+      "en": "Back to sign in",
+      "draft": "साइन इन पर वापस"
+    },
+    "passwordreset.enterEmail": {
+      "en": "Enter your email address",
+      "draft": "अपना ईमेल पता डालें"
+    },
+    "passwordreset.setNewTitle": {
+      "en": "Set a new password",
+      "draft": "नया पासवर्ड सेट करें"
+    },
+    "passwordreset.setNewSubtitle": {
+      "en": "Choose a new password for your account.",
+      "draft": "अपने खाते के लिए नया पासवर्ड चुनें।"
+    },
+    "passwordreset.newPassword": {
+      "en": "New password",
+      "draft": "नया पासवर्ड"
+    },
+    "passwordreset.confirmPassword": {
+      "en": "Confirm new password",
+      "draft": "नया पासवर्ड पक्का करें"
+    },
+    "passwordreset.passwordHint": {
+      "en": "12 characters or more.",
+      "draft": "12 अक्षर या अधिक।"
+    },
+    "passwordreset.updateButton": {
+      "en": "Update password",
+      "draft": "पासवर्ड अपडेट करें"
+    },
+    "passwordreset.updating": {
+      "en": "Updating…",
+      "draft": "अपडेट हो रहा है…"
+    },
+    "passwordreset.mismatch": {
+      "en": "The passwords don't match.",
+      "draft": "पासवर्ड मेल नहीं खाते।"
+    },
+    "passwordreset.tooShort": {
+      "en": "Password must be at least 12 characters.",
+      "draft": "पासवर्ड कम से कम 12 अक्षर चाहता है।"
+    },
+    "passwordreset.doneTitle": {
+      "en": "Password updated",
+      "draft": "पासवर्ड अपडेट हो गया"
+    },
+    "passwordreset.doneBody": {
+      "en": "Your password has been changed and other sessions were signed out. Sign in with your new password.",
+      "draft": "आपका पासवर्ड बदल गया, दूसरे सत्र बंद। नए पासवर्ड से साइन इन करें।"
+    },
+    "passwordreset.continueToSignIn": {
+      "en": "Continue to sign in",
+      "draft": "साइन इन पर जाएं"
+    },
+    "passwordreset.invalidTitle": {
+      "en": "This link isn't valid",
+      "draft": "लिंक गलत है"
+    },
+    "passwordreset.invalidBody": {
+      "en": "The reset link is invalid, expired, or already used. Request a fresh one and try again.",
+      "draft": "लिंक गलत, खत्म या पहले इस्तेमाल हुआ। नया मंगाएं और फिर से कोशिश करें।"
+    },
+    "passwordreset.requestNewLink": {
+      "en": "Request a new link",
+      "draft": "नया लिंक मंगाएं"
+    },
+    "passwordreset.verifyingLink": {
+      "en": "Checking your link…",
+      "draft": "लिंक जांचा जा रहा है…"
+    },
+    "payroll.trackingScope": {
+      "en": "Payroll tracking:",
+      "draft": "वेतन ट्रैकिंग:"
+    },
+    "payroll.trackingScopeBody": {
+      "en": "This app calculates real 2026 withholding (federal Pub 15-T from each employee's W-4, FICA with the Social Security cap applied, CA and NY state tables), tracks every tax liability with its due date, and prepares 941/940/W-2 workpapers. It does not pay employees, does not deposit taxes with any agency, and does not file returns — you remit using the liability schedule, so the amounts and dates are right.",
+      "draft": "ऐप असली 2026 कटौती गिनता है (हर कर्मचारी के W-4 से संघीय Pub 15-T, सीमा सहित FICA, CA और NY सारणी), हर कर दायित्व को समय सहित ट्रैक करता है और 941/940/W-2 कार्यपत्र तैयार करता है। कर्मचारियों को वेतन नहीं देता, कर वसूलता या दाखिल नहीं करता — दायित्व सूची से खुद भुगतान करें, रकम और तारीख सही हैं।"
+    },
+    "payroll.liabilities": {
+      "en": "Liabilities",
+      "draft": "दायित्व"
+    },
+    "payroll.agency": {
+      "en": "Agency",
+      "draft": "प्राधिकरण"
+    },
+    "payroll.dueDate": {
+      "en": "Due date",
+      "draft": "समय"
+    },
+    "payroll.markRemitted": {
+      "en": "Mark remitted",
+      "draft": "भुगतान जैसा चिह्नित करें"
+    },
+    "payroll.totalOwed": {
+      "en": "Total accrued (owed to agencies)",
+      "draft": "कुल जमा (प्राधिकरणों को बकाया)"
+    },
+    "payroll.liabilitiesNote": {
+      "en": "Every posted run adds its tax obligations here with due dates. Pay each agency yourself (EFTPS / EDD / state portal), then mark the row remitted. This app never moves the money.",
+      "draft": "हर लिखा भुगतान अपने कर दायित्व समय सहित यहां रखता है। हर प्राधिकरण को खुद भुगतान करें (EFTPS / EDD / राज्य पोर्टल) और पंक्ति चिह्नित करें। ऐप कभी पैसा नहीं हिलाता।"
+    },
+    "payroll.reverseRun": {
+      "en": "Reverse run",
+      "draft": "भुगतान उलटें"
+    },
+    "payroll.runReversed": {
+      "en": "Run reversed (offsetting entry posted)",
+      "draft": "भुगतान उलट गया (समायोजन प्रविष्टि लिखी गई)"
+    },
+    "payroll.employerCost": {
+      "en": "Total employer cost",
+      "draft": "कुल नियोक्ता लागत"
+    },
+    "payroll.workpapers": {
+      "en": "Workpapers (prep only — never filed here)",
+      "draft": "कार्यपत्र (सिर्फ तैयारी — यहां कभी दाखिल नहीं)"
+    },
+    "payroll.taxProfile": {
+      "en": "Employee tax profile",
+      "draft": "कर्मचारी कर प्रोफाइल"
+    },
+    "payroll.workState": {
+      "en": "Work state",
+      "draft": "काम का राज्य"
+    },
+    "payroll.filingStatus": {
+      "en": "Filing status",
+      "draft": "कर स्थिति"
+    },
+    "payroll.w4Dependents": {
+      "en": "W-4 dependents $/yr",
+      "draft": "W-4 आश्रित $/साल"
+    },
+    "payroll.w4OtherIncome": {
+      "en": "W-4 other income $/yr",
+      "draft": "W-4 दूसरी आय $/साल"
+    },
+    "payroll.w4DeductionsAmt": {
+      "en": "W-4 deductions $/yr",
+      "draft": "W-4 कटौती $/साल"
+    },
+    "payroll.w4Extra": {
+      "en": "W-4 extra withholding $/period",
+      "draft": "W-4 अतिरिक्त रोक $/अवधि"
+    },
+    "payroll.multipleJobs": {
+      "en": "Multiple jobs (W-4 Step 2)",
+      "draft": "एक से अधिक काम (W-4 चरण 2)"
+    },
+    "payroll.w4OnFile": {
+      "en": "W-4 on file",
+      "draft": "W-4 फाइल में"
+    },
+    "payroll.stateAllowances": {
+      "en": "State allowances",
+      "draft": "राज्य छूट"
+    },
+    "payroll.stateDedAllowances": {
+      "en": "State deduction allowances (CA)",
+      "draft": "राज्य कटौती छूट (CA)"
+    },
+    "payroll.department": {
+      "en": "Department",
+      "draft": "विभाग"
+    },
+    "payroll.payDate": {
+      "en": "Pay date",
+      "draft": "वेतन दिन"
+    },
+    "payroll.sutaNote": {
+      "en": "SUTA rates: CA 3.4% and NY 4.1% (new-employer defaults) are built in; other states need a rate set via the API or they show NOT_IMPLEMENTED — never a silent zero.",
+      "draft": "SUTA दरें: CA 3,4% और NY 4,1% (नया नियोक्ता मानक) भीतर; दूसरे राज्य API से दर मांगते हैं, वरना NOT_IMPLEMENTED दिखाते हैं — कभी चुपके शून्य नहीं।"
+    },
+    "referral.subhead": {
+      "en": "Share your {{site}} link. When someone joins through it and becomes a paying customer, they're your referral — and you earn a percentage of everything they actually pay, for up to three years.",
+      "draft": "{{site}} अपना लिंक साझा करें। वहां से आकर भुगतान करने वाला ग्राहक आपकी सिफारिश है — वास्तव में भुगतान का प्रतिशत तीन साल तक कमाएं।"
+    },
+    "referral.qualifyBody": {
+      "en": "Your first three paying referrals don't earn cash yet — but your third earns you a free month. The moment your fourth paying referral pays, you qualify, and from that day forward you earn on all of them. Commissions start on your qualification day; payments made before that day don't earn commission — nothing is paid retroactively. Your first four referrals' clocks all start on your qualification day; every later referral's clock starts on their first payment. Your qualification month counts in full.",
+      "draft": "पहली तीन भुगतान सिफारिशें अभी पैसा नहीं लातीं — लेकिन तीसरी मुफ्त महीना देती है। जब चौथा भुगतान वाला भुगतान करे तो योग्य हो जाते हैं, उस दिन से सबसे कमाते हैं। कमीशन योग्यता दिन से; पहले के भुगतान नहीं गिने जाते — पीछे कुछ नहीं। पहली चार की घड़ियां योग्यता दिन शुरू; बाद वालों की उनके पहले भुगतान पर। योग्यता महीना पूरा गिना जाता है।"
+    },
+    "referral.notQualifiedYet": {
+      "en": "Not qualified yet — {{count}} of {{goal}} paying referrals.",
+      "draft": "अभी नहीं — {{goal}} भुगतान में से {{count}}।"
+    },
+    "referral.freeMonthEarned": {
+      "en": "Free month earned: {{start}} to {{end}} ({{plan}}).",
+      "draft": "मुफ्त महीना कमाया: {{start}}–{{end}} ({{plan}})।"
+    },
+    "referral.whatYouEarn": {
+      "en": "What you earn on each referral",
+      "draft": "प्रति सिफारिश क्या कमाते हैं"
+    },
+    "referral.ofWhatTheyPay": {
+      "en": "of what they pay",
+      "draft": "उसके भुगतान में से"
+    },
+    "referral.fourthYearBody": {
+      "en": "only for referrals you bring in while you have {{threshold}} or more active paying referrals. Those referrals keep their fourth year permanently, even if your count later drops; if your count dips below the threshold, you have {{grace}} months to climb back before new referrals stop earning it.",
+      "draft": "सिर्फ उन सिफारिशों के लिए जो तब लाई गईं जब कम से कम {{threshold}} सक्रिय भुगतानकर्ता थे। संख्या घटने पर भी चौथा साल हमेशा रखते हैं; दहलीज से नीचे गिरने पर नए रुकने से पहले {{grace}} महीने ऊपर आने के हैं।"
+    },
+    "referral.onlyCollected": {
+      "en": "You earn only on money actually collected — never on invoices or promises. If a payment is refunded or charged back, the commission on it is adjusted or reversed; if it was already paid out to you, it comes back as a negative adjustment on your next payout. Your commission on a referral lasts only while that referral is a paying customer: if they cancel, it stops; if they come back while their clock is still running, it picks up again where their clock has reached — the clock never restarts.",
+      "draft": "सिर्फ वास्तव में वसूला पैसा कमाते हैं — चालान या वादे पर कभी नहीं। वापसी/chargeback पर कमीशन ठीक होता या लौटता है; अगर पहले भुगतान हो गया तो अगले भुगतान में नकारात्मक समायोजन बनकर लौटता है। आपकी कमीशन तब तक जीती है जब तक सिफारिश भुगतान करती है: रद्द होने पर रुकती है; घड़ी चलते वापस आने पर रुकी जगह से जारी रहती है — घड़ी कभी फिर से शुरू नहीं होती।"
+    },
+    "referral.currentBand": {
+      "en": "Currently earning {{rate}}",
+      "draft": "अभी {{rate}} कमा रहे हैं"
+    },
+    "referral.clearing": {
+      "en": "Earnings become payable {{days}} days after they're earned, and payouts are made monthly.",
+      "draft": "कमाई {{days}} दिन बाद भुगतान योग्य होती है, भुगतान मासिक।"
+    },
+    "referral.railsPending": {
+      "en": "Payout methods aren't switched on yet — payment rails (bank transfer or Stripe) aren't connected, so payouts can't be sent today. Your earnings keep accruing and become payable on the schedule above; once the rails are connected, this section will name the methods you can choose.",
+      "draft": "भुगतान रेल अभी खुली नहीं हैं — रेल (बैंक ट्रांसफर या Stripe) जुड़ी नहीं हैं, इसलिए आज कुछ नहीं भेजा जाता। आपकी कमाई जमा होती है और ऊपर समय-सारणी अनुसार भुगतान योग्य होती है; रेल जुड़ने पर खंड तरीके बताएगा।"
+    },
+    "referral.balances": {
+      "en": "Earned {{earned}} · Payable now {{payable}} · Paid out {{paid}}",
+      "draft": "कमाया {{earned}} · भुगतान योग्य {{payable}} · भुगतान {{paid}}"
+    },
+    "referral.fairPlayBody": {
+      "en": "Referring yourself doesn't count, and one payment never earns twice. Confirmed abuse — including duplicate accounts made to game the program — removes you from the referral program: three months for a first strike, permanently for a second. That's the referral program only — never your {{site}} account.",
+      "draft": "खुद-सिफारिश नहीं गिनी जाती, एक भुगतान कभी दोगुना नहीं कमाता। पक्का दुरुपयोग — प्रोग्राम ठगने के लिए डुप्लिकेट खाते सहित — आपको प्रोग्राम से निकालता है: पहली तीन महीने, दूसरी हमेशा। सिर्फ प्रोग्राम से — कभी आपकी {{site}} खाता से नहीं।"
+    },
+    "platformCredentials.title": {
+      "en": "Platform credentials",
+      "draft": "प्लेटफॉर्म प्रमाण-पत्र"
+    },
+    "platformCredentials.subtitle": {
+      "en": "Credentials that let each product report its referral activity to this host. Each credential speaks for a whole product, not one workspace.",
+      "draft": "प्रमाण-पत्र ताकि हर उत्पाद सिफारिश गतिविधि इस होस्ट को बताए। हरेक पूरे उत्पाद के लिए बोलता है, एक क्षेत्र के लिए नहीं।"
+    },
+    "platformCredentials.ownerOnly": {
+      "en": "Platform credentials are managed by the workspace owner.",
+      "draft": "प्लेटफॉर्म प्रमाण-पत्र क्षेत्र मालिक के हैं।"
+    },
+    "platformCredentials.mintTitle": {
+      "en": "Mint a credential",
+      "draft": "प्रमाण-पत्र जारी करें"
+    },
+    "platformCredentials.platform": {
+      "en": "Platform",
+      "draft": "प्लेटफॉर्म"
+    },
+    "platformCredentials.label": {
+      "en": "Label",
+      "draft": "लेबल"
+    },
+    "platformCredentials.labelPlaceholder": {
+      "en": "e.g. AI Office production",
+      "draft": "जैसे AI Office उत्पादन"
+    },
+    "platformCredentials.expiresDays": {
+      "en": "Expires in (days)",
+      "draft": "(दिनों में) खत्म होता है"
+    },
+    "platformCredentials.mint": {
+      "en": "Mint credential",
+      "draft": "प्रमाण-पत्र जारी करें"
+    },
+    "platformCredentials.existingTitle": {
+      "en": "Existing credentials",
+      "draft": "मौजूदा प्रमाण-पत्र"
+    },
+    "platformCredentials.empty": {
+      "en": "No platform credentials yet.",
+      "draft": "अभी कोई प्लेटफॉर्म प्रमाण-पत्र नहीं।"
+    },
+    "platformCredentials.colClientId": {
+      "en": "Client ID",
+      "draft": "ग्राहक ID"
+    },
+    "platformCredentials.colCreated": {
+      "en": "Created",
+      "draft": "बनाया गया"
+    },
+    "platformCredentials.colExpires": {
+      "en": "Expires",
+      "draft": "खत्म होता है"
+    },
+    "platformCredentials.colStatus": {
+      "en": "Status",
+      "draft": "स्थिति"
+    },
+    "platformCredentials.colLastUsed": {
+      "en": "Last used",
+      "draft": "अंतिम उपयोग"
+    },
+    "platformCredentials.colActions": {
+      "en": "Actions",
+      "draft": "संचालन"
+    },
+    "platformCredentials.statusActive": {
+      "en": "Active",
+      "draft": "सक्रिय"
+    },
+    "platformCredentials.statusRevoked": {
+      "en": "Revoked",
+      "draft": "रद्द"
+    },
+    "platformCredentials.statusExpired": {
+      "en": "Expired",
+      "draft": "खत्म"
+    },
+    "platformCredentials.never": {
+      "en": "Never",
+      "draft": "कभी नहीं"
+    },
+    "platformCredentials.createdBy": {
+      "en": "by {{email}}",
+      "draft": "{{email}} द्वारा"
+    },
+    "platformCredentials.rotate": {
+      "en": "Rotate",
+      "draft": "घुमाएं"
+    },
+    "platformCredentials.revoke": {
+      "en": "Revoke",
+      "draft": "रद्द करें"
+    },
+    "platformCredentials.rotateConfirm": {
+      "en": "Rotate this credential? The old value stops working right away, and the new value is shown only once.",
+      "draft": "क्या ये प्रमाण-पत्र घुमाए जाएं? पुराना मान तुरंत रुकता है, नया सिर्फ एक बार दिखता है।"
+    },
+    "platformCredentials.revokeConfirm": {
+      "en": "Revoke this credential? The product using it stops syncing right away. This can't be undone.",
+      "draft": "क्या ये प्रमाण-पत्र रद्द किए जाएं? जो उत्पाद इस्तेमाल करता है तुरंत सिंक रोक देता है। वापस नहीं होता।"
+    },
+    "platformCredentials.revealTitleNew": {
+      "en": "Your new credential — copy it now",
+      "draft": "आपके नए प्रमाण-पत्र — अभी कॉपी करें"
+    },
+    "platformCredentials.revealTitleRotated": {
+      "en": "Your rotated credential — copy it now",
+      "draft": "आपके घुमाए प्रमाण-पत्र — अभी कॉपी करें"
+    },
+    "platformCredentials.revealWarning": {
+      "en": "This is the only time the full credential is shown. It is stored hashed and cannot be shown again — copy it now and store it in the product's settings.",
+      "draft": "एकमात्र क्षण जब पूरे प्रमाण-पत्र दिखते हैं। हैश सहेजे जाते हैं, फिर कभी नहीं दिखते — अभी कॉपी करें और उत्पाद सेटिंग में सहेजें।"
+    },
+    "platformCredentials.copy": {
+      "en": "Copy",
+      "draft": "कॉपी करें"
+    },
+    "platformCredentials.copied": {
+      "en": "Copied",
+      "draft": "कॉपी हुआ"
+    },
+    "platformCredentials.done": {
+      "en": "Done",
+      "draft": "तैयार"
+    },
+    "platformCredentials.mintedToast": {
+      "en": "Credential minted",
+      "draft": "प्रमाण-पत्र जारी हुए"
+    },
+    "platformCredentials.rotatedToast": {
+      "en": "Credential rotated",
+      "draft": "प्रमाण-पत्र घुमाए गए"
+    },
+    "platformCredentials.revokedToast": {
+      "en": "Credential revoked",
+      "draft": "प्रमाण-पत्र रद्द हुए"
     }
   }
 }
