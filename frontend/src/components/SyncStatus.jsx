@@ -31,6 +31,7 @@ function capturedWhen(iso) {
 export default function SyncStatus() {
   const q = useOfflineQueue();
   const [open, setOpen] = useState(false);
+  const [je, setJe] = useState({ debit: "", credit: "", amount: "", memo: "" });
   const [exp, setExp] = useState({ amount: "", note: "", vendor: "" });
   const [photo, setPhoto] = useState(null);
   const photoRef = useRef(null);
@@ -44,6 +45,25 @@ export default function SyncStatus() {
       ? "border-amber-500/40 text-amber-300"
       : "border-[#222838] text-gray-400";
 
+  const saveJournalDraft = async () => {
+    const amt = parseFloat(je.amount);
+    if (!je.debit.trim() || !je.credit.trim()) { toast.error("Enter the debit and credit account codes"); return; }
+    if (je.debit.trim() === je.credit.trim()) { toast.error("Debit and credit accounts must differ"); return; }
+    if (!amt || !(amt > 0)) { toast.error("Enter an amount"); return; }
+    await q.captureJournalEntryDraft({
+      entry_date: today(),
+      memo: je.memo || "Offline journal entry",
+      lines: [
+        { account_code: je.debit.trim(), debit: amt, credit: 0 },
+        { account_code: je.credit.trim(), debit: 0, credit: amt },
+      ],
+    });
+    setJe({ debit: "", credit: "", amount: "", memo: "" });
+    toast.success(q.online
+      ? "Journal entry sent — as a DRAFT. It is not posted until someone posts it in Journal Entries."
+      : "Saved on this phone as a draft-to-be — it will sync as a DRAFT when signal returns, never as a posted entry");
+  };
+
   const saveExpense = async () => {
     if (!exp.amount || !(parseFloat(exp.amount) > 0)) { toast.error("Enter an amount"); return; }
     await q.captureExpenseNote({
@@ -56,7 +76,9 @@ export default function SyncStatus() {
     });
     setExp({ amount: "", note: "", vendor: "" });
     setPhoto(null);
-    toast.success(q.online ? "Expense note sent to the queue" : "Saved on this phone — it will send when signal returns");
+    toast.success(q.online
+      ? "Expense note sent — as a DRAFT. It is not on your books until someone reviews and posts it."
+      : "Saved on this phone — it will sync as a DRAFT when signal returns, never as a posted expense");
   };
 
   return (
@@ -89,8 +111,8 @@ export default function SyncStatus() {
 
           <p className="text-xs text-gray-500 leading-relaxed">
             {q.online
-              ? "You're connected. Anything listed here sends through the normal path; the counts below are the truth, not a promise."
-              : "You're offline. Time entries, receipt photos and expense notes you capture are saved on THIS phone and listed here until they send. Sending an invoice or taking a payment still needs signal."}
+              ? "You're connected. Anything listed here sends through the normal path; the counts below are the truth, not a promise. Journal entries and expense notes always land as DRAFTS — syncing never posts one."
+              : "You're offline. Books you've already opened stay readable. Time entries, receipt photos, expense notes and journal entries you capture are saved on THIS phone and listed here until they send. Journal entries and expense notes send as DRAFTS only — nothing posts to your ledger from a sync. Sending an invoice or taking a payment still needs signal."}
           </p>
 
           <div className="flex gap-2 text-xs" data-testid="sync-counts">
@@ -107,7 +129,7 @@ export default function SyncStatus() {
           <div className="space-y-2 max-h-72 overflow-y-auto pr-1">
             {q.items.length === 0 && (
               <p className="text-sm text-gray-500 text-center py-6" data-testid="sync-empty">
-                Nothing waiting. Everything you've captured is on your books.
+                Nothing waiting. Everything you've captured has synced — drafts still need review before they're on your books.
               </p>
             )}
             {q.items.map((item) => {
@@ -142,7 +164,33 @@ export default function SyncStatus() {
           </div>
 
           <div className="border-t border-[#222838] pt-3">
-            <div className="text-xs uppercase tracking-wider text-gray-500 mb-2">Quick expense note</div>
+            <div className="text-xs uppercase tracking-wider text-gray-500 mb-2">Quick journal entry — draft only</div>
+            <div className="flex gap-2">
+              <div className="w-24">
+                <Label className="text-xs">Debit acct</Label>
+                <Input value={je.debit} onChange={(e) => setJe({ ...je, debit: e.target.value })} className="bg-[#0F1218] border-[#222838] font-mono" placeholder="5100" />
+              </div>
+              <div className="w-24">
+                <Label className="text-xs">Credit acct</Label>
+                <Input value={je.credit} onChange={(e) => setJe({ ...je, credit: e.target.value })} className="bg-[#0F1218] border-[#222838] font-mono" placeholder="1000" />
+              </div>
+              <div className="w-24">
+                <Label className="text-xs">Amount $</Label>
+                <Input type="number" step="0.01" min="0" value={je.amount} onChange={(e) => setJe({ ...je, amount: e.target.value })} className="bg-[#0F1218] border-[#222838] font-mono" placeholder="0.00" />
+              </div>
+              <div className="self-end">
+                <Button size="sm" className="h-9 bg-amber-600 hover:bg-amber-500 text-black font-semibold" onClick={saveJournalDraft}>Save draft</Button>
+              </div>
+            </div>
+            <div className="mt-2">
+              <Label className="text-xs">Memo</Label>
+              <Input value={je.memo} onChange={(e) => setJe({ ...je, memo: e.target.value })} className="bg-[#0F1218] border-[#222838]" placeholder="What this entry is for…" />
+            </div>
+            <p className="text-[11px] text-gray-500 mt-1">Queued on this phone and synced as a <strong className="text-amber-300">draft</strong> — it is not on your books until someone reviews and posts it in Journal Entries.</p>
+          </div>
+
+          <div className="border-t border-[#222838] pt-3">
+            <div className="text-xs uppercase tracking-wider text-gray-500 mb-2">Quick expense note — draft only</div>
             <div className="flex gap-2">
               <div className="w-28">
                 <Label className="text-xs">Amount $</Label>
@@ -163,6 +211,7 @@ export default function SyncStatus() {
               </div>
             </div>
             {photo && <p className="text-[11px] text-emerald-400 mt-1">Photo attached: {photo.name} — it lands in the Receipt Inbox when this sends.</p>}
+            <p className="text-[11px] text-gray-500 mt-1">Queued on this phone and synced as a <strong className="text-amber-300">draft</strong> — it is not on your books until someone reviews and posts it.</p>
           </div>
         </DialogContent>
       </Dialog>

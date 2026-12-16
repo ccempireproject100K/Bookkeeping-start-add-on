@@ -11,12 +11,19 @@
  *
  * Money movement never queues: invoice sends, payments and everything
  * else stay online-only and keep the service worker's honest 503.
+ * Journal entries DO queue (owner order 2026-11-27, empire-wide offline
+ * option) — but only as DRAFTS: delivery forces post=false, the server
+ * stores any client_key-carrying entry as a draft, and posting stays a
+ * human action in the normal online flow. Expense notes queue the same
+ * way (owner ruling 2026-11-27 ~09:47 CST): a synced expense note lands
+ * as a DRAFT for review — the server keys that rule off client_key, so
+ * a sync never posts it live to the books.
  *
  * Storage is IndexedDB in the browser (survives reload/restart); the
  * store is pluggable so tests can drive the same engine in memory.
  */
 
-export const QUEUE_KINDS = ["time_entry", "time_clock_in", "time_clock_out", "receipt", "expense_note", "stock_scan"];
+export const QUEUE_KINDS = ["time_entry", "time_clock_in", "time_clock_out", "receipt", "expense_note", "stock_scan", "journal_entry"];
 
 let counter = 0;
 export function newItemId() {
@@ -113,7 +120,10 @@ export function describeItem(item) {
       return bits.join(" — ");
     }
     case "expense_note": {
-      const bits = ["Expense note"];
+      // Same plain-words rule as journal entries: a synced expense note
+      // lands as a DRAFT for review (owner ruling 2026-11-27) — it is
+      // not on the books until a human reviews and posts it.
+      const bits = ["Expense note — DRAFT"];
       if (p.amount) bits.push(`$${p.amount}`);
       if (p.note) bits.push(p.note);
       return bits.join(" — ");
@@ -122,6 +132,17 @@ export function describeItem(item) {
       const bits = ["Stock scan"];
       if (p.action) bits.push(p.action);
       if (p.code) bits.push(p.code);
+      return bits.join(" — ");
+    }
+    case "journal_entry": {
+      // Money-touching, so the label says the quiet part out loud: this
+      // lands as a DRAFT for the normal review/post flow — a sync never
+      // posts it to the ledger.
+      const total = (p.lines || []).reduce((s, l) => s + (parseFloat(l.debit) || 0), 0);
+      const bits = ["Journal entry — DRAFT only"];
+      if (total > 0) bits.push(`$${total.toFixed(2)}`);
+      if (p.memo) bits.push(p.memo);
+      if (p.entry_date) bits.push(`(${p.entry_date})`);
       return bits.join(" — ");
     }
     default:
@@ -327,7 +348,14 @@ async function deliver(item, transport, saveProgress) {
         date: p.date || "",
       });
     case "expense_note": {
-      // Two steps, both idempotent: the photo (if any) lands in the
+      // DRAFT-ONLY delivery (owner ruling 2026-11-27): Agent A's backend
+      // added `draft`/`post` fields to ExpenseBody, and the server keys
+      // the draft rule off client_key (merged in below as ...key) — any
+      // expense carrying a client_key lands as a draft, never posted.
+      // For belt-and-braces parity with journal_entry, draft:true and
+      // post:false are ALSO forced AFTER ...key below, so nothing in the
+      // queued payload can make a sync post; server enforcement remains
+      // the real rule. Two steps, both idempotent: the photo (if any) lands in the
       // Receipt Inbox first; progress is remembered so a retry after the
       // photo landed only sends the expense itself.
       let receiptId = item.progress?.receipt_id || null;
@@ -345,12 +373,26 @@ async function deliver(item, transport, saveProgress) {
         category_code: p.category_code || "5700",
         payment_method: p.payment_method || "bank",
         ...key,
+        // DRAFT-ONLY delivery (owner order 2026-11-27): the draft flag
+        // is forced AFTER the client_key, mirroring journal_entry's
+        // forced post:false. The server independently forces draft for
+        // any client_key-carrying expense, so a sync never posts one.
+        draft: true,
+        post: false,
       });
     }
     case "stock_scan":
       // Scan-to-move (lot/serial lane): the /inventory/scan endpoint is
       // idempotent on client_key, so a retried sync replays safely.
       return transport.postStockScan({ ...p, ...key });
+    case "journal_entry":
+      // DRAFT-ONLY delivery (owner order 2026-11-27): post is forced to
+      // false AFTER the payload spread, so nothing a caller queued can
+      // make a sync post a financial record. The server enforces the
+      // same rule for any payload carrying a client_key, and dedupes on
+      // it — the draft lands exactly once, then a human posts it through
+      // the normal flow.
+      return transport.postJournalEntryDraft({ ...p, ...key, post: false });
     default:
       throw new Error(`Unknown queue kind: ${item.kind}`);
   }

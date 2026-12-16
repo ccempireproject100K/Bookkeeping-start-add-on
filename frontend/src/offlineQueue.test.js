@@ -24,6 +24,7 @@ function httpErr(status, detail) {
 function makeServer() {
   const state = {
     entries: new Map(), clockIns: new Map(), receipts: new Map(), expenses: new Map(),
+    journal: new Map(),
     openShift: null, dropNextResponse: false, failNext: null, calls: [],
   };
   const maybeDrop = () => {
@@ -66,11 +67,25 @@ function makeServer() {
       return rec;
     },
     async postExpense(p) {
-      state.calls.push(["expense", p.client_key]);
+      // Mirrors the real backend after the 2026-11-27 draft-only ruling:
+      // an expense carrying a client_key (i.e. delivered by this queue)
+      // is stored as a DRAFT — never posted — and deduped on the key.
+      // A no-key (online direct) expense keeps the old posted behaviour.
+      state.calls.push(["expense", p.client_key, p]);
       if (state.expenses.has(p.client_key)) return state.expenses.get(p.client_key);
       if (!(p.amount > 0)) throw httpErr(422, "Amount must be positive");
-      const rec = { id: `exp-${state.expenses.size + 1}`, ...p };
+      const rec = { id: `exp-${state.expenses.size + 1}`, ...p, status: (p.client_key || p.draft || p.post === false) ? "draft" : "posted" };
       state.expenses.set(p.client_key, rec);
+      maybeDrop();
+      return rec;
+    },
+    async postJournalEntryDraft(p) {
+      // Mirrors the real backend: a client_key-carrying entry is stored
+      // as a DRAFT (whatever post says) and deduped on the key.
+      state.calls.push(["journal_entry", p.client_key, p]);
+      if (state.journal.has(p.client_key)) return state.journal.get(p.client_key);
+      const rec = { id: `je-${state.journal.size + 1}`, ...p, post: false, status: "draft" };
+      state.journal.set(p.client_key, rec);
       maybeDrop();
       return rec;
     },
@@ -84,12 +99,15 @@ const deadTransport = {
   postClockOut: async () => { throw netErr(); },
   uploadReceipt: async () => { throw netErr(); },
   postExpense: async () => { throw netErr(); },
+  postJournalEntryDraft: async () => { throw netErr(); },
 };
 
 describe("queue scope", () => {
   test("only field capture kinds exist — no money movement can queue", () => {
-    // stock_scan registered by the merge train (lot/serial lane wiring).
-    expect(QUEUE_KINDS).toEqual(["time_entry", "time_clock_in", "time_clock_out", "receipt", "expense_note", "stock_scan"]);
+    // stock_scan registered by the merge train (lot/serial lane wiring);
+    // journal_entry added 2026-11-27 (empire-wide offline option) — it
+    // queues ONLY as a draft: delivery forces post=false (see below).
+    expect(QUEUE_KINDS).toEqual(["time_entry", "time_clock_in", "time_clock_out", "receipt", "expense_note", "stock_scan", "journal_entry"]);
   });
   test("enqueue rejects an invoice send (online-only action)", async () => {
     const q = createQueue({ store: createMemoryStore(), transport: deadTransport });
@@ -259,6 +277,99 @@ describe("persistence across reload", () => {
     expect(pass.sent).toBe(2);
     expect(server.state.entries.size).toBe(1);
     expect(server.state.expenses.size).toBe(1);
+  });
+});
+
+describe("journal entries queue as drafts only (2026-11-27 offline option)", () => {
+  const JE = {
+    entry_date: "2026-11-27",
+    memo: "Field adjustment",
+    lines: [
+      { account_code: "5100", debit: 42.5, credit: 0 },
+      { account_code: "1000", debit: 0, credit: 42.5 },
+    ],
+  };
+
+  test("queued offline, delivered on reconnect as a draft — never posted, exactly once", async () => {
+    const server = makeServer();
+    let live = false;
+    const transport = Object.fromEntries(
+      Object.entries(server.transport).map(([k, fn]) => [k, async (...a) => { if (!live) throw netErr(); return fn(...a); }]),
+    );
+    const q = createQueue({ store: createMemoryStore(), transport });
+    // Even a payload that (wrongly) asks to post must land as a draft.
+    await q.enqueue("journal_entry", { ...JE, post: true });
+
+    const offlinePass = await q.syncNow();
+    expect(offlinePass.offline).toBe(true);
+    expect(q.snapshot().counts.waiting).toBe(1);
+    expect(server.state.journal.size).toBe(0);
+
+    live = true;
+    server.state.dropNextResponse = true; // draft lands, response is lost
+    await q.syncNow();
+    expect(server.state.journal.size).toBe(1);
+    expect(q.snapshot().counts.waiting).toBe(1); // honestly still queued
+
+    const pass = await q.syncNow(); // retry — deduped by client_key
+    expect(pass.sent).toBe(1);
+    expect(server.state.journal.size).toBe(1); // exactly one draft
+    expect(q.snapshot().counts.total).toBe(0);
+
+    const delivered = server.state.calls.find((c) => c[0] === "journal_entry")[2];
+    expect(delivered.post).toBe(false); // the engine forced draft delivery
+    expect(delivered.client_key).toBeTruthy();
+    const [stored] = [...server.state.journal.values()];
+    expect(stored.status).toBe("draft");
+  });
+
+  test("the label says DRAFT in plain words", () => {
+    expect(describeItem({ kind: "journal_entry", payload: JE })).toContain("DRAFT");
+    expect(describeItem({ kind: "journal_entry", payload: JE })).toContain("$42.50");
+  });
+});
+
+describe("expense notes queue as drafts only (2026-11-27 owner ruling)", () => {
+  test("queued offline, delivered on reconnect as a draft — never posted, exactly once", async () => {
+    const server = makeServer();
+    let live = false;
+    const transport = Object.fromEntries(
+      Object.entries(server.transport).map(([k, fn]) => [k, async (...a) => { if (!live) throw netErr(); return fn(...a); }]),
+    );
+    const q = createQueue({ store: createMemoryStore(), transport });
+    await q.enqueue("expense_note", { amount: "12.50", note: "Tape", vendor: "Hardware" });
+
+    const offlinePass = await q.syncNow();
+    expect(offlinePass.offline).toBe(true);
+    expect(q.snapshot().counts.waiting).toBe(1);
+    expect(server.state.expenses.size).toBe(0);
+
+    live = true;
+    server.state.dropNextResponse = true; // draft lands, response is lost
+    await q.syncNow();
+    expect(server.state.expenses.size).toBe(1);
+    expect(q.snapshot().counts.waiting).toBe(1); // honestly still queued
+
+    const pass = await q.syncNow(); // retry — deduped by client_key
+    expect(pass.sent).toBe(1);
+    expect(server.state.expenses.size).toBe(1); // exactly one expense
+    expect(q.snapshot().counts.total).toBe(0);
+
+    const delivered = server.state.calls.find((c) => c[0] === "expense")[2];
+    expect(delivered.client_key).toBeTruthy(); // the key the server keys the draft rule off
+    expect(delivered.draft).toBe(true); // explicit draft flag forced by the engine
+    expect(delivered.draft).toBe(true); // explicit draft flag, forced after the spread
+    expect(delivered.post).toBe(false); // belt-and-braces, mirroring journal_entry's post:false
+    const [stored] = [...server.state.expenses.values()];
+    expect(stored.status).toBe("draft"); // landed as a draft, NOT posted
+    expect(stored.status).not.toBe("posted");
+  });
+
+  test("the label says DRAFT in plain words", () => {
+    const label = describeItem({ kind: "expense_note", payload: { amount: "12.50", note: "Tape" } });
+    expect(label).toContain("DRAFT");
+    expect(label).toContain("$12.50");
+    expect(label).toContain("Tape");
   });
 });
 

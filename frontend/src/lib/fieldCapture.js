@@ -14,6 +14,10 @@ export const apiTransport = {
   postClockOut: (payload) => api.post("/time/clock-out", payload),
   postExpense: (payload) => api.post("/vendors/expenses", payload),
   postStockScan: (payload) => api.post("/inventory/scan", payload),
+  // Offline journal entries: the queue engine forces post:false and the
+  // server stores client_key entries as drafts regardless — this lands a
+  // DRAFT in the journal for the normal review/post flow, never a posting.
+  postJournalEntryDraft: (payload) => api.post("/ledger/journal-entries", payload),
 
   async uploadReceipt(blob, filename, clientKey /* , notes */) {
     const fd = new FormData();

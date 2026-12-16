@@ -71,6 +71,19 @@ h1, h2, h3, h4, .font-display { font-family: 'Outfit', sans-serif; }
   border-radius: var(--radius);
 }
 
+/* Glass treatment for card surfaces (Design Snob plan 2026-12-12): the
+   one @supports glass block for this app. Where backdrop-filter is
+   supported, the existing card color (#14171E, the --card token) goes
+   translucent and blurs what sits behind it; everywhere else the opaque
+   .card-surface rule above stands unchanged as the fallback. */
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .card-surface {
+    background-color: rgba(20, 23, 30, 0.72);
+    -webkit-backdrop-filter: blur(14px) saturate(1.4);
+    backdrop-filter: blur(14px) saturate(1.4);
+  }
+}
+
 /* Invoice Assistant mascot (cash register monster) */
 @keyframes mascot-bob-kf {
   0%, 100% { transform: translateY(0); }

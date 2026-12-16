@@ -140,6 +140,12 @@ class EntryBody(BaseModel):
     memo: Optional[str] = None
     lines: List[LineIn]
     post: bool = False
+    # Offline outbox (owner order 2026-11-27): the client queue's stable
+    # item id. When present the entry is an offline-queued capture: it is
+    # ALWAYS stored as a draft (never posted by a sync, whatever `post`
+    # says) and deduped on this key, so a retried sync returns the draft
+    # it already delivered instead of creating a second one.
+    client_key: Optional[str] = None
     # Entry-level intercompany marking; lines inherit unless they set
     # their own. Used only by the consolidated multi-entity view.
     intercompany: bool = False
@@ -157,13 +163,20 @@ async def create_entry(body: EntryBody, user: dict = Depends(require("ledger:pos
     if status == "posted" and user["role"] not in ("owner",):
         # bookkeepers create drafts; only owner can post directly
         status = "draft"
+    if body.client_key:
+        # Offline-queued entries land as drafts for the normal review/post
+        # flow — a sync NEVER posts a financial record, even if the queued
+        # payload (or a tampered one) asks for post=true.
+        status = "draft"
     entry = await L.post_journal_entry(db, user["tenant_id"], user, {
-        "entry_date": body.entry_date or today_str(), "source": "manual",
+        "entry_date": body.entry_date or today_str(),
+        "source": "offline_queue" if body.client_key else "manual",
         "memo": body.memo, "lines": draft_lines,
         "intercompany": body.intercompany,
         "counterparty_tenant_id": body.counterparty_tenant_id,
         "period_override_reason": body.period_override_reason,
-    }, status=status)
+    }, status=status,
+        idempotency_key=f"offline:{body.client_key}" if body.client_key else None)
     return entry
 
 

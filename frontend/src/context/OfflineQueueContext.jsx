@@ -85,6 +85,10 @@ export function OfflineQueueProvider({ children }) {
       captureReceipt: (payload) => capture("receipt", payload),
       captureExpenseNote: (payload) => capture("expense_note", payload),
       captureStockScan: (payload) => capture("stock_scan", payload),
+      /** Queue a journal entry captured offline. It syncs as a DRAFT only —
+       *  the queue forces post=false and the server drafts any entry that
+       *  carries a client_key; posting stays a human, online action. */
+      captureJournalEntryDraft: (payload) => capture("journal_entry", payload),
       /**
        * Clock-out pressed while the matching clock-in is still queued:
        * the pair becomes ONE manual time entry built from the phone's own

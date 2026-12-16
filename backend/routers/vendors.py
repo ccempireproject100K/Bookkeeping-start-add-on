@@ -179,6 +179,16 @@ class ExpenseBody(BaseModel):
     # Offline field capture: stable per-item key — a retried sync returns
     # the expense it already created instead of double-posting it.
     client_key: Optional[str] = None
+    # Draft intent (owner order 2026-11-27): a queued/offline expense may
+    # ask to land as a draft. The server ALSO forces draft for any
+    # client_key-carrying request, whatever this flag says — a sync never
+    # posts. Online calls without a client_key keep posting as before.
+    draft: bool = False
+    # Mirrors EntryBody.post: callers may ask to post, but a client_key
+    # (offline-queued) request is ALWAYS stored as a draft regardless —
+    # see create_expense. Default True preserves today's online behaviour
+    # (direct online expenses post immediately).
+    post: bool = True
 
 
 @router.get("/expenses/list")
@@ -192,7 +202,7 @@ async def create_expense(body: ExpenseBody, user: dict = Depends(require("ops:ma
         prior = await expenses(user).find_one({"client_key": body.client_key})
         if prior:
             prior.pop("_id", None)
-            return prior  # retried offline sync — already posted
+            return prior  # retried offline sync — return the draft already created
     if body.category_code not in ACCOUNT_TYPE_OF:
         raise HTTPException(status_code=422, detail="Unknown category account")
     amount = to_cents(body.amount)
@@ -201,12 +211,21 @@ async def create_expense(body: ExpenseBody, user: dict = Depends(require("ops:ma
     cash = P._cash_account(body.payment_method)
     exp_id = new_id()
     edate = body.expense_date or today_str()
+    # DRAFT-ONLY for offline sync (owner order 2026-11-27): any request
+    # carrying a client_key came from the offline queue, so its journal
+    # entry lands as a draft (no entry number issued) for human review —
+    # even if the queued payload asks to post. Requests without a
+    # client_key (online direct expenses) keep posting exactly as before.
+    is_draft = bool(body.client_key) or body.draft or not body.post
     entry = await L.post_journal_entry(db, user["tenant_id"], user, {
-        "entry_date": edate, "source": "expense", "source_ref": exp_id,
+        "entry_date": edate,
+        "source": "offline_queue" if body.client_key else "expense",
+        "source_ref": exp_id,
         "memo": f"Expense — {body.vendor}: {body.description}".strip(),
         "lines": [P.dr(body.category_code, amount, body.description or body.vendor),
                   P.cr(cash, amount, "Paid")],
-    }, status="posted")
+    }, status="draft" if is_draft else "posted",
+        idempotency_key=f"offline:{body.client_key}" if body.client_key else None)
     doc = {
         "id": exp_id, "vendor": body.vendor, "vendor_id": body.vendor_id,
         "category_code": body.category_code, "category_name": NAME_OF.get(body.category_code),
@@ -214,11 +233,15 @@ async def create_expense(body: ExpenseBody, user: dict = Depends(require("ops:ma
         "description": body.description, "billable_job_id": body.billable_job_id,
         "receipt": body.receipt.model_dump() if body.receipt else None,
         "client_key": body.client_key,
-        "entry_number": entry["number"], "created_at": now_iso(),
+        "status": "draft" if is_draft else "posted",
+        "entry_id": entry.get("id"),
+        "entry_number": None if is_draft else entry["number"], "created_at": now_iso(),
     }
     await expenses(user).insert_one(doc)
     # if tied to a job, record it as a job cost too (no extra GL posting; cost already hit the expense account)
-    if body.billable_job_id:
+    # Drafts defer the job-cost row until a human posts the expense (see
+    # post_expense below) — a draft has no entry number to ride on.
+    if body.billable_job_id and not is_draft:
         job = await Scoped(db.jobs, user["tenant_id"]).find_one({"id": body.billable_job_id})
         if job:
             await Scoped(db.job_costs, user["tenant_id"]).insert_one({
@@ -229,6 +252,44 @@ async def create_expense(body: ExpenseBody, user: dict = Depends(require("ops:ma
             })
     doc.pop("_id", None)
     return doc
+
+
+# NEW (owner order 2026-11-27) — human post flow for a synced draft
+# expense: the one genuinely new piece of the draft-only change. There
+# was no expense-post endpoint before; this is the smallest shape —
+# post the expense's underlying draft journal entry through the
+# existing ledger post flow, then stamp the issued entry_number (and
+# any deferred job-cost row) onto the expense doc.
+@router.post("/expenses/{expense_id}/post")
+async def post_expense(expense_id: str, user: dict = Depends(require("ledger:approve"))):
+    doc = await expenses(user).find_one({"id": expense_id})
+    if not doc:
+        raise HTTPException(status_code=404, detail="Expense not found")
+    if doc.get("status") != "draft":
+        raise HTTPException(status_code=409,
+                            detail=f"Expense is already {doc.get('status') or 'posted'}")
+    entry_id = doc.get("entry_id")
+    if not entry_id:
+        raise HTTPException(status_code=409,
+                            detail="Draft expense has no journal entry to post")
+    entry = await L.post_draft(db, user["tenant_id"], user, entry_id)
+    await expenses(user).update_one({"id": expense_id}, {"$set": {
+        "status": "posted", "entry_number": entry["number"]}})
+    if doc.get("billable_job_id"):
+        job = await Scoped(db.jobs, user["tenant_id"]).find_one({"id": doc["billable_job_id"]})
+        if job:
+            await Scoped(db.job_costs, user["tenant_id"]).insert_one({
+                "id": new_id(), "job_id": doc["billable_job_id"], "job_number": job["job_number"],
+                "category": "other", "description": f"{doc['vendor']}: {doc.get('description') or ''}",
+                "amount_cents": doc["amount_cents"], "hours": 0, "rate": 0, "product_id": None,
+                "qty": 1, "technician_id": None, "entry_number": entry["number"],
+                "created_at": now_iso(),
+            })
+    fresh = await expenses(user).find_one({"id": expense_id})
+    if fresh:
+        fresh.pop("_id", None)
+        return fresh
+    return {**doc, "status": "posted", "entry_number": entry["number"]}
 
 
 # ---------------- Vendor credits ----------------

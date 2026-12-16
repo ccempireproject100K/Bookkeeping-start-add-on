@@ -59,11 +59,28 @@ describe("web app manifest", () => {
 describe("service worker and offline fallback", () => {
   const sw = readPublic("service-worker.js");
 
-  test("caches the app shell and never caches API traffic", () => {
+  test("caches the app shell; API writes are never cached", () => {
     expect(sw).toContain("CACHE_VERSION");
     expect(sw).toContain("/index.html");
     expect(sw).toContain("/manifest.json");
     expect(sw).toContain('"/api/"');
+    // Non-GET traffic passes straight through — no write is ever cached
+    // or replayed by the worker.
+    expect(sw).toContain('request.method !== "GET"');
+  });
+
+  test("offline reads: only the allowlisted book views get a cache fallback", () => {
+    // Owner order 2026-11-27 (empire-wide offline option): books already
+    // loaded online stay readable offline — network-first, cache only as
+    // the fallback, and only for these read-only paths.
+    expect(sw).toContain("OFFLINE_READ_PATHS");
+    expect(sw).toContain("API_CACHE");
+    for (const p of ["/api/ledger/accounts", "/api/ledger/journal-entries", "/api/ledger/trial-balance", "/api/auth/me", "/api/dashboard"]) {
+      expect(sw).toContain(`"${p}"`);
+    }
+    // Nothing money-moving is readable-from-cache: no invoices/payments.
+    expect(sw).not.toContain("/api/invoices");
+    expect(sw).not.toContain("/api/payments");
   });
 
   test("falls back to the offline page", () => {

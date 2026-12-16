@@ -30,9 +30,58 @@
         Learn how to configure a non-root public URL by running `npm run build`.
         -->
         <title>Mind at Ease Solutions — Job Costing & Books</title>
+        <style>
+            /* Static first screen (Design Snob plan 2026-12-12): painted
+               before React mounts so the first screen is never blank.
+               React replaces everything inside #root on mount. Colors and
+               radius reuse the tokens already in src/index.css
+               (#0B0D10 background, #14171E card, #222838 border). No
+               animation is used here, so no reduced-motion rule is needed. */
+            body { margin: 0; background-color: #0b0d10; }
+            .static-shell { max-width: 72rem; margin: 0 auto; padding: 3rem 1.5rem; color: #e7eaee; font-family: Inter, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+            .static-shell .brand { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 3.5rem; }
+            .static-shell .brand-mark { width: 2.5rem; height: 2.5rem; border-radius: 0.5rem; background: linear-gradient(135deg, #f59e0b 0%, #b45309 60%, #78350f 100%); }
+            .static-shell .brand-name { font-size: 1.25rem; font-weight: 700; }
+            .static-shell h1 { font-size: 2.5rem; line-height: 1.15; font-weight: 700; margin: 0 0 1rem; }
+            .static-shell h1 .accent { color: #f59e0b; }
+            .static-shell .value { font-size: 1.125rem; line-height: 1.6; color: #9ca3af; max-width: 42rem; margin: 0 0 3rem; }
+            .static-shell .cards { display: grid; gap: 1rem; }
+            @media (min-width: 640px) { .static-shell .cards { grid-template-columns: repeat(3, 1fr); } .static-shell h1 { font-size: 3rem; } }
+            .static-shell .card { background-color: #14171e; border: 1px solid #222838; border-radius: 0.75rem; padding: 1.5rem; }
+            .static-shell .card h2 { font-size: 1.125rem; font-weight: 600; margin: 0 0 0.5rem; }
+            .static-shell .card p { font-size: 0.875rem; line-height: 1.6; color: #9ca3af; margin: 0; }
+        </style>
     </head>
     <body>
-        <noscript>You need to enable JavaScript to run this app.</noscript>
-        <div id="root"></div>
+        <noscript>You need to enable JavaScript to run this app — the books, reports and sign-in all load through JavaScript, and nothing is shown without it.</noscript>
+        <div id="root">
+            <!-- Static first screen: copy is verbatim from src (Login page
+                 strings in src/locales/en/translation.json and the feature
+                 list in src/pages/TradeLanding.jsx, with that file's
+                 default trade terms from wt/backend/lib/niches.py).
+                 React replaces this content on mount. -->
+            <main class="static-shell">
+                <div class="brand">
+                    <div class="brand-mark" aria-hidden="true"></div>
+                    <span class="brand-name">Mind at Ease Solutions</span>
+                </div>
+                <h1>Know your profit on <span class="accent">every job</span>.</h1>
+                <p class="value">Contractor job costing wired straight into a true double-entry ledger — materials, labor, equipment and subs tracked live, with estimate-vs-actual profitability the moment a job updates.</p>
+                <div class="cards">
+                    <section class="card">
+                        <h2>Job costing on every job</h2>
+                        <p>Materials, labor, equipment and subs tracked live against each job, with estimate-vs-actual profit the moment it updates.</p>
+                    </section>
+                    <section class="card">
+                        <h2>Pay staff without the spreadsheet</h2>
+                        <p>Payroll, commissions and payouts split automatically per staff — no end-of-week arithmetic.</p>
+                    </section>
+                    <section class="card">
+                        <h2>Tax time, handled</h2>
+                        <p>1099 tracking for your contractors, sales tax by jurisdiction, and a one-click CPA package for your customers' favorite season.</p>
+                    </section>
+                </div>
+            </main>
+        </div>
     </body>
 </html>

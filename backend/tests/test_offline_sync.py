@@ -181,14 +181,41 @@ def env(monkeypatch, tmp_path):
                         receipt_storage.LocalStorage(tmp_path / "receipts"))
 
     journal_calls = []
+    journal_records = []  # {draft, status, idempotency_key, entry}
+    entries_by_id = {}
 
     async def fake_post_journal_entry(db_, tenant_id, user, draft, status="posted",
                                       idempotency_key=None):
+        if idempotency_key:
+            for rec in journal_records:
+                if (rec["idempotency_key"] == idempotency_key
+                        and rec.get("tenant_id") == tenant_id):
+                    return rec["entry"]
         journal_calls.append(draft)
-        return {"number": f"JE-{len(journal_calls)}", "id": uuid.uuid4().hex}
+        entry = {"number": None if status == "draft" else f"JE-{len(journal_calls)}",
+                 "id": uuid.uuid4().hex, "status": status,
+                 "source": draft.get("source"), "source_ref": draft.get("source_ref")}
+        entries_by_id[entry["id"]] = entry
+        journal_records.append({"draft": draft, "status": status,
+                                "tenant_id": tenant_id,
+                                "idempotency_key": idempotency_key, "entry": entry})
+        return entry
+
+    async def fake_post_draft(db_, tenant_id, user, entry_id, period_override_reason=None):
+        entry = entries_by_id.get(entry_id)
+        if entry is None:
+            raise HTTPException(status_code=404, detail="Entry not found")
+        if entry["status"] != "draft":
+            raise HTTPException(status_code=409, detail=f"Entry is already {entry['status']}")
+        entry["status"] = "posted"
+        entry["number"] = f"JE-{len(journal_calls)}"
+        return entry
 
     monkeypatch.setattr(vendors.L, "post_journal_entry", fake_post_journal_entry)
-    env_obj = SimpleNamespace(db=fake, journal_calls=journal_calls, tmp=tmp_path)
+    monkeypatch.setattr(vendors.L, "post_draft", fake_post_draft)
+    env_obj = SimpleNamespace(db=fake, journal_calls=journal_calls,
+                              journal_records=journal_records,
+                              journal_entries=entries_by_id, tmp=tmp_path)
     return env_obj
 
 
@@ -294,12 +321,20 @@ def expense_body(**kw):
 
 
 def test_expense_sync_twice_posts_one_journal_entry(env):
+    # UPDATED (owner ruling 2026-11-27): name kept for history, behaviour
+    # changed — a synced expense now creates ONE *draft* journal entry,
+    # not a live posting. Retry returns the same draft.
     body = expense_body(client_key="fc_exp_1")
     first = run(vendors.create_expense(body, USER))
     second = run(vendors.create_expense(body, USER))
     assert first["id"] == second["id"]
+    assert first["status"] == "draft"
+    assert second["status"] == "draft"
+    assert first["entry_number"] is None
     assert len(env.db.expenses.docs) == 1
     assert len(env.journal_calls) == 1  # the GL was hit exactly once
+    assert env.journal_records[0]["status"] == "draft"
+    assert env.journal_records[0]["draft"]["source"] == "offline_queue"
 
 
 def test_expense_client_key_scoped_per_tenant(env):
@@ -307,3 +342,47 @@ def test_expense_client_key_scoped_per_tenant(env):
     run(vendors.create_expense(expense_body(client_key="fc_exp_2"), USER2))
     assert len(env.db.expenses.docs) == 2
     assert len(env.journal_calls) == 2
+    assert all(r["status"] == "draft" for r in env.journal_records)
+    assert all(d["status"] == "draft" and d["entry_number"] is None
+               for d in env.db.expenses.docs)
+
+
+# ---------- draft-only tests cloned from test_offline_journal_drafts.py ----------
+def test_expense_offline_post_true_still_lands_as_draft(env):
+    out = run(vendors.create_expense(
+        expense_body(client_key="fc_exp_draft1", post=True), USER))
+    assert out["status"] == "draft"
+    assert out["entry_number"] is None
+    assert env.journal_records[0]["status"] == "draft"
+    assert env.journal_records[0]["draft"]["source"] == "offline_queue"
+    assert env.journal_records[0]["idempotency_key"] == "offline:fc_exp_draft1"
+
+
+def test_expense_two_distinct_keys_both_land_as_drafts(env):
+    run(vendors.create_expense(expense_body(client_key="fc_exp_a"), USER))
+    run(vendors.create_expense(expense_body(client_key="fc_exp_b"), USER))
+    assert len(env.db.expenses.docs) == 2
+    assert all(d["status"] == "draft" for d in env.db.expenses.docs)
+    assert all(r["status"] == "draft" for r in env.journal_records)
+
+
+def test_expense_without_client_key_still_posts_for_owner(env):
+    out = run(vendors.create_expense(expense_body(post=True), USER))
+    assert out["status"] == "posted"
+    assert out["entry_number"] is not None
+    assert env.journal_records[0]["status"] == "posted"
+    assert env.journal_records[0]["draft"]["source"] == "expense"
+
+
+def test_expense_draft_posts_later_via_human_flow(env):
+    draft = run(vendors.create_expense(
+        expense_body(client_key="fc_exp_post1"), USER))
+    assert draft["status"] == "draft" and draft["entry_number"] is None
+    posted = run(vendors.post_expense(draft["id"], USER))
+    assert posted["status"] == "posted"
+    assert posted["entry_number"] is not None
+    assert env.journal_entries[draft["entry_id"]]["status"] == "posted"
+    # Posting again is refused — it is no longer a draft.
+    with pytest.raises(HTTPException) as ei:
+        run(vendors.post_expense(draft["id"], USER))
+    assert ei.value.status_code == 409
