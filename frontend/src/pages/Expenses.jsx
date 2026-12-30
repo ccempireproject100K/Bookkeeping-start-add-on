@@ -29,7 +29,7 @@ export default function Expenses() {
   const [expOpen, setExpOpen] = useState(false);
   const [venOpen, setVenOpen] = useState(false);
   const [crOpen, setCrOpen] = useState(false);
-  const [year, setYear] = useState("2026");
+  const [year, setYear] = useState(() => String(new Date().getFullYear()));
   const [report1099, setReport1099] = useState(null);
   const [exp, setExp] = useState({
     vendor: "",
@@ -219,18 +219,18 @@ export default function Expenses() {
         <TabsContent value="1099" className="mt-4">
           <Card>
             <div className="flex items-end gap-3 mb-4">
-              <div><Label className="text-xs">{t("expenses.taxYear")}</Label><Input data-testid="1099-year" value={year} onChange={e => setYear(e.target.value)} className="bg-[#0F1218] border-[#222838] w-28" /></div>
+              <div><Label className="text-xs">Calendar year</Label><Input data-testid="1099-year" value={year} onChange={e => setYear(e.target.value)} className="bg-[#0F1218] border-[#222838] w-28" /></div>
               <Button data-testid="btn-run-1099" onClick={run1099} className="bg-amber-600 hover:bg-amber-500 text-black">{t("expenses.runReport")}</Button>
             </div>
-            {report1099 && <table className="w-full text-sm" data-testid="table-1099">
+            {report1099?.year === year && <table className="w-full text-sm" data-testid="table-1099">
                 <thead><tr className="text-xs uppercase tracking-wider text-gray-500 border-b border-[#222838]">
                   <th className="px-4 py-3 text-start font-medium">{t("expenses.vendor")}</th><th className="px-4 py-3 text-start font-medium">{t("expenses.taxID")}</th>
-                  <th className="px-4 py-3 text-end font-medium">{t("expenses.paid")}</th><th className="px-4 py-3 text-start font-medium">{t("expenses.reportable600")}</th></tr></thead>
+                  <th className="px-4 py-3 text-end font-medium">{t("expenses.paid")}</th><th className="px-4 py-3 text-start font-medium">{year} ordinary services {report1099.threshold == null ? "— threshold pending" : `≥ ${dollars(report1099.threshold)}`}</th></tr></thead>
                 <tbody>
                   {report1099.vendors.map(v => <tr key={v.vendor_id} className="border-b border-[#171c26]">
                       <td className="px-4 py-3 text-gray-100">{v.name}</td><td className="px-4 py-3 text-gray-400 font-mono text-xs">{v.tax_id_masked || "—"}</td>
                       <td className="px-4 py-3 text-end font-mono text-gray-200">{dollars(v.paid)}</td>
-                      <td className="px-4 py-3">{v.reportable ? <span className="text-amber-400">{t("expenses.yes")}</span> : <span className="text-gray-600">{t("expenses.no")}</span>}</td>
+                      <td className="px-4 py-3">{v.review_reason ? <span>Manual review — {v.review_reason}</span> : v.reportable ? <span className="text-amber-400">{t("expenses.yes")}</span> : <span className="text-gray-600">{t("expenses.no")}</span>}</td>
                     </tr>)}
                   {report1099.vendors.length === 0 && <tr><td colSpan={4} className="px-5 py-10 text-center text-gray-500">{t("expenses.no1099VendorsFound")}</td></tr>}
                 </tbody>

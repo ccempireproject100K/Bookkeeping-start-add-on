@@ -27,11 +27,11 @@ export default function CpaPackage() {
   };
   if (!loaded) return <Loading />;
   return <div className="space-y-6">
-      <PageHeader title={t("cpapackage.cpaPackage")} subtitle="One click — everything your tax preparer needs, organized." actions={<>
-          <Select value={year} onValueChange={setYear}><SelectTrigger className="w-28 bg-[#0F1218] border-[#222838]"><SelectValue /></SelectTrigger>
-            <SelectContent>{["2024", "2025", "2026"].map(y => <SelectItem key={y} value={y}>{y}</SelectItem>)}</SelectContent></Select>
+      <PageHeader title={t("cpapackage.cpaPackage")} subtitle="One click — everything your tax preparer needs, organized.">
+          <Select value={year} onValueChange={setYear}><SelectTrigger aria-label="Calendar year" className="w-28 bg-[#0F1218] border-[#222838]"><SelectValue /></SelectTrigger>
+            <SelectContent>{["2024", "2025", "2026", "2027"].map(y => <SelectItem key={y} value={y}>{y}</SelectItem>)}</SelectContent></Select>
           <Button onClick={download} data-testid="cpa-download"><Download size={14} className="me-1" />{t("cpapackage.downloadPackage")}</Button>
-        </>} />
+      </PageHeader>
       <Card className="p-5">
         <div className="flex items-center gap-2 mb-3">
           {check?.ready ? <span className="inline-flex items-center gap-1 text-sm text-emerald-400"><CheckCircle2 size={16} /> {t("cpapackage.readyToSend")}</span> : <span className="inline-flex items-center gap-1 text-sm text-amber-400"><XCircle size={16} /> {t("cpapackage.aFewThingsToTidyFirst")}</span>}

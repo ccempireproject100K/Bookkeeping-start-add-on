@@ -5,6 +5,7 @@ Trips can be entered directly (miles) or via odometer readings. The summary
 endpoint computes the deductible amount; the CSV export is the contemporaneous
 log the IRS requires.
 """
+from decimal import Decimal, ROUND_HALF_UP
 from typing import Optional
 
 from fastapi import APIRouter, Depends, HTTPException, Query
@@ -19,7 +20,10 @@ from lib.base import Scoped, new_id, now_iso, today_str
 router = APIRouter(prefix="/mileage", tags=["mileage"])
 
 # IRS standard mileage rates (business), per period. Overridable per workspace.
+# IRS Notice 2027-2 §§3, 7. Calendar-year business rate.
+BUSINESS_2027 = {"from": "2027-01-01", "to": "2027-12-31", "rate": 0.765}
 DEFAULT_RATES = [
+    BUSINESS_2027,
     {"from": "2026-01-01", "to": "2026-06-30", "rate": 0.725},
     {"from": "2026-07-01", "to": "2026-12-31", "rate": 0.76},
     {"from": "2025-01-01", "to": "2025-12-31", "rate": 0.70},
@@ -36,15 +40,32 @@ def trips(user):
 
 async def _rates(user) -> list:
     t = await db.tenants.find_one({"id": user["tenant_id"]}, {"_id": 0}) or {}
-    return t.get("mileage_rates") or DEFAULT_RATES
+    custom = t.get("mileage_rates")
+    return [*custom, BUSINESS_2027] if custom else DEFAULT_RATES
 
 
-def _rate_for(rates: list, iso_date: str) -> float:
+def _rate_for(rates: list, iso_date: str) -> Optional[float]:
     d = (iso_date or "")[:10]
     for r in rates:
         if r["from"] <= d <= r["to"]:
             return float(r["rate"])
-    return float(rates[-1]["rate"]) if rates else 0.76
+    return None
+
+
+def estimate(miles, rate):
+    if rate is None:
+        return None
+    amount = Decimal(str(miles)) * Decimal(str(rate))
+    return float(amount.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+
+
+def _trip_values(trip, rates):
+    rate, amount = trip.get("rate"), trip.get("deductible")
+    if amount is None:
+        if rate is None:
+            rate = _rate_for(rates, trip["trip_date"])
+        amount = estimate(trip["miles"], rate)
+    return rate, amount
 
 
 # ---------------- Vehicles ----------------
@@ -108,8 +129,7 @@ async def list_trips(start: str = "", end: str = "",
     docs = await trips(user).find_list(q, sort=[("trip_date", -1)], limit=2000)
     rates = await _rates(user)
     for d in docs:
-        d["rate"] = _rate_for(rates, d["trip_date"])
-        d["deductible"] = round(d["miles"] * d["rate"], 2)
+        d["rate"], d["deductible"] = _trip_values(d, rates)
     return docs
 
 
@@ -130,7 +150,7 @@ async def log_trip(body: TripBody, user: dict = Depends(require("ops:manage"))):
            "odometer_end": body.odometer_end, "origin": body.origin.strip(),
            "destination": body.destination.strip(), "purpose": body.purpose.strip(),
            "job_id": body.job_id, "notes": body.notes.strip(),
-           "rate": rate, "deductible": round(miles * rate, 2),
+           "rate": rate, "deductible": estimate(miles, rate),
            "created_at": now_iso()}
     await trips(user).insert_one(doc)
     await audit(user, "mileage.trip.log", "trip", doc["id"],
@@ -160,16 +180,18 @@ async def mileage_summary(year: str = Query("2026"),
                                        limit=5000)
     rates = await _rates(user)
     total_miles = sum(d["miles"] for d in docs)
-    total_ded = sum(round(d["miles"] * _rate_for(rates, d["trip_date"]), 2) for d in docs)
+    total_ded = 0
     by_month = {}
     for d in docs:
         m = d["trip_date"][:7]
         b = by_month.setdefault(m, {"miles": 0, "deductible": 0})
         b["miles"] += d["miles"]
-        b["deductible"] = round(b["deductible"] + d["miles"] * _rate_for(rates, d["trip_date"]), 2)
+        _, amount = _trip_values(d, rates)
+        b["deductible"] = None if amount is None or b["deductible"] is None else round(b["deductible"] + amount, 2)
+        total_ded = None if amount is None or total_ded is None else round(total_ded + amount, 2)
     return {"year": year, "trip_count": len(docs),
             "total_miles": round(total_miles, 1),
-            "total_deductible": round(total_ded, 2),
+            "total_deductible": total_ded,
             "by_month": [{"month": m, **v} for m, v in sorted(by_month.items())],
             "rates": rates}
 
@@ -183,12 +205,12 @@ async def export_csv(year: str = Query("2026"),
     veh = {v["id"]: v["name"] for v in await vehicles(user).find_list(limit=100)}
     lines = ["Date,Vehicle,Origin,Destination,Purpose,Miles,Rate,Deductible,Notes"]
     for d in docs:
-        rate = _rate_for(rates, d["trip_date"])
+        rate, amount = _trip_values(d, rates)
         q = lambda s: '"' + str(s or "").replace('"', '""') + '"'
         lines.append(",".join([d["trip_date"], q(veh.get(d.get("vehicle_id"), "")),
                                q(d.get("origin")), q(d.get("destination")),
-                               q(d.get("purpose")), str(d["miles"]), str(rate),
-                               str(round(d["miles"] * rate, 2)), q(d.get("notes"))]))
+                               q(d.get("purpose")), str(d["miles"]), str(rate) if rate is not None else "Pending",
+                               str(amount) if amount is not None else "Pending", q(d.get("notes"))]))
     return "\n".join(lines)
 
 

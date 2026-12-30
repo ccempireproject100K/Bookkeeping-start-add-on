@@ -24,7 +24,7 @@ export default function Mileage() {
   const [trips, setTrips] = useState([]);
   const [vehicles, setVehicles] = useState([]);
   const [summary, setSummary] = useState(null);
-  const [year, setYear] = useState("2026");
+  const [year, setYear] = useState(() => String(Math.min(2027, Math.max(2024, new Date().getFullYear()))));
   const [tripOpen, setTripOpen] = useState(false);
   const [vehOpen, setVehOpen] = useState(false);
   const [trip, setTrip] = useState({
@@ -128,16 +128,16 @@ export default function Mileage() {
   };
   if (!loaded) return <Loading />;
   return <div className="space-y-6">
-      <PageHeader title={t("mileage.mileageLog")} subtitle="IRS-ready trip tracking — the right standard rate is applied automatically by date." actions={<>
-          <Select value={year} onValueChange={setYear}><SelectTrigger className="w-28 bg-[#0F1218] border-[#222838]"><SelectValue /></SelectTrigger>
+      <PageHeader title={t("mileage.mileageLog")} subtitle="IRS-ready trip tracking — the right standard rate is applied automatically by date.">
+          <Select value={year} onValueChange={setYear}><SelectTrigger data-testid="trip-year" className="w-28 bg-[#0F1218] border-[#222838]"><SelectValue /></SelectTrigger>
             <SelectContent>{["2024", "2025", "2026", "2027"].map(y => <SelectItem key={y} value={y}>{y}</SelectItem>)}</SelectContent></Select>
-          <Button variant="outline" onClick={() => downloadCsv(`/mileage/export.csv?year=${year}`, `mileage-log-${year}.csv`)}><Download size={14} className="me-1" />{t("mileage.irsLogCSV")}</Button>
+          <Button data-testid="trip-export" variant="outline" onClick={() => downloadCsv(`/mileage/export.csv?year=${year}`, `mileage-log-${year}.csv`)}><Download size={14} className="me-1" />{t("mileage.irsLogCSV")}</Button>
           {canManage && <><Button variant="outline" onClick={() => setVehOpen(true)}><Car size={14} className="me-1" />{t("mileage.vehicle")}</Button>
           <Button onClick={() => setTripOpen(true)} data-testid="trip-add"><Plus size={14} className="me-1" />{t("mileage.logTrip")}</Button></>}
-        </>} />
+      </PageHeader>
       {summary && <div className="grid grid-cols-3 gap-4">
           <Card className="p-4"><div className="text-xs text-gray-500">{t("mileage.businessMiles")}{year})</div><div className="text-2xl font-semibold">{summary.total_miles.toLocaleString()}</div></Card>
-          <Card className="p-4"><div className="text-xs text-gray-500">{t("mileage.deductibleAmount")}</div><div className="text-2xl font-semibold text-emerald-400">{money(summary.total_deductible * 100)}</div></Card>
+          <Card className="p-4"><div className="text-xs text-gray-500">{t("mileage.deductibleAmount")}</div><div className="text-2xl font-semibold text-emerald-400">{summary.total_deductible == null ? "Pending" : money(summary.total_deductible * 100)}</div></Card>
           <Card className="p-4"><div className="text-xs text-gray-500">{t("mileage.tripsLogged")}</div><div className="text-2xl font-semibold">{summary.trip_count}</div></Card>
         </div>}
       <Card className="p-0 overflow-hidden">
@@ -148,15 +148,15 @@ export default function Mileage() {
             <th className="px-4 py-3 font-medium text-end">{t("mileage.deductible")}</th><th className="px-4 py-3"></th>
           </tr></thead>
           <tbody>
-            {trips.map(t => <tr key={t.id} className="border-b border-[#1a2030] hover:bg-[#141926]">
-                <td className="px-4 py-3 text-xs text-gray-400">{fmtDate(t.trip_date)}</td>
-                <td className="px-4 py-3">{t.origin ? `${t.origin} → ${t.destination}` : <span className="text-gray-600">—</span>}</td>
-                <td className="px-4 py-3 text-gray-400 text-xs">{t.purpose}</td>
-                <td className="px-4 py-3 text-end font-mono">{t.miles}</td>
-                <td className="px-4 py-3 text-end font-mono text-emerald-400">{money(t.deductible * 100)}</td>
+            {trips.map(trip => <tr key={trip.id} className="border-b border-[#1a2030] hover:bg-[#141926]">
+                <td className="px-4 py-3 text-xs text-gray-400">{fmtDate(trip.trip_date)}</td>
+                <td className="px-4 py-3">{trip.origin ? `${trip.origin} → ${trip.destination}` : <span className="text-gray-600">—</span>}</td>
+                <td className="px-4 py-3 text-gray-400 text-xs">{trip.purpose}</td>
+                <td className="px-4 py-3 text-end font-mono">{trip.miles}</td>
+                <td className="px-4 py-3 text-end font-mono text-emerald-400">{trip.deductible == null ? "Pending" : money(trip.deductible * 100)}</td>
                 <td className="px-4 py-3 text-end whitespace-nowrap">
-                  {canManage && <><Button size="sm" variant="ghost" title={t("mileage.logAgain")} onClick={() => dupTrip(t)}><Repeat size={13} /></Button>
-                  <Button size="sm" variant="ghost" onClick={() => delTrip(t.id)}><Trash2 size={13} /></Button></>}
+                  {canManage && <><Button size="sm" variant="ghost" title={t("mileage.logAgain")} onClick={() => dupTrip(trip)}><Repeat size={13} /></Button>
+                  <Button size="sm" variant="ghost" onClick={() => delTrip(trip.id)}><Trash2 size={13} /></Button></>}
                 </td>
               </tr>)}
             {!trips.length && <tr><td colSpan={6} className="px-4 py-8 text-center text-gray-500 text-sm">{t("mileage.noTripsIn")} {year} {t("mileage.logYourFirstDriveAbove")}</td></tr>}

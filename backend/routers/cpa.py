@@ -112,20 +112,31 @@ async def cpa_package(year: str = Query("2026"),
         [[t.get("trip_date"), t.get("origin"), t.get("destination"), t.get("purpose"),
           t.get("miles"), t.get("rate"), t.get("deductible")] for t in trips])
 
-    # 1099 contractors
+    # Screen the same dated contractor payments as the Tax and Expenses pages.
+    from routers import tax
+    summary = await tax.year_summary(int(year), user)
+    limit = summary["threshold"]
+    screened = [[c["name"], "yes" if c["tax_id_last4"] else "no",
+                 "yes" if c["w9_received"] else "no", _money(c["year_total_cents"]),
+                 "Manual review" if c["review_reason"] else ("yes" if c["needs_1099"] else "no"),
+                 c["review_reason"]] for c in summary["contractors"]]
+
+    # Keep legacy vendor-only entries visible without assuming eligibility.
     subs = await Scoped(db.vendors, tenant_id).find_list({"is_1099": True}, sort=[("name", 1)], limit=1000)
     pay_totals = {}
     pays = await Scoped(db.contractor_payments, tenant_id).find_list(
-        {"pay_date": {"$gte": start, "$lte": end}}, limit=10000)
+        {"contractor_id": {"$exists": False}, "pay_date": {"$gte": start, "$lte": end}}, limit=10000)
     for py in pays:
         pay_totals[py.get("vendor_id")] = pay_totals.get(py.get("vendor_id"), 0) + (py.get("amount_cents") or 0)
     files["contractors_1099.csv"] = _csv_str(
-        ["Name", "Tax ID on file", "W-9 on file", f"{year} Paid", "Needs 1099 (>= $600)"],
+        ["Name", "Tax ID on file", "W-9 on file", f"Calendar year {year} paid",
+         f"Ordinary services >= ${limit}" if limit else "Threshold pending", "Reason"],
+        screened +
         [[s.get("name"), "yes" if (s.get("tax_id") or s.get("tax_id_enc")
                                    or s.get("tax_id_last4")) else "no",
           "yes" if (s.get("compliance") or {}).get("w9_received") else "no",
           _money(pay_totals.get(s["id"], 0)),
-          "yes" if pay_totals.get(s["id"], 0) >= 60000 else "no"] for s in subs])
+          "Manual review", "Legacy vendor record"] for s in subs])
 
     # Sales-tax return-preparation worksheets (per state × quarter).
     # Preparation only — these are the figures the owner files in each
