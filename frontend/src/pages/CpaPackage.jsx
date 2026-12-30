@@ -18,14 +18,19 @@ export default function CpaPackage() {
   const [year, setYear] = useState("2026");
   const [check, setCheck] = useState(null);
   useEffect(() => {
-    api.get(`/cpa/checklist?year=${year}`).then(setCheck).catch(() => {});
+    let current = true;
+    api.get(`/cpa/checklist?year=${year}`).then(result => {
+      if (current) setCheck(result);
+    }).catch(() => { if (current) setCheck(null); });
     setLoaded(true);
+    return () => { current = false; };
   }, [year]);
   const download = () => {
     downloadCsv(`/cpa/package.zip?year=${year}`, `cpa-package-${year}.zip`);
     toast.success(t("cpapackage.cpaPackageDownloading"));
   };
   if (!loaded) return <Loading />;
+  const checklist = check?.year === year ? check : null;
   return <div className="space-y-6">
       <PageHeader title={t("cpapackage.cpaPackage")} subtitle="One click — everything your tax preparer needs, organized.">
           <Select value={year} onValueChange={setYear}><SelectTrigger aria-label="Calendar year" className="w-28 bg-[#0F1218] border-[#222838]"><SelectValue /></SelectTrigger>
@@ -34,10 +39,10 @@ export default function CpaPackage() {
       </PageHeader>
       <Card className="p-5">
         <div className="flex items-center gap-2 mb-3">
-          {check?.ready ? <span className="inline-flex items-center gap-1 text-sm text-emerald-400"><CheckCircle2 size={16} /> {t("cpapackage.readyToSend")}</span> : <span className="inline-flex items-center gap-1 text-sm text-amber-400"><XCircle size={16} /> {t("cpapackage.aFewThingsToTidyFirst")}</span>}
+          {!checklist ? <span>Checklist unavailable or loading for {year}</span> : checklist.ready ? <span className="inline-flex items-center gap-1 text-sm text-emerald-400"><CheckCircle2 size={16} /> {t("cpapackage.readyToSend")}</span> : <span className="inline-flex items-center gap-1 text-sm text-amber-400"><XCircle size={16} /> {t("cpapackage.aFewThingsToTidyFirst")}</span>}
         </div>
         <div className="space-y-2">
-          {(check?.items || []).map((it, i) => <div key={i} className="flex items-center justify-between py-2 border-b border-[#1a2030] text-sm">
+          {(checklist?.items || []).map((it, i) => <div key={i} className="flex items-center justify-between py-2 border-b border-[#1a2030] text-sm">
               <span className="flex items-center gap-2">
                 {it.ok ? <CheckCircle2 size={15} className="text-emerald-400" /> : <XCircle size={15} className="text-amber-400" />}
                 {it.label}</span>

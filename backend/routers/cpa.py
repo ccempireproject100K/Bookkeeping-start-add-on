@@ -119,7 +119,8 @@ async def cpa_package(year: str = Query("2026"),
     screened = [[c["name"], "yes" if c["tax_id_last4"] else "no",
                  "yes" if c["w9_received"] else "no", _money(c["year_total_cents"]),
                  "Manual review" if c["review_reason"] else ("yes" if c["needs_1099"] else "no"),
-                 c["review_reason"]] for c in summary["contractors"]]
+                 c["review_reason"], _money(c["ordinary_payment_cents"]),
+                 _money(c["unclassified_cents"])] for c in summary["contractors"]]
 
     # Keep legacy vendor-only entries visible without assuming eligibility.
     subs = await Scoped(db.vendors, tenant_id).find_list({"is_1099": True}, sort=[("name", 1)], limit=1000)
@@ -130,13 +131,14 @@ async def cpa_package(year: str = Query("2026"),
         pay_totals[py.get("vendor_id")] = pay_totals.get(py.get("vendor_id"), 0) + (py.get("amount_cents") or 0)
     files["contractors_1099.csv"] = _csv_str(
         ["Name", "Tax ID on file", "W-9 on file", f"Calendar year {year} paid",
-         f"Ordinary services >= ${limit}" if limit else "Threshold pending", "Reason"],
+         f"Ordinary services >= ${limit}" if limit else "Threshold pending", "Reason",
+         "Marked ordinary (not Box 1)", "Unclassified"],
         screened +
         [[s.get("name"), "yes" if (s.get("tax_id") or s.get("tax_id_enc")
                                    or s.get("tax_id_last4")) else "no",
           "yes" if (s.get("compliance") or {}).get("w9_received") else "no",
           _money(pay_totals.get(s["id"], 0)),
-          "Manual review", "Legacy vendor record"] for s in subs])
+          "Manual review", "Legacy vendor record", "", ""] for s in subs])
 
     # Sales-tax return-preparation worksheets (per state × quarter).
     # Preparation only — these are the figures the owner files in each
@@ -186,7 +188,9 @@ async def cpa_package(year: str = Query("2026"),
         "- expenses.csv — vendor expenses with categories\n"
         "- invoices.csv — issued invoices with paid/balance\n"
         "- mileage_log.csv — business miles with IRS rates applied\n"
-        "- contractors_1099.csv — 1099-eligible vendors, W-9 status, amounts paid\n"
+        "- contractors_1099.csv — gross payments and screening status. Manual review rows are\n"
+        "  excluded from the filing preview. Check payment records and withholding with your\n"
+        "  tax preparer before filing. The breakdown columns are subsets of gross payments.\n"
         "- sales_tax_worksheets.csv — per-state quarterly sales-tax return\n"
         "  PREPARATION figures (not filed returns; the owner files in each\n"
         "  state portal)\n\n"
@@ -217,16 +221,22 @@ async def cpa_checklist(year: str = Query("2026"),
                   "ok": not unposted, "detail": f"{len(unposted)} drafts" if unposted else "clean"})
 
     tb = await L.trial_balance(db, tenant_id, end)
-    dr = sum(r["debit"] for r in tb)
-    cr = sum(r["credit"] for r in tb)
+    dr, cr = tb["total_debit"], tb["total_credit"]
     items.append({"label": "Trial balance nets to zero",
                   "ok": dr == cr, "detail": f"dr {dr} / cr {cr}"})
 
     subs = await Scoped(db.vendors, tenant_id).find_list({"is_1099": True}, limit=1000)
+    from routers import tax
+    summary = await tax.year_summary(int(year), user)
+    reviews = summary["review_count"] + len(subs)  # Legacy vendors also have manual CSV rows.
+    items.append({"label": f"Contractor reporting for {year}",
+                  "ok": reviews == 0,
+                  "detail": f"{reviews} for manual review in contractors_1099.csv"})
     missing_w9 = [s for s in subs if not (s.get("compliance") or {}).get("w9_received")]
+    missing_w9.extend(summary["missing_w9"])
     items.append({"label": "W-9s collected for all 1099 subs",
                   "ok": not missing_w9,
-                  "detail": f"{len(missing_w9)} missing" if missing_w9 else f"{len(subs)} on file"})
+                  "detail": f"{len(missing_w9)} missing" if missing_w9 else "None missing for screened payments"})
 
     unrec = await Scoped(db.bank_transactions, tenant_id).find_list(
         {"reconciled": {"$ne": True}}, limit=1000)
