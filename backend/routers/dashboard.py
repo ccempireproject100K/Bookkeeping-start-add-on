@@ -333,6 +333,8 @@ async def health_score(user: dict = Depends(get_current_user)):
         {"txn_date": {"$gte": since}}, limit=10000)
     uncat = sum(1 for t in txns if t.get("status") == "imported")
     health = await L.run_health_check(db, tid)
+    # The ledger reports one violation per out-of-balance posted entry.
+    unbalanced = sum(v["kind"] == "unbalanced_entry" for v in health["violations"])
     assertions = await Scoped(db.balance_assertions, tid).find_list(limit=1000)
     failed = 0
     for a in assertions:
@@ -345,5 +347,5 @@ async def health_score(user: dict = Depends(get_current_user)):
                "ar_open_count": len(invs), "ar_overdue_count": overdue,
                "txn_total_90d": len(txns), "txn_uncategorized_90d": uncat,
                "assertions_failed_unwaived": failed,
-               "unbalanced_entries": health["counts"]["unbalanced_entries"]}
+               "unbalanced_entries": unbalanced}
     return compute_health_score(metrics)
