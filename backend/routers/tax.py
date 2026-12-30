@@ -122,7 +122,12 @@ async def screen(user, c, year):
             reason = "Verify payment type and eligibility"
         elif limit is None:
             reason = "Verify annual threshold"
+    # These describe recorded payment types only, never an inferred Box 1 amount.
+    ordinary = sum(r["total"] for r in rows
+                   if r["_id"].get("kind") == "service" and not r["_id"].get("backup"))
+    unclassified = sum(r["total"] for r in rows if not r["_id"].get("kind"))
     return {**_strip(c, gross), "review_reason": reason,
+            "ordinary_payment_cents": ordinary, "unclassified_cents": unclassified,
             "needs_1099": not reason and limit is not None and gross >= limit}
 
 
@@ -267,11 +272,13 @@ async def year_summary(year: int = Query(datetime.now(timezone.utc).year),
         rows.append(row)
         if row["needs_1099"]:
             reportable_cents += total
-            if not row["w9_received"]:
-                missing_w9.append(row["name"])
+        if (row["needs_1099"] or row["review_reason"]) and not row["w9_received"]:
+            missing_w9.append(row["name"])
     return {"year": year, "threshold_cents": threshold(year),
             "threshold": threshold(year) // 100 if threshold(year) else None,
             "contractors": rows,
+            "review_count": sum(1 for r in rows if r["review_reason"]),
+            "review_total_cents": sum(r["year_total_cents"] for r in rows if r["review_reason"]),
             "required_count": sum(1 for r in rows if r["needs_1099"]),
             "reportable_total_cents": reportable_cents,
             "reportable_total": cents_to_dollars(reportable_cents),
@@ -288,12 +295,20 @@ async def preview_1099(year: int = Query(datetime.now(timezone.utc).year),
     payer's legal name/EIN/address live in TaxBandits itself; the app sends
     only recipient + amounts (see TAXBANDITS_SETUP.md)."""
     recipients = []
-    for c in await contractors(user).find_list(sort=[("name", 1)]):
-        row = await screen(user, c, year)
-        total = row["year_total_cents"]
-        if not row["needs_1099"]:
+    manual_review = []
+    summary = await year_summary(year, user)
+    for c in summary["contractors"]:
+        total = c["year_total_cents"]
+        if c["review_reason"]:
+            manual_review.append({
+                "contractor_id": c["id"], "name": c["name"], "paid_cents": total,
+                "review_reason": c["review_reason"],
+                "ordinary_payment_cents": c["ordinary_payment_cents"],
+                "unclassified_cents": c["unclassified_cents"],
+            })
             continue
-        enc = c.get("tax_id_enc") or ""
+        if not c["needs_1099"]:
+            continue
         recipients.append({
             "contractor_id": c["id"], "name": c["name"],
             "business_name": c.get("business_name", ""),
@@ -301,11 +316,12 @@ async def preview_1099(year: int = Query(datetime.now(timezone.utc).year),
             "tin_last4": c.get("tax_id_last4", ""),
             "email": c.get("email", ""),
             "address": c.get("address", {}),
-            "w9_received": row["w9_received"],
+            "w9_received": c["w9_received"],
             "box1_cents": total,
             "box1": cents_to_dollars(total),
         })
     return {"year": year, "form": "1099-NEC", "recipients": recipients,
+            "manual_review": manual_review,
             "note": "Draft data only — no IRS filing happens in-house. "
                     "E-filing creates a draft in TaxBandits; review and Transmit there."}
 
