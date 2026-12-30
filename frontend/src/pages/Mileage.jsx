@@ -11,6 +11,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { toast } from "sonner";
 import { Plus, Car, Trash2, Download, Repeat } from "lucide-react";
 import { useTranslation } from "react-i18next";
+const YEARS = ["2024", "2025", "2026", "2027"];
 const PURPOSES = ["Client visit", "Job site", "Supply run", "Bank / post office", "Meeting", "Other"];
 export default function Mileage() {
   const {
@@ -63,7 +64,7 @@ export default function Mileage() {
       vehicle_id: trip.vehicle_id || null
     };
     try {
-      await api.post("/mileage/trips", body);
+      const saved = await api.post("/mileage/trips", body);
       toast.success(t("mileage.tripLogged"));
       setTripOpen(false);
       setTrip({
@@ -77,7 +78,12 @@ export default function Mileage() {
         purpose: "Client visit",
         notes: ""
       });
-      reload();
+      const savedYear = saved.trip_date.slice(0, 4);
+      if (savedYear !== year && YEARS.includes(savedYear)) {
+        setYear(savedYear);
+      } else {
+        reload();
+      }
     } catch (e) {
       toast.error(errMsg(e));
     }
@@ -130,7 +136,7 @@ export default function Mileage() {
   return <div className="space-y-6">
       <PageHeader title={t("mileage.mileageLog")} subtitle="IRS-ready trip tracking — the right standard rate is applied automatically by date.">
           <Select value={year} onValueChange={setYear}><SelectTrigger data-testid="trip-year" className="w-28 bg-[#0F1218] border-[#222838]"><SelectValue /></SelectTrigger>
-            <SelectContent>{["2024", "2025", "2026", "2027"].map(y => <SelectItem key={y} value={y}>{y}</SelectItem>)}</SelectContent></Select>
+            <SelectContent>{YEARS.map(y => <SelectItem key={y} value={y}>{y}</SelectItem>)}</SelectContent></Select>
           <Button data-testid="trip-export" variant="outline" onClick={() => downloadCsv(`/mileage/export.csv?year=${year}`, `mileage-log-${year}.csv`)}><Download size={14} className="me-1" />{t("mileage.irsLogCSV")}</Button>
           {canManage && <><Button variant="outline" onClick={() => setVehOpen(true)}><Car size={14} className="me-1" />{t("mileage.vehicle")}</Button>
           <Button onClick={() => setTripOpen(true)} data-testid="trip-add"><Plus size={14} className="me-1" />{t("mileage.logTrip")}</Button></>}
