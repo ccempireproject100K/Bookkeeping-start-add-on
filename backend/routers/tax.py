@@ -30,8 +30,9 @@ from lib.pii import last4, pii_decrypt, pii_encrypt, scrub_secrets
 
 router = APIRouter(prefix="/tax", tags=["tax"])
 
-THRESHOLD_CENTS = 600_00          # IRS reporting threshold, $600
-EXEMPT_ENTITIES = {"c_corp", "s_corp"}   # corporations generally don't receive 1099-NEC
+# Payment year, in cents. IRS 1099-NEC instructions and Rev. Proc. 2026-35 §3.52.
+def threshold(year):
+    return {2024: 60000, 2025: 60000, 2026: 200000, 2027: 210000}.get(year)
 
 
 async def _audit(user, action, entity, entity_id, details=None):
@@ -96,19 +97,38 @@ def _strip(c: dict, total_cents: int = 0) -> dict:
         "w9_received_date": c.get("w9_received_date"),
         "year_total_cents": total_cents,
         "year_total": cents_to_dollars(total_cents),
-        "needs_1099": total_cents >= THRESHOLD_CENTS
-                      and c.get("entity_type") not in EXEMPT_ENTITIES,
+        "needs_1099": False,
         "efile": c.get("efile", {}),
     }
 
 
-async def _year_total_cents(user, contractor_id: str, year: int) -> int:
+async def screen(user, c, year):
+    # Never infer eligibility from a free-text description or an unclassified legacy payment.
     rows = await payments(user).aggregate([
-        {"$match": {"contractor_id": contractor_id,
+        {"$match": {"contractor_id": c["id"],
                     "date": {"$gte": f"{year}-01-01", "$lte": f"{year}-12-31"}}},
-        {"$group": {"_id": None, "total": {"$sum": "$amount_cents"}}},
+        {"$group": {"_id": {"kind": "$reporting", "backup": "$backup_withholding"},
+                    "total": {"$sum": "$amount_cents"}}},
     ])
-    return int(rows[0]["total"]) if rows else 0
+    gross = sum(r["total"] for r in rows)
+    limit = threshold(year)
+    reason = ""
+    if rows:
+        if any(r["_id"].get("backup") for r in rows):
+            reason = "Backup withholding at any amount"
+        elif c.get("entity_type") not in ("individual", "sole_prop", "partnership"):
+            reason = "Verify entity classification"
+        elif any(r["_id"].get("kind") != "service" for r in rows):
+            reason = "Verify payment type and eligibility"
+        elif limit is None:
+            reason = "Verify annual threshold"
+    # These describe recorded payment types only, never an inferred Box 1 amount.
+    ordinary = sum(r["total"] for r in rows
+                   if r["_id"].get("kind") == "service" and not r["_id"].get("backup"))
+    unclassified = sum(r["total"] for r in rows if not r["_id"].get("kind"))
+    return {**_strip(c, gross), "review_reason": reason,
+            "ordinary_payment_cents": ordinary, "unclassified_cents": unclassified,
+            "needs_1099": not reason and limit is not None and gross >= limit}
 
 
 @router.get("/contractors")
@@ -116,7 +136,7 @@ async def list_contractors(year: int = Query(datetime.now(timezone.utc).year),
                            user: dict = Depends(require("tax:read"))):
     out = []
     for c in await contractors(user).find_list(sort=[("name", 1)]):
-        out.append(_strip(c, await _year_total_cents(user, c["id"], year)))
+        out.append(await screen(user, c, year))
     return out
 
 
@@ -196,6 +216,8 @@ async def set_w9(cid: str, body: W9In, user: dict = Depends(require("tax:write")
 # ---------------------------------------------------------------- payments
 
 class PaymentIn(BaseModel):
+    reporting: str = Field(pattern="^(service|review)$")
+    backup_withholding: bool = Field(strict=True)
     date: str
     amount: float = Field(gt=0)
     description: str = Field(default="", max_length=200)
@@ -210,6 +232,12 @@ async def list_payments(cid: str, year: int = Query(datetime.now(timezone.utc).y
 
 
 @router.post("/contractors/{cid}/payments")
+async def outdated_payment_form(cid: str, user: dict = Depends(require("tax:write"))):
+    # Older forms cannot supply the classification, even after a server upgrade.
+    raise HTTPException(409, "Payment not saved. Refresh the page and choose the payment type before retrying.")
+
+
+@router.post("/v2/contractors/{cid}/payments")
 async def add_payment(cid: str, body: PaymentIn, user: dict = Depends(require("tax:write"))):
     if not await contractors(user).find_one({"id": cid}):
         raise HTTPException(status_code=404, detail="Contractor not found")
@@ -218,6 +246,7 @@ async def add_payment(cid: str, body: PaymentIn, user: dict = Depends(require("t
         raise HTTPException(status_code=422, detail="Amount must be positive")
     doc = {"id": new_id(), "contractor_id": cid, "date": body.date,
            "amount_cents": amount_cents, "amount": cents_to_dollars(amount_cents),
+           "reporting": body.reporting, "backup_withholding": body.backup_withholding,
            "description": body.description, "created_at": now_iso()}
     await payments(user).insert_one(doc)
     await _audit(user, "tax.payment.add", "contractor", cid,
@@ -244,16 +273,18 @@ async def year_summary(year: int = Query(datetime.now(timezone.utc).year),
     reportable_cents = 0
     missing_w9 = []
     for c in await contractors(user).find_list(sort=[("name", 1)]):
-        total = await _year_total_cents(user, c["id"], year)
-        row = _strip(c, total)
+        row = await screen(user, c, year)
+        total = row["year_total_cents"]
         rows.append(row)
         if row["needs_1099"]:
             reportable_cents += total
-            if not row["w9_received"]:
-                missing_w9.append(row["name"])
-    return {"year": year, "threshold_cents": THRESHOLD_CENTS,
-            "threshold": cents_to_dollars(THRESHOLD_CENTS),
+        if (row["needs_1099"] or row["review_reason"]) and not row["w9_received"]:
+            missing_w9.append(row["name"])
+    return {"year": year, "threshold_cents": threshold(year),
+            "threshold": threshold(year) // 100 if threshold(year) else None,
             "contractors": rows,
+            "review_count": sum(1 for r in rows if r["review_reason"]),
+            "review_total_cents": sum(r["year_total_cents"] for r in rows if r["review_reason"]),
             "required_count": sum(1 for r in rows if r["needs_1099"]),
             "reportable_total_cents": reportable_cents,
             "reportable_total": cents_to_dollars(reportable_cents),
@@ -263,6 +294,16 @@ async def year_summary(year: int = Query(datetime.now(timezone.utc).year),
 # ---------------------------------------------------------------- 1099-NEC preview
 
 @router.get("/1099-preview", dependencies=[Depends(require_feature("prep_1099"))])
+async def legacy_preview(year: int = Query(datetime.now(timezone.utc).year),
+                         user: dict = Depends(require("tax:write"))):
+    # The legacy UI only renders recipients, hiding any manual review queue.
+    data = await preview_1099(year, user)
+    if data["manual_review"]:
+        raise HTTPException(409, "Refresh the page to see payments requiring manual review.")
+    return data
+
+
+@router.get("/v2/1099-preview", dependencies=[Depends(require_feature("prep_1099"))])
 async def preview_1099(year: int = Query(datetime.now(timezone.utc).year),
                        user: dict = Depends(require("tax:write"))):
     """1099-NEC data shaped for e-filing. Tax IDs are masked (last 4 only);
@@ -270,12 +311,20 @@ async def preview_1099(year: int = Query(datetime.now(timezone.utc).year),
     payer's legal name/EIN/address live in TaxBandits itself; the app sends
     only recipient + amounts (see TAXBANDITS_SETUP.md)."""
     recipients = []
-    for c in await contractors(user).find_list(sort=[("name", 1)]):
-        total = await _year_total_cents(user, c["id"], year)
-        row = _strip(c, total)
-        if not row["needs_1099"]:
+    manual_review = []
+    summary = await year_summary(year, user)
+    for c in summary["contractors"]:
+        total = c["year_total_cents"]
+        if c["review_reason"]:
+            manual_review.append({
+                "contractor_id": c["id"], "name": c["name"], "paid_cents": total,
+                "review_reason": c["review_reason"],
+                "ordinary_payment_cents": c["ordinary_payment_cents"],
+                "unclassified_cents": c["unclassified_cents"],
+            })
             continue
-        enc = c.get("tax_id_enc") or ""
+        if not c["needs_1099"]:
+            continue
         recipients.append({
             "contractor_id": c["id"], "name": c["name"],
             "business_name": c.get("business_name", ""),
@@ -283,11 +332,12 @@ async def preview_1099(year: int = Query(datetime.now(timezone.utc).year),
             "tin_last4": c.get("tax_id_last4", ""),
             "email": c.get("email", ""),
             "address": c.get("address", {}),
-            "w9_received": row["w9_received"],
+            "w9_received": c["w9_received"],
             "box1_cents": total,
             "box1": cents_to_dollars(total),
         })
     return {"year": year, "form": "1099-NEC", "recipients": recipients,
+            "manual_review": manual_review,
             "note": "Draft data only — no IRS filing happens in-house. "
                     "E-filing creates a draft in TaxBandits; review and Transmit there."}
 
@@ -369,11 +419,10 @@ async def efile_1099(cid: str, year: int = Query(datetime.now(timezone.utc).year
     c = await contractors(user).find_one({"id": cid})
     if not c:
         raise HTTPException(status_code=404, detail="Contractor not found")
-    total = await _year_total_cents(user, cid, year)
-    if total < THRESHOLD_CENTS:
-        raise HTTPException(status_code=400,
-                            detail=f"Total {cents_to_dollars(total):,.2f} is under the "
-                                   f"${THRESHOLD_CENTS // 100:,.0f} reporting threshold")
+    row = await screen(user, c, year)
+    if not row["needs_1099"]:
+        raise HTTPException(status_code=400, detail=row["review_reason"] or "Below annual threshold")
+    total = row["year_total_cents"]
     if not c.get("w9_received"):
         raise HTTPException(status_code=400,
                             detail="Collect the contractor's W-9 before e-filing")

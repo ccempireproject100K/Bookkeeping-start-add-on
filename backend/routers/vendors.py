@@ -276,27 +276,20 @@ async def create_credit(body: CreditBody, user: dict = Depends(require("ops:mana
 async def report_1099(year: str, user: dict = Depends(require("ledger:read"))):
     """1099 totals — served from the ONE canonical 1099 system, the tax
     module's contractor records (routers/tax.py): totals are that module's
-    recorded contractor payments for the year, the $600 threshold and the
-    exempt-entity rule come from tax.py's ``_strip``, and TINs are already
-    encrypted there — this adapter only ever exposes the mask.
+    recorded payments and calendar-year screening rules. Only masked IDs are returned.
 
     This endpoint previously ran a second, divergent computation over bills
     and direct expenses against plaintext vendor TINs; that path is removed.
     Response shape is unchanged for the Expenses UI."""
     from routers import tax as tax_router
 
-    y = int(year)
-    out = []
-    for c in await tax_router.contractors(user).find_list(sort=[("name", 1)]):
-        total = await tax_router._year_total_cents(user, c["id"], y)
-        row = tax_router._strip(c, total)
-        if total <= 0 and not row["needs_1099"]:
-            continue
-        out.append({"vendor_id": c["id"], "name": c["name"],
-                    "tax_id_masked": masked(row["tax_id_last4"]),
-                    "paid_cents": total, "paid": cents_to_dollars(total),
-                    "reportable": row["needs_1099"]})
+    summary = await tax_router.year_summary(int(year), user)
+    out = [{"vendor_id": c["id"], "name": c["name"],
+            "tax_id_masked": masked(c["tax_id_last4"]),
+            "paid_cents": c["year_total_cents"], "paid": c["year_total"],
+            "review_reason": c["review_reason"], "reportable": c["needs_1099"]}
+           for c in summary["contractors"] if c["year_total_cents"] or c["review_reason"]]
     out.sort(key=lambda x: -x["paid_cents"])
-    return {"year": year, "threshold": cents_to_dollars(tax_router.THRESHOLD_CENTS),
+    return {"year": year, "threshold": summary["threshold"],
             "vendors": out,
             "total": cents_to_dollars(sum(v["paid_cents"] for v in out))}

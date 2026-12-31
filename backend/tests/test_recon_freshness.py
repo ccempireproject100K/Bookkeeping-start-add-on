@@ -228,7 +228,7 @@ def env(monkeypatch):
         monkeypatch.setattr(mod, "db", db)
 
     async def _health(db_, tid):
-        return {"counts": {"unbalanced_entries": 0}}
+        return {"ok": True, "counts": {"violations": 0}, "violations": []}
     monkeypatch.setattr(L, "run_health_check", _health)
     return db
 
@@ -253,6 +253,22 @@ def test_health_score_reads_real_reconciliation_store(env):
 def test_health_score_no_reconciliation_still_flags(env):
     out = run(DASH.health_score(USER))
     assert any("No bank reconciliation on record" in f for f in out["flags"])
+
+
+@pytest.mark.parametrize("unbalanced", [0, 1, 2])
+def test_dashboard_counts_only_unbalanced_posted_entries(env, monkeypatch, unbalanced):
+    async def health(db, tid):
+        violations = [{"kind": "duplicate_entry"}, {"kind": "unknown_account"}]
+        violations.extend({"kind": "unbalanced_entry", "entry_id": str(i)}
+                          for i in range(unbalanced))
+        return {"ok": False, "counts": {"violations": len(violations)},
+                "violations": violations}
+
+    monkeypatch.setattr(L, "run_health_check", health)
+    result = run(DASH.health_score(USER))
+    assert result["metrics"]["unbalanced_entries"] == unbalanced
+    assert result["components"]["integrity"] == (0 if unbalanced else 25)
+    assert result["score"] == (40 if unbalanced else 65)
 
 
 # ============================ Match amount check ============================

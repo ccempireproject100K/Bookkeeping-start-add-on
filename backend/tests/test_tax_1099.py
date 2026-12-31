@@ -78,7 +78,7 @@ class _Cursor:
 
 class _Coll:
     """Fake motor collection. Supports the subset tax.py/taxforecast.py use,
-    including the aggregate() shape of _year_total_cents."""
+    including the grouped payment totals used by screen()."""
 
     def __init__(self):
         self.docs = []
@@ -117,6 +117,15 @@ class _Coll:
                 rows = [d for d in rows if _matches(d, stage["$match"])]
             elif "$group" in stage:
                 spec = stage["$group"]
+                # Resolve the compound reporting/withholding key for each payment.
+                if isinstance(spec.get("_id"), dict):
+                    totals = {}
+                    field = spec["total"]["$sum"].lstrip("$")
+                    for row in rows:
+                        key = tuple((k, row.get(v.lstrip("$"))) for k, v in spec["_id"].items())
+                        totals[key] = totals.get(key, 0) + row.get(field, 0)
+                    rows = [{"_id": dict(key), "total": total} for key, total in totals.items()]
+                    continue
                 total = sum(d.get(spec["total"]["$sum"].lstrip("$"), 0)
                             for d in rows)
                 rows = [{"_id": spec.get("_id"), "total": total}]
@@ -158,12 +167,12 @@ def _seed_contractor(fdb, cid="c1", entity_type="individual", w9=True,
     return c
 
 
-def _seed_payments(fdb, cid="c1", amounts=(), year=2026):
+def _seed_payments(fdb, cid="c1", amounts=(), year=2026, **classification):
     for i, cents in enumerate(amounts):
         fdb.contractor_payments.docs.append({
             "id": f"p{i}", "tenant_id": "t1", "contractor_id": cid,
             "date": f"{year}-0{(i % 9) + 1}-15", "amount_cents": cents,
-            "amount": cents / 100, "description": ""})
+            "amount": cents / 100, "description": "", **classification})
 
 
 def _tb_env(monkeypatch, sandbox=None):
@@ -213,8 +222,10 @@ def test_safe_harbor_rule():
 
 
 def test_1099_threshold_constant():
-    assert T.THRESHOLD_CENTS == 60_000  # IRS: $600, inclusive
-    assert T.EXEMPT_ENTITIES == {"c_corp", "s_corp"}
+    assert T.threshold(2025) == 60_000
+    assert T.threshold(2026) == 200_000
+    assert T.threshold(2027) == 210_000
+    assert T.threshold(2028) is None
 
 
 def test_income_tax_math_against_irs_table():
@@ -256,16 +267,29 @@ def _row(**kw):
     return c
 
 
-def test_threshold_edges_inclusive():
-    assert T._strip(_row(), 60_000)["needs_1099"] is True   # exactly $600.00
-    assert T._strip(_row(), 59_999)["needs_1099"] is False  # $599.99
+def test_threshold_edges_inclusive(fx):
+    fdb, user = fx
+    for year, limit in [(2025, 60_000), (2026, 200_000), (2027, 210_000)]:
+        for paid in (limit - 1, limit, limit + 1):
+            cid = f"{year}-{paid}"
+            _seed_payments(fdb, cid, (paid,), year, reporting="service", backup_withholding=False)
+            row = asyncio.run(T.screen(user, _row(id=cid), year))
+            assert row["ordinary_payment_cents"] == paid
+            assert row["review_reason"] == ""
+            assert row["needs_1099"] is (paid >= limit)
 
 
-def test_exempt_entities_never_file():
-    for et in ("c_corp", "s_corp"):
-        assert T._strip(_row(entity_type=et), 1_000_000)["needs_1099"] is False
-    for et in ("individual", "sole_prop", "llc", "partnership", "trust"):
-        assert T._strip(_row(entity_type=et), 60_000)["needs_1099"] is True
+def test_exempt_entities_never_file(fx):
+    fdb, user = fx
+    _seed_payments(fdb, amounts=(1_000_000,), year=2027, reporting="service", backup_withholding=False)
+    for et in ("c_corp", "s_corp", "llc", "trust"):
+        row = asyncio.run(T.screen(user, _row(entity_type=et), 2027))
+        assert row["needs_1099"] is False
+        assert row["review_reason"] == "Verify entity classification"
+    for et in ("individual", "sole_prop", "partnership"):
+        row = asyncio.run(T.screen(user, _row(entity_type=et), 2027))
+        assert row["needs_1099"] is True
+        assert row["review_reason"] == ""
 
 
 def test_tax_id_never_exposed_in_strip():
@@ -282,15 +306,19 @@ def test_totals_aggregate_and_are_year_bounded(fx):
 async def _test_totals_aggregate_and_are_year_bounded_co(fx):
     fdb, user = fx
     _seed_contractor(fdb)
-    _seed_payments(fdb, amounts=(40_000, 20_000), year=2026)   # $600.00
-    _seed_payments(fdb, amounts=(999_999,), year=2025)         # prior year ignored
-    total = await T._year_total_cents(user, "c1", 2026)
-    assert total == 60_000
+    for date, cents in [("2025-12-31", 999_999), ("2026-01-01", 40_000),
+                        ("2026-12-31", 160_000), ("2027-01-01", 210_000)]:
+        fdb.contractor_payments.docs.append({
+            "id": date, "tenant_id": "t1", "contractor_id": "c1", "date": date,
+            "amount_cents": cents, "reporting": "service", "backup_withholding": False})
     summary = await T.year_summary(2026, user)
+    (row,) = summary["contractors"]
+    assert row["year_total_cents"] == row["ordinary_payment_cents"] == 200_000
+    assert summary["review_count"] == 0
     names = [r["name"] for r in summary["contractors"] if r["needs_1099"]]
     assert names == ["Jane Doe"]
     assert summary["required_count"] == 1
-    assert summary["reportable_total_cents"] == 60_000
+    assert summary["reportable_total_cents"] == 200_000
 
 
 def test_below_threshold_contractor_excluded(fx):
@@ -311,15 +339,55 @@ def test_payment_amounts_round_to_cents_end_to_end(fx):
 
 
 async def _test_payment_amounts_round_to_cents_end_to_end_co(fx):
-    """Float dollars -> cents must honor the $600.00 / $599.99 boundary."""
+    """Check stored cents and classifications on explicit payment submissions."""
     fdb, user = fx
     _seed_contractor(fdb)
-    body = T.PaymentIn(date="2026-03-01", amount=599.99, description="")
+    body = T.PaymentIn(reporting="service", backup_withholding=False, date="2026-03-01", amount=599.99, description="")
     await T.add_payment("c1", body, user)
-    assert await T._year_total_cents(user, "c1", 2026) == 59_999
-    body2 = T.PaymentIn(date="2026-04-01", amount=600.00, description="")
+    assert fdb.contractor_payments.docs[0]["amount_cents"] == 59_999
+    body2 = T.PaymentIn(reporting="service", backup_withholding=False, date="2026-04-01", amount=600.00, description="")
     await T.add_payment("c1", body2, user)
-    assert await T._year_total_cents(user, "c1", 2026) == 119_999
+    payments = fdb.contractor_payments.docs
+    assert sum(p["amount_cents"] for p in payments) == 119_999
+    assert all(p["reporting"] == "service" and not p["backup_withholding"] for p in payments)
+
+
+@pytest.mark.parametrize("missing", ["reporting", "backup_withholding"])
+def test_classified_payment_requires_both_fields(missing):
+    from pydantic import ValidationError
+
+    values = dict(reporting="review", backup_withholding=True, date="2027-01-02", amount=1)
+    del values[missing]
+    with pytest.raises(ValidationError) as exc:
+        T.PaymentIn(**values)
+    assert exc.value.errors()[0]["loc"] == (missing,)
+
+
+def test_legacy_payment_rejected_before_insert(fx):
+    fdb, user = fx
+    _seed_contractor(fdb)
+    with pytest.raises(HTTPException) as exc:
+        asyncio.run(T.outdated_payment_form("c1", user))
+    assert exc.value.status_code == 409
+    assert "Refresh" in exc.value.detail
+    assert not fdb.contractor_payments.docs
+
+
+@pytest.mark.parametrize("reviews", [[], [{"name": "Example"}]])
+def test_legacy_preview_cannot_hide_manual_review(monkeypatch, reviews):
+    data = {"recipients": [], "manual_review": reviews}
+
+    async def preview(year, user):
+        return data
+
+    monkeypatch.setattr(T, "preview_1099", preview)
+    if reviews:
+        with pytest.raises(HTTPException) as exc:
+            asyncio.run(T.legacy_preview(2027, {}))
+        assert exc.value.status_code == 409
+        assert "Refresh" in exc.value.detail
+    else:
+        assert asyncio.run(T.legacy_preview(2027, {})) == data
 
 
 def test_1099_preview_masks_tin(fx):
@@ -329,11 +397,14 @@ def test_1099_preview_masks_tin(fx):
 async def _test_1099_preview_masks_tin_co(fx):
     fdb, user = fx
     _seed_contractor(fdb)
-    _seed_payments(fdb, amounts=(60_000,), year=2026)
-    prev = await T.preview_1099(2026, user)
+    _seed_payments(fdb, amounts=(210_000,), year=2027, reporting="service", backup_withholding=False)
+    prev = await T.preview_1099(2027, user)
     assert prev["form"] == "1099-NEC"
+    assert prev["manual_review"] == []
     (rec,) = prev["recipients"]
-    assert rec["box1_cents"] == 60_000
+    assert rec["contractor_id"] == "c1"
+    assert rec["box1_cents"] == 210_000
+    assert "tax_id" not in rec and "tax_id_enc" not in rec
     assert rec["tin_last4"] == "6789"
     assert "TIN" not in rec
     flat = " ".join(str(v) for v in rec.values())

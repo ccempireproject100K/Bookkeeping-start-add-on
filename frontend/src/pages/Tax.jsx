@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import { api, errMsg } from "@/lib/api";
 import { money, dollars, fmtDate, today } from "@/lib/format";
 import { PageHeader, Card, Loading } from "@/components/Page";
@@ -78,17 +78,15 @@ export default function Tax() {
     }
   };
   const [busy, setBusy] = useState(false);
+  const request = useRef(0);
   const load = async () => {
+    setPreview(null);
+    const id = ++request.current;
     try {
-      setSummary(await api.get(`/tax/summary?year=${year}`));
+      const result = await api.get(`/tax/summary?year=${year}`);
+      if (id === request.current) setSummary(result);
     } catch {
-      setSummary({
-        contractors: [],
-        required_count: 0,
-        reportable_total_cents: 0,
-        missing_w9: [],
-        threshold: 600
-      });
+      if (id === request.current) setSummary({year, failed: true});
     }
   };
   const loadTb = () => api.get("/tax/taxbandits/status").then(setTb).catch(() => setTb({
@@ -155,11 +153,14 @@ export default function Tax() {
       return;
     }
     try {
-      await api.post(`/tax/contractors/${payFor.id}/payments`, {
+      await api.post(`/tax/v2/contractors/${payFor.id}/payments`, {
         date: pay.date,
         amount: parseFloat(pay.amount),
+        reporting: pay.reporting === "service" ? "service" : "review",
+        backup_withholding: pay.reporting === "backup",
         description: pay.description.trim()
       });
+      setPreview(null);
       toast.success(t("tax.paymentRecorded"));
       setPayFor(null);
       setPay({
@@ -169,7 +170,9 @@ export default function Tax() {
       });
       load();
     } catch (e) {
-      toast.error(errMsg(e));
+      toast.error([404, 405].includes(e.response?.status)
+        ? "Payment not saved. Refresh the page and retry when the payment form and service are up to date."
+        : errMsg(e));
     }
   };
   const efile = async c => {
@@ -184,10 +187,13 @@ export default function Tax() {
     }
   };
   const loadPreview = async () => {
+    setPreview(null);
     try {
-      setPreview(await api.get(`/tax/1099-preview?year=${year}`));
+      setPreview(await api.get(`/tax/v2/1099-preview?year=${year}`));
     } catch (e) {
-      toast.error(errMsg(e));
+      toast.error(e.response?.status === 404
+        ? "Preview unavailable during this update. Refresh the page and try again."
+        : errMsg(e));
     }
   };
   const openHistory = async c => {
@@ -227,12 +233,14 @@ export default function Tax() {
     }
     setEfileBusy(false);
   };
-  if (summary === null) return <Loading />;
+  if (summary?.year !== year) return <Loading />;
+  if (summary.failed) return <div role="alert">Calendar year {year} unavailable. <Button onClick={load}>Retry</Button></div>;
+  const thresholdLabel = summary.threshold == null ? "Threshold pending" : `≥ ${dollars(summary.threshold)}`;
   const rows = summary.contractors || [];
   return <div className="animate-rise">
-      <PageHeader title={`Tax & 1099s — ${year}`} subtitle="Contractor tracking, W-9 status, and 1099-NEC e-filing via TaxBandits." testid="tax-page">
-        <select value={year} onChange={e => setYear(parseInt(e.target.value, 10))} className={`${INPUT_CLS} rounded-md px-2 py-1.5 text-sm text-gray-200`} data-testid="tax-year-select">
-          {[curYear, curYear - 1, curYear - 2].map(y => <option key={y} value={y}>{y}</option>)}
+      <PageHeader title={`Tax & 1099s — Calendar year ${year}`} subtitle="Contractor tracking, W-9 status, and 1099-NEC e-filing via TaxBandits." testid="tax-page">
+        <select value={year} onChange={e => { setPreview(null); setYear(Number(e.target.value)); }} className={`${INPUT_CLS} rounded-md px-2 py-1.5 text-sm text-gray-200`} data-testid="tax-year-select">
+          {Array.from(new Set([curYear, curYear - 1, curYear - 2, 2027, 2026, 2025])).sort((a, b) => b - a).map(y => <option key={y} value={y}>{y}</option>)}
         </select>
         {canWrite && <Button data-testid="tax-new-contractor" onClick={() => setShowNew(x => !x)} className="bg-amber-600 hover:bg-amber-500 text-black font-semibold"><Plus size={16} className="me-1" /> {t("tax.addContractor")}</Button>}
       </PageHeader>
@@ -251,14 +259,14 @@ export default function Tax() {
 
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4 mb-4">
         {[{
-            label: "Need 1099-NEC",
+            label: "Ordinary services at threshold",
             value: String(summary.required_count),
-            sub: `≥ ${dollars(summary.threshold)}`,
+            sub: thresholdLabel,
             cls: "text-gray-100"
           }, {
-            label: "Reportable total",
+            label: "Ordinary total at threshold",
             value: money(summary.reportable_total_cents),
-            sub: "Box 1 nonemployee comp",
+            sub: "Excludes manual reviews",
             cls: "text-amber-400 font-mono"
           }, {
             label: "Missing W-9",
@@ -276,6 +284,12 @@ export default function Tax() {
             <div className="text-xs text-gray-500 mt-0.5 truncate">{s.sub}</div>
           </Card>)}
       </div>
+
+      {summary.review_count > 0 && <div className="mb-4 rounded-md border border-amber-700 p-3 text-sm" data-testid="tax-review-summary">
+        <strong>Manual review · {summary.review_count} · {money(summary.review_total_cents)} paid in {year}</strong>
+        <p>Open a paid total to check each payment. Give your tax preparer the payment records and
+          contractors_1099.csv from the CPA package. Do not delete or re-enter payments to change their classification.</p>
+      </div>}
 
       {showNew && canWrite && <Card className="p-5 mb-4" data-testid="tax-new-form">
           <div className="text-xs uppercase tracking-wider text-gray-500 mb-3">{t("tax.newContractor")}</div>
@@ -357,7 +371,7 @@ export default function Tax() {
                 <td className="px-5 py-3">
                   {canWrite ? <button onClick={() => toggleW9(c)} title={t("tax.toggleW9Received")} data-testid={`tax-w9-${c.id}`} className={`px-2 py-0.5 rounded-full text-xs border ${c.w9_received ? PILL_OK : PILL_WARN}`}>{c.w9_received ? "Received" : "Missing"}</button> : <span className={`px-2 py-0.5 rounded-full text-xs border ${c.w9_received ? PILL_OK : PILL_WARN}`}>{c.w9_received ? "Received" : "Missing"}</span>}
                 </td>
-                <td className="px-5 py-3">{c.needs_1099 ? <span className={`px-2 py-0.5 rounded-full text-xs border ${PILL_INFO}`}>{t("tax.required")}</span> : <span className="text-xs text-gray-600">—</span>}</td>
+                <td className="px-5 py-3">{c.review_reason ? <span>Manual review — {c.review_reason}</span> : c.needs_1099 ? <span className={`px-2 py-0.5 rounded-full text-xs border ${PILL_INFO}`}>Threshold met</span> : <span className="text-xs text-gray-600">—</span>}</td>
                 <td className="px-5 py-3 text-xs text-gray-500">
                   {c.efile?.submission_id ? <button onClick={() => openEfile(c)} title={t("tax.viewFilingStatus")} className="hover:underline text-gray-300" data-testid={`tax-efile-status-${c.id}`}>
                         <span className={`px-2 py-0.5 rounded-full border ${/accept|transmit|filed/i.test(c.efile.status || "") ? PILL_OK : /reject|fail|error/i.test(c.efile.status || "") ? "bg-rose-500/10 text-rose-400 border-rose-500/20" : PILL_INFO}`}>
@@ -394,7 +408,15 @@ export default function Tax() {
             </div>
             <Button size="sm" variant="outline" onClick={loadPreview} data-testid="tax-preview-btn">{t("tax.loadPreview")}</Button>
           </div>
-          {preview && <table className="w-full text-sm mt-3">
+          {preview?.year === year && preview.manual_review?.length > 0 &&
+            <div data-testid="tax-preview-review" className="my-3 text-sm">
+              <strong>Manual review · {year} · excluded from recipients</strong>
+              <ul>{preview.manual_review.map(r => <li key={r.contractor_id}>
+                {r.name} · {money(r.paid_cents)} paid · {r.review_reason}
+                {r.unclassified_cents > 0 && <> · {money(r.unclassified_cents)} unclassified</>}
+              </li>)}</ul>
+            </div>}
+          {preview?.year === year && <table className="w-full text-sm mt-3">
               <thead>
                 <tr className="text-xs uppercase tracking-wider text-gray-500 border-b border-[#222838]">
                   <th className="py-2 text-start font-medium">{t("tax.recipient")}</th>
@@ -415,7 +437,7 @@ export default function Tax() {
                     <td className="py-2 text-end font-mono text-gray-200">{money(r.box1_cents)}</td>
                     <td className="py-2"><span className={`px-2 py-0.5 rounded-full text-xs border ${r.w9_received ? PILL_OK : PILL_WARN}`}>{r.w9_received ? "Received" : "Missing"}</span></td>
                   </tr>)}
-                {preview.recipients.length === 0 && <tr><td colSpan={5} className="py-8 text-center text-gray-500">{t("tax.noContractorsMeetThe")} {dollars(summary.threshold)} {t("tax.reportingThresholdFor")} {year}.</td></tr>}
+                {preview.recipients.length === 0 && <tr><td colSpan={5} className="py-8 text-center text-gray-500">No confirmed ordinary payments at the threshold for {year}. Check manual reviews.</td></tr>}
               </tbody>
             </table>}
         </Card>}
@@ -433,6 +455,14 @@ export default function Tax() {
                   amount: e.target.value
                 })} className={`${INPUT_CLS} font-mono`} data-testid="tax-pay-amount" /></div>
           </div>
+          <label>1099 payment type
+            <select data-testid="tax-reporting" value={pay.reporting || "review"}
+                    onChange={e => setPay({...pay, reporting: e.target.value})}>
+              <option value="review">Manual review — card, third party, special or unsure</option>
+              <option value="backup">Manual review — backup withholding at any amount</option>
+              <option value="service">Ordinary eligible services paid directly, no backup withholding</option>
+            </select>
+          </label>
           <div><Label className="text-xs">{t("tax.description")}</Label><Input value={pay.description} onChange={e => setPay({
                 ...pay,
                 description: e.target.value
@@ -444,11 +474,15 @@ export default function Tax() {
       <Dialog open={!!historyFor} onOpenChange={o => !o && setHistoryFor(null)}>
         <DialogContent className="bg-[#14171E] border-[#222838] max-w-lg" data-testid="tax-history-dialog">
           <DialogHeader><DialogTitle>{t("tax.paymentHistory")} {historyFor?.name} ({year})</DialogTitle></DialogHeader>
+          {historyFor?.review_reason && <p className="text-sm text-amber-300">
+            Manual review — {historyFor.review_reason}. Ask your tax preparer to check the original records before filing.
+          </p>}
           {history.length === 0 ? <p className="text-sm text-gray-500 py-6 text-center">{t("tax.noPaymentsRecordedFor")} {year}.</p> : <table className="w-full text-sm">
                 <thead>
                   <tr className="text-xs uppercase tracking-wider text-gray-500 border-b border-[#222838]">
                     <th className="py-2 text-start font-medium">{t("tax.date")}</th>
                     <th className="py-2 text-start font-medium">{t("tax.description")}</th>
+                    <th className="py-2 text-start font-medium">Recorded type</th>
                     <th className="py-2 text-end font-medium">{t("tax.amount2")}</th>
                     {canWrite && <th className="py-2 text-end font-medium"> </th>}
                   </tr>
@@ -457,6 +491,8 @@ export default function Tax() {
                   {history.map(p => <tr key={p.id} className="border-b border-[#171c26]" data-testid={`tax-payment-${p.id}`}>
                       <td className="py-2 text-gray-300">{fmtDate(p.date)}</td>
                       <td className="py-2 text-gray-400">{p.description || <span className="text-gray-600">—</span>}</td>
+                      <td className="py-2">{p.backup_withholding ? "Backup withholding" :
+                        !p.reporting ? "Unclassified" : p.reporting === "service" ? "Ordinary services" : "Manual review"}</td>
                       <td className="py-2 text-end font-mono text-gray-100">{money(p.amount_cents)}</td>
                       {canWrite && <td className="py-2 text-end">
                           <button onClick={() => deletePayment(p)} className="text-gray-600 hover:text-rose-400" title={t("tax.deletePayment")} data-testid={`tax-payment-del-${p.id}`}><Trash2 size={14} /></button>
@@ -497,7 +533,7 @@ export default function Tax() {
         </DialogContent>
       </Dialog>
 
-      <p className="text-xs text-gray-600 mt-2">{t("tax.NECIsRequiredForNon")} {dollars(summary.threshold)} {t("tax.inTheYearEFilingCreates")}</p>
+      <p className="text-xs text-gray-600 mt-2">Calendar year {year} · Ordinary eligible services {thresholdLabel}. Review special payments and withholding separately at any amount.</p>
         </TabsContent>
         <TabsContent value="sales">
           <SalesTaxTab canWrite={canWrite} />
