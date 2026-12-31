@@ -35,6 +35,7 @@ def _money(cents) -> str:
 
 
 @router.get("/package.zip")
+@router.get("/v2/package.zip")
 async def cpa_package(year: str = Query("2026"),
                       user: dict = Depends(require("ledger:read"))):
     tenant_id = user["tenant_id"]

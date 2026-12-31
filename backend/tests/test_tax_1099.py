@@ -311,15 +311,55 @@ def test_payment_amounts_round_to_cents_end_to_end(fx):
 
 
 async def _test_payment_amounts_round_to_cents_end_to_end_co(fx):
-    """Float dollars -> cents must honor the $600.00 / $599.99 boundary."""
+    """Check stored cents and classifications on explicit payment submissions."""
     fdb, user = fx
     _seed_contractor(fdb)
-    body = T.PaymentIn(date="2026-03-01", amount=599.99, description="")
+    body = T.PaymentIn(reporting="service", backup_withholding=False, date="2026-03-01", amount=599.99, description="")
     await T.add_payment("c1", body, user)
-    assert await T._year_total_cents(user, "c1", 2026) == 59_999
-    body2 = T.PaymentIn(date="2026-04-01", amount=600.00, description="")
+    assert fdb.contractor_payments.docs[0]["amount_cents"] == 59_999
+    body2 = T.PaymentIn(reporting="service", backup_withholding=False, date="2026-04-01", amount=600.00, description="")
     await T.add_payment("c1", body2, user)
-    assert await T._year_total_cents(user, "c1", 2026) == 119_999
+    payments = fdb.contractor_payments.docs
+    assert sum(p["amount_cents"] for p in payments) == 119_999
+    assert all(p["reporting"] == "service" and not p["backup_withholding"] for p in payments)
+
+
+@pytest.mark.parametrize("missing", ["reporting", "backup_withholding"])
+def test_classified_payment_requires_both_fields(missing):
+    from pydantic import ValidationError
+
+    values = dict(reporting="review", backup_withholding=True, date="2027-01-02", amount=1)
+    del values[missing]
+    with pytest.raises(ValidationError) as exc:
+        T.PaymentIn(**values)
+    assert exc.value.errors()[0]["loc"] == (missing,)
+
+
+def test_legacy_payment_rejected_before_insert(fx):
+    fdb, user = fx
+    _seed_contractor(fdb)
+    with pytest.raises(HTTPException) as exc:
+        asyncio.run(T.outdated_payment_form("c1", user))
+    assert exc.value.status_code == 409
+    assert "Refresh" in exc.value.detail
+    assert not fdb.contractor_payments.docs
+
+
+@pytest.mark.parametrize("reviews", [[], [{"name": "Example"}]])
+def test_legacy_preview_cannot_hide_manual_review(monkeypatch, reviews):
+    data = {"recipients": [], "manual_review": reviews}
+
+    async def preview(year, user):
+        return data
+
+    monkeypatch.setattr(T, "preview_1099", preview)
+    if reviews:
+        with pytest.raises(HTTPException) as exc:
+            asyncio.run(T.legacy_preview(2027, {}))
+        assert exc.value.status_code == 409
+        assert "Refresh" in exc.value.detail
+    else:
+        assert asyncio.run(T.legacy_preview(2027, {})) == data
 
 
 def test_1099_preview_masks_tin(fx):

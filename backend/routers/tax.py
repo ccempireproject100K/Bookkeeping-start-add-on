@@ -216,8 +216,8 @@ async def set_w9(cid: str, body: W9In, user: dict = Depends(require("tax:write")
 # ---------------------------------------------------------------- payments
 
 class PaymentIn(BaseModel):
-    reporting: str = Field(default="review", pattern="^(service|review)$")
-    backup_withholding: bool = False
+    reporting: str = Field(pattern="^(service|review)$")
+    backup_withholding: bool = Field(strict=True)
     date: str
     amount: float = Field(gt=0)
     description: str = Field(default="", max_length=200)
@@ -232,6 +232,12 @@ async def list_payments(cid: str, year: int = Query(datetime.now(timezone.utc).y
 
 
 @router.post("/contractors/{cid}/payments")
+async def outdated_payment_form(cid: str, user: dict = Depends(require("tax:write"))):
+    # Older forms cannot supply the classification, even after a server upgrade.
+    raise HTTPException(409, "Payment not saved. Refresh the page and choose the payment type before retrying.")
+
+
+@router.post("/v2/contractors/{cid}/payments")
 async def add_payment(cid: str, body: PaymentIn, user: dict = Depends(require("tax:write"))):
     if not await contractors(user).find_one({"id": cid}):
         raise HTTPException(status_code=404, detail="Contractor not found")
@@ -288,6 +294,16 @@ async def year_summary(year: int = Query(datetime.now(timezone.utc).year),
 # ---------------------------------------------------------------- 1099-NEC preview
 
 @router.get("/1099-preview", dependencies=[Depends(require_feature("prep_1099"))])
+async def legacy_preview(year: int = Query(datetime.now(timezone.utc).year),
+                         user: dict = Depends(require("tax:write"))):
+    # The legacy UI only renders recipients, hiding any manual review queue.
+    data = await preview_1099(year, user)
+    if data["manual_review"]:
+        raise HTTPException(409, "Refresh the page to see payments requiring manual review.")
+    return data
+
+
+@router.get("/v2/1099-preview", dependencies=[Depends(require_feature("prep_1099"))])
 async def preview_1099(year: int = Query(datetime.now(timezone.utc).year),
                        user: dict = Depends(require("tax:write"))):
     """1099-NEC data shaped for e-filing. Tax IDs are masked (last 4 only);

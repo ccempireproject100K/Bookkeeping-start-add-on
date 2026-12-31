@@ -153,13 +153,14 @@ export default function Tax() {
       return;
     }
     try {
-      await api.post(`/tax/contractors/${payFor.id}/payments`, {
+      await api.post(`/tax/v2/contractors/${payFor.id}/payments`, {
         date: pay.date,
         amount: parseFloat(pay.amount),
         reporting: pay.reporting === "service" ? "service" : "review",
         backup_withholding: pay.reporting === "backup",
         description: pay.description.trim()
       });
+      setPreview(null);
       toast.success(t("tax.paymentRecorded"));
       setPayFor(null);
       setPay({
@@ -169,7 +170,9 @@ export default function Tax() {
       });
       load();
     } catch (e) {
-      toast.error(errMsg(e));
+      toast.error([404, 405].includes(e.response?.status)
+        ? "Payment not saved. Refresh the page and retry when the payment form and service are up to date."
+        : errMsg(e));
     }
   };
   const efile = async c => {
@@ -184,10 +187,13 @@ export default function Tax() {
     }
   };
   const loadPreview = async () => {
+    setPreview(null);
     try {
-      setPreview(await api.get(`/tax/1099-preview?year=${year}`));
+      setPreview(await api.get(`/tax/v2/1099-preview?year=${year}`));
     } catch (e) {
-      toast.error(errMsg(e));
+      toast.error(e.response?.status === 404
+        ? "Preview unavailable during this update. Refresh the page and try again."
+        : errMsg(e));
     }
   };
   const openHistory = async c => {

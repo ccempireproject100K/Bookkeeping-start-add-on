@@ -25,9 +25,15 @@ export default function CpaPackage() {
     setLoaded(true);
     return () => { current = false; };
   }, [year]);
-  const download = () => {
-    downloadCsv(`/cpa/package.zip?year=${year}`, `cpa-package-${year}.zip`);
-    toast.success(t("cpapackage.cpaPackageDownloading"));
+  const download = async () => {
+    try {
+      await downloadCsv(`/cpa/v2/package.zip?year=${year}`, `cpa-package-${year}.zip`);
+      toast.success(t("cpapackage.cpaPackageDownloading"));
+    } catch (e) {
+      toast.error(e.response?.status === 404
+        ? "CPA export unavailable during this update. Refresh the page and try again."
+        : errMsg(e));
+    }
   };
   if (!loaded) return <Loading />;
   const checklist = check?.year === year ? check : null;
