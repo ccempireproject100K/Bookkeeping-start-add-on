@@ -153,6 +153,15 @@ class _Coll:
                 rows = [d for d in rows if _matches(d, stage["$match"])]
             elif "$group" in stage:
                 spec = stage["$group"]
+                # Resolve the compound reporting/withholding key for each payment.
+                if isinstance(spec.get("_id"), dict):
+                    totals = {}
+                    field = spec["total"]["$sum"].lstrip("$")
+                    for row in rows:
+                        key = tuple((k, row.get(v.lstrip("$"))) for k, v in spec["_id"].items())
+                        totals[key] = totals.get(key, 0) + row.get(field, 0)
+                    rows = [{"_id": dict(key), "total": total} for key, total in totals.items()]
+                    continue
                 field = spec["total"]["$sum"].lstrip("$")
                 rows = [{"_id": spec.get("_id"),
                          "total": sum(d.get(field, 0) for d in rows)}]
@@ -336,11 +345,27 @@ def test_vendors_1099_delegates_to_tax_contractor_system(vendor_db):
     rep = asyncio.run(V.report_1099("2026", USER))
     by_name = {r["name"]: r for r in rep["vendors"]}
     assert by_name["Jane Sub"]["paid_cents"] == 700_00    # tax.py totals only
-    assert by_name["Jane Sub"]["reportable"] is True      # >= $600, individual
+    assert by_name["Jane Sub"]["reportable"] is False
+    assert by_name["Jane Sub"]["review_reason"] == "Verify payment type and eligibility"
     assert by_name["Jane Sub"]["tax_id_masked"] == "•••6789"
     assert by_name["Corp Sub"]["paid_cents"] == 900_00
-    assert by_name["Corp Sub"]["reportable"] is False     # corp exempt (tax.py rule)
+    assert by_name["Corp Sub"]["reportable"] is False
+    assert by_name["Corp Sub"]["review_reason"] == "Verify entity classification"
     assert rep["total"] == 1600.0
+    assert "123-45-6789" not in json.dumps(rep)
+
+    # An explicitly classified contractor at the threshold belongs in recipients.
+    _seed_contractor(vendor_db, "c3", "Direct Sub")
+    vendor_db.contractor_payments.docs.append({
+        "id": "p4", "tenant_id": "t1", "contractor_id": "c3", "date": "2026-12-31",
+        "amount_cents": 200_000, "reporting": "service", "backup_withholding": False})
+    rep = asyncio.run(V.report_1099("2026", USER))
+    (eligible,) = [r for r in rep["vendors"] if r["reportable"]]
+    assert eligible["name"] == "Direct Sub"
+    assert eligible["paid_cents"] == 200_000
+    assert eligible["review_reason"] == ""
+    assert eligible["tax_id_masked"] == "•••6789"
+    assert rep["total"] == 3600.0
     assert "123-45-6789" not in json.dumps(rep)
 
 
